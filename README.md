@@ -13,6 +13,10 @@ npm run dev
 
 Puis ouvrir http://localhost:4192
 
+## Mise en ligne
+
+À chaque envoi sur `main`, `.github/workflows/deploy-site.yml` fabrique le site et le met sur GitHub Pages. Tant que les textes ne sont pas relus, la page porte un bandeau (`#essai` dans `site/index.html`) et demande aux moteurs de recherche de ne pas l'afficher (`noindex`). Retirer les deux après la relecture.
+
 ## Ce que contient le dépôt
 
 | Dossier | Rôle |
