@@ -4,19 +4,19 @@
 import json,re,shutil,duckdb
 from html import unescape
 from collections import Counter,defaultdict
-import lot as L,extraire as X,mots
-from excipedia.parsing import html_en_lignes
+import ema,lot as L,extraire as X,mots
+from excipedia.parsing import html_en_lignes,extraire_61,decouper_61
 F=['tres frequent','frequent','peu frequent','rare','tres rare','indeterminee']
 FORMULE=re.compile(r"^(?:ce medicament est indique|.{0,60}indique[es]* (?:dans|chez|pour|en)\b.{0,40}|indications?)\s*:?$")
-def page(c): return X.decoder_rcp(max((X.R/'data/brut/rcp'/c).glob('*.html')).read_bytes())[0]
+def page(c): return X.page(c,L.docs)
 def section(p,a,b):
     i=p.find(f'name="{a}"');j=p.find(f'name="{b}"',i)
     if i<0 or j<0: return []
     i=p.find('</p>',i)+4;j=p.rfind('<p',i,j)
     return [X.c1(l).strip() for l in html_en_lignes(p[i:j]) if re.search('[a-zA-Z]{3}',l)]
-def usages(p):
+def usages(c):
     r=[]
-    for l in section(p,'RcpIndicTherap','RcpPosoAdmin'):
+    for l in section(page(c),'RcpIndicTherap','RcpPosoAdmin') if c in L.docs else [x for g,x in ema.blocs(c,'4.1') if g=='l']:
         if re.search(r'(?:&lt;|<)|^Sans objet',l) or re.match(r'(?:elles? (?:procede|tien)|il convient de tenir compte|une attention particuliere)',X.norm(l)): continue
         l=re.sub(r'^\s*[·•oº\-–*]\s+','',l);r.append(l[0].upper()+l[1:])
     return r
@@ -27,21 +27,39 @@ def meme(substance,act):
 def dose(l,nom):
     """entre substance et fraction active, celle dont la dose est écrite dans le nom ; sinon la substance, si elle a une dose"""
     val=lambda x:re.sub(r',0+$|(?<=,\d)0+$','',re.sub(r'\s','',re.match(r'[\d\s,]*',x[1])[0])) if x else '';noms={re.sub(r',0+$|(?<=,\d)0+$','',re.sub(r'\s','',q)) for q in re.findall(r'\d[\d\s]*(?:,\d+)?',nom)}
-    r=[]
+    r=[];l=[[x and [re.sub(r'\s*\(\(.*\)\)','',x[0]),x[1]] for x in y] for y in l]
     for a,f in l:
         x=next((x for x in(a,f) if x and val(x) and val(x) in noms),None) or (a if a and a[1] else f or a);r.append([x[0],re.sub(r'(\d),0+(?= )',r'\1',x[1])])
     return r
+COR=json.load(open(X.S/'corrections.json'))
+def tronque(t):
+    import pdf
+    m=re.search(r'([a-zà-ÿœ]{4,})$',t.strip());l=pdf.lexique()
+    return bool(m) and m[1] not in l and any(m[1]+x in l for x in('e','é','s','es','ée','ie','ue','que','me','ne'))
+def corriger(c,k):
+    """corrections faites à la main, document sous les yeux"""
+    q=COR.get(c)
+    if not q: return k.e
+    r={mots.N(a):b for a,b in q.get('remplace',{}).items()};l=[]
+    for e in k.e: l+=[{**e,'effet':x} for x in r.pop(mots.N(e['effet']),[e['effet']])]
+    if r: print('correction sans objet :',c,list(r))
+    k.cote=[x for x in k.cote if not any(x[1].startswith(d) for d in q.get('retire_cote',[]))]
+    return l+[{'organe':o,'frequence':f,'effet':x} for o,f,x in q.get('ajoute',[])]
 def usage_atc(a,t):
     k=max((k for k in t if a.startswith(k)),key=len);return t[k]
 def fiche(m,D,U,ex,act,notoires):
     act={m['cis']:dose(act[m['cis']],m['nom'])};c=m['cis'];k,src=X.lire(c,L.docs);err=[]
-    vus=set();eff=[];cote=[[o,mots.propre(x)] for o,x in k.cote if o];sans=sum(o is None for o,_ in k.cote);simples=0
-    p=X.c1(page(c));a=p.find('name="RcpEffetsIndesirables"');brut=re.sub(r'[^a-z0-9]','',mots.N(unescape(re.sub(r'<[^>]+>','',p[a:p.find('name="RcpSurdosage"',a)]))))
-    lus=[]
+    vus={};eff=[];sans=sum(o is None for o,_ in k.cote);simples=0
+    if c in L.docs: p=X.c1(page(c));a=p.find('name="RcpEffetsIndesirables"');brut=unescape(re.sub(r'<[^>]+>','',p[a:p.find('name="RcpSurdosage"',a)]))
+    else: brut=' '.join(x if g=='l' else ' '.join(l for r in x for q in r for l in q['l']) for g,x in src)
+    brut=re.sub(r'[^a-z0-9]','',mots.N(brut));k.e=corriger(c,k)
+    cote=[[o,mots.propre(x)] for o,x in k.cote if o];lus=[]
     for e in k.e:
         l=mots.decoller(e['effet'],brut,lambda x:D.simple(mots.propre(x)))
         if l is None: cote.append([e['organe'],mots.propre(e['effet'])]);continue
         if len(l)>1: print('décollé',m['nom'][:22],l)
+        if c not in L.docs and tronque(e['effet']): cote.append([e['organe'],mots.propre(e['effet'])+'…']);continue # mot coupé par un changement de page
+        if len(l)>1 and any(X.freq(x) for x in l): cote.append([e['organe'],mots.propre(e['effet'])]);continue # deux fréquences collées : pas sûr
         lus+=[{**e,'effet':x} for x in l]
     for e in lus:
         t=mots.propre(e['effet'])
@@ -50,10 +68,13 @@ def fiche(m,D,U,ex,act,notoires):
             continue
         if e['frequence'] is None: cote.append([e['organe'],t]);continue
         cle=(e['organe'],mots.N(t))
-        if cle in vus: continue
-        vus.add(cle);s=D.simple(t);simples+=bool(s);T=t[0].upper()+t[1:]
-        eff.append([e['organe'],F.index(e['frequence']),s or T,T])
-    eff.sort(key=lambda x:x[1]);u=usages(page(c))
+        if cle in vus: # deux tableaux (adultes, enfants, autre usage) : la fréquence la plus haute, en le disant
+            x=vus[cle];q=F.index(e['frequence'])
+            if q!=x[1]: l=sorted({q,x[1],*(x[4] if len(x)>4 else [])});x[1]=l[0];x[4:]=[l]
+            continue
+        s=D.simple(t);simples+=bool(s);T=t[0].upper()+t[1:]
+        eff.append([e['organe'],F.index(e['frequence']),s or T,T]+([[F.index(q) for q in e['selon']]] if e.get('selon') else []));vus[cle]=eff[-1]
+    eff.sort(key=lambda x:x[1]);u=usages(c)
     if len(eff)<5 or len({e[0] for e in eff})<3: err.append('trop peu d’effets lus')
     if len(cote)>.35*len(eff): err.append(f'{len(cote)} phrases non rangées pour {len(eff)} effets')
     if not u: err.append('indications introuvables')
@@ -68,14 +89,23 @@ def fiche(m,D,U,ex,act,notoires):
     # excipients à effet notoire déclarés par l'ANSM
     note=sorted({l for v in parts.values() for l in v if mots.N(l) in map(mots.N,notoires[c])})
     return err,{'cis':c,'atc':m['atc'],'n':(d[1] if d else m['nom']).strip(' ,'),'d':d[2] if d else '','s':m['substance'],'pour':pour,'zones':[x for x in z.split(',') if x],**({'corps':corps} if corps else {}),
-      'usages':u,'actif':act[c],'ex':[[k,v] for k,v in parts.items()],'note':note,'effets':eff,'cote':cote,'sans':sans,'simples':simples}
+      'usages':u,**({} if c in DANS_EXCIPEDIA else {'horsex':1}),**({} if c in L.docs else {'src':ema.index()[c][1]}),'actif':act[c],'ex':[[k,v] for k,v in parts.items()],'note':note,'effets':eff,'cote':cote,'sans':sans,'simples':simples}
 if __name__=='__main__':
     lot=json.load(open(X.S/'lot.json'));D=mots.Dico();cis={c for m in lot for c,_ in m['candidats']}
     U={a:(z,p,h) for a,z,p,h in(((l.rstrip('\n')+'|').split('|')[:4] for l in open(X.S/'usages.txt') if l[0]!='#'))}
     ex=defaultdict(list);act=defaultdict(list)
     for c,p,l,t in duckdb.execute(f"select cis,partie,libelle,trace from '{X.R}/data/publication/excipients.parquet' order by cis,ordre").fetchall():
         if c in cis: ex[c].append((p,l,t))
-    notoires=defaultdict(list)
+    global DANS_EXCIPEDIA;DANS_EXCIPEDIA=set(ex)
+    # documents qu'Excipedia n'a pas lus : même découpage, sur le texte de la rubrique 6.1
+    for c in cis-set(ex):
+        try: t=extraire_61(X.page(c,L.docs))[1] if c in L.docs else ema.excipients(c)
+        except ValueError: continue
+        for l in decouper_61(t):
+            if not l['aucun_excipient']: ex[c].append((l['partie'],l['libelle'],l['trace']))
+    notoires=defaultdict(list);lib={l['code']:l['libelle'] for l in L.lire('excipient_effet_notoire')}
+    for l in L.lire('specialite_excipient_effet_notoire'):
+        if l['cis'] in cis: notoires[l['cis']].append(lib[l['code_excipient']])
     for c,l in duckdb.execute(f"select cis,libelles from '{X.R}/data/publication/presences.parquet' where declare_ansm").fetchall():
         if c in cis and l: notoires[c]+=re.split(r'\s*[;|]\s*',l) if isinstance(l,str) else l
     comp=defaultdict(dict)

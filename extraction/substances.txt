@@ -1,7 +1,8 @@
+# « =CIS » impose un document.
 # Substances courantes en France, choisies à la main : code ATC (OMS), puis nom. Un document par substance est choisi par lot.py.
 N02BE01 paracétamol
 M01AE01 ibuprofène
-B01AC06 acide acétylsalicylique
+B01AC06 acide acétylsalicylique =64755969
 M01AB05 diclofénac
 M01AE02 naproxène
 M01AE03 kétoprofène
@@ -77,3 +78,20 @@ G04BE03 sildénafil
 L04AX03 méthotrexate
 L02BA01 tamoxifène
 L02BG04 létrozole
+B01AF02 apixaban
+B01AE07 dabigatran
+A10BJ06 sémaglutide
+A10BJ05 dulaglutide
+A10BK03 empagliflozine
+A10BK01 dapagliflozine
+A10AE04 insuline glargine
+A10AB05 insuline asparte
+L04AB04 adalimumab
+L04AB01 étanercept
+N05AH03 olanzapine
+N05AX12 aripiprazole
+N03AX14 lévétiracétam
+N06AX21 duloxétine
+G04BE08 tadalafil
+C01EB17 ivabradine
+L01FF02 pembrolizumab

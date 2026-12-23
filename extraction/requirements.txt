@@ -1,0 +1,5 @@
+duckdb
+dagster
+requests
+pypdfium2
+pdfplumber

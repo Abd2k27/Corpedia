@@ -1,6 +1,6 @@
 # Choisit, pour chaque substance de substances.txt, le document officiel qui se lit le mieux.
 # Usage : python extraction/lot.py <dossier Excipedia>   → extraction/lot.json (jusqu'à 15 documents par substance, le meilleur d'abord)
-import csv,json,duckdb
+import csv,json
 from collections import defaultdict
 from multiprocessing import Pool
 import extraire as X
@@ -11,23 +11,27 @@ def note(c):
     try:
         k,src=X.lire(c,docs);n=len(k.e)
         perdus=[w for w in X.controle(k,src) if w not in('etre','peut','terme','prefere')]
+        perdus+=[t for _,t in k.cote if t.startswith(('[rangée','[fréquences amb')) and len(t)>30] # texte d'un tableau que l'on n'a pas su ranger
         return c,n,len({e['organe'] for e in k.e}),sum(e['frequence'] is not None for e in k.e)/n if n else 0,len(perdus),len(k.cote)
     except Exception: return c,0,0,0,99,99
 bon=lambda x:x[1]>=5 and x[2]>=3 and x[3]>=.95 and x[4]<=3
 if __name__=='__main__':
-    # médicaments disponibles, avec leur code ATC : la table publiée par Excipedia
-    sp={};atc=defaultdict(set)
-    for c,n,a in duckdb.execute(f"select cis,denomination,code_atc from '{X.R}/data/publication/medicaments.parquet' where source_composition='ansm'").fetchall(): sp[c]=n;atc[a].add(c)
+    # tous les médicaments vendus dont un document est là : ANSM d'abord, sinon EMA
+    import telecharger,ema
+    code={l['code']:l['libelle_abr'] for l in lire('atc')};sp={c:x['denomination'] for c,x in telecharger.vendus().items()};atc=defaultdict(set)
+    for l in lire('specialite_atc'):
+        c=l['cis']
+        if c in sp and (X.dispo(c) if c in docs else c in ema.index()): atc[code.get(l['code_atc'])].add(c)
     role={l['cis']:l['role'] for l in lire('specialite_groupe_generique')}
-    vendu={l['cis'] for l in lire('presentation') if l['statut_commercialisation']=='COMMERCIALISEE' and l['statut']=='ACTIVE'}
     vises=[l.split('#')[0].split() for l in open(X.S/'substances.txt') if l.split('#')[0].strip()]
-    cand={a:[c for c in atc[a] if c in vendu and (X.R/'data/brut/rcp'/c).is_dir()] for a,*_ in vises}
-    with Pool() as p: notes={x[0]:x for x in p.map(note,sorted({c for l in cand.values() for c in l}),chunksize=10)}
+    cand={a:sorted(atc[a]) for a,*_ in vises}
+    with Pool() as p: notes={x[0]:x for x in p.map(note,sorted({c for l in cand.values() for c in l}),chunksize=3)}
     choix=[]
     for a,*nom in vises:
+        impose=[x[1:] for x in nom if x[0]=='='];nom=[x for x in nom if x[0]!='=']
         l=[notes[c] for c in cand[a]]
         # d'abord ce qui se lit bien, puis la marque d'origine, puis un comprimé ou une gélule, puis le moins de phrases de côté
-        l.sort(key=lambda x:(not bon(x),role.get(x[0])!='REFERENCE',not any(m in sp[x[0]].lower() for m in('comprimé','gélule')),x[5],x[0]))
+        l.sort(key=lambda x:(x[0] not in impose,not bon(x),role.get(x[0])!='REFERENCE',not any(m in sp[x[0]].lower() for m in('comprimé','gélule')),x[5],x[0]))
         if not l: print('AUCUN',a,*nom);continue
         x=l[0];print('ok ' if bon(x) else '-- ',a,' '.join(nom).ljust(22),f'{sum(map(bon,l))}/{len(l)}'.ljust(8),x[0],sp[x[0]][:56].ljust(57),x[1:])
         b=[x for x in l if bon(x)][:15]

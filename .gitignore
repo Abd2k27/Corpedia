@@ -7,3 +7,6 @@ extraction/relecture.html
 __pycache__/
 .DS_Store
 .env
+# Documents officiels téléchargés (environ 700 Mo) : extraction/telecharger.py
+donnees/
+.venv/

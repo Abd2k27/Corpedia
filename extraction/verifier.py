@@ -63,15 +63,17 @@ def occ(html):
                 if cel[j][1]:out.append((cel[j][0],col.get(j,r if r is not None else lig if lig is not None else cur)))
     return [(Z(a),b) for a,b in out]
 if __name__=='__main__':
-    G=B=0
+    G=B=E=0
     for p in sorted(glob.glob('site/med/[0-9]*.json')):
-        f=json.load(open(p));h=Fi.X.c1(Fi.page(f['cis']));i=h.find('name="RcpEffetsIndesirables"');j=h.find('name="RcpSurdosage"',i);O=occ(h[h.find('</p>',i)+4:h.rfind('<p',i,j)])
+        f=json.load(open(p));
+        if 'src' in f: E+=1;continue # PDF de l'EMA : voir croiser.py
+        h=Fi.X.c1(Fi.page(f['cis']));i=h.find('name="RcpEffetsIndesirables"');j=h.find('name="RcpSurdosage"',i);O=occ(h[h.find('</p>',i)+4:h.rfind('<p',i,j)])
         g=b=0;ex=[];nt=[]
-        for o,q,s,off in f['effets']:
+        for o,q,s,off,*selon in f["effets"]:
             r={v for t,v in O if Z(off) in t}
             if not r:nt.append(off[:60]);continue
             if q in r:g+=1
             else:b+=1;ex.append((off[:45],q,sorted(map(str,r))))
         G+=g;B+=b
         if b or nt:print(f['n'],f['cis'],'accord',g,'écart',b,ex[:6],'INTROUVABLE' if nt else '',nt[:6])
-    print('TOTAL accord',G,'écart',B)
+    print('TOTAL accord',G,'écart',B,'| fiches EMA non relues ici',E)

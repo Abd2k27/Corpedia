@@ -1,0 +1,26 @@
+# Documents de l'EMA (PDF) : trouve celui d'un médicament français, et en rend les rubriques. Le résultat est gardé dans donnees/blocs/.
+import json,csv
+from functools import lru_cache
+import telecharger as T,pdf
+VERSION=6 # à augmenter quand pdf.py change
+RUBRIQUES={'4.1':(r'4\.1\.?\s+Indications',r'4\.2\.?\s+Posologie'),'4.8':(r'4\.8\.?\s+Effets ind[ée]sirables',r'4\.9\.?\s+Surdosage')}
+@lru_cache
+def index():
+    """{cis: (nom, url, fichier)} des médicaments vendus sans document ANSM, dont le PDF est sur le disque"""
+    rcp={d['cis'] for d in T.lire('document') if d['type']=='rcp'};r={}
+    fr=T.rcp_fr_par_code(json.load(open(max((T.R/'data/brut/ema/documents').glob('*.json')))))
+    for c,s in T.vendus().items():
+        if c in rcp or s['code_ema'] not in fr: continue
+        l=[f for d in(T.R/'data/brut/ema/rcp',T.D/'ema') for f in(d/s['code_ema'].replace('/','-')).glob('*.pdf')]
+        if l: r[c]=(s['denomination'],fr[s['code_ema']]['url'],max(l,key=lambda f:f.name))
+    return r
+@lru_cache(maxsize=64)
+def numero(cis): n,_,f=index()[cis];return pdf.quel_rcp(f,n)
+def blocs(cis,r):
+    f=index()[cis][2];n=numero(cis)
+    if n is None: raise ValueError('RCP non rattaché')
+    c=T.D/'blocs'/f'{f.parent.name}-{f.stem}-{n}-{r}-v{VERSION}.json'
+    if c.exists(): return [tuple(x) for x in json.load(open(c))]
+    o=pdf.rubrique(f,n,*RUBRIQUES[r]);c.parent.mkdir(parents=True,exist_ok=True)
+    q=c.with_suffix(f'.{cis}.tmp');json.dump(o,open(q,'w'),ensure_ascii=False);q.rename(c);return o
+def excipients(cis): n,_,f=index()[cis];return pdf.excipients(f,n)
