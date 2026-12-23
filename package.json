@@ -8,7 +8,8 @@
     "build": "node outils/construire.mjs",
     "dev": "npm run build && python3 -m http.server 4192 --bind 127.0.0.1 -d dist",
     "modeles": "sh outils/telecharger.sh",
-    "corps": "node outils/alleger.mjs && for f in homme femme muscles; do node outils/verifier.mjs corps/$f.bin; done",
+    "corps": "node outils/alleger.mjs homme & node outils/alleger.mjs muscles & node outils/alleger.mjs femme & wait",
+    "verifier": "for f in homme femme muscles; do node outils/verifier.mjs corps/$f.bin; done; node outils/verifier-fins.mjs",
     "effets": "node outils/effets.mjs"
   },
   "dependencies": {

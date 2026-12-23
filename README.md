@@ -24,6 +24,8 @@ Puis ouvrir http://localhost:4192
 
 Refaire le corps : `npm run modeles` (télécharge environ 400 Mo), puis `npm run corps`. Le rangement de chaque pièce dans un organe est dans `outils/pieces.mjs`. Les noms français des pièces sont dans `outils/noms.mjs` : ils sont traduits de l'anglais et pas encore relus.
 
+Chaque groupe existe en deux versions : une légère, chargée avec le corps (`corps/*.bin`), et une détaillée (`corps/fins/`), chargée seulement quand on regarde le groupe de près. `npm run verifier` compare les deux. Le grain fin visible de près est un rendu, pas une donnée anatomique.
+
 ## Les deux corps
 
 - **Homme** : peau, muscles, os, vaisseaux et tube digestif de BodyParts3D. Le cerveau, le cœur, les poumons, les reins, le foie, la rate, la vessie, la prostate et les yeux viennent de HuBMAP, plus détaillé, et sont étirés à la taille de leurs équivalents. Les poumons sont ajustés à la cage thoracique et la moelle épinière est modelée le long des vertèbres.
