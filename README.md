@@ -2,7 +2,7 @@
 
 Un corps humain en 3D qui montre ce qu'un médicament soigne, les organes qu'il peut toucher et à quelle fréquence, puis ce qu'il contient.
 
-**État : maquette.** Trois médicaments : AMLOR, MOPRAL et TAHOR. Ce n'est pas un avis médical, et aucun pharmacien n'a encore relu les textes.
+**État : maquette.** Huit médicaments : AMLOR, AMOXICILLINE VIATRIS, BISOPROLOL CRISTERS, LASILIX, METFORMINE EG, MOPRAL, TAHOR et VENTOLINE (solution pour nébuliseur). Ce n'est pas un avis médical, et aucun pharmacien n'a encore relu les textes.
 
 ## Lancer le site
 
@@ -43,13 +43,20 @@ npm run effets
 
 Règle : ce qui n'est pas compris est mis « de côté », jamais deviné.
 
+Ajouter un médicament :
+
+1. ajouter son code CIS dans la table `M` de `outils/effets.mjs`, puis lancer `npm run effets` : la commande liste les termes qui n'ont pas encore de mots simples et s'arrête en erreur tant qu'il en reste ;
+2. comparer la liste au document officiel (`extraction/source.py`) et noter les phrases mal coupées ou oubliées dans `extraction/corrections.json` ;
+3. écrire « Ce qu'il soigne » et la composition dans `site/src/medicaments.js`.
+
 Résultats au 23 décembre 2026 : 19 médicaments sur 20 lisibles ; sur 8 685 documents, 80,6 % passent les critères automatiques (au moins 3 organes, et une fréquence pour au moins 80 % des effets).
 
 ## Reste à faire
 
-- Faire relire les mots simples et les résumés « Ce qu'il soigne » par un pharmacien. Ces résumés, écrits à la main d'après les rubriques 4.1 et 5.1, sont dans `site/src/app.js`.
+- Faire relire les mots simples et les résumés « Ce qu'il soigne » par un pharmacien. Ces résumés, écrits à la main d'après les rubriques 4.1 et 5.1, sont dans `site/src/medicaments.js`.
 - Vérifier les conditions d'usage des termes MedDRA.
 - Trier les phrases mises de côté, avec validation humaine.
+- Ajouter une zone pour les hormones, les tumeurs et les blessures (SOLUPRED, XANAX, DEROXAT, MINIDRIL et la sertraline en ont besoin).
 - Élargir au-delà des groupes de génériques (DOLIPRANE et KARDEGIC manquent).
 - Corps de la femme : trouver les muscles et les os du haut du corps sous licence libre.
 - Faire relire le nom et la place des pièces 3D par un anatomiste.

@@ -1,0 +1,48 @@
+{
+ "_lire": "Corrections faites à la main, document officiel sous les yeux. « remplace » : phrase mal coupée → termes séparés. « ajoute » : effet cité en toutes lettres dans la rubrique 4.8 mais resté de côté ; indeterminee = le document ne donne pas de fréquence. « retire_cote » : début des phrases de côté devenues inutiles.",
+ "63424425": {
+  "remplace": {
+   "troubles gastro-intestinaux, notamment nausées": ["nausées"],
+   "douleurs abdominales et perte d’appétit": ["douleurs abdominales", "perte d’appétit"],
+   "réactions cutanées comme érythème": ["érythème"]
+  },
+  "ajoute": [["foie", "tres rare", "anomalies des tests de la fonction hépatique"], ["foie", "tres rare", "hépatite"]],
+  "retire_cote": ["· cas isolés d’anomalies"]
+ },
+ "61799519": {
+  "remplace": {
+   "troubles gastro-intestinaux de type nausées": ["nausées"],
+   "faiblesse musculaire et crampes": ["faiblesse musculaire", "crampes"]
+  },
+  "ajoute": [["poumons", "peu frequent", "bronchospasme chez les patients souffrant d’asthme ou ayant des antécédents de troubles obstructifs des voies aériennes"], ["peau", "indeterminee", "psoriasis (provoqué ou aggravé)"], ["peau", "indeterminee", "rash psoriasiforme"]],
+  "retire_cote": ["bronchospasme chez les patients", "Les bêta-bloquants peuvent provoquer"]
+ },
+ "65376705": {
+  "remplace": {
+   "Réactions d’hypersensibilité incluant : œdème angioneurotique": ["œdème angioneurotique"],
+   "Troubles du comportement : nervosité": ["nervosité"]
+  },
+  "ajoute": [["metabolisme", "indeterminee", "hyperglycémies (à fortes doses)"], ["poumons", "indeterminee", "toux (à la suite de l’inhalation)"], ["digestif", "indeterminee", "nausées"], ["digestif", "indeterminee", "vomissements"]]
+ },
+ "65606743": {
+  "remplace": {
+   "évanouissements et pertes de conscience céphalées": ["évanouissements et pertes de conscience", "céphalées"],
+   "pemphigoïde bulleuse/ pemphigoïde de Lever": ["pemphigoïde bulleuse / pemphigoïde de Lever"]
+  },
+  "ajoute": [["coeur", "indeterminee", "troubles du rythme sévères, en particulier des torsades de pointes (en cas d’hypokaliémie)"], ["metabolisme", "indeterminee", "élévation de la glycémie"], ["metabolisme", "indeterminee", "perte de contrôle de la glycémie (en cas de diabète)"]]
+ },
+ "60424338": {
+  "remplace": {
+   "anémie hémolytique et thrombocytopénie réversibles": ["anémie hémolytique réversible", "thrombocytopénie réversible"],
+   "Des réactions allergiques sévères, incluant œdème de Quincke": ["œdème de Quincke"],
+   "maladie sérique et vascularite d’hypersensibilité (voir rubrique 4.4)": ["maladie sérique", "vascularite d’hypersensibilité"],
+   "vertiges et convulsions (voir rubrique 4.4)": ["vertiges", "convulsions"],
+   "Diarrhées et nausées": ["diarrhées", "nausées"],
+   "Hépatite et ictère cholestatique": ["hépatite", "ictère cholestatique"],
+   "Urticaire et prurit": ["urticaire", "prurit"],
+   "Réactions cutanées telles qu’érythème polymorphe": ["érythème polymorphe"],
+   "pustulose exanthématique aiguë généralisée (PEAG) et syndrome d’hypersensibilité médicamenteuse (DRESS) (voir rubrique 4.4)": ["pustulose exanthématique aiguë généralisée (PEAG)", "syndrome d’hypersensibilité médicamenteuse (DRESS)"]
+  },
+  "retire_cote": ["* La fréquence des ces EI"]
+ }
+}

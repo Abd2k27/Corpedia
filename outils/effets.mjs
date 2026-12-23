@@ -160,12 +160,118 @@ pyrexie|Fièvre
 augmentation du poids|Prise de poids
 diminution du poids|Perte de poids
 augmentation du taux sanguin de la creatine phosphokinase|Signe de souffrance des muscles dans le sang
-leucocyturie|Globules blancs dans les urines`;
+leucocyturie|Globules blancs dans les urines
+diminution/carence en vitamine b12|Manque de vitamine B12
+acidose lactique|Trop d’acide dans le sang, une urgence
+perturbation du gout|Goût modifié
+perte d'appetit|Perte d’appétit
+erytheme|Rougeurs de la peau
+bradycardie|Cœur qui bat trop lentement
+aggravation de l'insuffisance cardiaque|Insuffisance cardiaque qui s’aggrave
+troubles de la conduction auriculo-ventriculaire|Signal électrique du cœur ralenti ou bloqué
+elevation des triglycerides|Plus de graisses dans le sang
+elevation des enzymes hepatiques (alat, asat)|Signe de souffrance du foie dans le sang
+secheresse lacrymale (a prendre en compte si le patient porte des lentilles)|Yeux secs, gênant avec des lentilles
+conjonctivite|Œil rouge et irrité
+troubles de l'audition|Troubles de l’audition
+rhinite allergique|Nez qui coule ou bouché, comme une allergie
+bronchospasme chez les patients souffrant d'asthme ou ayant des antecedents de troubles obstructifs des voies aeriennes|Bronches qui se resserrent, en cas d’asthme ou de bronches fragiles
+reactions d'hypersensibilite (prurit, flush, rash et angioedeme)|Réaction allergique : démangeaisons, rougeurs, gonflement
+psoriasis (provoque ou aggrave)|Psoriasis qui apparaît ou s’aggrave
+rash psoriasiforme|Plaques qui ressemblent à du psoriasis
+faiblesse musculaire|Muscles affaiblis
+crampes|Crampes
+sensation de froid ou d'engourdissement dans les extremites|Mains ou pieds froids ou engourdis
+hypotension orthostatique|Tension qui chute quand on se lève
+troubles de l'erection|Troubles de l’érection
+troubles du sommeil|Troubles du sommeil
+collapsus|Chute brutale de la tension
+hypokaliemie|Manque de potassium dans le sang
+hyperglycemies (a fortes doses)|Trop de sucre dans le sang, à fortes doses
+tremblements|Tremblements
+nervosite|Nervosité
+tachycardie|Cœur qui bat trop vite
+arythmies cardiaques (incluant fibrillation auriculaire, tachycardie supraventriculaire et extrasystoles)|Cœur qui bat irrégulièrement
+ischemies myocardiques|Cœur mal alimenté en oxygène
+vasodilatation peripherique|Vaisseaux des bras et des jambes élargis
+bronchospasme paradoxal|Bronches qui se resserrent au lieu de s’ouvrir
+toux (a la suite de l'inhalation)|Toux après l’inhalation
+irritation de la bouche et de la gorge|Bouche et gorge irritées
+troubles auditifs|Troubles de l’audition
+surdite (pouvant etre irreversible)|Surdité, parfois définitive
+reactions cutanees d'origine allergique ou non|Réactions de la peau, allergiques ou non
+reactions parfois bulleuses|Réactions de la peau, parfois avec des cloques
+pemphigoide bulleuse / pemphigoide de lever|Maladie de la peau avec de grosses cloques
+photosensibilisation|Peau trop sensible au soleil
+syndrome de lyell|Peau qui se décolle, une urgence
+syndrome d'hypersensibilite medicamenteuse avec manifestations systemiques (syndrome de dress)|Réaction allergique grave qui touche la peau et des organes
+syndrome d'hypersensibilite medicamenteuse (dress)|Réaction allergique grave qui touche la peau et des organes
+reactions lichenoides|Petites plaques violacées qui démangent
+diurese|Uriner davantage
+nephropathie interstitielle|Atteinte des reins
+nephrite interstitielle|Inflammation des reins
+retention d'urine|Difficulté à vider la vessie
+nephrocalcinose|Calcium déposé dans les reins, vu chez de grands prématurés
+lithiases intrarenales|Calculs dans les reins, vus chez de grands prématurés
+reactions anaphylactiques et/ou anaphylactoides|Réaction allergique grave
+exacerbation ou activation d'un lupus erythemateux dissemine|Lupus qui apparaît ou s’aggrave
+encephalopathie hepatique|Cerveau perturbé, quand le foie fonctionne déjà mal
+evanouissements et pertes de conscience|Évanouissement
+pancreatite aigue|Inflammation brutale du pancréas
+hemoconcentration|Sang plus concentré
+neutropenie|Baisse de certains globules blancs
+hypereosinophilie|Hausse de certains globules blancs
+aplasie medullaire|La moelle osseuse ne fabrique plus assez de sang
+atteinte hepatique cholestatique|Foie atteint, bile qui s’écoule mal
+augmentation des transaminases|Signe de souffrance du foie dans le sang
+thrombose|Caillot dans un vaisseau
+perturbation hydro-electrolytique|Eau et sels du corps déséquilibrés
+deshydratation|Déshydratation
+hypovolemie|Pas assez de sang en circulation
+augmentation de la creatininemie|Créatinine en hausse, à surveiller pour les reins
+augmentation des triglycerides|Plus de graisses dans le sang
+augmentation du cholesterol|Plus de cholestérol dans le sang
+augmentation de l'uricemie|Plus d’acide urique dans le sang
+goutte|Crise de goutte
+diminution de la tolerance glucidique|Sucre moins bien régulé
+elevation de la glycemie|Trop de sucre dans le sang
+perte de controle de la glycemie (en cas de diabete)|Diabète moins bien équilibré
+augmentation de l'uree sanguine|Urée en hausse, à surveiller pour les reins
+alcalose metabolique|Sang pas assez acide
+syndrome pseudo-bartter|Sels du corps très déséquilibrés, après un mauvais usage ou un usage long
+fievre|Fièvre
+troubles du rythme severes, en particulier des torsades de pointes (en cas d'hypokaliemie)|Rythme du cœur gravement perturbé, si le potassium est trop bas
+candidose cutaneo-muqueuse|Mycose de la peau, de la bouche ou des parties intimes
+leucopenie reversible (y compris agranulocytose ou neutropenie severe)|Baisse des globules blancs, qui revient à la normale
+anemie hemolytique reversible|Globules rouges détruits, retour à la normale ensuite
+thrombocytopenie reversible|Baisse des plaquettes, retour à la normale ensuite
+prolongation du temps de saignement et du temps de quick|Sang plus lent à coaguler
+maladie serique|Réaction allergique retardée : fièvre, douleurs, boutons
+vascularite d'hypersensibilite|Inflammation des vaisseaux, d’origine allergique
+reaction de jarisch-herxheimer|Fièvre et frissons au début du traitement de certaines infections
+hyperkinesie|Agitation du corps, mouvements excessifs
+convulsions|Convulsions
+meningite aseptique|Méningite sans microbe
+syndrome de kounis|Douleur ou crise cardiaque déclenchée par une allergie
+diarrhees|Diarrhée
+colite associee aux antibiotiques (incluant colite pseudo-membraneuse et colite hemorragique)|Inflammation du gros intestin, avec forte diarrhée
+langue noire chevelue|Langue noire d’aspect poilu
+syndrome d'enterocolite induite par les medicaments|Vomissements répétés, d’origine allergique
+ictere cholestatique|Jaunisse, bile qui s’écoule mal
+augmentation moderee des asat et/ou des alat|Signe de souffrance du foie dans le sang
+dermatite bulleuse et exfoliative|Peau qui pèle ou fait des cloques
+dermatose a iga lineaire|Maladie de la peau avec des cloques
+exantheme intertrigineux et de flexion symetrique lie au medicament (sdrife) (syndrome du babouin)|Rougeurs dans les plis et sur les fesses
+cristallurie (incluant des lesions renales aigues)|Cristaux dans les urines, qui peuvent abîmer les reins`;
 const g=Object.fromEntries(L.split('\n').map(l=>l.split('|')));
 const F=['tres frequent','frequent','peu frequent','rare','tres rare','indeterminee'];
-const propre=s=>s.replace(/\s*\(voir (?:la )?rubrique[^)]*\)/g,'').trim();
-const M={'63458349':'amlor','64103828':'mopral','69902323':'tahor'},out={};
-for(const m of res){const k=M[m.cis];if(!k)continue;
- out[k]={cis:m.cis,effets:m.effets.map(e=>{const t=propre(e.effet),p=g[N(t)];if(!p)console.log('??',k,t);return[e.organe,F.indexOf(e.frequence),p||t,t[0].toUpperCase()+t.slice(1)]}).sort((a,b)=>a[1]-b[1]),
- cote:m.cote.filter(c=>c[0]).map(c=>[c[0],propre(c[1])])};console.log(k,out[k].effets.length,'effets')}
+const propre=s=>s.replace(/\s*\(voir (?:la )?rubriques?[^)]*\)/g,'').replace(/, voir rubrique [\d.]+(?=\))/g,'').replace(/\*+/g,'').trim();
+const cor=JSON.parse(fs.readFileSync(ici('../extraction/corrections.json')));
+const M={'63458349':'amlor','60424338':'amoxicilline','61799519':'bisoprolol','65606743':'lasilix','63424425':'metformine','64103828':'mopral','69902323':'tahor','65376705':'ventoline'},out={};let manque=0;
+for(const m of res){const k=M[m.cis];if(!k)continue;const c=cor[m.cis]||{},vu=new Set();
+ const l=[...m.effets.flatMap(e=>{const r=c.remplace?.[e.effet];if(!r)return[e];vu.add(e.effet);return r.map(effet=>({...e,effet}))}),...(c.ajoute||[]).map(([organe,frequence,effet])=>({organe,frequence,effet}))];
+ for(const x in c.remplace)if(!vu.has(x)){manque++;console.log('correction sans objet :',k,x)}
+ out[k]={cis:m.cis,effets:l.map(e=>{const t=propre(e.effet),p=g[N(t)];if(!p||F.indexOf(e.frequence)<0){manque++;console.log('à traduire ou sans fréquence :',k,t,e.frequence)}return[e.organe,F.indexOf(e.frequence),p||t,t[0].toUpperCase()+t.slice(1)]}).sort((a,b)=>a[1]-b[1]),
+ cote:m.cote.filter(x=>x[0]&&!c.retire_cote?.some(d=>x[1].startsWith(d))).map(x=>[x[0],propre(x[1])])};console.log(k,out[k].effets.length,'effets')}
 fs.writeFileSync(ici('../site/src/effets.json'),JSON.stringify(out));
+if(manque)process.exitCode=1;
