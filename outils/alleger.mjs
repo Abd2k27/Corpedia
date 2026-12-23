@@ -1,5 +1,5 @@
 // Assemble et allège les deux corps → corps/homme.bin, corps/muscles.bin, corps/femme.bin
-import fs from 'fs';import * as T from 'three';import {ici,boite,grandir,corps,ajouter,glb,obj,miroir,caler,arrondir,nettoyer,emballer,detailler} from './emballer.mjs';import {hubmap,bp3d} from './pieces.mjs';import {nomFr} from './noms.mjs';import {denver} from './denver.mjs';import {affiner} from './silhouette.mjs';
+import fs from 'fs';import * as T from 'three';import {ici,boite,grandir,corps,ajouter,glb,obj,miroir,caler,arrondir,nettoyer,emballer,detailler} from './emballer.mjs';import {hubmap,bp3d} from './pieces.mjs';import {nomFr} from './noms.mjs';import {denver} from './denver.mjs';import {affiner} from './silhouette.mjs';import {thyroide} from './thyroide.mjs';
 // un lot (homme, muscles, femme) en argument : on ne refait que celui-là ; `npm run corps` lance les trois en parallèle
 const LOT=process.argv[2],faire=(l,G,part)=>{if(LOT&&LOT!=l)return;emballer(G,part,ici('../corps/'+l+'.bin'));detailler(G,ici('../corps/fins/'+l))};
 const B=ici('../corps/bp3d/'),SC=1.06;
@@ -37,6 +37,12 @@ const oe=bs(/sclere/);for(const[f,k,P,I,n]of src){const o=k.split('/')[0];let c=
  const t=H['cerveau/tronc'].p,bb=grandir(boite(),t);let c=[0,0,0],m=0;for(let i=0;i<t.length;i+=3)if(t[i+1]<bb.mn[1]+.006){c=c.map((v,j)=>v+t[i+j]);m++}const bas=c.map(v=>v/m);
  const d=pts.disques.sort((x,y)=>y[1]-x[1]).filter(q=>q[1]<bas[1]-.03).map((q,i)=>[0,q[1],q[2]-(i<6?.019:i<17?.024:.029)]).slice(0,19);ajouter(H,'moelle/moelle',...tube([[bas[0],bas[1]+.006,bas[2]],...d],[.0075,.0065,.006,.006,.0055,.0052,.0055,.006,.0045,.002],200,22),null,{fr:'Moelle épinière',en:''})}
 const part=(k,n)=>{const o=k.split('/')[0];return({'peau/peau':95e3,'digestif/colon':45e3,'digestif/ileon':34e3,'digestif/jejunum':34e3,'os/disques':12e3,'os/cotes':48e3,'moelle/moelle':24e3,'reins/ureteres':9e3,'cerveau/blanche':.75,'poumons/bronches':.2,'poumons/trachee':.35,'poumons/anneaux':.3,'digestif/pancreas':.4,'vaisseaux/arteres':95e3,'vaisseaux/veines':95e3,'vaisseaux/porte':14e3})[k]??({cerveau:.4,coeur:.42,vaisseaux:.4,coronaires:.45,reins:.42,poumons:.9,foie:.8,digestif:.7,yeux:.1,reproduction:.6,os:.45,moelle:.6,rate:.8,muscles:.17,seins:.12})[o]??.6};
+// — nez et thyroïde —
+const THY={fr:'Thyroïde',en:''},voie=G=>['poumons/larynx','poumons/trachee','poumons/anneaux'].map(k=>G[k].p),obst=G=>['vaisseaux/arteres','vaisseaux/veines','digestif/oesophage'].map(k=>G[k].p),NEZ=['nez/cartilages','nez/cornets'];
+// place le nez : milieu, hauteur du bout et avancée en mètres, puis étirement
+const nez=(P,de,vers,e)=>P.map((x,i)=>vers[i%3]+(x-de[i%3])*e[i%3]),BOUT=[-.0005,.7495,.115],NEZH=Object.fromEntries(NEZ.map(k=>[k,{...H[k],p:[...H[k].p]}]));
+H['nez/cartilages'].p=nez(NEZH['nez/cartilages'].p,BOUT,[-.0005,.7505,.1088],[.92,.95,.95]);
+if(!LOT||LOT=='homme')ajouter(H,'thyroide/glande',...thyroide({voie:voie(H),obstacles:obst(H),yLobes:.631,yIsthme:.621}),null,THY);
 faire('homme',H,part);faire('muscles',MU,(k,n)=>Math.min(1,Math.max(.12,4500/n)));if(LOT&&!/femme$|musclesf/.test(LOT))process.exit();
 
 // — FEMME : HuBMAP ; estomac de BodyParts3D ajusté, œsophage et vaisseaux des membres modelés —
@@ -49,6 +55,8 @@ const garde=[];await glb(ici('../corps/glb-femme'),()=>true,(f,n,P,I)=>{const k=
 {const u=(G,l)=>{const b=boite();for(const k of l)grandir(b,G[k].p);return b},L=['foie/foie','rate/rate','digestif/pancreas'];const e=caler(u(H,L),u(F,L))(H['digestif/estomac'].p);ajouter(F,'digestif/estomac',e,H['digestif/estomac'].i,null,nomme('Stomach'));
  const E=grandir(boite(),e),la=grandir(boite(),F['poumons/larynx'].p),tr=grandir(boite(),F['poumons/trachee'].p),x0=(la.mn[0]+la.mx[0])/2;let hx=0,hz=0,m=0;for(let i=0;i<e.length;i+=3)if(e[i+1]>E.mx[1]-.05&&e[i]<E.mn[0]+(E.mx[0]-E.mn[0])*.62){hx+=e[i];hz+=e[i+2];m++}
  ajouter(F,'digestif/oesophage',...tube([[x0,la.mn[1]+.004,la.mn[2]+.004],[x0,(la.mn[1]+tr.mn[1])/2,tr.mn[2]-.002],[x0,tr.mn[1]-.02,tr.mn[2]-.006],[x0+.008,E.mx[1]+.035,tr.mn[2]-.004],[hx/m,E.mx[1]-.034,hz/m]],[.007,.0065,.007,.0075,.009],100,20),null,{fr:'Œsophage',en:''});
+ for(const k of NEZ)F[k]={...NEZH[k],p:nez(NEZH[k].p,BOUT,[-.0065,.6095,.1165],[1,1.15,k=='nez/cartilages'?.88:1]),q:[...NEZH[k].q]};
+ if(!LOT||LOT=='femme')ajouter(F,'thyroide/glande',...thyroide({voie:voie(F),obstacles:obst(F),yLobes:.479,yIsthme:.469,taille:.94}),null,THY);
  // membres : au centre des os des jambes et des bras
  const tr2=(P,a,c,ok)=>{const b=boite();for(let i=0;i<P.length;i+=3)if(Math.abs(P[i+a]-c)<.008&&ok(P,i))grandir(b,[P[i],P[i+1],P[i+2]]);return[0,1,2].map(j=>(b.mn[j]+b.mx[j])/2)};const J=[...F['os/femur'].p,...F['os/tibia'].p],Q=F['peau/peau'].p,bj=grandir(boite(),J),bp=grandir(boite(),Q);
  for(const s of[1,-1]){const ja=[[s*.045,bj.mx[1]+.02,.0]],br=[[s*.07,.40,-.015],[s*.12,.395,-.03]];for(let i=1;i<9;i++){const y=bj.mx[1]-(bj.mx[1]-bj.mn[1])*i/8.4,c=tr2(J,1,y,(P,k)=>P[k]*s>0);ja.push([c[0]-s*.014,y,c[2]-(i>3?.022:-.012)])}

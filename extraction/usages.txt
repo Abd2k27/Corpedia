@@ -39,4 +39,4 @@ A10A|metabolisme|Diabète
 L04A|immunite|Rhumatismes et maladies inflammatoires
 C01EB17|coeur|Angine de poitrine, insuffisance cardiaque
 L01FF||Certains cancers
-H03A||Thyroïde qui ne produit pas assez d’hormones
+H03A|thyroide|Thyroïde qui ne produit pas assez d’hormones

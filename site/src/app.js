@@ -1,5 +1,5 @@
 import {creer,souplesse} from './scene.js';import EFF from './effets.json';import {D} from './medicaments.js';import INDEX from '../med/index.json';import R from '#resume';
-import {F,Z,AUTRE,P,ORGANE,OUVRABLE} from './donnees.js';import {ORG,MAL,FAMILLES,AIDE,DIT,SERT} from './textes.js';
+import {PRECIS,F,Z,AUTRE,P,ORGANE,OUVRABLE} from './donnees.js';import {ORG,MAL,FAMILLES,AIDE,DIT,SERT} from './textes.js';
 const $=i=>document.getElementById(i),h=(t,p={},...k)=>{const e=document.createElement(t);for(const x in p)x=='on'?e.addEventListener('click',p[x]):x=='style'||!(x in e)?e.setAttribute(x,p[x]):e[x]=p[x];e.append(...k.flat().filter(x=>x!=null&&x!==''));return e};
 const pl=(n,s,p)=>n+' '+(n>1?p:s),BLEU='#1d63c4',calme=matchMedia('(prefers-reduced-motion: reduce)').matches,etroit=()=>innerWidth<900;
 const simple=t=>t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/œ/g,'oe').replace(/æ/g,'ae').replace(/[^a-z0-9]+/g,' ').trim(),mots=t=>simple(t).split(' ').filter(Boolean);
@@ -7,6 +7,7 @@ const PAGES={accueil:'Corpedia',medicaments:'Médicaments',corps:'Le corps',mala
 // état : la page, puis ce que chaque page montre. piece : {k, pid (null = tout le groupe), ctx (true = dans le corps)}
 let S=null,page='accueil',etape=0,med='amlor',question='effets',zone=null,niveau=2,sexe='homme',organe='coeur',couche='organes',piece=null,mal='tension',plein=false,pts=[];
 const zn=k=>({...Z[k],...(sexe=='femme'?Z[k].femme:null)});
+const precis=(k,l)=>{const p=PRECIS[k],g=p&&(l||[]).filter(e=>p[1].test(e[2]+' '+e[3]));return g?.length?[p[0],g]:null};
 const nomGroupe=q=>P[q.k]||P[q.p]||q.p,nomPiece=q=>q.nom||nomGroupe(q);
 
 // --- fiches : la liste est connue tout de suite, le contenu arrive au choix ---
@@ -19,24 +20,25 @@ const haut=l=>Math.min(...l.map(e=>e[1]));
 const soin=()=>D[med].corps&&D[med].corps!=sexe?{}:D[med].soin.z;
 
 // --- la scène suit la page ---
+const organesDe=k=>[...(zn(k).o||[]),...(question=='effets'?[precis(k,parZone()[k])?.[0]]:[]).filter(Boolean)];
 const entier=()=>page=='medicaments'&&!(zone&&Z[zone].a)||page=='maladies'||page=='corps'&&!organe&&!piece;
 const detail=()=>page=='corps'?!!(organe||piece||couche=='muscles'||couche=='os'):page=='medicaments'&&!!zone;
 function cadrer(){if(!S)return;const s=$('scene'),W=s.clientWidth,H=s.clientHeight;let dx=0,dy=0;if(!etroit()){if(page=='accueil')dx=[0,-W*.13,W*.13,-W*.13][etape];else dx=page=='guide'?0:Math.min(40,W*.03);if(etape||page!='accueil')dy=-H*.045}else if(page=='accueil')dy=etape?H*.14:-H*.03;S.taille(W,H,dx,dy)}
 function scene(){pts=[];$('points').replaceChildren();if(!S)return;
  if(page=='corps'&&piece)return S.etat({organes:{},reperes:{},fond:.9,solo:piece.ctx?'ctx':'seul'});
  const e={organes:{},reperes:{},fond:.55,couche:'organes'},vx=o=>/vaiss|coron/.test(o);
- const effets=m=>{const t={};for(const k in m){const q=haut(m[k]),z=zn(k);for(const o of z.o||[])t[o]=Math.min(t[o]??9,q);if(z.rep)e.reperes[z.rep]=F[q].c;if(z.peau)e.peau={c:F[q].c,f:.28};if(z.a)pts.push([k,F[q].c])}for(const o in t)e.organes[o]={c:F[t[o]].c,f:vx(o)?.6:.85};const ch=Object.values(m).flat().find(x=>/chevilles/i.test(x[3]));if(ch)e.reperes.chevilles=F[ch[1]].c};
+ const effets=m=>{const t={};for(const k in m){const q=haut(m[k]),z=zn(k);for(const o of z.o||[])t[o]=Math.min(t[o]??9,q);const px=precis(k,m[k]);if(px)t[px[0]]=Math.min(t[px[0]]??9,haut(px[1]));if(z.rep)e.reperes[z.rep]=F[q].c;if(z.peau)e.peau={c:F[q].c,f:.28};if(z.a)pts.push([k,F[q].c])}for(const o in t)e.organes[o]={c:F[t[o]].c,f:vx(o)?.6:.85};const ch=Object.values(m).flat().find(x=>/chevilles/i.test(x[3]));if(ch)e.reperes.chevilles=F[ch[1]].c};
  const montre=(z,l,c,f)=>{e.foyer=l;e.organes={};for(const o of l)e.organes[o]={c:c||BLEU,f:c?(/yeux|muscles|os|thorax|crane/.test(o)?.05:f):0};if(l.includes('yeux'))e.cache=['cerveau','moelle']};
  if(page=='accueil'){if(!etape)e.fond=0;if(etape==1)effets(parZone(1));if(etape==2)montre(null,['coeur']);if(etape==3)e.organes.poumons={c:BLEU,f:.7}}
  if(page=='medicaments'){if(question=='effets')effets(parZone());else if(question=='soin')for(const k in soin()){const z=zn(k);for(const o of z.o||[])e.organes[o]={c:BLEU,f:.65,flux:vx(o)?1:0};if(z.rep)e.reperes[z.rep]=BLEU;if(z.a)pts.push([k,BLEU])}else e.fond=0;
-  if(zone&&Z[zone].a){const z=zn(zone),l=parZone(5)[zone],c=question=='soin'?BLEU:F[haut(parZone()[zone]||l||[[0,5]])].c;pts=[];montre(z,z.o||[],c,.2);e.foyerId=z.rep||(zone=='muscles'?'chevilles':null);e.peau=null;if(z.peau){e.peauSeule=1;e.peau={c,f:.5}}}}
+  if(zone&&Z[zone].a){const z=zn(zone),l=parZone(5)[zone],c=question=='soin'?BLEU:F[haut(parZone()[zone]||l||[[0,5]])].c;pts=[];montre(z,organesDe(zone),c,.2);e.foyerId=z.rep||(zone=='muscles'?'chevilles':null);e.peau=null;if(z.peau){e.peauSeule=1;e.peau={c,f:.5}}}}
  if(page=='corps'){if(organe)montre(null,ORG[organe].o||zn(ORG[organe].z).o);else{e.fond=0;e.couche=couche}}
  if(page=='maladies')for(const o of MAL[mal].o)e.organes[o]={c:BLEU,f:.7,flux:vx(o)?1:0};
  S.etat(e);S.ouvrir(page=='accueil'&&etape==2?.55:0);points()}
 function camera(ms){$('pied').hidden=!entier()||page=='maladies'&&!!MAL[mal].vue||page=='corps'&&/muscles|os/.test(couche);$('loupe').querySelector('[data-z="0"]').className=$('pied').hidden?'':'large';$('pied').textContent=plein?'Voir de près':'Corps entier';if(!S)return;
  const vm=page=='maladies'&&MAL[mal].vue,z=page=='medicaments'?zone&&Z[zone].a&&zn(zone):page=='corps'&&organe?zn(ORG[organe].z):null;
  if(page=='corps'&&piece)S.viserSolo(piece.ctx,ms);else if(page=='accueil'&&etape==2)S.viser(['coeur'],{m:2.3,az:.35});
- else if(z)S.viser(z.v||page=='corps'&&ORG[organe].o||z.o||[],{boite:z.boite,m:(z.m||1.5)*1.13,az:z.az});
+ else if(z)S.viser(z.v||page=='corps'&&ORG[organe].o||(zone?organesDe(zone):z.o)||[],{boite:z.boite,m:(page=='corps'&&ORG[organe].m||z.m||1.5)*1.13,az:z.az});
  else if(Array.isArray(vm))S.viser([vm[0]],{m:vm[1],az:.2});else S.vue(page!='accueil'&&plein||vm=='pied'||page=='corps'&&/muscles|os/.test(couche)?'pied':'buste',ms??1500)}
 function points(){const b=$('points');pts=pts.map(([k,c])=>{const p=S.ancre(zn(k).a);if(!p)return null;const e=h('button',{type:'button',style:'--c:'+c,'data-k':k,on:()=>{if(page=='accueil'){question='effets';zone=k;aller('medicaments')}else choisirZone(k)}},h('i'),h('span',{},Z[k].n));b.append(e);return{p,e}}).filter(Boolean)}
 function placer(){for(const{p,e}of pts){if(!e)continue;const[x,y]=S.ecran(p);e.style.transform=`translate(${x}px,${y}px)`}}
@@ -95,15 +97,15 @@ function chercherPiece(){const i=h('input',{type:'search',placeholder:'Fémur, b
  i.oninput=()=>{const q=mots(i.value);l.replaceChildren();n.textContent='';if(simple(i.value).length<2)return;const t=S.catalogue().filter(x=>{const m=' '+simple(x.nom+' '+nomGroupe(x)+' '+x.en);return q.every(w=>m.includes(' '+w))}).map(x=>{const n=' '+simple(x.nom);return[n.startsWith(' '+q.join(' '))?0:n.includes(' '+q.join(' '))?1:q.every(w=>n.includes(' '+w))?2:3,x]}).sort((a,b)=>a[0]-b[0]||a[1].nom.length-b[1].nom.length||a[1].nom.localeCompare(b[1].nom,'fr')).map(x=>x[1]);
   l.append(...t.slice(0,8).map(x=>ligne('',x.nom,ORGANE[x.o]+(nomGroupe(x)!=x.nom?' · '+nomGroupe(x):''),()=>montrer(x.k,x.pid))));n.textContent=t.length?t.length>8?`${t.length} pièces trouvées, les 8 plus proches sont affichées.`:pl(t.length,'pièce trouvée','pièces trouvées')+'.':'Aucune pièce de ce nom sur ce corps.'};return[i,n,l]}
 const COUCHES={organes:['Organes','Touchez un organe pour vous en approcher.'],muscles:['Muscles','Touchez un muscle pour le voir seul.'],os:['Squelette','Touchez un os pour le voir seul.'],peau:['Peau','Le corps vu de l’extérieur.']};
-function leCorps(){const o=$('outils'),c=$('co');groupe('organes',[['tout','Tout le corps'],...Object.keys(ORG).map(k=>[k,ORG[k].c||ORG[k].n.replace(/^(Le|Les|La) /,'').replace(/^./,x=>x.toUpperCase())])],organe||'tout',k=>aller('corps/'+k));$('organes').hidden=!!piece;
+function leCorps(){const o=$('outils'),c=$('co');groupe('organes',[['tout','Tout le corps'],...Object.keys(ORG).map(k=>[k,ORG[k].c||ORG[k].n.replace(/^(Les|Le|La) /,'').replace(/^./,x=>x.toUpperCase())])],organe||'tout',k=>aller('corps/'+k));$('organes').hidden=!!piece;
  if(piece)return unePiece(o,c);
  if(!organe){$('onom').textContent='Tout le corps';$('orole').textContent=COUCHES[couche][1];$('osavoir').textContent=couche=='muscles'?sexe=='femme'?'Ici, les muscles vont du bassin aux chevilles : aucun modèle libre du haut du corps n’a été trouvé.':'Il manque quelques muscles, dont ceux du visage et les abdominaux du milieu.':'';
   o.replaceChildren(rang('Quelle couche',Object.keys(COUCHES).map(k=>[k,COUCHES[k][0]]),couche,k=>avec([k=='muscles'&&lotMuscles()],()=>{couche=k;rendre()})));
   return c.replaceChildren(h('h2',{},'Chercher une pièce'),...(S?chercherPiece():[h('p',{className:'doux'},'Disponible quand le corps est chargé.')]))}
- const g=ORG[organe],zs=g.zs||[g.z],l=g.o||zn(g.z).o;$('onom').textContent=g.n;$('orole').textContent=g.r;$('osavoir').textContent=g.s;
+ const g=ORG[organe],zs=g.zs||[g.z],l=g.o||zn(g.z).o;$('onom').textContent=g.n;$('orole').textContent=g.r;$('osavoir').textContent=g.s+(g.note?' '+g.note:'');
  o.replaceChildren(...S&&l.some(x=>OUVRABLE.includes(x))?[curseur('Regarder à l’intérieur',S.ouvrir)]:[]);
- const s=R.filter(x=>x.z.some(z=>zs.includes(z))),t=R.filter(x=>zs.some(z=>x.e[z]<=1)).length,les=/^Les/.test(g.n),p=S?pieces(l):[];
- c.replaceChildren(...[h('h2',{},s.length?`${pl(s.length,'médicament','médicaments')} ${les?'les':'le'} ${s.length>1?'visent':'vise'}`:'Aucun médicament du site ne '+(les?'les':'le')+' vise'),h('p',{className:'doux'},t?`Et sur les ${R.length} médicaments du site, ${pl(t,'peut y provoquer','peuvent y provoquer')} un effet fréquent.`:''),
+ const s=R.filter(x=>g.mal?x.m.includes(g.mal):x.z.some(z=>zs.includes(z))),t=g.mal?0:R.filter(x=>zs.some(z=>x.e[z]<=1)).length,art=g.n.split(' ')[0].toLowerCase(),p=S?pieces(l):[];
+ c.replaceChildren(...[h('h2',{},s.length?pl(s.length,'médicament','médicaments')+(g.mal?' contre '+MAL[g.mal].n.replace(/^./,x=>x.toLowerCase()):` ${art} ${s.length>1?'visent':'vise'}`):`Aucun médicament du site ne ${art} vise`),h('p',{className:'doux'},t?`Et sur les ${R.length} médicaments du site, ${pl(t,'peut y provoquer','peuvent y provoquer')} un effet fréquent.`:''),
   p.length?h('details',{},h('summary',{},'Voir ses parties, une par une'),h('div',{className:'liste',style:'margin-top:0'},p.map(([k,x])=>ligne('',nomGroupe(x[0]),x.length>1?x.length+' pièces':null,()=>montrer(k,x.length>1?null:x[0].pid))))):null,h('div',{className:'liste'},s.map(lienMed))].filter(Boolean))}
 function unePiece(o,c){const tous=S.catalogue().filter(x=>x.k==piece.k).sort((a,b)=>a.nom.localeCompare(b.nom,'fr',{numeric:true})),x=tous.find(q=>q.pid==piece.pid)||tous[0],seul=piece.pid!=null,g=nomGroupe(x);let t;
  $('onom').textContent=seul?x.nom:g;$('orole').textContent=ORGANE[x.o]+(seul?g!=x.nom?' · '+g:'':' · '+pl(tous.length,'pièce','pièces'));$('osavoir').textContent=souplesse(x.k,x.o)>.2?'Appuyez dessus : elle s’enfonce. C’est un effet visuel.':'';
