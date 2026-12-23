@@ -1,5 +1,5 @@
 import {creer,souplesse} from './scene.js';import EFF from './effets.json';import {D} from './medicaments.js';import INDEX from '../med/index.json';import R from '#resume';
-import {F,Z,AUTRE,P,ORGANE,OUVRABLE} from './donnees.js';import {ORG,MAL,AIDE,DIT,SERT} from './textes.js';
+import {F,Z,AUTRE,P,ORGANE,OUVRABLE} from './donnees.js';import {ORG,MAL,FAMILLES,AIDE,DIT,SERT} from './textes.js';
 const $=i=>document.getElementById(i),h=(t,p={},...k)=>{const e=document.createElement(t);for(const x in p)x=='on'?e.addEventListener('click',p[x]):x=='style'||!(x in e)?e.setAttribute(x,p[x]):e[x]=p[x];e.append(...k.flat().filter(x=>x!=null&&x!==''));return e};
 const pl=(n,s,p)=>n+' '+(n>1?p:s),BLEU='#1d63c4',calme=matchMedia('(prefers-reduced-motion: reduce)').matches,etroit=()=>innerWidth<900;
 const simple=t=>t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/œ/g,'oe').replace(/æ/g,'ae').replace(/[^a-z0-9]+/g,' ').trim(),mots=t=>simple(t).split(' ').filter(Boolean);
@@ -33,11 +33,11 @@ function scene(){pts=[];$('points').replaceChildren();if(!S)return;
  if(page=='corps'){if(organe)montre(null,ORG[organe].o||zn(ORG[organe].z).o);else{e.fond=0;e.couche=couche}}
  if(page=='maladies')for(const o of MAL[mal].o)e.organes[o]={c:BLEU,f:.7,flux:vx(o)?1:0};
  S.etat(e);S.ouvrir(page=='accueil'&&etape==2?.55:0);points()}
-function camera(ms){$('pied').hidden=!entier()||page=='corps'&&/muscles|os/.test(couche);$('loupe').querySelector('[data-z="0"]').className=$('pied').hidden?'':'large';$('pied').textContent=plein?'Voir de près':'Corps entier';if(!S)return;
- const z=page=='medicaments'?zone&&Z[zone].a&&zn(zone):page=='corps'&&organe?zn(ORG[organe].z):null;
+function camera(ms){$('pied').hidden=!entier()||page=='maladies'&&!!MAL[mal].vue||page=='corps'&&/muscles|os/.test(couche);$('loupe').querySelector('[data-z="0"]').className=$('pied').hidden?'':'large';$('pied').textContent=plein?'Voir de près':'Corps entier';if(!S)return;
+ const vm=page=='maladies'&&MAL[mal].vue,z=page=='medicaments'?zone&&Z[zone].a&&zn(zone):page=='corps'&&organe?zn(ORG[organe].z):null;
  if(page=='corps'&&piece)S.viserSolo(piece.ctx,ms);else if(page=='accueil'&&etape==2)S.viser(['coeur'],{m:2.3,az:.35});
  else if(z)S.viser(z.v||page=='corps'&&ORG[organe].o||z.o||[],{boite:z.boite,m:(z.m||1.5)*1.13,az:z.az});
- else S.vue(page!='accueil'&&plein||page=='corps'&&/muscles|os/.test(couche)?'pied':'buste',ms??1500)}
+ else if(Array.isArray(vm))S.viser([vm[0]],{m:vm[1],az:.2});else S.vue(page!='accueil'&&plein||vm=='pied'||page=='corps'&&/muscles|os/.test(couche)?'pied':'buste',ms??1500)}
 function points(){const b=$('points');pts=pts.map(([k,c])=>{const p=S.ancre(zn(k).a);if(!p)return null;const e=h('button',{type:'button',style:'--c:'+c,'data-k':k,on:()=>{if(page=='accueil'){question='effets';zone=k;aller('medicaments')}else choisirZone(k)}},h('i'),h('span',{},Z[k].n));b.append(e);return{p,e}}).filter(Boolean)}
 function placer(){for(const{p,e}of pts){if(!e)continue;const[x,y]=S.ecran(p);e.style.transform=`translate(${x}px,${y}px)`}}
 const vu=k=>{for(const e of $('points').children)e.classList.toggle('vu',e.dataset.k==k)};
@@ -111,8 +111,8 @@ function unePiece(o,c){const tous=S.catalogue().filter(x=>x.k==piece.k).sort((a,
  c.replaceChildren(...[h('h2',{},tous.length>1?g:'Cette pièce'),tous.length>1?null:h('p',{className:'doux'},'Elle est en un seul morceau.'),seul&&x.en?h('p',{className:'petit doux'},'Nom dans l’atlas d’origine : ',h('i',{lang:'en'},x.en)):null,tous.length>1?h('div',{className:'liste'},seul?ligne('',`Voir les ${tous.length} pièces ensemble`,null,()=>montrer(piece.k,null)):null,tous.filter(q=>!seul||q.pid!=x.pid).map(q=>{const b=ligne('',q.nom,null,()=>montrer(q.k,q.pid));b.onmouseenter=()=>S.survol(q.k,q.pid);b.onmouseleave=()=>S.survol(null);return b})):null].filter(Boolean))}
 
 // --- pages Maladies et Guide ---
-function maladie(){const g=MAL[mal],l=R.filter(x=>g.v.test(x.pour));$('mnom').textContent=g.n;$('mres').textContent=g.r;groupe('maux',Object.keys(MAL).map(k=>[k,MAL[k].c]),mal,k=>aller('maladies/'+k));
- $('cd').replaceChildren(h('ol',{className:'etapes',style:'list-style:none;margin:0;padding:0'},g.e.map((x,i)=>h('li',{},h('b',{'aria-hidden':'true'},String(i+1)),h('div',{},h('h3',{},x[0]),h('p',{className:'doux'},x[1]))))),niv(pl(l.length,'médicament du site','médicaments du site'),h('p',{className:'petit doux'},'Ni une liste complète, ni un conseil de traitement.'),h('div',{className:'liste'},l.map(lienMed))))}
+function maladie(){const g=MAL[mal],l=R.filter(x=>x.m.includes(mal));$('mnom').textContent=g.n;$('mres').textContent=g.r;groupe('familles',FAMILLES.map(f=>[f[0],f[1]]),g.fam,f=>aller('maladies/'+Object.keys(MAL).find(k=>MAL[k].fam==f)));groupe('maux',Object.keys(MAL).filter(k=>MAL[k].fam==g.fam).map(k=>[k,MAL[k].c]),mal,k=>aller('maladies/'+k));
+ $('cd').replaceChildren(h('ol',{className:'etapes',style:'list-style:none;margin:0;padding:0'},g.e.map((x,i)=>h('li',{},h('b',{'aria-hidden':'true'},String(i+1)),h('div',{},h('h3',{},x[0]),h('p',{className:'doux'},x[1]))))),...(g.u?[h('p',{className:'garde'},g.u)]:[]),...(g.note?[h('p',{className:'petit doux',style:'margin-top:14px'},g.note)]:[]),niv(pl(l.length,'médicament du site','médicaments du site'),h('p',{className:'petit doux'},'Un de leurs usages officiels cite cette maladie. Ce n’est ni une liste complète, ni un conseil.'),h('div',{className:'liste'},l.map(lienMed))),h('p',{className:'petit doux source'},'Résumé écrit à partir des pages de l’Assurance maladie (ameli.fr), pas encore relu par un médecin. ',g.src.map(([t,u],i)=>[i?', ':'',h('a',{href:'https://www.ameli.fr/assure/sante/themes/'+u,target:'_blank',rel:'noopener'},t)]).flat()))}
 let fq=1;function guide(){groupe('niveaux',F.map((f,i)=>[i,f.n]),fq,k=>{fq=k;guide()});$('dit').textContent=DIT[fq];$('cent').replaceChildren(F[fq].sur?nuage(F[fq]):h('p',{className:'doux',style:'font-size:20px'},'Pas de chiffre, donc pas d’image.'));
  if(!$('sert').childElementCount)$('sert').append(...SERT.map(([a,b,c,q])=>h('div',{className:'sert'},h('h3',{},a),h('p',{className:'doux'},b),h('a',{className:'btn vide',href:'#'+c,'aria-label':'Essayer : '+a,on:()=>{if(q)question=q;zone=null}},'Essayer'))))}
 
@@ -122,7 +122,7 @@ function rendre(ms){for(const e of document.querySelectorAll('.sexe'))groupe(e,[
 const aller=a=>{if(location.hash=='#'+a)route();else location.hash=a};
 let tour=0;async function route(premier){const n=++tour;let[p,id]=location.hash.slice(1).split('/');if(!PAGES[p])p='accueil';
  if(p=='medicaments'&&id&&D[id]&&(id!=med||!EFF[id])){try{await charger(id)}catch(e){console.error(e);if(n==tour)dire('Cette fiche n’a pas pu être chargée. Vérifiez la connexion, puis réessayez.');if(premier!==true)return;id=null}if(n!=tour)return;if(id){med=id;if(zone&&!(question=='soin'?soin():parZone(5))[zone])zone=null;niveau=Object.keys(parZone(2)).length?2:5}}
- dire('');attente++;lacher();if(p=='corps'&&id)organe=id=='tout'?null:ORG[id]?id:organe;if(p=='maladies'&&MAL[id])mal=id;
+ dire('');attente++;lacher();if(p=='corps'&&id)organe=id=='tout'?null:ORG[id]?id:organe;if(p=='maladies'&&MAL[id])mal=id;const sx=p=='maladies'&&MAL[mal].sx;if(sx&&sx!=sexe&&S)setTimeout(()=>page=='maladies'&&MAL[mal].sx==sx&&changerSexe(sx));
  const change=p!=page||premier===true;page=p;etape=0;document.body.classList.remove(...Object.keys(PAGES));document.body.classList.add(p);for(const s of document.querySelectorAll('main>section'))s.classList.toggle('la',s.id=='p-'+p);for(const a of document.querySelectorAll('nav a'))a.hash=='#'+p?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');
  document.title=p=='accueil'?'Corpedia':(p=='medicaments'?D[med].n:p=='maladies'?MAL[mal].c:PAGES[p])+' · Corpedia';$('geant').hidden=p!='accueil';$('geant').style.opacity=1;$('bulle').hidden=true;
  rendre();if(change||etroit())scrollTo(0,0);for(const c of document.querySelectorAll('.carte'))c.scrollTop=0;if(change&&premier!==true)$('p-'+p).querySelector('h1[tabindex]')?.focus({preventScroll:true})}
@@ -139,7 +139,7 @@ $('pied').onclick=()=>{plein=!plein;camera(900)};
 addEventListener('keydown',e=>{if(e.key!='Escape'||$('aide').open||e.target.type=='search')return;if(page=='corps'&&piece)fermer();else if(page=='medicaments'&&zone)choisirZone(null)});
 
 route(true);
-creer($('toile'),{calme,petit:innerWidth<700,progres:(a,b)=>{$('barre').style.width=Math.min(100,a/b*100)+'%'}}).then(s=>{S=window.__S=s;let vue=false;rendre(2200);new ResizeObserver(()=>{if(!vue)return vue=true;cadrer();camera(1)}).observe($('scene'));S.lancer(placer);document.body.classList.add('pret');setTimeout(()=>s.plus('muscles').catch(()=>{}),2500);
+creer($('toile'),{calme,petit:innerWidth<700,progres:(a,b)=>{$('barre').style.width=Math.min(100,a/b*100)+'%'}}).then(s=>{S=window.__S=s;let vue=false;if(page=='maladies'&&MAL[mal].sx=='femme')changerSexe('femme');rendre(2200);new ResizeObserver(()=>{if(!vue)return vue=true;cadrer();camera(1)}).observe($('scene'));S.lancer(placer);document.body.classList.add('pret');setTimeout(()=>s.plus('muscles').catch(()=>{}),2500);
  // survol : le nom de l'organe ou de la pièce ; clic : s'en approcher
  const t=$('toile'),b=$('bulle');let d=null,file=0;const sous=e=>{const r=t.getBoundingClientRect();return S.pointer(e.clientX-r.left,e.clientY-r.top)};
  t.onpointermove=e=>{if(e.pointerType=='touch'||file)return;file=requestAnimationFrame(()=>{file=0;if(e.buttons)return b.hidden=true;const q=sous(e);b.hidden=!q;t.style.cursor=q?'pointer':'grab';S.survol(q?(detail()?q.k:q.o):null,detail()?q?.pid:null);if(q){b.textContent=detail()?nomPiece(q):nomGroupe(q);b.style.transform=`translate(${Math.min(e.clientX+14,innerWidth-230)}px,${e.clientY+16}px)`}})};t.onpointerleave=()=>{b.hidden=true;S.survol(null)};

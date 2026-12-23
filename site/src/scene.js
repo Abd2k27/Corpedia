@@ -101,7 +101,7 @@ export async function creer(toile,{progres,calme,petit}){
  let chez={c:V(0,0,0),d:3};
  const vers=(c,dist,az,el,ms,garder)=>{if(!garder)chez={c:c.clone(),d:dist};const G=dist>3?[.62,1,-1.35]:[.42,.75,-.55],K=cle.shadow.camera;if(!solo&&!garder&&K.top!=G[1]){K.left=-G[0];K.right=G[0];K.top=G[1];K.bottom=G[2];K.updateProjectionMatrix()}const d=cam.position.clone().sub(ctl.target),s=new T.Spherical().setFromVector3(d);let a=az??s.theta;while(a-s.theta>Math.PI)a-=2*Math.PI;while(a-s.theta<-Math.PI)a+=2*Math.PI;vol={t:0,ms:calme?1:ms??1300,c0:ctl.target.clone(),c1:c,s0:s,s1:new T.Spherical(dist,el??Math.PI/2-.06,a)};touche=false};
  const cadre=(h,larg)=>{const t=Math.tan(cam.fov*Math.PI/360),util=Math.max(W-Math.abs(decB)*2,W*.35);return Math.max(h/2/t,larg/2/t/(util/H))};
- const vue=(q,ms)=>q=='pied'?vers(V(0,corps[nom].peau.boundingBox.max.y/2-.46,0),cadre(corps[nom].peau.boundingBox.max.y+1.06,nom=='femme'?1.05:.85),0,Math.PI/2-.03,ms):vers(V(0,corps[nom].peau.boundingBox.max.y-.56,.01),cadre(W<640?1.34:1.24,.7),0,Math.PI/2-.03,ms);
+ const vue=(q,ms)=>q=='pied'?vers(V(0,corps[nom].peau.boundingBox.max.y/2-(W<900?.46:.54),0),cadre(corps[nom].peau.boundingBox.max.y+(W<900?1.06:1.3),nom=='femme'?1.05:.85),0,Math.PI/2-.03,ms):vers(V(0,corps[nom].peau.boundingBox.max.y-.56,.01),cadre(W<640?1.34:1.24,.7),0,Math.PI/2-.03,ms);
  cam.position.set(1.4,.6,3.6);ctl.target.set(0,.3,0);
  const bute=(o,x)=>Object.assign(organes[o].but,x),OSSEUX=/^(os|thorax|crane)$/;let couche='organes';
  // une pièce (ou un groupe) sortie du corps : de vrais maillages à part, qu'on tourne, ouvre et écarte

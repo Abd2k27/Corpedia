@@ -86,7 +86,7 @@ Résultats au 23 décembre 2026 : 19 médicaments sur 20 lisibles ; sur 8 685 do
 
 ## Reste à faire
 
-- Faire relire `site/src/textes.js` par un professionnel de santé : ces textes sur les organes et les maladies sont écrits à la main, sans document officiel.
+- Faire relire `site/src/textes.js` par un professionnel de santé : les maladies sont résumées à partir des pages de l'Assurance maladie (ameli.fr) citées sur le site ; les textes sur les organes sont écrits à la main, sans document officiel.
 - Faire relire les mots simples et les résumés « Ce qu'il soigne » par un pharmacien. Ces résumés, écrits à la main d'après les rubriques 4.1 et 5.1, sont dans `site/src/medicaments.js`.
 - Vérifier les conditions d'usage des termes MedDRA.
 - Trier les phrases mises de côté, avec validation humaine.
