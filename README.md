@@ -2,7 +2,7 @@
 
 Un corps humain en 3D qui montre ce qu'un médicament soigne, les organes qu'il peut toucher et à quelle fréquence, puis ce qu'il contient.
 
-**État : maquette.** 89 médicaments : 81 fiches lues automatiquement et 8 écrites à la main (AMLOR, AMOXICILLINE VIATRIS, BISOPROLOL CRISTERS, LASILIX, METFORMINE EG, MOPRAL, TAHOR et VENTOLINE, solution pour nébuliseur). Ce n'est pas un avis médical, et aucun pharmacien n'a encore relu les textes.
+**État : maquette.** 94 médicaments : 86 fiches lues automatiquement et 8 écrites à la main (AMLOR, AMOXICILLINE VIATRIS, BISOPROLOL CRISTERS, LASILIX, METFORMINE EG, MOPRAL, TAHOR et VENTOLINE, solution pour nébuliseur). Ce n'est pas un avis médical, et aucun pharmacien n'a encore relu les textes.
 
 ## Lancer le site
 

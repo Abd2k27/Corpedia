@@ -48,6 +48,10 @@
     "DAFALGANHOP 1000 mg, comprimé effervescent"
    ],
    [
+    "61329665",
+    "PARACETAMOL BENTA 1000 mg, comprimé pelliculé"
+   ],
+   [
     "61574554",
     "EFFERALGANEFF 1000 mg, comprimé effervescent"
    ],
@@ -58,10 +62,6 @@
    [
     "62887947",
     "DAFALGAN 1000 mg, comprimé pelliculé"
-   ],
-   [
-    "63264636",
-    "DAFALGAN 1000 mg, comprimé effervescent"
    ]
   ]
  },
@@ -78,12 +78,24 @@
     "NUROFENCAPS 400 mg, capsule molle"
    ],
    [
-    "65780135",
-    "IBUPROFENE CRISTERS CONSEIL 400 mg, comprimé pelliculé"
+    "60282846",
+    "SPEDIFEN 200 mg, comprimé"
    ],
    [
-    "62237910",
-    "ALEVETABS 220 mg, comprimé pelliculé"
+    "60292573",
+    "SPEDIFEN 400 mg, comprimé pelliculé"
+   ],
+   [
+    "66281427",
+    "SPIFEN 400 mg, comprimé pelliculé"
+   ],
+   [
+    "68390553",
+    "SPIFEN 200 mg, comprimé"
+   ],
+   [
+    "65780135",
+    "IBUPROFENE CRISTERS CONSEIL 400 mg, comprimé pelliculé"
    ],
    [
     "62434473",
@@ -92,6 +104,14 @@
    [
     "62525923",
     "IBUPROFENE ZENTIVA CONSEIL 400 mg, comprimé pelliculé"
+   ],
+   [
+    "67589926",
+    "IBUPROFENE ZYDUS FRANCE 200 mg, comprimé pelliculé"
+   ],
+   [
+    "69932537",
+    "IBUPROFENE ZENTIVA CONSEIL 200 mg, comprimé pelliculé"
    ],
    [
     "68527443",
@@ -108,26 +128,6 @@
    [
     "68337369",
     "IBUPROFENE BIOGARAN 200 mg, comprimé pelliculé"
-   ],
-   [
-    "64594722",
-    "IBUPROFENE VIATRIS CONSEIL 400 mg, comprimé pelliculé"
-   ],
-   [
-    "60961886",
-    "IBUPROFENE SANDOZ CONSEIL 200 mg, comprimé enrobé"
-   ],
-   [
-    "61834404",
-    "IBUPROFENE SANDOZ 200 mg, comprimé enrobé"
-   ],
-   [
-    "61136221",
-    "IBUPROFENE VIATRIS 20 mg/mL ENFANTS ET NOURRISSONS sans sucre, suspension buvable édulcorée au maltitol et à la saccharine sodique"
-   ],
-   [
-    "63528064",
-    "IBUPROFENE ARROW CONSEIL 400 mg, capsule molle"
    ]
   ]
  },
@@ -214,6 +214,10 @@
     "DICLOFENAC BIOGARAN LP 75 mg, comprimé enrobé à libération prolongée"
    ],
    [
+    "63225081",
+    "VOLTARENE L.P. 100 mg, comprimé enrobé à libération prolongée"
+   ],
+   [
     "64497629",
     "DICLOFENAC TEVA 25 mg, comprimé enrobé gastro-résistant"
    ],
@@ -228,6 +232,18 @@
    [
     "67436923",
     "DICLOFENAC TEVA 50 mg, comprimé enrobé gastro-résistant"
+   ],
+   [
+    "67954855",
+    "FLECTOR 50 mg, comprimé"
+   ],
+   [
+    "66691390",
+    "VOLTARENE 100 mg, suppositoire"
+   ],
+   [
+    "60981771",
+    "FLECTOR 50 mg, granulés pour solution buvable en sachet-dose"
    ]
   ]
  },
@@ -292,8 +308,8 @@
     "KETOPROFENE CRISTERS LP 100 mg, comprimé sécable à libération prolongée"
    ],
    [
-    "69159834",
-    "KETUM 100 mg, comprimé pelliculé"
+    "64768525",
+    "TOPREC 25 mg, comprimé"
    ]
   ]
  },
@@ -342,24 +358,24 @@
     "CONTRAMAL 100 mg/2 ml, solution injectable"
    ],
    [
-    "60041560",
-    "TRAMADOL CRISTERS LP 150 mg, comprimé pelliculé à libération prolongée"
+    "66006655",
+    "ZAMUDOL LP 150 mg, gélule à libération prolongée"
    ],
    [
-    "62475071",
-    "TRAMADOL CRISTERS LP 200 mg, comprimé pelliculé à libération prolongée"
+    "66357533",
+    "ZAMUDOL LP 100 mg, gélule à libération prolongée"
    ],
    [
-    "63144569",
-    "TRAMADOL TEVA L.P. 200 mg, comprimé pelliculé à libération prolongée"
+    "69141149",
+    "ZAMUDOL LP 200 mg, gélule à libération prolongée"
    ],
    [
-    "63399491",
-    "TRAMADOL CRISTERS LP 100 mg, comprimé pelliculé à libération prolongée"
+    "69751088",
+    "ZAMUDOL LP 50 mg, gélule à libération prolongée"
    ],
    [
-    "64515956",
-    "TRAMADOL EVOLUGEN 50 mg, gélule"
+    "60344529",
+    "MONOCRIXO L.P. 150 mg, gélule à libération prolongée (UNE PRISE QUOTIDIENNE)"
    ]
   ]
  },
@@ -367,6 +383,42 @@
   "atc": "N02AA01",
   "substance": "morphine",
   "candidats": [
+   [
+    "60576901",
+    "MOSCONTIN 60 mg, comprimé enrobé à libération prolongée"
+   ],
+   [
+    "60907447",
+    "SEVREDOL 10 mg, comprimé pelliculé"
+   ],
+   [
+    "66828412",
+    "MOSCONTIN 10 mg, comprimé enrobé à libération prolongée"
+   ],
+   [
+    "67233047",
+    "SEVREDOL 20 mg, comprimé pelliculé"
+   ],
+   [
+    "60696651",
+    "SKENAN L.P. 200 mg, microgranules à libération prolongée en gélule"
+   ],
+   [
+    "61227030",
+    "SKENAN L.P. 10 mg, microgranules à libération prolongée en gélule"
+   ],
+   [
+    "63175461",
+    "SKENAN L.P. 60 mg, microgranules à libération prolongée en gélule"
+   ],
+   [
+    "68573960",
+    "SKENAN L.P. 100 mg, microgranules à libération prolongée en gélule"
+   ],
+   [
+    "69666321",
+    "SKENAN L.P. 30 mg, microgranules à libération prolongée en gélule"
+   ],
    [
     "60328261",
     "ACTISKENAN 5 mg, comprimé orodispersible"
@@ -892,6 +944,10 @@
    [
     "65097011",
     "HYDROCHLOROTHIAZIDE BIOGARAN 25 mg,  comprimé sécable"
+   ],
+   [
+    "64740636",
+    "HYDROCHLOROTHIAZIDE ARROW 12,5 mg, comprimé sécable"
    ],
    [
     "66058837",
@@ -1466,12 +1522,20 @@
     "INEXIUM 40 mg, poudre pour solution injectable ou pour perfusion"
    ],
    [
+    "60357359",
+    "NEXIUM CONTROL 20 mg, comprimé gastro-résistant"
+   ],
+   [
     "65039289",
     "ESOMEPRAZOLE VIATRIS CONSEIL 20 mg, gélule gastro-résistante"
    ],
    [
     "60454662",
     "ESOMEPRAZOLE VIATRIS 20 mg, gélule gastro-résistante"
+   ],
+   [
+    "62659324",
+    "ESOMEPRAZOLE SANDOZ CONSEIL 20 mg, gélule gastro-résistante"
    ],
    [
     "65021832",
@@ -1500,14 +1564,6 @@
    [
     "62358997",
     "ESOMEPRAZOLE ARROW LAB 40 mg, gélule gastro-résistante"
-   ],
-   [
-    "62796554",
-    "ESOMEPRAZOLE ARROW CONSEIL 20 mg, gélule gastro-résistante"
-   ],
-   [
-    "62964589",
-    "ESOMEPRAZOLE CRISTERS PHARMA 40 mg, comprimé gastro-résistant"
    ]
   ]
  },
@@ -1628,8 +1684,16 @@
     "DIARETYL 2 mg, gélule"
    ],
    [
+    "62821961",
+    "LOPERAMIDE ZYDUS FRANCE 2 mg, gélule"
+   ],
+   [
     "65678867",
     "LOPERAMIDE BGR CONSEIL 2 mg, comprimé orodispersible"
+   ],
+   [
+    "67504559",
+    "LOPERAMIDE SANDOZ CONSEIL 2 mg, gélule"
    ],
    [
     "69537045",
@@ -1670,14 +1734,6 @@
    [
     "68578473",
     "LOPERAMIDE EG 2 mg, gélule"
-   ],
-   [
-    "69119195",
-    "LOPERAMIDE SANDOZ 2 mg, gélule"
-   ],
-   [
-    "61257269",
-    "LOPERAMIDE ALMUS 2 mg, gélule"
    ]
   ]
  },
@@ -1762,6 +1818,64 @@
   ]
  },
  {
+  "atc": "H03AA01",
+  "substance": "lévothyroxine",
+  "candidats": [
+   [
+    "61375189",
+    "L-THYROXIN HENNING 50 microgrammes, comprimé sécable"
+   ],
+   [
+    "62127264",
+    "L-THYROXIN HENNING 100 microgrammes, comprimé sécable"
+   ],
+   [
+    "62278202",
+    "L-THYROXIN HENNING 88 microgrammes, comprimé sécable"
+   ],
+   [
+    "62513223",
+    "L-THYROXIN HENNING 175 microgrammes, comprimé sécable"
+   ],
+   [
+    "62864489",
+    "L-THYROXIN HENNING 63 microgrammes, comprimé sécable"
+   ],
+   [
+    "62956891",
+    "L-THYROXIN HENNING 125 microgrammes, comprimé sécable"
+   ],
+   [
+    "64036532",
+    "L-THYROXIN HENNING 75 microgrammes, comprimé sécable"
+   ],
+   [
+    "65706277",
+    "L-THYROXIN HENNING 137 microgrammes, comprimé sécable"
+   ],
+   [
+    "66694949",
+    "L-THYROXIN HENNING 112 microgrammes, comprimé sécable"
+   ],
+   [
+    "67553951",
+    "L-THYROXIN HENNING 150 microgrammes, comprimé sécable"
+   ],
+   [
+    "67597054",
+    "L-THYROXIN HENNING 25 microgrammes, comprimé sécable"
+   ],
+   [
+    "67686072",
+    "L-THYROXIN HENNING 200 microgrammes, comprimé sécable"
+   ],
+   [
+    "61333521",
+    "L-THYROXINE SERB 200 microgrammes/mL, solution injectable/pour perfursion"
+   ]
+  ]
+ },
+ {
   "atc": "H02AB06",
   "substance": "prednisolone",
   "candidats": [
@@ -1808,6 +1922,10 @@
    [
     "65009278",
     "PREDNISOLONE ARROW 20 mg, comprimé orodispersible"
+   ],
+   [
+    "66330098",
+    "HYDROCORTANCYL 2,5 POUR CENT, suspension injectable"
    ]
   ]
  },
@@ -1984,6 +2102,22 @@
    [
     "63159891",
     "LORAZEPAM VIATRIS 2,5 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "60642671",
+    "LORAZEPAM ARROW 1 mg, comprimé sécable"
+   ],
+   [
+    "63325765",
+    "LORAZEPAM ARROW 0,5 mg, comprimé"
+   ],
+   [
+    "67761799",
+    "LORAZEPAM ARROW 2,5 mg, comprimé sécable"
+   ],
+   [
+    "66720276",
+    "LORAZEPAM XILMAC 4 mg/mL, solution injectable"
    ]
   ]
  },
@@ -2400,8 +2534,8 @@
     "VENLAFAXINE ARROW GENERIQUES LP 150 mg, gélule à libération prolongée"
    ],
    [
-    "67164971",
-    "VENLAFAXINE TEVA SANTE L.P. 37,5 mg, gélule à libération prolongée"
+    "67080249",
+    "VENLAFAXINE BIPHAR 225 mg, comprimé à libération prolongée"
    ]
   ]
  },
@@ -2418,12 +2552,24 @@
     "ELAVIL 25 mg, comprimé pelliculé"
    ],
    [
+    "62633436",
+    "LAROXYL 50 mg, comprimé pelliculé"
+   ],
+   [
+    "65892928",
+    "LAROXYL 25 mg, comprimé pelliculé"
+   ],
+   [
     "60082938",
     "AMITRIPTYLINE SUBSTIPHARM 40 mg/mL, solution buvable en gouttes"
    ],
    [
     "67100659",
     "AMITRIPTYLINE BIOGARAN 40 mg/mL, solution buvable en gouttes"
+   ],
+   [
+    "68330257",
+    "LAROXYL 50 mg/2 ml, solution injectable"
    ]
   ]
  },
@@ -2908,6 +3054,10 @@
     "ZITHROMAX 250 mg, comprimé pelliculé"
    ],
    [
+    "69627877",
+    "ORDIPHA 500 mg, comprimé dispersible sécable"
+   ],
+   [
     "63269291",
     "AZITHROMYCINE EG 250 mg, comprimé pelliculé"
    ],
@@ -3382,6 +3532,10 @@
    [
     "60365142",
     "ACIDE ALENDRONIQUE ARROW LAB 70 mg, comprimé"
+   ],
+   [
+    "67401139",
+    "STEOVESS 70 mg, comprimé effervescent"
    ]
   ]
  },
@@ -3506,8 +3660,64 @@
   "substance": "méthotrexate",
   "candidats": [
    [
+    "65787731",
+    "IMENOR 10 mg, comprimé sécable"
+   ],
+   [
     "67791835",
     "IMENOR 2,5 mg, comprimé"
+   ],
+   [
+    "62537295",
+    "METOTAB 10 mg, comprimé sécable"
+   ],
+   [
+    "64739573",
+    "METOTAB 2,5 mg, comprimé"
+   ],
+   [
+    "65854190",
+    "METHOTREXATE ACCORD 2,5 mg, comprimé"
+   ],
+   [
+    "60390455",
+    "METHOTREXATE ACCORD 10 mg, comprimé"
+   ],
+   [
+    "61060987",
+    "NORDIMET 20 mg, solution injectable en stylo prérempli"
+   ],
+   [
+    "61417987",
+    "NORDIMET 12,5 mg, solution injectable en stylo prérempli"
+   ],
+   [
+    "62151087",
+    "NORDIMET 7,5 mg, solution injectable en stylo prérempli"
+   ],
+   [
+    "63424973",
+    "NORDIMET 15 mg, solution injectable en stylo prérempli"
+   ],
+   [
+    "64988507",
+    "NORDIMET 25 mg, solution injectable en stylo prérempli"
+   ],
+   [
+    "65556144",
+    "NORDIMET 22,5 mg, solution injectable en stylo prérempli"
+   ],
+   [
+    "67311325",
+    "NORDIMET 10 mg, solution injectable en stylo prérempli"
+   ],
+   [
+    "69285434",
+    "NORDIMET 17,5 mg, solution injectable en stylo prérempli"
+   ],
+   [
+    "60082450",
+    "IZIXATE 12,5 mg/0,25 mL, solution injectable en stylo injecteur prérempli"
    ]
   ]
  },
@@ -3736,6 +3946,100 @@
   ]
  },
  {
+  "atc": "A10BJ06",
+  "substance": "sémaglutide",
+  "candidats": [
+   [
+    "61400703",
+    "OZEMPIC 0,5 mg, solution injectable en stylo prérempli"
+   ],
+   [
+    "64853744",
+    "WEGOVY 25 mg, comprimé"
+   ],
+   [
+    "64973957",
+    "WEGOVY 4 mg, comprimé"
+   ],
+   [
+    "65254352",
+    "WEGOVY 9 mg, comprimé"
+   ],
+   [
+    "69113018",
+    "WEGOVY 1.5 mg, comprimé"
+   ],
+   [
+    "63210923",
+    "OZEMPIC 1 mg, solution injectable en stylo prérempli"
+   ],
+   [
+    "65766192",
+    "OZEMPIC 0,25 mg, solution injectable en stylo prérempli"
+   ],
+   [
+    "61207647",
+    "WEGOVY 2,4 mg, FlexTouch solution injectable en stylo prérempli"
+   ],
+   [
+    "61829909",
+    "WEGOVY 1 mg, FlexTouch solution injectable en stylo prérempli"
+   ],
+   [
+    "63169946",
+    "WEGOVY 0,5 mg, FlexTouch solution injectable en stylo prérempli"
+   ],
+   [
+    "64346456",
+    "WEGOVY 0,25 mg, FlexTouch solution injectable en stylo prérempli"
+   ],
+   [
+    "65183460",
+    "WEGOVY 1,7 mg, FlexTouch solution injectable en stylo prérempli"
+   ],
+   [
+    "66596953",
+    "WEGOVY 7,2 mg, solution injectable en stylo prérempli"
+   ]
+  ]
+ },
+ {
+  "atc": "A10BJ05",
+  "substance": "dulaglutide",
+  "candidats": [
+   [
+    "62733600",
+    "TRULICITY 0,75 mg, solution injectable en stylo prérempli"
+   ],
+   [
+    "63787647",
+    "TRULICITY 1,5 mg, solution injectable en stylo prérempli"
+   ],
+   [
+    "64847168",
+    "TRULICITY 3 mg, solution injectable en stylo pré-rempli"
+   ],
+   [
+    "68010307",
+    "TRULICITY 4,5 mg, solution injectable en stylo pré-rempli"
+   ]
+  ]
+ },
+ {
+  "atc": "A10BK03",
+  "substance": "empagliflozine",
+  "candidats": [
+   [
+    "67947145",
+    "JARDIANCE 10 mg, comprimé pelliculé"
+   ],
+   [
+    "69963066",
+    "JARDIANCE 25 mg, comprimé pelliculé"
+   ]
+  ]
+ },
+ {
   "atc": "A10BK01",
   "substance": "dapagliflozine",
   "candidats": [
@@ -3750,8 +4054,32 @@
   "substance": "insuline glargine",
   "candidats": [
    [
+    "65979151",
+    "LANTUS SOLOSTAR 100 unités/ ml, solution injectable en stylo prérempli"
+   ],
+   [
     "64332894",
     "ABASAGLAR 100 unités/mL KwikPen, solution injectable en stylo prérempli"
+   ],
+   [
+    "60408661",
+    "SEMGLEE 100 unités/ml, solution injectable en stylo prérempli"
+   ],
+   [
+    "61404477",
+    "LANTUS 100 unités/ ml, solution injectable en cartouche"
+   ],
+   [
+    "62030744",
+    "TOUJEO 300 unités/ml DoubleStar, solution injectable en stylo prérempli"
+   ],
+   [
+    "64745003",
+    "LANTUS 100 Unités/ml, solution injectable en flacon"
+   ],
+   [
+    "68378405",
+    "TOUJEO 300 unités/ml SoloStar, solution injectable en stylo prérempli"
    ]
   ]
  },
@@ -3760,8 +4088,16 @@
   "substance": "insuline asparte",
   "candidats": [
    [
+    "61232223",
+    "NOVORAPID FLEXPEN 100 unités/ml, solution injectable en stylo prérempli"
+   ],
+   [
     "60810891",
     "FIASP PENFILL 100 unités/ml, solution injectable en cartouche"
+   ],
+   [
+    "62278832",
+    "NOVORAPID PUMPCART 100 unités/ml, solution injectable en cartouche"
    ],
    [
     "64366900",
@@ -3772,8 +4108,28 @@
     "FIASP FLEXTOUCH 100 unités/ml, solution injectable en stylo prérempli"
    ],
    [
+    "65918860",
+    "NOVORAPID PENFILL 100 unités/ml, solution injectable en cartouche"
+   ],
+   [
     "68772407",
     "FIASP 100 unités/ml, solution injectable en flacon"
+   ],
+   [
+    "69482353",
+    "NOVORAPID 100 unités/ml, solution injectable"
+   ],
+   [
+    "63054036",
+    "INSULINE ASPARTE SANOFI 100 unités/ml, solution injectable en cartouche"
+   ],
+   [
+    "64575768",
+    "INSULINE ASPARTE SANOFI 100 unités/ml, solution injectable en stylo prérempli"
+   ],
+   [
+    "65805841",
+    "INSULINE ASPARTE SANOFI 100 unités/ml, solution injectable en flacon"
    ]
   ]
  },
@@ -3782,12 +4138,64 @@
   "substance": "adalimumab",
   "candidats": [
    [
-    "62720332",
-    "AMSPARITY 40 mg, solution injectable en seringue préremplie"
+    "63098253",
+    "LIBMYRIS 40 mg, solution injectable en stylo prérempli"
    ],
    [
-    "66146931",
-    "AMSPARITY 40 mg, solution injectable en stylo prérempli"
+    "65973337",
+    "LIBMYRIS 40 mg, solution injectable en seringue préremplie"
+   ],
+   [
+    "64158422",
+    "HULIO 20 mg, solution injectable en seringue préremplie"
+   ],
+   [
+    "64680655",
+    "LIBMYRIS 80 mg, solution injectable en seringue préremplie"
+   ],
+   [
+    "68511994",
+    "LIBMYRIS 80 mg, solution injectable en stylo prérempli"
+   ],
+   [
+    "62158605",
+    "HUKYNDRA 40 mg, solution injectable en stylo prérempli"
+   ],
+   [
+    "68799977",
+    "HUKYNDRA 40 mg, solution injectable en seringue préremplie"
+   ],
+   [
+    "62042376",
+    "HULIO 40 mg, solution injectable en seringue préremplie"
+   ],
+   [
+    "65597237",
+    "YUFLYMA 40 mg, solution injectable en seringue préremplie"
+   ],
+   [
+    "67478840",
+    "YUFLYMA 40 mg, solution injectable en stylo prérempli"
+   ],
+   [
+    "68311292",
+    "HULIO 40 mg, solution injectable en stylo prérempli"
+   ],
+   [
+    "61010977",
+    "HUKYNDRA 80 mg, solution injectable en stylo prérempli"
+   ],
+   [
+    "63440372",
+    "HUKYNDRA 80 mg, solution injectable en seringue préremplie"
+   ],
+   [
+    "60129099",
+    "HYRIMOZ 80 mg, solution injectable en seringue préremplie"
+   ],
+   [
+    "62720332",
+    "AMSPARITY 40 mg, solution injectable en seringue préremplie"
    ]
   ]
  },
@@ -4194,6 +4602,16 @@
    [
     "62233577",
     "IVABRADINE ACCORD 7,5 mg, comprimé pelliculé"
+   ]
+  ]
+ },
+ {
+  "atc": "L01FF02",
+  "substance": "pembrolizumab",
+  "candidats": [
+   [
+    "62689214",
+    "KEYTRUDA 25 mg/mL, solution à diluer pour perfusion"
    ]
   ]
  }

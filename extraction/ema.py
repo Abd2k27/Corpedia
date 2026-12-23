@@ -2,7 +2,7 @@
 import json,csv
 from functools import lru_cache
 import telecharger as T,pdf
-VERSION=6 # à augmenter quand pdf.py change
+VERSION=9 # à augmenter quand pdf.py change
 RUBRIQUES={'4.1':(r'4\.1\.?\s+Indications',r'4\.2\.?\s+Posologie'),'4.8':(r'4\.8\.?\s+Effets ind[ée]sirables',r'4\.9\.?\s+Surdosage')}
 @lru_cache
 def index():

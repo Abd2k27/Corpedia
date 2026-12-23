@@ -125,6 +125,9 @@ class M:
         if s.e and re.match(r"[·\- ]*description (?:de|d'|des)",n): s.desc=s.hors=True
         if HORS.match(n.strip('·- ')) : s.hors=True; s.o=s.f=None; s.cote.append((None,l)); return
         if s.desc: s.cote.append((None,l));return
+        # le résumé en phrases s'arrête ici : ce qu'il citait sans fréquence n'est pas la liste
+        if re.match(r"[·\- ]*(?:liste (?:tabulee|des)|tableau (?:recapitulatif|des|resum|repertoriant))[^.]*(?:indesirables?|securite|tolerance)\W*$",n):
+            s.cote+=[(None,e['effet']) for e in s.e if e['frequence'] is None];s.e=[e for e in s.e if e['frequence']];s.o=s.f=None;s.hors=False;s.cote.append((None,l));return
         o=organe(l) or ('immunite' if re.match(r"[· ]*reactions? d'hypersensibilite[ .:]*$",n) else None)
         if o: s.titres.append(l);s.o=o;s.f=None;s.hors=False;return
         if re.match(r"[·\-\s]*(autres|pharmacodependance|lies? (?:au|a la|aux)\b.*|donnees (?:d'etudes|post).*)$",n):

@@ -80,13 +80,13 @@ L02BA01 tamoxifène
 L02BG04 létrozole
 B01AF02 apixaban
 B01AE07 dabigatran
-A10BJ06 sémaglutide
+A10BJ06 sémaglutide =61400703
 A10BJ05 dulaglutide
 A10BK03 empagliflozine
 A10BK01 dapagliflozine
-A10AE04 insuline glargine
-A10AB05 insuline asparte
-L04AB04 adalimumab
+A10AE04 insuline glargine =65979151
+A10AB05 insuline asparte =61232223
+L04AB04 adalimumab =62975984
 L04AB01 étanercept
 N05AH03 olanzapine
 N05AX12 aripiprazole

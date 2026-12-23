@@ -86,13 +86,23 @@ MOT='[A-Za-zÀ-ÿœŒ]+'
 def coller(a,b):
     """a et b recollés s'ils sont les deux moitiés d'un mot connu, sinon None"""
     x=re.search('('+MOT+')(-?)$',a);y=re.match('[a-zà-ÿœ]+',b)
-    if not x or not y: return None
+    if not x or not y or re.match(r"(?:[cdjlmnst]|qu)['’]",b): return None # « de | l’appétit »
     l=lexique();u,v=x[1].lower(),y[0]
+    if len(v)==1 and v not in 'aày': l=l-{v} # une lettre seule n'est pas un mot : « Vomissement | s »
     if u+v in l and (x[2] or u not in l or v not in l): return a[:len(a)-len(x[2])]+b
     return a+b if x[2] else None
+def decoupler(m):
+    """« metformineou » -> « metformine ou », si une seule coupure est possible"""
+    w=m[0];l=lexique()
+    if w in l: return w
+    c=[(w[:i],w[i:]) for i in range(2,len(w)-1) if w[:i] in l and w[i:] in l and (w[i:] in LIENS and i>4 or w[:i] in LIENS and len(w)-i>4)]
+    return ' '.join(c[0]) if len(c)==1 else w
+LIENS={'ou','et','de','des','du','la','le','les','avec','chez','une','par','sur'}
 def cesure(L):
     o=[]
     for l in L:
+        l=re.sub('[\u2010\u2011\xad]','-',l);l=re.sub(r'(?<=[a-zà-ÿ]{3})\((?=[a-zà-ÿ]{2,} )',' (',l)
+        l=re.sub(r'(?<![A-Za-zÀ-ÿœŒ-])[a-zà-ÿœ]{6,}(?![A-Za-zÀ-ÿœŒ-])',decoupler,l)
         # deux effets écrits sur la même ligne : « Nervosité Trouble » ; un nom propre (Quincke) n'est pas dans le lexique
         for l in re.sub(r'(?<=[a-zà-ÿ)]) (?=([A-ZÀ-Þ][a-zà-ÿœ]{3,}))',lambda m:'\n' if m[1].lower() in lexique() else ' ',' '.join(l.split())).split('\n'):
             c=coller(o[-1],l) if o else None
@@ -142,6 +152,12 @@ def joindre(out):
         if g=='t' and not x: continue
         if g=='t' and r and r[-1][0]=='t' and larg(r[-1][1])==larg(x):
             p=r[-1][1];e=[c['l'] for c in p[0]]
-            r[-1]=('t',p+[l for i,l in enumerate(x) if not(i==0 and [c['l'] for c in l]==e)])  # en-tête répété
+            x=[l for i,l in enumerate(x) if not(i==0 and [c['l'] for c in l]==e)]  # en-tête répété
+            if x and len(x[0])==len(p[-1]): # mot coupé par le changement de page : « gastro- | œsophagien »
+                for a,b in zip(p[-1],x[0]):
+                    if a['l'] and b['l']:
+                        m=re.search('('+MOT+')$',a['l'][-1]);c=coller(a['l'][-1],b['l'][0])
+                        if c and (a['l'][-1][-1]=='-' or m and m[1].lower() not in lexique()): a['l'][-1]=c;b['l']=b['l'][1:]
+            r[-1]=('t',p+x)
         else: r.append((g,x))
     return r

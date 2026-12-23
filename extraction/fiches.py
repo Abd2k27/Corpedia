@@ -102,7 +102,7 @@ if __name__=='__main__':
         try: t=extraire_61(X.page(c,L.docs))[1] if c in L.docs else ema.excipients(c)
         except ValueError: continue
         for l in decouper_61(t):
-            if not l['aucun_excipient']: ex[c].append((l['partie'],l['libelle'],l['trace']))
+            if not l['aucun_excipient'] and not re.match(r'(?:flacon|cartouche|stylo|seringue|ampoule|poche)s?\b',l['libelle'],re.I): ex[c].append((l['partie'],l['libelle'],l['trace']))
     notoires=defaultdict(list);lib={l['code']:l['libelle'] for l in L.lire('excipient_effet_notoire')}
     for l in L.lire('specialite_excipient_effet_notoire'):
         if l['cis'] in cis: notoires[l['cis']].append(lib[l['code_excipient']])
