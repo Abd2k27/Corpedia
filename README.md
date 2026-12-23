@@ -33,7 +33,7 @@ Chaque groupe existe en deux versions : une légère, chargée avec le corps (`c
 ## Les deux corps
 
 - **Homme** : peau, muscles, os, vaisseaux et tube digestif de BodyParts3D. Le cerveau, le cœur, les poumons, les reins, le foie, la rate, la vessie, la prostate et les yeux viennent de HuBMAP, plus détaillé, et sont étirés à la taille de leurs équivalents. Les poumons sont ajustés à la cage thoracique et la moelle épinière est modelée le long des vertèbres.
-- **Femme** : modèles féminins de HuBMAP. Les muscles, os, cartilages et ligaments des jambes viennent de l'université de Denver, d'après le même corps (Visible Human Female). Il était couché, jambes serrées et pieds pointés : `outils/denver.mjs` écarte les jambes et redresse les pieds pour les placer sous la peau. Quelques os du pied la dépassent encore légèrement. Pas de muscles au-dessus du bassin (sauf le psoas) ni dans les pieds ; pour les os, il manque presque tout le haut du corps. L'estomac vient de BodyParts3D ; l'œsophage et les vaisseaux des membres sont modelés.
+- **Femme** : modèles féminins de HuBMAP. La peau est amincie par `outils/silhouette.mjs` pour une silhouette plus sportive : ce n'est plus la forme exacte du corps d'origine. Les organes, les os et les muscles ne changent pas. Les muscles, os, cartilages et ligaments des jambes viennent de l'université de Denver, d'après le même corps (Visible Human Female). Il était couché, jambes serrées et pieds pointés : `outils/denver.mjs` écarte les jambes et redresse les pieds pour les placer sous la peau. Quelques os du pied la dépassent encore légèrement. Pas de muscles au-dessus du bassin (sauf le psoas) ni dans les pieds ; pour les os, il manque presque tout le haut du corps. L'estomac vient de BodyParts3D ; l'œsophage et les vaisseaux des membres sont modelés.
 - Absents de BodyParts3D : le grand droit de l'abdomen, le grand dorsal, l'oblique interne, le transverse et les muscles du visage et de la mâchoire.
 
 ## Extraction des effets
@@ -101,7 +101,7 @@ Résultats au 23 décembre 2026 : 19 médicaments sur 20 lisibles ; sur 8 685 do
 - Médicaments : résumés des caractéristiques du produit, ANSM.
 - Corps de l'homme : BodyParts3D, © The Database Center for Life Science licensed under [CC Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/deed.fr).
 - Jambes de la femme : Andreassen, Hume, Hamilton, Walker, Higinbotham et Shelburne, [Three-dimensional lower extremity musculoskeletal geometry of the Visible Human Female and Male](https://doi.org/10.1038/s41597-022-01905-2), Scientific Data, 2022 ([prépublication](https://arxiv.org/abs/2209.06948), [données](https://doi.org/10.56902/COB.vh.2022.1)), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr). Pose modifiée, modèles allégés et recolorés.
-- Organes détaillés et corps de la femme : [Human Reference Atlas](https://humanatlas.io), HuBMAP, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr).
+- Organes détaillés et corps de la femme : [Human Reference Atlas](https://humanatlas.io), HuBMAP, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr). Peau de la femme amincie.
 
 Les modèles ont été allégés, recolorés et ajustés entre eux : ils illustrent, sans exactitude anatomique.
 
