@@ -69,8 +69,8 @@ export async function creer(toile,{progres,calme,petit}){
   f(m,g)}};
  const monter=(buf,lot)=>decoder(buf,false,(m,g)=>{if(m.k=='peau/peau')peau=g;else poser(m.k,g,m.q,lot)});
  // versions détaillées : chargées une par une, quand on regarde un groupe de près ; les plus anciennes sont oubliées
- const FINS=JSON.parse(__FINS__),fins=new Map(),enRoute=new Map();
- const fine=c=>{const g=fins.get(c);if(g){fins.delete(c);fins.set(c,g);return Promise.resolve(g)}if(!FINS[c])return Promise.resolve(null);let p=enRoute.get(c);if(!p)enRoute.set(c,p=script('fins/'+c.replaceAll('/','-')+'.js').then(()=>{let r;decoder(octets(window.FINS[c]),true,(m,g)=>r=g);delete window.FINS[c];fins.set(c,r);let n=0;for(const k of fins.keys())n+=FINS[k];const pris=new Set(toutes().map(m=>m.geometry));for(const[k,g]of fins){if(n<=12e5)break;if(k==c||pris.has(g))continue;g.dispose();fins.delete(k);n-=FINS[k]}return r}).finally(()=>enRoute.delete(c)));return p};
+ const FINS=JSON.parse(__FINS__),fins=new Map(),enRoute=new Map(),paquets=new Map();
+ const fine=c=>{const g=fins.get(c);if(g){fins.delete(c);fins.set(c,g);return Promise.resolve(g)}if(!FINS[c])return Promise.resolve(null);let p=enRoute.get(c);if(!p)enRoute.set(c,p=(window.FINS?.[c]?Promise.resolve():paquets.get(FINS[c][1])||(()=>{const n=FINS[c][1],q=script('fins/'+n+'.js').finally(()=>paquets.delete(n));paquets.set(n,q);return q})()).then(()=>{let r;decoder(octets(window.FINS[c]),true,(m,g)=>r=g);delete window.FINS[c];fins.set(c,r);let n=0;for(const k of fins.keys())n+=FINS[k][0];const pris=new Set(toutes().map(m=>m.geometry));for(const[k,g]of fins){if(n<=12e5)break;if(k==c||pris.has(g))continue;g.dispose();fins.delete(k);n-=FINS[k][0]}return r}).finally(()=>enRoute.delete(c)));return p};
  // peau de verre
  const pu={uT:{value:C('#ffb060')},uF:{value:0},uA:{value:1},uE:{value:0},uSexe:{value:1},uAis:{value:V(.168,.43,0)}};
  const mp=new T.ShaderMaterial({uniforms:pu,transparent:true,depthWrite:false,vertexShader:`varying vec3 n,v,w;void main(){vec4 p=modelViewMatrix*vec4(position,1.);n=normalize(normalMatrix*normal);v=-p.xyz;w=position;gl_Position=projectionMatrix*p;}`,
@@ -121,7 +121,7 @@ export async function creer(toile,{progres,calme,petit}){
  // hors pièce seule : on affine sur place ce qui est proche de l'œil
  const tronc=new T.Frustum(),mat=new T.Matrix4();let prochain=0;
  function raffiner(t){if(t<prochain||vol)return;prochain=t+.5;const l=[],B=petit?25e4:55e4;if(!solo){cam.updateMatrixWorld();tronc.setFromProjectionMatrix(mat.multiplyMatrices(cam.projectionMatrix,cam.matrixWorldInverse));for(const m of toutes()){const O=organes[m.userData.o];if(!m.visible||!O.g.visible||O.but.fade>.5)continue;const b=m.geometry.boundingBox,d=b.distanceToPoint(cam.position);if(d<(foyer?.6:.4)&&tronc.intersectsBox(b))l.push([d,m])}}
-  l.sort((a,b)=>a[0]-b[0]);const veut=new Set();let n=0;for(const[,m]of l){const q=FINS[m.userData.fin]||0;if(!q||n+q>B)continue;n+=q;veut.add(m)}
+  l.sort((a,b)=>a[0]-b[0]);const veut=new Set();let n=0;for(const[,m]of l){const q=FINS[m.userData.fin]?.[0]||0;if(!q||n+q>B)continue;n+=q;veut.add(m)}
   for(const m of toutes())if(m.userData.legere&&!veut.has(m)){m.geometry=m.userData.legere;m.userData.legere=null}
   let encours=enRoute.size;for(const m of veut){if(m.userData.legere)continue;const f=fins.get(m.userData.fin);if(f){m.userData.legere=m.geometry;m.geometry=f}else if(encours<3&&!(m.userData.rate>2)){encours++;fine(m.userData.fin).catch(()=>{m.userData.rate=(m.userData.rate||0)+1})}}}
  const racineSolo=new T.Group();S.add(racineSolo);
