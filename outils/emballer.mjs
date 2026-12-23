@@ -16,7 +16,7 @@ export async function glb(dossier,garder,f){for(const n of fs.readdirSync(dossie
   f(n,nd.getName().replace(/^VH_[MF]_|^Allen_/,''),P,ix?Uint32Array.from(ix.getArray()):Uint32Array.from({length:c},(_,i)=>i))}}}}
 export function obj(chemin){const P=[],I=[];for(const l of fs.readFileSync(chemin,'utf8').split('\n')){if(l.startsWith('v ')){const v=l.split(/\s+/);P.push(+v[1],+v[2],+v[3])}else if(l.startsWith('f ')){const q=l.trim().split(/\s+/).slice(1).map(x=>parseInt(x)-1);for(let i=2;i<q.length;i++)I.push(q[0],q[i-1],q[i])}}return{P,I}}
 // retire les éclats : morceaux détachés minuscules (moins de 50 triangles et de 4 % du plus gros)
-export function nettoyer(P0,I0){const{P,I}=souder(P0,I0),p=Int32Array.from({length:P.length/3},(_,i)=>i),r=i=>{while(p[i]!=i)i=p[i]=p[p[i]];return i};for(let i=0;i<I.length;i+=3){p[r(I[i])]=r(I[i+1]);p[r(I[i+1])]=r(I[i+2])}
+export function nettoyer(P0,I0){I0??=Uint32Array.from({length:P0.length/3},(_,i)=>i);const{P,I}=souder(P0,I0),p=Int32Array.from({length:P.length/3},(_,i)=>i),r=i=>{while(p[i]!=i)i=p[i]=p[p[i]];return i};for(let i=0;i<I.length;i+=3){p[r(I[i])]=r(I[i+1]);p[r(I[i+1])]=r(I[i+2])}
  const n=new Map();for(let i=0;i<I.length;i+=3){const k=r(I[i]);n.set(k,(n.get(k)||0)+1)}const mx=Math.max(...n.values()),re=new Map(),Q=[],J=[];for(let i=0;i<I.length;i+=3){const c=n.get(r(I[i]));if(c<50&&c<mx*.04)continue;for(let e=0;e<3;e++){const v=I[i+e];let a=re.get(v);if(a===undefined){re.set(v,a=re.size);Q.push(P[3*v],P[3*v+1],P[3*v+2])}J.push(a)}}return{P:Q,I:J}}
 export const miroir=(P,I)=>{const Q=Float32Array.from(P,(x,i)=>i%3?x:-x),J=Uint32Array.from(I);for(let i=0;i<J.length;i+=3){const t=J[i+1];J[i+1]=J[i+2];J[i+2]=t}return[Q,J]};
 // déplace et étire pour passer d'une boîte à une autre

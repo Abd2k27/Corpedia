@@ -18,18 +18,18 @@ Puis ouvrir http://localhost:4192
 | Dossier | Rôle |
 |---|---|
 | `site/` | la page, la scène 3D (`src/scene.js`), l'interface (`src/app.js`) et les effets affichés (`src/effets.json`) |
-| `corps/` | les corps allégés (`homme.bin`, `muscles.bin`, `femme.bin`) et la liste des modèles d'origine (`modeles-*.txt`) |
+| `corps/` | les corps allégés (`homme.bin`, `muscles.bin`, `femme.bin`, `musclesf.bin`) et la liste des modèles d'origine (`modeles-*.txt`) |
 | `outils/` | allègement des modèles, traduction des effets en mots simples, construction du site |
 | `extraction/` | lecture des effets indésirables dans les documents officiels |
 
-Refaire le corps : `npm run modeles` (télécharge environ 400 Mo), puis `npm run corps`. Le rangement de chaque pièce dans un organe est dans `outils/pieces.mjs`. Les noms français des pièces sont dans `outils/noms.mjs` : ils sont traduits de l'anglais et pas encore relus.
+Refaire le corps : `npm run modeles` (télécharge environ 400 Mo), puis `npm run corps`. Les jambes de la femme se téléchargent à la main, car le site bloque les scripts : prendre `final-stl.zip` (92 Mo) sur [la page de l'université de Denver](https://digitalcommons.du.edu/visiblehuman/1) et l'extraire dans `corps/denver/stl/`. Le rangement de chaque pièce dans un organe est dans `outils/pieces.mjs`. Les noms français des pièces sont dans `outils/noms.mjs` : ils sont traduits de l'anglais et pas encore relus.
 
 Chaque groupe existe en deux versions : une légère, chargée avec le corps (`corps/*.bin`), et une détaillée (`corps/fins/`), chargée seulement quand on regarde le groupe de près. `npm run verifier` compare les deux. Le grain fin visible de près est un rendu, pas une donnée anatomique.
 
 ## Les deux corps
 
 - **Homme** : peau, muscles, os, vaisseaux et tube digestif de BodyParts3D. Le cerveau, le cœur, les poumons, les reins, le foie, la rate, la vessie, la prostate et les yeux viennent de HuBMAP, plus détaillé, et sont étirés à la taille de leurs équivalents. Les poumons sont ajustés à la cage thoracique et la moelle épinière est modelée le long des vertèbres.
-- **Femme** : modèles féminins de HuBMAP. Pas de muscles, et seulement le sternum, le bassin et les os des jambes. L'estomac vient de BodyParts3D ; l'œsophage et les vaisseaux des membres sont modelés.
+- **Femme** : modèles féminins de HuBMAP. Les muscles, os, cartilages et ligaments des jambes viennent de l'université de Denver, d'après le même corps (Visible Human Female). Il était couché, jambes serrées et pieds pointés : `outils/denver.mjs` écarte les jambes et redresse les pieds pour les placer sous la peau. Quelques os du pied la dépassent encore légèrement. Pas de muscles au-dessus du bassin (sauf le psoas) ni dans les pieds ; pour les os, il manque presque tout le haut du corps. L'estomac vient de BodyParts3D ; l'œsophage et les vaisseaux des membres sont modelés.
 - Absents de BodyParts3D : le grand droit de l'abdomen, le grand dorsal, l'oblique interne, le transverse et les muscles du visage et de la mâchoire.
 
 ## Extraction des effets
@@ -51,7 +51,7 @@ Résultats au 23 décembre 2026 : 19 médicaments sur 20 lisibles ; sur 8 685 do
 - Vérifier les conditions d'usage des termes MedDRA.
 - Trier les phrases mises de côté, avec validation humaine.
 - Élargir au-delà des groupes de génériques (DOLIPRANE et KARDEGIC manquent).
-- Corps de la femme : trouver des muscles et un squelette complet sous licence libre.
+- Corps de la femme : trouver les muscles et les os du haut du corps sous licence libre.
 - Faire relire le nom et la place des pièces 3D par un anatomiste.
 - Tester sur un vrai téléphone, Safari et Firefox.
 
@@ -59,8 +59,9 @@ Résultats au 23 décembre 2026 : 19 médicaments sur 20 lisibles ; sur 8 685 do
 
 - Médicaments : résumés des caractéristiques du produit, ANSM.
 - Corps de l'homme : BodyParts3D, © The Database Center for Life Science licensed under [CC Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/deed.fr).
+- Jambes de la femme : Andreassen, Hume, Hamilton, Walker, Higinbotham et Shelburne, [Three-dimensional lower extremity musculoskeletal geometry of the Visible Human Female and Male](https://doi.org/10.1038/s41597-022-01905-2), Scientific Data, 2022 ([prépublication](https://arxiv.org/abs/2209.06948), [données](https://doi.org/10.56902/COB.vh.2022.1)), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr). Pose modifiée, modèles allégés et recolorés.
 - Organes détaillés et corps de la femme : [Human Reference Atlas](https://humanatlas.io), HuBMAP, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr).
 
 Les modèles ont été allégés, recolorés et ajustés entre eux : ils illustrent, sans exactitude anatomique.
 
-Ni l'ANSM, ni HuBMAP, ni le Database Center for Life Science n'ont validé ce projet.
+Ni l'ANSM, ni HuBMAP, ni l'université de Denver, ni le Database Center for Life Science n'ont validé ce projet.

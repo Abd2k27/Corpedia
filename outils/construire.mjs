@@ -1,6 +1,6 @@
 // Fabrique le site prêt à publier dans dist/
 import fs from 'fs';import path from 'path';import {fileURLToPath} from 'url';import {build} from 'esbuild';
-const R=path.join(path.dirname(fileURLToPath(import.meta.url)),'..'),D=path.join(R,'dist'),MORCEAUX={homme:8,femme:6,muscles:2};
+const R=path.join(path.dirname(fileURLToPath(import.meta.url)),'..'),D=path.join(R,'dist'),MORCEAUX={homme:8,femme:6,muscles:2,musclesf:1};
 fs.rmSync(D,{recursive:true,force:true});fs.mkdirSync(path.join(D,'corps'),{recursive:true});
 // le corps 3D est découpé en morceaux .js : ils se chargent partout, avec une vraie progression
 for(const[l,n]of Object.entries(MORCEAUX)){const b=fs.readFileSync(path.join(R,'corps',l+'.bin')),t=Math.ceil(b.length/n/3)*3;
