@@ -1,7 +1,7 @@
 node_modules/
 dist/
-# Modèles d'origine (100 Mo) : npm run modeles
-corps/glb/
+# Modèles d'origine (400 Mo) : npm run modeles
+# (voir corps/.gitignore)
 extraction/echelle.json
 extraction/relecture.html
 __pycache__/

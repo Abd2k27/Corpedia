@@ -18,11 +18,17 @@ Puis ouvrir http://localhost:4192
 | Dossier | Rôle |
 |---|---|
 | `site/` | la page, la scène 3D (`src/scene.js`), l'interface (`src/app.js`) et les effets affichés (`src/effets.json`) |
-| `corps/` | le corps allégé (`corps.bin`) et la liste des modèles d'origine (`modeles.txt`) |
+| `corps/` | les corps allégés (`homme.bin`, `muscles.bin`, `femme.bin`) et la liste des modèles d'origine (`modeles-*.txt`) |
 | `outils/` | allègement des modèles, traduction des effets en mots simples, construction du site |
 | `extraction/` | lecture des effets indésirables dans les documents officiels |
 
-Refaire le corps : `npm run modeles` (télécharge 100 Mo), puis `npm run corps`.
+Refaire le corps : `npm run modeles` (télécharge environ 400 Mo), puis `npm run corps`. Le rangement de chaque pièce dans un organe est dans `outils/pieces.mjs`.
+
+## Les deux corps
+
+- **Homme** : peau, muscles, os, vaisseaux et tube digestif de BodyParts3D. Le cerveau, le cœur, les poumons, les reins, le foie, la rate, la vessie, la prostate et les yeux viennent de HuBMAP, plus détaillé, et sont étirés à la taille de leurs équivalents. Les poumons sont ajustés à la cage thoracique et la moelle épinière est modelée le long des vertèbres.
+- **Femme** : modèles féminins de HuBMAP. Pas de muscles, et seulement le sternum, le bassin et les os des jambes. L'estomac vient de BodyParts3D ; l'œsophage et les vaisseaux des membres sont modelés.
+- Absents de BodyParts3D : le grand droit de l'abdomen, le grand dorsal, l'oblique interne, le transverse et les muscles du visage et de la mâchoire.
 
 ## Extraction des effets
 
@@ -43,12 +49,16 @@ Résultats au 23 décembre 2026 : 19 médicaments sur 20 lisibles ; sur 8 685 do
 - Vérifier les conditions d'usage des termes MedDRA.
 - Trier les phrases mises de côté, avec validation humaine.
 - Élargir au-delà des groupes de génériques (DOLIPRANE et KARDEGIC manquent).
-- Corps : ajouter les muscles, les côtes, le crâne et un corps féminin.
+- Corps de la femme : trouver des muscles et un squelette complet sous licence libre.
+- Faire relire le nom et la place des pièces 3D par un anatomiste.
 - Tester sur un vrai téléphone, Safari et Firefox.
 
 ## Sources
 
 - Médicaments : résumés des caractéristiques du produit, ANSM.
-- Organes : [Human Reference Atlas](https://humanatlas.io), HuBMAP, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr), modèles allégés et recolorés. L'estomac, l'œsophage, le bulbe et les vaisseaux des membres ont été modelés pour ce projet : ils illustrent, sans exactitude anatomique.
+- Corps de l'homme : BodyParts3D, © The Database Center for Life Science licensed under [CC Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/deed.fr).
+- Organes détaillés et corps de la femme : [Human Reference Atlas](https://humanatlas.io), HuBMAP, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr).
 
-Ni l'ANSM ni HuBMAP n'ont validé ce projet.
+Les modèles ont été allégés, recolorés et ajustés entre eux : ils illustrent, sans exactitude anatomique.
+
+Ni l'ANSM, ni HuBMAP, ni le Database Center for Life Science n'ont validé ce projet.

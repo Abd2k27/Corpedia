@@ -1,59 +1,47 @@
-// Allège les modèles 3D de l'atlas (corps/glb) en un seul fichier : corps/corps.bin
-import {NodeIO} from '@gltf-transform/core';import {ALL_EXTENSIONS} from '@gltf-transform/extensions';
-import {MeshoptSimplifier as S,MeshoptEncoder as E} from 'meshoptimizer';import fs from 'fs';
-const ici=p=>new URL(p,import.meta.url).pathname.split('/').map(decodeURIComponent).join('/');
-await S.ready;await E.ready;const io=new NodeIO().registerExtensions(ALL_EXTENSIONS);
-const G={};// clé "organe/pièce" → {pos:[],idx:[]}
-const files=fs.readdirSync(ici('../corps/glb'));
-function add(k,mesh,m,mir){const g=G[k]??={p:[],i:[]};for(const pr of mesh.listPrimitives()){const a=pr.getAttribute('POSITION'),n=a.getCount(),o=g.p.length/3,v=[0,0,0],ix=pr.getIndices();
- for(let i=0;i<n;i++){a.getElement(i,v);const[x,y,z]=v;let X=m[0]*x+m[4]*y+m[8]*z+m[12];g.p.push(mir?-X:X,m[1]*x+m[5]*y+m[9]*z+m[13],m[2]*x+m[6]*y+m[10]*z+m[14])}
- const c=ix?ix.getCount():n;for(let i=0;i<c;i+=3){const t=[0,1,2].map(j=>o+(ix?ix.getScalar(i+j):i+j));mir?g.i.push(t[0],t[2],t[1]):g.i.push(...t)}}}
-const lobe=n=>{
- if(/olfactory|ventricle|aqueduct|central_canal|white_matter_of_fore/.test(n))return /white_matter/.test(n)?'blanche':/ventricle/.test(n)?'ventricules':null;
- if(/white_matter_of_hind|cerebell|vermi/.test(n))return /white|deep|peduncle|brachium/.test(n)?'tronc':'cervelet';
- if(/pons|pontine|medulla|olive|peduncle|colliculus|pretectal|substantia_nigra/.test(n))return'tronc';
- if(/hippocamp/.test(n)&&!/para/.test(n))return'hippocampe';if(/corpus_callosum/.test(n))return'calleux';
- if(/amygdal|nucleus_|nuclei|nuclear|caudate|putamen|pallidus|claustrum|thalam|HTH|septal|basal_fore|stria|pineal|zona|commissure|fornix|optic|_nucleus/.test(n)&&!/insular/.test(n))return'noyaux';
- if(/motor|frontal|frontomarginal|orbital|rectus|paracentral_lobule_rostral|rostral_gyrus|paracingulate|subcallosal/.test(n))return'frontal';
- if(/postcentral|parietal|supramarginal|angular|precuneus|paracentral_lobule_caudal/.test(n))return'parietal';
- if(/temporal|fusiform_gyrus_temp|planum|parahippo|ambiens|perirhinal|piriform|isthmus/.test(n)&&!/occipital_part/.test(n))return'temporal';
- if(/occipital|cuneus|lingual/.test(n))return'occipital';if(/cingulate/.test(n))return'cingulaire';if(/insula/.test(n))return'insula';return null};
-const lung=n=>{if(/cartilage|hilum/.test(n))return null;if(/bronch(us|i)/.test(n)&&!/segment/.test(n))return'bronches';if(!/segment/.test(n))return null;
- if(/left/.test(n))return /lingula|_left_posterior_b|left_posterior_bronchopulmonary|left_anterior_bronchopulmonary|apical/.test(n)?'sup_g':'inf_g';
- if(/lateral_bronchopulmonary|medial_bronchopulmonary/.test(n)&&!/basal/.test(n))return'moy_d';return /basal|superior/.test(n)?'inf_d':'sup_d'};
-const R=[
-['m-skin',()=>'peau/peau'],['allen',n=>{const l=lobe(n);return l&&'cerveau/'+l}],['spinal-cord',()=>'moelle/moelle'],
-['m-heart',n=>'coeur/'+(/valve/.test(n)?n:/papillary/.test(n)?'piliers':n)],
-['m-lung',n=>{const l=lung(n);return l&&'poumons/'+l}],['main-bronchus',n=>/cartilage/.test(n)?null:'poumons/bronches'],['m-trachea',n=>/cartil/.test(n)?'poumons/anneaux':/carina/.test(n)?null:'poumons/trachee'],['larynx',()=>'poumons/larynx'],
-['m-liver',n=>n=='liver_capsule'?'foie/foie':/falciform|round_lig/.test(n)?'foie/ligament':null],
-['spleen',n=>'rate/rate'],['pancreas',()=>'digestif/pancreas'],
-['small-intestine',n=>'digestif/'+(/duoden/.test(n)?'duodenum':/ile/.test(n)?'ileon':/jej/.test(n)?'jejunum':'x')],
-['large-intestine',n=>'digestif/'+(/rectum/.test(n)?'rectum':/appendix/.test(n)?'appendice':/valve/.test(n)?'x':'colon')],
-['kidney-',n=>'reins/'+(/capsule/.test(n)?'capsule':/cortex/.test(n)?'cortex':/column/.test(n)?'colonnes':/pyramid/.test(n)?'pyramides':/papilla/.test(n)?'papilles':'hile')],
-['ureter',()=>'reins/ureteres'],['urinary-bladder',n=>/orifice|trigone/.test(n)?null:'reins/vessie'],
-['prostate',n=>/duct|utricle|collic/.test(n)?null:'reproduction/'+(/deferens/.test(n)?'deferents':/seminal/.test(n)?'vesicules':'prostate')],
-['pelvis',n=>/spongy/.test(n)?null:'os/bassin'],['knee',n=>/^(tibia|fibula|patella|femur)/.test(n)?'os/jambes':/cartilage|meniscus/.test(n)?'os/cartilage':null],
-['eye-r',n=>({sclera_R:'yeux/sclere',cornea_R:'yeux/cornee',iris_R:'yeux/iris',lens_R:'yeux/cristallin',pupil_R:'yeux/pupille',retina_R:'yeux/retine'})[n]],
-['vasculature',n=>/ophth|opth|retinal|ciliary/.test(n)?null:(k=>/coron|pulmon|aorte|cave/.test(k)?'coronaires/'+k:'vaisseaux/'+k)(/coronary|cardiac_vein|oblique_vein|posterior_vein|marginal_a|marginal_b|descending_artery|descending_branch|diagonal|right_marginal/.test(n)&&!/Drummond|aorta/.test(n)?'coronaires':/pulmonary_(artery|trunk)/.test(n)?'art_pulmonaire':/pulmonary_vein/.test(n)?'veine_pulmonaire':/aort/.test(n)?'aorte':/portal|splenic_vein|mesenteric_vein|colic_vein|sigmoid_vein/.test(n)?'porte':/cava/.test(n)?'cave':/vein|sinus/.test(n)?'veines':'arteres')]];
-for(const f of files){const r=R.find(r=>f.includes(r[0]));if(!r)continue;const d=await io.read(ici('../corps/glb/'+f));for(const nd of d.getRoot().listNodes()){const me=nd.getMesh();if(!me)continue;const n=nd.getName().replace(/^VH_M_|^Allen_/,'');const k=r[1](n);if(!k||k.endsWith('/x'))continue;add(k,me,nd.getWorldMatrix());if(k.startsWith('yeux/'))add(k,me,nd.getWorldMatrix(),true)}}
-const T={'peau/peau':150e3,cerveau:.45,coeur:.42,vaisseaux:.42,coronaires:.5,reins:.45,poumons:.9,'cerveau/blanche':.9,'poumons/bronches':.28,'poumons/trachee':.4,'poumons/anneaux':.35,'digestif/pancreas':.4,'reins/ureteres':.3,foie:.8,digestif:.9,yeux:.12,reproduction:.6,os:.55,moelle:.5,rate:.8};
-const out=[],meta=[];let off=0;const put=b=>{const pad=(4-b.length%4)%4;const o=off;out.push(Buffer.from(b),Buffer.alloc(pad));off+=b.length+pad;return[o,b.length]};let tt=0;
-for(const k of Object.keys(G).sort()){const g=G[k];let P=new Float32Array(g.p),I=new Uint32Array(g.i);
- // soudure par position
- const map=new Map(),rm=new Uint32Array(P.length/3);let q=[],n=0;for(let i=0;i<P.length/3;i++){const h=Math.round(P[3*i]*2e5)+'_'+Math.round(P[3*i+1]*2e5)+'_'+Math.round(P[3*i+2]*2e5);let j=map.get(h);if(j===undefined){j=n++;map.set(h,j);q.push(P[3*i],P[3*i+1],P[3*i+2])}rm[i]=j}
- P=new Float32Array(q);let I2=[];for(let i=0;i<I.length;i+=3){const a=rm[I[i]],b=rm[I[i+1]],c=rm[I[i+2]];if(a!=b&&b!=c&&a!=c)I2.push(a,b,c)}I=new Uint32Array(I2);
- const t0=I.length/3,o=k.split('/')[0],t=T[k]??T[o]??.6;let tgt=Math.floor(t>1?t:t0*t)*3;
- if(tgt<I.length)[I]=S.simplify(I,P,3,tgt,k=='peau/peau'?.004:.02,[]);
- const nv=P.length/3,N=new Float32Array(P.length);
- for(let i=0;i<I.length;i+=3){const[a,b,c]=[I[i]*3,I[i+1]*3,I[i+2]*3];const u=[0,1,2].map(j=>P[b+j]-P[a+j]),v=[0,1,2].map(j=>P[c+j]-P[a+j]);const x=[u[1]*v[2]-u[2]*v[1],u[2]*v[0]-u[0]*v[2],u[0]*v[1]-u[1]*v[0]];for(const e of[a,b,c])for(let j=0;j<3;j++)N[e+j]+=x[j]}
- for(let i=0;i<nv;i++){let l=Math.hypot(N[3*i],N[3*i+1],N[3*i+2]);if(!l){N[3*i+2]=l=1}for(let j=0;j<3;j++)N[3*i+j]/=l}
- // creux : laplacien lissé
- let C=new Float32Array(nv),D=new Float32Array(nv);const ed=(f)=>{for(let i=0;i<I.length;i+=3)for(let j=0;j<3;j++)f(I[i+j],I[i+(j+1)%3])};
- ed((a,b)=>{const d=[0,1,2].map(j=>P[3*b+j]-P[3*a+j]),l=Math.hypot(...d)||1;C[a]+=(d[0]*N[3*a]+d[1]*N[3*a+1]+d[2]*N[3*a+2])/l;C[b]-=(d[0]*N[3*b]+d[1]*N[3*b+1]+d[2]*N[3*b+2])/l;D[a]++;D[b]++});
- for(let i=0;i<nv;i++)C[i]/=D[i]||1;for(let s=0;s<3;s++){const A=Float32Array.from(C);const W=new Float32Array(nv).fill(1);ed((a,b)=>{A[a]+=C[b];A[b]+=C[a];W[a]++;W[b]++});for(let i=0;i<nv;i++)C[i]=A[i]/W[i]}
- const [ord,cnt]=E.reorderMesh(I,true,true);const V=new Uint8Array(cnt*12),dv=new DataView(V.buffer);const mn=[9,9,9],mx=[-9,-9,-9];for(let i=0;i<nv;i++)if(ord[i]!==undefined&&ord[i]!==0xffffffff)for(let j=0;j<3;j++){mn[j]=Math.min(mn[j],P[3*i+j]);mx[j]=Math.max(mx[j],P[3*i+j])}
- for(let i=0;i<nv;i++){const e=ord[i];if(e===undefined||e===0xffffffff)continue;for(let j=0;j<3;j++){dv.setUint16(e*12+2*j,Math.round((P[3*i+j]-mn[j])/((mx[j]-mn[j])||1)*65535),true);dv.setInt8(e*12+8+j,Math.round(N[3*i+j]*127))}dv.setUint8(e*12+6,Math.max(0,Math.min(255,128+C[i]*420)))}
- const ev=E.encodeVertexBuffer(V,cnt,12),ei=E.encodeIndexBuffer(new Uint8Array(I.buffer,I.byteOffset,I.byteLength),I.length,4);
- meta.push({k,n:cnt,i:I.length,v:put(ev),x:put(ei),mn,mx});tt+=I.length/3;console.log(k,Math.round(t0/100)/10+'k →',Math.round(I.length/300)/10+'k',((ev.length+ei.length)/1024|0)+' ko')}
-const h=Buffer.from(JSON.stringify(meta));const hl=Buffer.alloc(4);hl.writeUInt32LE(h.length);const p2=Buffer.alloc((4-h.length%4)%4,32);hl.writeUInt32LE(h.length+p2.length);
-fs.writeFileSync(ici('../corps/corps.bin'),Buffer.concat([hl,h,p2,...out]));console.log('total',Math.round(tt/1000)+'k tri',fs.statSync(ici('../corps/corps.bin')).size/1e6,'Mo');
+// Assemble et allège les deux corps → corps/homme.bin, corps/muscles.bin, corps/femme.bin
+import fs from 'fs';import * as T from 'three';import {ici,boite,grandir,corps,ajouter,glb,obj,miroir,caler,arrondir,emballer} from './emballer.mjs';import {hubmap,bp3d} from './pieces.mjs';
+const B=ici('../corps/bp3d/'),SC=1.06;
+export function tube(pts,rs,n=90,seg=16){const c=new T.CatmullRomCurve3(pts.map(p=>new T.Vector3(...p)),false,'centripetal'),f=c.computeFrenetFrames(n,false),P=[],I=[];for(let i=0;i<=n;i++){const p=c.getPoint(i/n),x=i/n*(rs.length-1),a=Math.min(rs.length-2,Math.floor(x)),u=x-a,r=rs[a]*(1-u)+rs[a+1]*u;for(let j=0;j<seg;j++){const t=j/seg*Math.PI*2,A=f.normals[i],D=f.binormals[i];P.push(p.x+r*(Math.cos(t)*A.x+Math.sin(t)*D.x),p.y+r*(Math.cos(t)*A.y+Math.sin(t)*D.y),p.z+r*(Math.cos(t)*A.z+Math.sin(t)*D.z))}}
+ for(let i=0;i<n;i++)for(let j=0;j<seg;j++){const a=i*seg+j,b=i*seg+(j+1)%seg;I.push(a,b,a+seg,a+seg,b,b+seg)}for(const[k,s]of[[0,1],[n,-1]]){const o=P.length/3,p=c.getPoint(k/n);P.push(p.x,p.y,p.z);for(let j=0;j<seg;j++){const a=k*seg+j,b=k*seg+(j+1)%seg;s>0?I.push(o,b,a):I.push(o,a,b)}}return[P,I]}
+// — HOMME : BodyParts3D, avec les organes détaillés de HuBMAP recalés dessus —
+const cat={};for(const l of fs.readFileSync(B+'isa_element_parts.txt','utf8').split('\n').slice(1)){const p=l.split('\t');if(p[2])(cat[p[2].trim()]??=new Set()).add(p[1].toLowerCase())}
+const H=corps(),MU=corps(),bt={},vers=P=>{const Q=new Float32Array(P.length);for(let i=0;i<P.length;i+=3){Q[i]=P[i]/1000*SC;Q[i+1]=(P[i+2]-781)/1000*SC;Q[i+2]=-(P[i+1]+100)/1000*SC}return Q};
+const REP=[['cerveau',/gyrus$|occipital lobe$|superior parietal lobule$|gyrus of/],['coeur',/^wall of/],['foie',/^hepatovenous segment/],['rein_g',/^left kidney$/],['rein_d',/^right kidney$/],['oeil_g',/^left sclera$/],['oeil_d',/^right sclera$/],['rate',/^spleen$/],['vessie',/^urinary bladder$/],['prostate',/^prostate$/],['trachee',/^trachea$/],['larynx',/^(thyroid|cricoid) cartilage$|^epiglottis$/],['cotes',/(second|third|fourth|fifth|sixth|seventh|eighth|ninth) rib$/],['cote1',/first rib$/],['diaphragme',/^diaphragm$/],['canal',/^central canal of spinal cord$/],['bronches',/bronchial tree$/]];
+const bilan={},pts={};
+for(const f of fs.readdirSync(B+'obj')){const id=f.slice(0,-4),ch=B+'obj/'+f,nom=(fs.readFileSync(ch,'utf8').slice(0,900).match(/English name : *(.*)/)?.[1]||'').trim(),c=cat[id]||new Set();
+ const reel=nom||[...c].find(x=>/intercostal muscle$/.test(x)&&x!='intercostal muscle')||'';const k=bp3d(reel,c),rp=REP.filter(r=>r[1].test(reel.toLowerCase()));if(!k&&!rp.length)continue;
+ let{P,I}=obj(ch);if(k?.startsWith('digestif/'))({P,I}=arrondir(P,I,P.length<2400?2:1));P=vers(P);for(const r of rp){grandir(bt[r[0]]??=boite(),P);}if(/^intervertebral disk/i.test(reel)){const b=grandir(boite(),P);(pts.disques??=[]).push([0,1,2].map(j=>(b.mn[j]+b.mx[j])/2))}if(!k)continue;(bilan[k]??=[]).push(reel);
+ if(k.startsWith('muscles/')){// tendons : les bouts des muscles longs
+  const b=grandir(boite(),P),d=[0,1,2].map(j=>b.mx[j]-b.mn[j]),s=[...d].sort((x,y)=>x-y),a=d.indexOf(s[2]);let t=null;if(s[2]>.12&&s[2]>s[1]*2.2&&!/oblique|serratus|intercost|pectoral|latiss/.test(reel)){t=[];const L=50,lg=new Float32Array(L+1),lo=new Float32Array(L+1).fill(9),hi=new Float32Array(L+1).fill(-9),lo2=new Float32Array(L+1).fill(9),hi2=new Float32Array(L+1).fill(-9),e=[0,1,2].filter(j=>j!=a);for(let i=0;i<P.length;i+=3){const q=Math.round((P[i+a]-b.mn[a])/d[a]*L);lo[q]=Math.min(lo[q],P[i+e[0]]);hi[q]=Math.max(hi[q],P[i+e[0]]);lo2[q]=Math.min(lo2[q],P[i+e[1]]);hi2[q]=Math.max(hi2[q],P[i+e[1]])}
+   for(let q=0;q<=L;q++)lg[q]=Math.max(0,(hi[q]-lo[q])*(hi2[q]-lo2[q]));const mx=[...lg].sort((x,y)=>x-y)[Math.floor(L*.85)];for(let i=0;i<P.length;i+=3){const u=(P[i+a]-b.mn[a])/d[a],q=Math.round(u*L),g=(lg[Math.max(0,q-1)]+lg[q]+lg[Math.min(L,q+1)])/3/mx,x=Math.max(0,Math.min(1,(.34-g)/.22));t.push(Math.abs(u-.5)>.22?x*x*(3-2*x):0)}}
+  if(/calcaneal tendon|iliotibial/.test(reel.toLowerCase()))t=new Array(P.length/3).fill(1);ajouter(MU,k,P,I,t)}
+ else ajouter(H,k,P,I)}
+for(const k of Object.keys(bilan).sort())console.log(k,bilan[k].length,[...new Set(bilan[k])].slice(0,3).join(', '));
+// poumons : place disponible dans la cage thoracique
+const ct=bt.cotes;bt.poumons={mn:[ct.mn[0]+.012,bt.diaphragme.mn[1]+.052,ct.mn[2]+.014],mx:[ct.mx[0]-.012,bt.cote1.mx[1]+.004,ct.mx[2]-.02]};
+const HD=ici('../corps/glb-homme'),src=[];await glb(HD,()=>true,(f,n,P,I)=>{const k=hubmap(f,n);if(k)src.push([f,k,P,I])});
+const bs=(rx,rf)=>{const b=boite();for(const[f,k,P]of src)if(rx.test(k)&&(!rf||rf.test(f)))grandir(b,P);return b};
+const CAL={cerveau:caler(bs(/cerveau\/(frontal|parietal|temporal|occipital)/),bt.cerveau),coeur:caler(bs(/coeur\/(left|right|heart)/),bt.coeur),poumons:caler(bs(/poumons\/(sup|moy|inf)/),bt.poumons),foie:caler(bs(/foie\/foie/),bt.foie),rein_g:caler(bs(/capsule/,/kidney-l/),bt.rein_g),rein_d:caler(bs(/capsule/,/kidney-r/),bt.rein_d),rate:caler(bs(/rate/),bt.rate),vessie:caler(bs(/vessie/),bt.vessie),prostate:caler(bs(/reproduction\/prostate/),bt.prostate),trachee:caler(bs(/trachee/),bt.trachee),larynx:caler(bs(/larynx/),bt.larynx)};
+// l'œil droit de BodyParts3D contient des points égarés : on prend le miroir du gauche
+{const g=bt.oeil_g;bt.oeil_d={mn:[-g.mx[0],g.mn[1],g.mn[2]],mx:[-g.mn[0],g.mx[1],g.mx[2]]}}
+const oe=bs(/sclere/);for(const[f,k,P,I]of src){const o=k.split('/')[0];let c=null;
+ if(/cerveau|coeur|foie|rate/.test(o))c=CAL[o];else if(o=='poumons')c=/trach/.test(k)||/anneaux/.test(k)?CAL.trachee:/larynx/.test(k)?CAL.larynx:CAL.poumons;else if(/kidney-l/.test(f))c=CAL.rein_g;else if(/kidney-r/.test(f))c=CAL.rein_d;else if(k=='reins/vessie')c=CAL.vessie;else if(k=='reproduction/prostate')c=CAL.prostate;else if(/coronaires\/(coron|art_p|veine_p)/.test(k))c=CAL.coeur;
+ else if(o=='yeux'){ajouter(H,k,caler(oe,bt.oeil_d)(P),I);const[Q,J]=miroir(P,I),m={mn:[-oe.mx[0],oe.mn[1],oe.mn[2]],mx:[-oe.mn[0],oe.mx[1],oe.mx[2]]};ajouter(H,k,caler(m,bt.oeil_g)(Q),J);continue}if(c)ajouter(H,k,c(P),I)}
+{// moelle : dans le canal, juste derrière les disques entre vertèbres
+ const t=H['cerveau/tronc'].p,bb=grandir(boite(),t);let c=[0,0,0],m=0;for(let i=0;i<t.length;i+=3)if(t[i+1]<bb.mn[1]+.006){c=c.map((v,j)=>v+t[i+j]);m++}const bas=c.map(v=>v/m);
+ const d=pts.disques.sort((x,y)=>y[1]-x[1]).filter(q=>q[1]<bas[1]-.03).map((q,i)=>[0,q[1],q[2]-(i<6?.019:i<17?.024:.029)]).slice(0,19);ajouter(H,'moelle/moelle',...tube([[bas[0],bas[1]+.006,bas[2]],...d],[.0075,.0065,.006,.006,.0055,.0052,.0055,.006,.0045,.002],200,22))}
+const part=(k,n)=>{const o=k.split('/')[0];return({'peau/peau':95e3,'digestif/colon':45e3,'digestif/ileon':34e3,'digestif/jejunum':34e3,'os/disques':12e3,'os/cotes':48e3,'moelle/moelle':24e3,'reins/ureteres':9e3,'cerveau/blanche':.75,'poumons/bronches':.2,'poumons/trachee':.35,'poumons/anneaux':.3,'digestif/pancreas':.4,'vaisseaux/arteres':95e3,'vaisseaux/veines':95e3,'vaisseaux/porte':14e3})[k]??({cerveau:.4,coeur:.42,vaisseaux:.4,coronaires:.45,reins:.42,poumons:.9,foie:.8,digestif:.7,yeux:.1,reproduction:.6,os:.45,moelle:.6,rate:.8,muscles:.17,seins:.12})[o]??.6};
+emballer(H,part,ici('../corps/homme.bin'));emballer(MU,(k,n)=>Math.min(1,Math.max(.12,4500/n)),ici('../corps/muscles.bin'));
+
+// — FEMME : HuBMAP ; estomac de BodyParts3D ajusté, œsophage et vaisseaux des membres modelés —
+const F=corps(),DY=-.115,DZ=.055,depl=P=>P.map((x,i)=>i%3==1?x+DY:i%3==2?x+DZ:x);
+await glb(ici('../corps/glb-femme'),()=>true,(f,n,P,I)=>{const k=hubmap(f,n);if(!k)return;P=depl(P);ajouter(F,k,P,I);if(k.startsWith('yeux/'))ajouter(F,k,...miroir(P,I))});
+{const u=(G,l)=>{const b=boite();for(const k of l)grandir(b,G[k].p);return b},L=['foie/foie','rate/rate','digestif/pancreas'];const e=caler(u(H,L),u(F,L))(H['digestif/estomac'].p);ajouter(F,'digestif/estomac',e,H['digestif/estomac'].i);
+ const E=grandir(boite(),e),la=grandir(boite(),F['poumons/larynx'].p),tr=grandir(boite(),F['poumons/trachee'].p),x0=(la.mn[0]+la.mx[0])/2;let hx=0,hz=0,m=0;for(let i=0;i<e.length;i+=3)if(e[i+1]>E.mx[1]-.05&&e[i]<E.mn[0]+(E.mx[0]-E.mn[0])*.62){hx+=e[i];hz+=e[i+2];m++}
+ ajouter(F,'digestif/oesophage',...tube([[x0,la.mn[1]+.004,la.mn[2]+.004],[x0,(la.mn[1]+tr.mn[1])/2,tr.mn[2]-.002],[x0,tr.mn[1]-.02,tr.mn[2]-.006],[x0+.008,E.mx[1]+.035,tr.mn[2]-.004],[hx/m,E.mx[1]-.034,hz/m]],[.007,.0065,.007,.0075,.009],100,20));
+ // membres : au centre des os des jambes et des bras
+ const tr2=(P,a,c,ok)=>{const b=boite();for(let i=0;i<P.length;i+=3)if(Math.abs(P[i+a]-c)<.008&&ok(P,i))grandir(b,[P[i],P[i+1],P[i+2]]);return[0,1,2].map(j=>(b.mn[j]+b.mx[j])/2)};const J=F['os/jambes'].p,Q=F['peau/peau'].p,bj=grandir(boite(),J),bp=grandir(boite(),Q);
+ for(const s of[1,-1]){const ja=[[s*.045,bj.mx[1]+.02,.0]],br=[[s*.07,.40,-.015],[s*.12,.395,-.03]];for(let i=1;i<9;i++){const y=bj.mx[1]-(bj.mx[1]-bj.mn[1])*i/8.4,c=tr2(J,1,y,(P,k)=>P[k]*s>0);ja.push([c[0]-s*.014,y,c[2]-(i>3?.022:-.012)])}
+  for(let i=0;i<8;i++){const x=.225+(bp.mx[0]*.93-.225)*i/7,c=tr2(Q,0,s*x,(P,k)=>P[k+1]>-.12);if(c.every(v=>Math.abs(v)<2))br.push([s*x,c[1],c[2]])}console.log('femme',s,'bras',br.map(q=>q.map(v=>v.toFixed(2)).join()).join(' | '));
+  const d=(l,x,z)=>l.map(q=>[q[0]+s*x,q[1],q[2]+z]);ajouter(F,'vaisseaux/membres_a',...tube(d(ja,0,.004),[.005,.0045,.004,.003,.002],110,10));ajouter(F,'vaisseaux/membres_v',...tube(d(ja,.011,-.005),[.0055,.005,.0045,.0034,.0022],110,10));ajouter(F,'vaisseaux/membres_a',...tube(d(br,0,.004),[.0044,.004,.0032,.002],90,10));ajouter(F,'vaisseaux/membres_v',...tube(d(br,.004,-.006),[.0048,.0043,.0034,.002],90,10))}}
+emballer(F,(k,n)=>k=='vaisseaux/arteres'||k=='vaisseaux/veines'?.42:k=='vaisseaux/porte'?.42:part(k,n),ici('../corps/femme.bin'));
