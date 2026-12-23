@@ -321,5 +321,1236 @@
    "· Des œdèmes",
    "La formation de sténoses"
   ]
+ },
+ "_effets": "« effets » : liste entière écrite à la main, pour un document rédigé en phrases ; elle remplace la lecture automatique. verifier_main.py contrôle que chaque mot est dans le document.",
+ "67183480": {
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "inflammation du tractus gastro-intestinal"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "hémorragie gastro-intestinale, parfois fatale"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "ulcères"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "perforations gastro-intestinales"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "obstruction du tractus gastro-intestinal"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhée"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "flatulences"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "constipation"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "dyspepsie"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "stomatite"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "douleur abdominale"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "melaena"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "hématémèse"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "exacerbation d’une recto-colite ou d’une maladie de Crohn"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "gastrites"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "épigastralgies"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "météorisme abdominal"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "œsophagites"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "colites"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "pancréatites"
+   ],
+   [
+    "infections",
+    "indeterminee",
+    "méningites aseptiques"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "leucopénie (principalement granulocytopénie)"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "thrombocytopénie"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "anémies aplasiques"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "anémies hémolytiques"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "réactions anaphylactoïdes aux composants"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "œdème de Quincke"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "hyperkaliémie"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "insomnies"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "troubles de l'idéation"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "dépression"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "céphalées"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "somnolence"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "vertiges"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "étourdissements"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "difficultés de concentration"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "névrite optique rétrobulbaire"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "convulsions"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "dysfonctionnement cognitif"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "troubles visuels"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "papillite"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "œdème papillaire"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "opacité cornéenne"
+   ],
+   [
+    "oreilles",
+    "indeterminee",
+    "troubles de l’audition"
+   ],
+   [
+    "oreilles",
+    "indeterminee",
+    "déficience auditive"
+   ],
+   [
+    "oreilles",
+    "indeterminee",
+    "acouphènes"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "insuffisance cardiaque"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "aggravation de l’insuffisance cardiaque congestive"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "palpitations"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "évènement thrombotique artériel (par exemple, infarctus du myocarde ou accident vasculaire cérébral)"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "hypertension"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "vascularite"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "œdèmes périphériques"
+   ],
+   [
+    "poumons",
+    "indeterminee",
+    "pneumonies à éosinophiles"
+   ],
+   [
+    "poumons",
+    "indeterminee",
+    "asthme"
+   ],
+   [
+    "poumons",
+    "indeterminee",
+    "dyspnée"
+   ],
+   [
+    "poumons",
+    "indeterminee",
+    "œdème pulmonaire"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "modifications transitoires et réversibles des paramètres biologiques hépatiques"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "ictère"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "hépatite sévère (dont un cas d’évolution fatale)"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "rash cutané"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "urticaire"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "aggravation d’urticaire chronique"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "prurit"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "sudation"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "ecchymoses"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "perte de cheveux"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "réactions de photosensibilité"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "pseudoporphyries"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "purpura"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "érythème polymorphe"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruption fixe d’origine médicamenteuse"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "érythème noueux"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "lichen plan"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "réactions bulleuses (comprenant le syndrome de Stevens-Johnson et le syndrome de Lyell)"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "réaction pustuleuse"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "épidermolyse bulleuse"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "lupus érythémateux disséminé"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "œdème angioneurotique"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "réaction médicamenteuse avec éosinophilie et symptômes systémiques (DRESS)"
+   ],
+   [
+    "muscles",
+    "indeterminee",
+    "myalgies"
+   ],
+   [
+    "muscles",
+    "indeterminee",
+    "faiblesse musculaire"
+   ],
+   [
+    "reins",
+    "indeterminee",
+    "rétention hydrosodée avec possibilité d’œdèmes"
+   ],
+   [
+    "reins",
+    "indeterminee",
+    "insuffisance rénale aiguë (IRA)"
+   ],
+   [
+    "reins",
+    "indeterminee",
+    "néphrite interstitielle"
+   ],
+   [
+    "reins",
+    "indeterminee",
+    "nécrose tubulaire aiguë"
+   ],
+   [
+    "reins",
+    "indeterminee",
+    "syndrome néphrotique"
+   ],
+   [
+    "reins",
+    "indeterminee",
+    "nécrose papillaire"
+   ],
+   [
+    "reins",
+    "indeterminee",
+    "hématurie"
+   ],
+   [
+    "reproduction",
+    "indeterminee",
+    "infertilité féminine"
+   ],
+   [
+    "general",
+    "indeterminee",
+    "œdème"
+   ],
+   [
+    "general",
+    "indeterminee",
+    "soif"
+   ],
+   [
+    "general",
+    "indeterminee",
+    "frissons"
+   ],
+   [
+    "general",
+    "indeterminee",
+    "fièvre"
+   ],
+   [
+    "general",
+    "indeterminee",
+    "malaise"
+   ],
+   [
+    "examens",
+    "indeterminee",
+    "anomalie des tests de la fonction hépatique"
+   ],
+   [
+    "examens",
+    "indeterminee",
+    "élévation de la créatinine sérique"
+   ]
+  ]
+ },
+ "60290800": {
+  "effets": [
+   [
+    "general",
+    "indeterminee",
+    "fatigue"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "somnolence"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "ataxie"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "dysarthrie"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "troubles de l’élocution"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "céphalées"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "tremblements"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "vertiges"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "diminution de la vigilance"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "amnésie antérograde"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "réactions paradoxales"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "troubles du comportement"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "agitation"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "irritabilité"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "agressivité"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "idées délirantes"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "colère"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "cauchemars"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "hallucinations"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "psychoses"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "état confusionnel"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "diminution des émotions"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "dépression"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "modification de la libido"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "dépendance physique"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "syndrome de sevrage à l'arrêt du traitement"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "abus de benzodiazépines"
+   ],
+   [
+    "blessures",
+    "indeterminee",
+    "chutes"
+   ],
+   [
+    "blessures",
+    "indeterminee",
+    "fractures"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "bouche sèche"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "hypersalivation"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "constipation"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "autres troubles gastro-intestinaux"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "diplopie"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "vision trouble"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "hypotension"
+   ],
+   [
+    "examens",
+    "indeterminee",
+    "augmentation des phosphatases alcalines"
+   ],
+   [
+    "examens",
+    "indeterminee",
+    "augmentation des transaminases"
+   ],
+   [
+    "examens",
+    "indeterminee",
+    "fréquence cardiaque irrégulière"
+   ],
+   [
+    "reins",
+    "indeterminee",
+    "incontinence"
+   ],
+   [
+    "reins",
+    "indeterminee",
+    "rétention d’urine"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruptions cutanées"
+   ],
+   [
+    "oreilles",
+    "indeterminee",
+    "vertiges"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "insuffisance cardiaque"
+   ],
+   [
+    "poumons",
+    "indeterminee",
+    "dépression respiratoire"
+   ],
+   [
+    "poumons",
+    "indeterminee",
+    "insuffisance respiratoire"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "jaunisse"
+   ],
+   [
+    "muscles",
+    "indeterminee",
+    "faiblesse musculaire"
+   ]
+  ]
+ },
+ "68066715": {
+  "effets": [
+   [
+    "digestif",
+    "frequent",
+    "diarrhée"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "vomissements"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "hépatotoxicité"
+   ],
+   [
+    "muscles",
+    "peu frequent",
+    "troubles neuromyopathiques réversibles à l'arrêt du traitement"
+   ],
+   [
+    "muscles",
+    "tres rare",
+    "rhabdomyolyse"
+   ],
+   [
+    "sang",
+    "peu frequent",
+    "leucopénie"
+   ],
+   [
+    "sang",
+    "peu frequent",
+    "neutropénie"
+   ],
+   [
+    "sang",
+    "peu frequent",
+    "thrombopénie"
+   ],
+   [
+    "sang",
+    "tres rare",
+    "pancytopénies par toxicité médullaire"
+   ],
+   [
+    "peau",
+    "rare",
+    "urticaire"
+   ],
+   [
+    "peau",
+    "rare",
+    "éruptions morbilliformes"
+   ],
+   [
+    "reproduction",
+    "indeterminee",
+    "azoospermie, réversible à l'arrêt du traitement (exceptionnel)"
+   ]
+  ]
+ },
+ "64408662": {
+  "effets": [
+   [
+    "yeux",
+    "tres frequent",
+    "micro-dépôts cornéens"
+   ],
+   [
+    "yeux",
+    "tres rare",
+    "neuropathies optiques (névrite optique) avec flou visuel et baisse de la vision"
+   ],
+   [
+    "yeux",
+    "tres rare",
+    "œdème papillaire"
+   ],
+   [
+    "peau",
+    "tres frequent",
+    "photosensibilisation"
+   ],
+   [
+    "peau",
+    "frequent",
+    "pigmentations cutanées, liliacées ou gris ardoisé"
+   ],
+   [
+    "peau",
+    "tres rare",
+    "érythème au cours de radiothérapies"
+   ],
+   [
+    "peau",
+    "tres rare",
+    "rashs cutanés"
+   ],
+   [
+    "peau",
+    "tres rare",
+    "dermatite exfoliatrice"
+   ],
+   [
+    "peau",
+    "tres rare",
+    "alopécie"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "eczéma"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "nécrolyse épidermique toxique (syndrome de Lyell)"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "syndrome de Stevens-Johnson"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "dermatites bulleuses"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "syndrome DRESS"
+   ],
+   [
+    "hormones",
+    "tres frequent",
+    "hormonémie thyroïdienne « dissociée », en dehors de tout signe clinique"
+   ],
+   [
+    "hormones",
+    "frequent",
+    "hypothyroïdies"
+   ],
+   [
+    "hormones",
+    "frequent",
+    "hyperthyroïdies"
+   ],
+   [
+    "hormones",
+    "tres rare",
+    "SIADH (sécrétion inappropriée d’hormone antidiurétique)"
+   ],
+   [
+    "poumons",
+    "frequent",
+    "pneumopathie interstitielle ou alvéolaire diffuse, d’évolution parfois fatale"
+   ],
+   [
+    "poumons",
+    "frequent",
+    "bronchiolite oblitérante organisée (BOOP), d’évolution parfois fatale"
+   ],
+   [
+    "poumons",
+    "frequent",
+    "fibrose pulmonaire"
+   ],
+   [
+    "poumons",
+    "frequent",
+    "pleurésie"
+   ],
+   [
+    "poumons",
+    "tres rare",
+    "bronchospasme"
+   ],
+   [
+    "poumons",
+    "tres rare",
+    "syndromes de détresse respiratoire aiguë, d’évolution parfois fatale"
+   ],
+   [
+    "poumons",
+    "indeterminee",
+    "hémorragie pulmonaire"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "tremblements"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "autres symptômes extra-pyramidaux"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "troubles du sommeil"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "cauchemars"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "neuropathies périphériques sensitives, motrices ou mixtes"
+   ],
+   [
+    "muscles",
+    "peu frequent",
+    "myopathies"
+   ],
+   [
+    "nerfs",
+    "tres rare",
+    "ataxie cérébelleuse"
+   ],
+   [
+    "nerfs",
+    "tres rare",
+    "hypertension intracrânienne bénigne"
+   ],
+   [
+    "nerfs",
+    "tres rare",
+    "céphalées"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "syndrome parkinsonien"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "parosmie"
+   ],
+   [
+    "foie",
+    "tres frequent",
+    "élévation des transaminases"
+   ],
+   [
+    "foie",
+    "frequent",
+    "atteinte hépatique aiguë avec hypertransaminasémie et/ou ictère, d’évolution parfois fatale"
+   ],
+   [
+    "foie",
+    "tres rare",
+    "atteinte hépatique chronique"
+   ],
+   [
+    "coeur",
+    "frequent",
+    "bradycardie"
+   ],
+   [
+    "coeur",
+    "peu frequent",
+    "troubles de la conduction (blocs sino-auriculaires, blocs auriculoventriculaires)"
+   ],
+   [
+    "coeur",
+    "tres rare",
+    "bradycardie marquée"
+   ],
+   [
+    "coeur",
+    "tres rare",
+    "arrêt sinusal"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "torsades de pointes"
+   ],
+   [
+    "digestif",
+    "tres frequent",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "tres frequent",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "tres frequent",
+    "dysgueusie"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "pancréatite aiguë"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "sécheresse de la bouche"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "constipation"
+   ],
+   [
+    "reproduction",
+    "tres rare",
+    "épididymite"
+   ],
+   [
+    "vaisseaux",
+    "tres rare",
+    "vascularite"
+   ],
+   [
+    "examens",
+    "rare",
+    "hyponatrémies"
+   ],
+   [
+    "reins",
+    "tres rare",
+    "atteinte rénale avec élévation modérée de la créatinine"
+   ],
+   [
+    "sang",
+    "tres rare",
+    "thrombopénie"
+   ],
+   [
+    "sang",
+    "tres rare",
+    "anémie hémolytique"
+   ],
+   [
+    "sang",
+    "tres rare",
+    "anémie aplasique"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "neutropénie"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "agranulocytose"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "angioedème"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "urticaire"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "réaction anaphylactique"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "choc"
+   ],
+   [
+    "general",
+    "indeterminee",
+    "granulome"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "diminution de l’appétit"
+   ],
+   [
+    "psychisme",
+    "frequent",
+    "diminution de la libido"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "état confusionnel"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "délire"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "hallucination"
+   ],
+   [
+    "muscles",
+    "indeterminee",
+    "syndrome lupique"
+   ],
+   [
+    "blessures",
+    "indeterminee",
+    "dysfonctionnement primaire du greffon potentiellement mortel après transplantation cardiaque"
+   ]
+  ]
+ },
+ "61892457": {
+  "remplace": {
+   "Polyneuropathie Perte de mémoire": [
+    "Polyneuropathie",
+    "Perte de mémoire"
+   ],
+   "Tendinopathies": [
+    "Tendinopathies, quelques fois compliquées par une rupture du tendon"
+   ],
+   "quelques fois compliquées par une rupture du tendon": []
+  }
+ },
+ "65324797": {
+  "ajoute": [
+   [
+    "nerfs",
+    "frequent",
+    "céphalées"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "douleurs abdominales"
+   ]
+  ]
+ },
+ "67954321": {
+  "ajoute": [
+   [
+    "tumeurs",
+    "indeterminee",
+    "cancer du sein chez l'homme"
+   ]
+  ]
+ },
+ "66928996": {
+  "ajoute": [
+   [
+    "muscles",
+    "indeterminee",
+    "douleur dorsale"
+   ],
+   [
+    "infections",
+    "indeterminee",
+    "infection des voies urinaires"
+   ],
+   [
+    "general",
+    "indeterminee",
+    "symptômes pseudo-grippaux"
+   ]
+  ]
  }
 }

@@ -70,12 +70,20 @@
   "substance": "ibuprofène",
   "candidats": [
    [
+    "61471853",
+    "NUROFENCAPS 400 mg, capsule molle"
+   ],
+   [
     "67899241",
     "PROFEMIGR 150 mg, comprimé sécable"
    ],
    [
-    "61471853",
-    "NUROFENCAPS 400 mg, capsule molle"
+    "69457752",
+    "NUROFENFLASH 200 mg, comprimé pelliculé"
+   ],
+   [
+    "69543863",
+    "NUROFENFLASH 400 mg, comprimé pelliculé"
    ],
    [
     "60282846",
@@ -98,6 +106,10 @@
     "IBUPROFENE CRISTERS CONSEIL 400 mg, comprimé pelliculé"
    ],
    [
+    "60550988",
+    "IBUPROFENE EG 400 mg, comprimé pelliculé"
+   ],
+   [
     "62434473",
     "IBUPROFENE ZENTIVA LAB 400 mg, comprimé pelliculé"
    ],
@@ -110,24 +122,12 @@
     "IBUPROFENE ZYDUS FRANCE 200 mg, comprimé pelliculé"
    ],
    [
+    "67913552",
+    "IBUPROFENE EG 200 mg, comprimé pelliculé"
+   ],
+   [
     "69932537",
     "IBUPROFENE ZENTIVA CONSEIL 200 mg, comprimé pelliculé"
-   ],
-   [
-    "68527443",
-    "IBUPROFENE VIATRIS 200 mg, comprimé enrobé"
-   ],
-   [
-    "61788736",
-    "IBUPROFENE BIOGARAN CONSEIL 200 mg, comprimé pelliculé"
-   ],
-   [
-    "64481322",
-    "IBUPROFENE ZENTIVA FRANCE 400 mg, comprimé pelliculé"
-   ],
-   [
-    "68337369",
-    "IBUPROFENE BIOGARAN 200 mg, comprimé pelliculé"
    ]
   ]
  },
@@ -244,6 +244,16 @@
    [
     "60981771",
     "FLECTOR 50 mg, granulés pour solution buvable en sachet-dose"
+   ]
+  ]
+ },
+ {
+  "atc": "M01AE02",
+  "substance": "naproxène",
+  "candidats": [
+   [
+    "67183480",
+    "NAPROSYNE 500 mg, comprimé"
    ]
   ]
  },
@@ -472,28 +482,64 @@
   "substance": "périndopril",
   "candidats": [
    [
-    "64156542",
-    "PERINDOPRIL ARGININE VIATRIS 5 mg, comprimé pelliculé sécable"
+    "63849839",
+    "COVERSYL 5 mg, comprimé pelliculé sécable"
    ],
    [
-    "68445366",
-    "PERINDOPRIL ARGININE VIATRIS 2,5 mg, comprimé pelliculé"
+    "68391071",
+    "COVERSYL 10 mg, comprimé pelliculé"
    ],
    [
-    "68919953",
-    "PERINDOPRIL ARGININE VIATRIS 10 mg, comprimé pelliculé"
+    "69475939",
+    "COVERSYL 2,5 mg, comprimé pelliculé"
    ],
    [
-    "65119657",
-    "PERINDOPRIL SANDOZ 8 mg, comprimé"
+    "68762014",
+    "COGYR 2 mg, comprimé"
    ],
    [
-    "67026340",
-    "PERINDOPRIL SANDOZ 4 mg, comprimé sécable"
+    "60018896",
+    "PERINDOPRIL TOSILATE TEVA 10 mg, comprimé pelliculé"
    ],
    [
-    "69699257",
-    "PERINDOPRIL SANDOZ 2 mg, comprimé"
+    "60479345",
+    "PERINDOPRIL TOSILATE TEVA 5 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "62525040",
+    "PERINDOPRIL TOSILATE TEVA 2,5 mg, comprimé pelliculé"
+   ],
+   [
+    "65632371",
+    "PERINDOPRIL ARGININE ZENTIVA 5 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "67652216",
+    "PERINDOPRIL ARGININE ZENTIVA 2,5 mg, comprimé pelliculé"
+   ],
+   [
+    "68613248",
+    "PERINDOPRIL ARGININE EG 2,5 mg, comprimé pelliculé"
+   ],
+   [
+    "69945011",
+    "PERINDOPRIL ARGININE EG 5 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "60208511",
+    "PERINDOPRIL ARGININE ZENTIVA 10 mg, comprimé pelliculé"
+   ],
+   [
+    "68600642",
+    "PERINDOPRIL ARGININE EG 10 mg, comprimé pelliculé"
+   ],
+   [
+    "61115323",
+    "PERINDOPRIL VIATRIS 8 mg, comprimé"
+   ],
+   [
+    "61734749",
+    "PERINDOPRIL ARROW 8 mg, comprimé sécable"
    ]
   ]
  },
@@ -560,6 +606,72 @@
    [
     "60748062",
     "ENALAPRIL ZENTIVA 5 mg, comprimé sécable"
+   ]
+  ]
+ },
+ {
+  "atc": "C09CA01",
+  "substance": "losartan",
+  "candidats": [
+   [
+    "66928996",
+    "COZAAR 100 mg, comprimé pelliculé"
+   ],
+   [
+    "69197614",
+    "COZAAR 50 mg, comprimé pelliculé"
+   ],
+   [
+    "62744785",
+    "LOSARTAN ZENTIVA LAB 50 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "60443477",
+    "LOSARTAN ZYDUS 50 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "61133378",
+    "LOSARTAN ARROW LAB 100 mg, comprimé pelliculé"
+   ],
+   [
+    "62371553",
+    "LOSARTAN CRISTERS 50 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "62786236",
+    "LOSARTAN CRISTERS PHARMA 100 mg, comprimé pelliculé"
+   ],
+   [
+    "63732483",
+    "LOSARTAN TEVA 50 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "64011358",
+    "LOSARTAN BIOGARAN 100 mg, comprimé pelliculé"
+   ],
+   [
+    "64201553",
+    "LOSARTAN ACCORD 100 mg, comprimé pelliculé"
+   ],
+   [
+    "64448518",
+    "LOSARTAN ZYDUS 100 mg, comprimé pelliculé"
+   ],
+   [
+    "64892601",
+    "LOSARTAN ZENTIVA LAB 100 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "65638748",
+    "LOSARTAN TEVA 100 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "65657232",
+    "LOSARTAN VIATRIS 50 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "66659784",
+    "LOSARTAN BIOGARAN 50 mg, comprimé pelliculé sécable"
    ]
   ]
  },
@@ -1138,6 +1250,24 @@
   ]
  },
  {
+  "atc": "C10AA07",
+  "substance": "rosuvastatine",
+  "candidats": [
+   [
+    "61892457",
+    "ROSUVASTATINE KRKA 10 mg, comprimé pelliculé"
+   ],
+   [
+    "62390393",
+    "ROSUVASTATINE KRKA 5 mg, comprimé pelliculé"
+   ],
+   [
+    "64642188",
+    "ROSUVASTATINE KRKA 20 mg, comprimé pelliculé"
+   ]
+  ]
+ },
+ {
   "atc": "C10AA03",
   "substance": "pravastatine",
   "candidats": [
@@ -1432,6 +1562,16 @@
    [
     "62215294",
     "RIVAROXABAN ALMUS 10 mg, comprimé pelliculé"
+   ]
+  ]
+ },
+ {
+  "atc": "C01BD01",
+  "substance": "amiodarone",
+  "candidats": [
+   [
+    "64408662",
+    "CORDARONE 200 mg, comprimé sécable"
    ]
   ]
  },
@@ -2118,6 +2258,16 @@
    [
     "66720276",
     "LORAZEPAM XILMAC 4 mg/mL, solution injectable"
+   ]
+  ]
+ },
+ {
+  "atc": "N05BA01",
+  "substance": "diazépam",
+  "candidats": [
+   [
+    "60290800",
+    "VALIUM 10 mg, comprimé sécable"
    ]
   ]
  },
@@ -3042,6 +3192,138 @@
   ]
  },
  {
+  "atc": "R03DC03",
+  "substance": "montélukast",
+  "candidats": [
+   [
+    "65324797",
+    "SINGULAIR 5 mg, comprimé à croquer"
+   ],
+   [
+    "69863646",
+    "SINGULAIR 10 mg, comprimé pelliculé"
+   ],
+   [
+    "64561462",
+    "SINGULAIR 4 mg, comprimé à croquer"
+   ],
+   [
+    "61290319",
+    "MONTELUKAST VIATRIS 5 mg, comprimé à croquer"
+   ],
+   [
+    "62518601",
+    "MONTELUKAST ARROW LAB 5 mg, comprimé à croquer"
+   ],
+   [
+    "65726148",
+    "MONTELUKAST ZYDUS 5 mg, comprimé à croquer"
+   ],
+   [
+    "68950817",
+    "MONTELUKAST BGR 5 mg, comprimé à croquer"
+   ],
+   [
+    "62880372",
+    "MONTELUKAST EVOLUGEN 10 mg, comprimé pelliculé"
+   ],
+   [
+    "63735807",
+    "MONTELUKAST BGR 10 mg, comprimé pelliculé"
+   ],
+   [
+    "64431294",
+    "MONTELUKAST ZYDUS 10 mg, comprimé pelliculé"
+   ],
+   [
+    "67627533",
+    "MONTELUKAST ARROW LAB 10 mg, comprimé pelliculé"
+   ],
+   [
+    "67633493",
+    "MONTELUKAST ZENTIVA 10 mg, comprimé pelliculé"
+   ],
+   [
+    "66040892",
+    "MONTELUKAST ZENTIVA 5 mg, comprimé à croquer"
+   ],
+   [
+    "60990208",
+    "MONTELUKAST KRKA 5 mg, comprimé à croquer"
+   ],
+   [
+    "64723206",
+    "MONTELUKAST VIATRIS 10 mg, comprimé pelliculé"
+   ]
+  ]
+ },
+ {
+  "atc": "J01CR02",
+  "substance": "amoxicilline et acide clavulanique",
+  "candidats": [
+   [
+    "63565244",
+    "AUGMENTIN 500 mg/62,5 mg, comprimé pelliculé (rapport amoxicilline/acide clavulanique : 8/1)"
+   ],
+   [
+    "66053338",
+    "AUGMENTIN 1 g/125 mg, poudre pour suspension buvable en sachet-dose (rapport amoxicilline/acide clavulanique : 8/1)"
+   ],
+   [
+    "63084015",
+    "LEVMENTIN 2 g/200 mg ADULTES, poudre pour solution pour perfusion"
+   ],
+   [
+    "64582182",
+    "LEVMENTIN 1 g/200 mg, poudre pour solution injectable/pour perfusion (IV)"
+   ],
+   [
+    "66853013",
+    "AUGMENTIN 100 mg/12,50 mg par ml ENFANTS, poudre pour suspension buvable en flacon (rapport amoxicilline/acide clavulanique : 8/1)"
+   ],
+   [
+    "69325964",
+    "LEVMENTIN 500 mg/50 mg, poudre pour solution injectable/pour perfusion (IV)"
+   ],
+   [
+    "69978246",
+    "AUGMENTIN 100 mg/12,50 mg par ml NOURRISSONS, poudre pour suspension buvable en flacon (rapport amoxicilline/acide clavulanique : 8/1)"
+   ],
+   [
+    "60099738",
+    "AMOXICILLINE/ACIDE CLAVULANIQUE ALMUS 500 mg/62,5 mg ADULTES, comprimé pelliculé (rapport amoxicilline/acide clavulanique : 8/1)"
+   ],
+   [
+    "60403714",
+    "AMOXICILLINE/ACIDE CLAVULANIQUE BIOGARAN 500 mg/62,5 mg, comprimé pelliculé (rapport amoxicilline/acide clavulanique : 8/1)"
+   ],
+   [
+    "60516765",
+    "AMOXICILLINE/ACIDE CLAVULANIQUE ZENTIVA LAB 500 mg/62,50 mg ADULTES, comprimé pelliculé (rapport amoxicilline/acide clavulanique : 8/1)"
+   ],
+   [
+    "60928772",
+    "AMOXICILLINE/ACIDE CLAVULANIQUE ZYDUS FRANCE 500 mg/62,5 mg ADULTES, comprimé pelliculé (rapport amoxicilline/acide clavulanique: 8/1)"
+   ],
+   [
+    "61043151",
+    "AMOXICILLINE/ACIDE CLAVULANIQUE TEVA 500 mg/62,5 mg ADULTES, comprimé pelliculé (rapport amoxicilline/acide clavulanique : 8/1)"
+   ],
+   [
+    "61777273",
+    "AMOXICILLINE/ACIDE CLAVULANIQUE CRISTERS 500 mg/62,5 mg ADULTES, comprimé pelliculé (rapport amoxicilline/acide clavulanique : 8/1)"
+   ],
+   [
+    "62705095",
+    "AMOXICILLINE/ACIDE CLAVULANIQUE EG 500 mg/62,5 mg ADULTES, comprimé pelliculé (rapport amoxicilline/acide clavulanique : 8/1)"
+   ],
+   [
+    "63750773",
+    "AMOXICILLINE/ACIDE CLAVULANIQUE SANDOZ 500 mg/62,5 mg ADULTES, comprimé pelliculé (rapport amoxicilline/acide clavulanique : 8/1)"
+   ]
+  ]
+ },
+ {
   "atc": "J01FA10",
   "substance": "azithromycine",
   "candidats": [
@@ -3498,6 +3780,16 @@
   ]
  },
  {
+  "atc": "M04AC01",
+  "substance": "colchicine",
+  "candidats": [
+   [
+    "68066715",
+    "COLCHICINE OPOCALCIUM 1 mg, comprimé sécable"
+   ]
+  ]
+ },
+ {
   "atc": "M05BA04",
   "substance": "acide alendronique",
   "candidats": [
@@ -3518,16 +3810,16 @@
     "ACIDE ALENDRONIQUE ZENTIVA 70 mg, comprimé"
    ],
    [
-    "68659822",
-    "ACIDE ALENDRONIQUE TEVA SANTE 70 mg, comprimé"
-   ],
-   [
     "63174719",
     "ACIDE ALENDRONIQUE VIATRIS 70 mg, comprimé"
    ],
    [
     "67464926",
     "ACIDE ALENDRONIQUE CRISTERS 70 mg, comprimé"
+   ],
+   [
+    "68659822",
+    "ACIDE ALENDRONIQUE TEVA SANTE 70 mg, comprimé"
    ],
    [
     "60365142",
@@ -3554,6 +3846,10 @@
    [
     "66894145",
     "TAMSULOSINE BIOGARAN LP 0,4 mg, comprimé à libération prolongée"
+   ],
+   [
+    "60133973",
+    "TAMSULOSINE ZYDUS FRANCE LP 0,4 mg, gélule à libération prolongée"
    ],
    [
     "64240990",
@@ -3586,6 +3882,56 @@
    [
     "68655083",
     "TAMSULOSINE TEVA LP 0,4 mg, gélule à libération prolongée"
+   ]
+  ]
+ },
+ {
+  "atc": "G04CB01",
+  "substance": "finastéride",
+  "candidats": [
+   [
+    "67954321",
+    "CHIBRO-PROSCAR 5 mg, comprimé pelliculé"
+   ],
+   [
+    "69693507",
+    "FINASTERIDE ARROW LAB 5 mg, comprimé pelliculé"
+   ],
+   [
+    "60123363",
+    "FINASTERIDE ACCORD 5 mg, comprimé pelliculé"
+   ],
+   [
+    "63127452",
+    "FINASTERIDE ALMUS 5 mg, comprimé pelliculé"
+   ],
+   [
+    "61672151",
+    "FINASTERIDE SANDOZ 5 mg, comprimé pelliculé"
+   ],
+   [
+    "62517392",
+    "FINASTERIDE EG 5 mg, comprimé pelliculé"
+   ],
+   [
+    "62828991",
+    "FINASTERIDE BIOGARAN 5 mg, comprimé pelliculé"
+   ],
+   [
+    "67145743",
+    "FINASTERIDE VIATRIS 5 mg, comprimé pelliculé"
+   ],
+   [
+    "69153913",
+    "FINASTERIDE CRISTERS 5 mg, comprimé pelliculé"
+   ],
+   [
+    "69699613",
+    "FINASTERIDE ZENTIVA 5 mg, comprimé pelliculé"
+   ],
+   [
+    "64993924",
+    "FINASTERIDE ZYDUS 5 mg, comprimé pelliculé"
    ]
   ]
  },
@@ -3768,10 +4114,6 @@
     "LETROZOLE EG 2,5 mg, comprimé pelliculé"
    ],
    [
-    "63255320",
-    "LETROZOLE ZYDUS 2,5 mg, comprimé pelliculé"
-   ],
-   [
     "65035967",
     "LETROZOLE CRISTERS PHARMA 2,5 mg, comprimé pelliculé"
    ],
@@ -3780,8 +4122,8 @@
     "LETROZOLE ZENTIVA 2,5 mg, comprimé pelliculé"
    ],
    [
-    "64849151",
-    "LETROZOLE EVOLUGEN 2,5 mg, comprimé pelliculé"
+    "63255320",
+    "LETROZOLE ZYDUS 2,5 mg, comprimé pelliculé"
    ],
    [
     "69489312",
@@ -3798,6 +4140,10 @@
    [
     "67399300",
     "LETROZOLE ALMUS 2,5 mg, comprimé pelliculé"
+   ],
+   [
+    "64849151",
+    "LETROZOLE EVOLUGEN 2,5 mg, comprimé pelliculé"
    ],
    [
     "65224722",

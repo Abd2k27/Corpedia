@@ -2,7 +2,7 @@
 
 Un corps humain en 3D qui montre ce qu'un médicament soigne, les organes qu'il peut toucher et à quelle fréquence, puis ce qu'il contient.
 
-**État : maquette.** 94 médicaments : 86 fiches lues automatiquement et 8 écrites à la main (AMLOR, AMOXICILLINE VIATRIS, BISOPROLOL CRISTERS, LASILIX, METFORMINE EG, MOPRAL, TAHOR et VENTOLINE, solution pour nébuliseur). Ce n'est pas un avis médical, et aucun pharmacien n'a encore relu les textes.
+**État : maquette.** 103 médicaments : 91 fiches lues automatiquement, 4 dont les effets ont été relevés à la main dans un document rédigé en phrases (NAPROSYNE, CORDARONE, VALIUM, COLCHICINE OPOCALCIUM) et 8 entièrement écrites à la main (AMLOR, AMOXICILLINE VIATRIS, BISOPROLOL CRISTERS, LASILIX, METFORMINE EG, MOPRAL, TAHOR et VENTOLINE, solution pour nébuliseur). Ce n'est pas un avis médical, et aucun pharmacien n'a encore relu les textes.
 
 ## Lancer le site
 
@@ -56,6 +56,7 @@ $PY extraction/lot.py ../Excipedia       # choisit les documents, à partir de s
 $PY extraction/fiches.py ../Excipedia    # écrit site/med/, une fiche par médicament
 $PY extraction/croiser.py ../Excipedia   # compare les PDF de l'EMA aux documents ANSM de même substance
 $PY extraction/verifier.py ../Excipedia  # relit tout avec un second lecteur et compare
+$PY extraction/verifier_main.py ../Excipedia  # contrôle les effets relevés à la main
 ```
 
 Une seule chaîne pour deux sources : le document de l'ANSM (HTML) s'il existe, sinon celui de l'EMA (PDF en français, lu par `extraction/pdf.py`). `extraction/ema.py` rattache chaque médicament à son PDF. Ce chemin demande un environnement à part, car il faut `pdfplumber` : `python3.11 -m venv .venv && .venv/bin/pip install -r extraction/requirements.txt`, puis `PY=.venv/bin/python`. Les téléchargements vont dans `donnees/`, hors de GitHub.
@@ -64,10 +65,11 @@ Règles de lecture :
 - une fréquence qui n'est pas nettement alignée avec son effet : l'effet va de côté, il n'est pas deviné ;
 - plusieurs fréquences selon l'usage ou les patients : la plus élevée est retenue, et toutes sont écrites sur la fiche ;
 - « Très rare, fréquence indéterminée » dans une même colonne : classé en fréquence inconnue ;
-- plus de trois morceaux de tableau non rangés : le document est refusé.
-
+- plus de trois morceaux de tableau non rangés : le document est refusé ;
+- document sans aucun chiffre de fréquence (NAPROSYNE, VALIUM) : tout est en « fréquence inconnue », même quand le texte dit « rarement ».
 
 - `substances.txt` : substances visées, choisies à la main ; `mots.txt` : dictionnaire en mots simples ; `usages.txt` : zone visée selon le code ATC. Les deux derniers sont à relire par un pharmacien.
+- `corrections.json` : corrections à la main, document sous les yeux ; « effets » y remplace toute la lecture automatique, et la fiche le dit.
 - Un terme absent du dictionnaire garde son nom officiel. Un effet grave n'est jamais adouci (« parfois grave »).
 - Une fiche est refusée si la substance n'est pas celle de la composition, si trop peu d'effets ou trop de phrases mal rangées sont lus, ou si les indications, la substance ou les excipients manquent. Le document suivant de la même substance est alors essayé.
 - Couverture visée une fois les téléchargements finis : 2 478 des 2 564 compositions vendues en France. Seules celles de `substances.txt` ont une fiche aujourd'hui.

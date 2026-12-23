@@ -28,6 +28,8 @@ J05AB|infections|Herpès, zona
 M04A|muscles|Goutte
 M05B|muscles|Os fragilisés
 G04CA|reproduction|Prostate|homme
+G04CB|reproduction|Prostate|homme
+R03D|poumons|Asthme
 G04BE|reproduction|Troubles de l’érection|homme
 L04AX03|immunite|Polyarthrite, psoriasis
 L02B||Cancer du sein

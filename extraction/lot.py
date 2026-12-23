@@ -14,7 +14,8 @@ def note(c):
         perdus+=[t for _,t in k.cote if t.startswith(('[rangée','[fréquences amb')) and len(t)>30] # texte d'un tableau que l'on n'a pas su ranger
         return c,n,len({e['organe'] for e in k.e}),sum(e['frequence'] is not None for e in k.e)/n if n else 0,len(perdus),len(k.cote)
     except Exception: return c,0,0,0,99,99
-bon=lambda x:x[1]>=5 and x[2]>=3 and x[3]>=.95 and x[4]<=3
+MAIN={c for c,q in json.load(open(X.S/'corrections.json')).items() if c[0]!='_' and 'effets' in q} # lus à la main
+bon=lambda x:x[0] in MAIN or x[1]>=5 and x[2]>=3 and x[3]>=.95 and x[4]<=3
 if __name__=='__main__':
     # tous les médicaments vendus dont un document est là : ANSM d'abord, sinon EMA
     import telecharger,ema

@@ -4,9 +4,9 @@
 import sys,json,re,glob;
 import fiches as Fi,mots
 from html.parser import HTMLParser
-FQ=[('tres frequent',0),('peu frequent',2),('tres rare',4),('indeterminee',5),('inconnue',5),('indetermine',5),('ne peut etre estimee',5),('frequent',1),('rare',3)]
+FQ=[('tres frequent',0),('peu frequent',2),('tres rare',4),('indeterminee',5),('inconnu',5),('indetermine',5),('ne peut etre estimee',5),('frequent',1),('rare',3)]
 def fr(t):
-    t=mots.N(t);t=re.sub(r'\(.*?\)','',t)[:140];s={v for k,v in FQ if re.search(r'(?<![a-z])'+k.replace(' ','s? '),t)}
+    t=mots.N(t).replace('frequemment','frequent').replace('rarement','rare').replace('inconnue','inconnu');t=re.sub(r'\(.*?\)','',t)[:140];s={v for k,v in FQ if re.search(r'(?<![a-z])'+k.replace(' ','s? '),t)}
     if 0 in s or 2 in s:s-={1}
     if 4 in s:s-={3}
     return s
@@ -46,7 +46,7 @@ def occ(html):
     for k,x in p.ev:
         if k=='l':
             f=fr(x) if len(x)<160 else set()
-            m=re.match(r'\W*(tr[eè]s fr[eé]quents?|fr[eé]quents?|peu fr[eé]quents?|rares?|tr[eè]s rares?|fr[eé]quence ind[eé]termin[eé]e|ind[eé]termin[eé]e?s?|inconnue)',x,re.I)
+            m=re.match(r'\W*(tr[eè]s fr[eé]quents?|fr[eé]quents?|peu fr[eé]quents?|rares?|tr[eè]s rares?|fr[eé]quence ind[eé]termin[eé]e|ind[eé]termin[eé]e?s?|inconnue?|fr[eé]quemment|tr[eè]s fr[eé]quemment|peu fr[eé]quemment|tr[eè]s rarement|rarement)',x,re.I)
             if m:f=fr(m[0])
             if len(f)==1:cur=min(f)
             out.append((x,cur));continue

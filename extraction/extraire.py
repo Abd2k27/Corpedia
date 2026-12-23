@@ -23,8 +23,8 @@ def organe(l):
     if re.search(r'effets indesirables|fréquen',n): return None
     for k,r in ORG:
         if re.search(r,n): return k
-FQ=[('tres frequent',r'tres frequent(?:e|s|es)?(?:ment)?'),('peu frequent',r'peu frequent(?:e|s|es)?(?:ment)?'),('frequent',r'frequent(?:e|s|es)?(?:ment)?'),('tres rare',r'tres rare(?:s|ment)?'),('rare',r'rare(?:s|ment)?'),
-('indeterminee',r'(?:de )?(?:frequence )?(?:indeterminee?s?|inconnue)(?: frequence)?')]
+FQ=[('tres frequent',r'tres (?:frequent(?:e|s|es)?|frequemment)'),('peu frequent',r'peu (?:frequent(?:e|s|es)?|frequemment)'),('frequent',r'(?:frequent(?:e|s|es)?|frequemment)'),('tres rare',r'tres rare(?:s|ment)?'),('rare',r'rare(?:s|ment)?'),
+('indeterminee',r'(?:de )?(?:frequence )?(?:indeterminee?s?|inconnue?)(?: frequence)?')]
 PAR=r"\s*(?:\((?:[^()]|\([^()]*\))*\)|[≥<>][^:a-z]*(?:a|et)?[^:a-z]*)?"
 def freq(l,debut=True):
     """(fréquence, reste) si la ligne commence par une fréquence suivie de « : » ou seule."""
@@ -110,10 +110,13 @@ class M:
         f=f or s.f
         # phrases : on garde la première si elle énumère, les phrases rédigées vont de côté
         for ph in re.split(r'(?<=[a-zé)*§])\.\s+(?=[A-ZÉŒ])|(?<=[*§])\.\s+',t):
+            m=re.match(r"\W*(?:de |quelques )?(très )?rares cas (?:de |d['’])(?=\w)",ph,re.I);ff=f
+            entier=ph
+            if m: ff='tres rare' if m[1] else 'rare';ph=ph[m.end():] # la fréquence est dans la phrase
             sans=re.sub(r'\([^()]*(?:\([^()]*\)[^()]*)*\)','',ph)
-            m=re.match(r'(.*?)\s*[:–-]\s*([^:]*)$',ph); ff=f
+            m=re.match(r'(.*?)\s*[:–-]\s*([^:]*)$',ph)
             if m and freq(m.group(2).strip(' .')): ff=freq(m.group(2).strip(' .'))[0]; ph=m.group(1); sans=ph
-            if VERBE.search(norm(sans)) or len(max(couper(ph) or [''],key=len))>170: s.cote.append((s.o,ph)); continue
+            if VERBE.search(norm(sans)) or len(max(couper(ph) or [''],key=len))>170: s.cote.append((s.o,entier)); continue
             for x in couper(ph): s.e.append({'organe':s.o,'frequence':ff,'effet':x})
     def ligne(s,l):
         if s.fin: return
@@ -215,11 +218,15 @@ class M:
                         if o: s.titres.append(tx(c)); s.o=o
                         else: s.cote.append((None,'[rangée non reconnue] '+tx(c))); s.o=None
         else:
-            cf=[j for j,c in enumerate(g[0]) if norm(tx(c)).startswith('frequence') and 'classe' not in norm(tx(c))]
+            cf=[j for j,c in enumerate(g[0]) if norm(tx(c)).startswith('frequence') and 'classe' not in norm(tx(c)) and not re.match(r'frequences?\s*:\s*effet',norm(tx(c)))]
             deb=0;entete=0
-            if any(re.search(r'classe|systeme organe|effets? indesirable',norm(tx(c))) for c in g[0]): deb=1
+            if any(re.search(r'classe|systeme organe|effets? indesirable',norm(tx(c))) for c in g[0]):
+                deb=1;q=[tx(c) for c in g[0] if re.search(r'\bn ?= ?\d',norm(tx(c)))]
+                if q: s.cote.append((None,'[groupes étudiés] '+' | '.join(q)))
             for r in g[deb:]:
                 cel=[c for c in r]
+                if re.match(r'\s*voir rubriques? \d',norm(tx(cel[0]))) and len(cel[0][0]['l'])>2 and all(not c[1] or not tx(c) for c in cel[1:]): s.cote+=[(None,l) for l in cel[0][0]['l']];continue # notes numérotées sous le tableau
+                if re.match(r'\s*[*§†‡║]',tx(cel[0])) and all(not c[1] or not tx(c) for c in cel[1:]): s.cote.append((None,tx(cel[0])));continue # note sous le tableau
                 if any(c[0].get('amb') for c in cel): s.cote.append((None,'[fréquences ambiguës] '+' | '.join(tx(c) for c in cel)));s.o=s.f=None;continue
                 a=[(j,c) for j,c in enumerate(cel) if c[1] and len(c[0]['l'])>1 and all(freq(l) and not freq(l)[1] for l in c[0]['l'])]
                 if a:
@@ -240,11 +247,13 @@ class M:
                             for l in lignes(x): s.effets(l)
                     continue
                 # une fréquence par usage ou par étude (« Fréquent | Peu fréquent* ») : on garde la plus haute, et on le dit
-                pf=[seule(tx(c)) if c[1] and tx(c).strip(' -–—*') else None for c in r];n0=next((j for j,x in enumerate(pf) if x),0)
+                pf=[seule(tx(c)) if j and tx(c).strip(' -–—*') else None for j,c in enumerate(r)];n0=next((j for j,x in enumerate(pf) if x),0)
                 tiret=any(c[1] and re.fullmatch(r'\s*[-–—]\s*',tx(c)) for c in r[n0:]) # « Rare | - | - » : un seul usage concerné
-                if n0 and sum(x is not None for x in pf)>=(1 if tiret else 2) and all(x or not c[1] or not tx(c).strip(' -–—*') or re.match(r'\W*(?:sans objet|non applicable|non rapporte)',norm(tx(c))) for x,c in list(zip(pf,r))[n0:]):
+                # « effet | fréquence » : l'effet et sa fréquence sont sur la même rangée, même sans titre de colonne
+                paire=any(c[1] and tx(c) and not organe(tx(c)) for c in r[:n0])
+                if n0 and sum(x is not None for x in pf)>=(1 if tiret or paire else 2) and all(x or not c[1] or not tx(c).strip(' -–—*') or re.match(r'\W*(?:sans objet|non applicable|non rapporte)',norm(tx(c))) for x,c in list(zip(pf,r))[n0:]):
                     v=sorted({x for x in pf if x},key=ORDRE.index)
-                    if deb and not entete: entete=1;s.cote.append((None,'[usages] '+' | '.join(tx(c) for c in g[0])))
+                    if deb and not entete and len(v)>1: entete=1;s.cote.append((None,'[usages] '+' | '.join(tx(c) for c in g[0])))
                     for c in r[:n0]:
                         if c[1] and organe(tx(c)): s.titres.append(tx(c));s.o=organe(tx(c))
                         elif c[1] and tx(c):
@@ -311,7 +320,7 @@ def lire(cis,docs):
     return k,a.out
 def controle(k,src):
     from collections import Counter
-    IGN='frequen|indeterm|inconnu|rares?$|tres$|classe|effet|indesir|syste|organe|estim|donnee|dispon|partir|tableau|placebo|base$|etudes|cliniq|post|commerc'
+    IGN='frequen|indeterm|inconnu|rare(?:s|ment)?$|tres$|classe|effet|indesir|syste|organe|estim|donnee|dispon|partir|tableau|placebo|base$|etudes|cliniq|post|commerc'
     m=lambda x:Counter(w for w in re.findall('[a-z]{4,}',norm(x)) if not re.match(IGN,w))
     dit=m(' '.join([e['effet'] for e in k.e]+k.titres+[c for _,c in k.cote])); src_=Counter()
     for g,x in src:

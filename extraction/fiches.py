@@ -40,6 +40,8 @@ def corriger(c,k):
     """corrections faites à la main, document sous les yeux"""
     q=COR.get(c)
     if not q: return k.e
+    if 'effets' in q: # document en phrases, lu à la main : le reste du texte ne contient que des explications
+        k.cote=[(None,x) for _,x in k.cote];return [{'organe':o,'frequence':f,'effet':x} for o,f,x in q['effets']]
     r={mots.N(a):b for a,b in q.get('remplace',{}).items()};l=[]
     for e in k.e: l+=[{**e,'effet':x} for x in r.pop(mots.N(e['effet']),[e['effet']])]
     if r: print('correction sans objet :',c,list(r))
@@ -89,7 +91,7 @@ def fiche(m,D,U,ex,act,notoires):
     # excipients à effet notoire déclarés par l'ANSM
     note=sorted({l for v in parts.values() for l in v if mots.N(l) in map(mots.N,notoires[c])})
     return err,{'cis':c,'atc':m['atc'],'n':(d[1] if d else m['nom']).strip(' ,'),'d':d[2] if d else '','s':m['substance'],'pour':pour,'zones':[x for x in z.split(',') if x],**({'corps':corps} if corps else {}),
-      'usages':u,**({} if c in DANS_EXCIPEDIA else {'horsex':1}),**({} if c in L.docs else {'src':ema.index()[c][1]}),'actif':act[c],'ex':[[k,v] for k,v in parts.items()],'note':note,'effets':eff,'cote':cote,'sans':sans,'simples':simples}
+      'usages':u,**({'main':1} if 'effets' in COR.get(c,{}) else {}),**({} if c in DANS_EXCIPEDIA else {'horsex':1}),**({} if c in L.docs else {'src':ema.index()[c][1]}),'actif':act[c],'ex':[[k,v] for k,v in parts.items()],'note':note,'effets':eff,'cote':cote,'sans':sans,'simples':simples}
 if __name__=='__main__':
     lot=json.load(open(X.S/'lot.json'));D=mots.Dico();cis={c for m in lot for c,_ in m['candidats']}
     U={a:(z,p,h) for a,z,p,h in(((l.rstrip('\n')+'|').split('|')[:4] for l in open(X.S/'usages.txt') if l[0]!='#'))}
