@@ -22,7 +22,7 @@ Puis ouvrir http://localhost:4192
 | `outils/` | allègement des modèles, traduction des effets en mots simples, construction du site |
 | `extraction/` | lecture des effets indésirables dans les documents officiels |
 
-Refaire le corps : `npm run modeles` (télécharge environ 400 Mo), puis `npm run corps`. Le rangement de chaque pièce dans un organe est dans `outils/pieces.mjs`.
+Refaire le corps : `npm run modeles` (télécharge environ 400 Mo), puis `npm run corps`. Le rangement de chaque pièce dans un organe est dans `outils/pieces.mjs`. Les noms français des pièces sont dans `outils/noms.mjs` : ils sont traduits de l'anglais et pas encore relus.
 
 ## Les deux corps
 
