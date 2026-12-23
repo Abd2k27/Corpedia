@@ -50,7 +50,7 @@ Règle : ce qui n'est pas compris est mis « de côté », jamais deviné.
 ### Fiches automatiques
 
 ```sh
-PY=../Excipedia/.venv/bin/python
+PY=.venv/bin/python
 $PY extraction/telecharger.py ../Excipedia ansm  # documents manquants de l'ANSM (HTML), puis « ema » (PDF)
 $PY extraction/lot.py ../Excipedia       # choisit les documents, à partir de substances.txt
 $PY extraction/fiches.py ../Excipedia    # écrit site/med/, une fiche par médicament
@@ -70,7 +70,7 @@ Règles de lecture :
 - `substances.txt` : substances visées, choisies à la main ; `mots.txt` : dictionnaire en mots simples ; `usages.txt` : zone visée selon le code ATC. Les deux derniers sont à relire par un pharmacien.
 - Un terme absent du dictionnaire garde son nom officiel. Un effet grave n'est jamais adouci (« parfois grave »).
 - Une fiche est refusée si la substance n'est pas celle de la composition, si trop peu d'effets ou trop de phrases mal rangées sont lus, ou si les indications, la substance ou les excipients manquent. Le document suivant de la même substance est alors essayé.
-- Limite : seuls les documents déjà téléchargés par Excipedia sont lus (médicaments liés au répertoire des génériques), soit 716 des 2 564 compositions commercialisées. Le paracétamol seul (Doliprane) n'y est pas.
+- Couverture visée une fois les téléchargements finis : 2 478 des 2 564 compositions vendues en France. Seules celles de `substances.txt` ont une fiche aujourd'hui.
 
 ### Fiches écrites à la main
 
