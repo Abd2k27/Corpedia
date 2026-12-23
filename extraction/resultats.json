@@ -1,0 +1,6493 @@
+[
+ {
+  "cis": "68634000",
+  "nom": "ADVIL 200 mg, comprimé enrobé",
+  "effets": [
+   {
+    "organe": "peau",
+    "frequence": null,
+    "effet": "éruptions"
+   },
+   {
+    "organe": "peau",
+    "frequence": null,
+    "effet": "rash"
+   },
+   {
+    "organe": "peau",
+    "frequence": null,
+    "effet": "prurit"
+   },
+   {
+    "organe": "peau",
+    "frequence": null,
+    "effet": "œdème"
+   },
+   {
+    "organe": "peau",
+    "frequence": null,
+    "effet": "aggravation d'urticaire chronique"
+   },
+   {
+    "organe": "general",
+    "frequence": null,
+    "effet": "œdème de Quincke"
+   },
+   {
+    "organe": "general",
+    "frequence": null,
+    "effet": "réaction anaphylactique"
+   },
+   {
+    "organe": "general",
+    "frequence": null,
+    "effet": "choc anaphylactique et autres réactions d’hypersensibilité"
+   },
+   {
+    "organe": "peau",
+    "frequence": null,
+    "effet": "Rash maculo-papulaire"
+   },
+   {
+    "organe": "peau",
+    "frequence": null,
+    "effet": "purpura"
+   },
+   {
+    "organe": "peau",
+    "frequence": null,
+    "effet": "œdème de la face"
+   },
+   {
+    "organe": "peau",
+    "frequence": "indeterminee",
+    "effet": "Réaction d’hypersensibilité médicamenteuse avec éosinophilie et symptômes systémiques (DRESS ou syndrome d’hypersensibilité)"
+   },
+   {
+    "organe": "peau",
+    "frequence": "indeterminee",
+    "effet": "Pustulose exanthématique aiguë généralisée (PEAG)"
+   },
+   {
+    "organe": "peau",
+    "frequence": null,
+    "effet": "Exceptionnellement survenue de graves complications infectieuses cutanées et des tissus mous au cours de la varicelle (voir rubrique 4.4)"
+   },
+   {
+    "organe": "peau",
+    "frequence": "indeterminee",
+    "effet": "Réactions de photosensibilité"
+   },
+   {
+    "organe": "reins",
+    "frequence": null,
+    "effet": "Hématurie"
+   },
+   {
+    "organe": "reins",
+    "frequence": null,
+    "effet": "protéinurie"
+   },
+   {
+    "organe": "coeur",
+    "frequence": "indeterminee",
+    "effet": "Syndrome de Kounis"
+   },
+   {
+    "organe": "oreilles",
+    "frequence": null,
+    "effet": "acouphène"
+   },
+   {
+    "organe": "general",
+    "frequence": null,
+    "effet": "œdème périphérique"
+   },
+   {
+    "organe": "general",
+    "frequence": null,
+    "effet": "gonflement"
+   },
+   {
+    "organe": "foie",
+    "frequence": null,
+    "effet": "troubles hépatiques"
+   },
+   {
+    "organe": "foie",
+    "frequence": null,
+    "effet": "ictère"
+   },
+   {
+    "organe": "foie",
+    "frequence": null,
+    "effet": "exceptionnels cas d'hépatite"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": null,
+    "effet": "nervosité"
+   },
+   {
+    "organe": "poumons",
+    "frequence": null,
+    "effet": "asthme"
+   },
+   {
+    "organe": "poumons",
+    "frequence": null,
+    "effet": "bronchospasme"
+   },
+   {
+    "organe": "poumons",
+    "frequence": null,
+    "effet": "dyspnée et respiration sifflante"
+   },
+   {
+    "organe": "foie",
+    "frequence": null,
+    "effet": "augmentation transitoire des transaminases"
+   },
+   {
+    "organe": "foie",
+    "frequence": null,
+    "effet": "autres anomalies du bilan hépatique exceptionnels cas d'hépatite"
+   },
+   {
+    "organe": "sang",
+    "frequence": null,
+    "effet": "agranulocytose"
+   },
+   {
+    "organe": "sang",
+    "frequence": null,
+    "effet": "anémie"
+   },
+   {
+    "organe": "sang",
+    "frequence": null,
+    "effet": "anémie hémolytique"
+   },
+   {
+    "organe": "sang",
+    "frequence": null,
+    "effet": "anémie aplasique"
+   },
+   {
+    "organe": "sang",
+    "frequence": null,
+    "effet": "leucopénie"
+   },
+   {
+    "organe": "sang",
+    "frequence": null,
+    "effet": "thrombocytopénie"
+   },
+   {
+    "organe": "sang",
+    "frequence": null,
+    "effet": "diminution de l’hématocrite et du taux d’hémoglobine"
+   }
+  ],
+  "cote": [
+   [
+    null,
+    "Des études cliniques suggèrent que l'utilisation de l'ibuprofène, surtout lorsqu'il est utilisé à dose élevée (2400 mg par jour), peut être associée à une légère augmentation du risque d'évènement thrombotique artériel (par exemple, infarctus du myocarde ou accident vasculaire cérébral) (voir rubrique 4.4)."
+   ],
+   [
+    null,
+    "Les effets indésirables les plus fréquemment observés sont de nature gastro-intestinale. Des ulcères peptiques, perforations ou hémorragies gastro-intestinales, parfois fatales, peuvent survenir, en particulier chez le sujet âgé (voir rubrique 4.4)."
+   ],
+   [
+    null,
+    "Des nausées, vomissements, diarrhées, flatulences, constipation, dyspepsie, stomatite ulcérative, douleur abdominale, douleur abdominale haute, distension abdominale, melæna, hématémèse, colite, exacerbation d'une rectocolite ou d'une maladie de Crohn (voir rubrique 4.4) ont été rapportés à la suite de l'administration d'AINS. Moins fréquemment, des gastrites ont été observées."
+   ],
+   [
+    null,
+    "Œdème, hypertension, insuffisance cardiaque et angine de poitrine ont été rapportés en association au traitement par AINS."
+   ],
+   [
+    "digestif",
+    "Ont été habituellement rapportés des troubles gastro-intestinaux à type de nausées, vomissements, gastralgies, dyspepsies, troubles du transit, ulcérations digestives avec ou sans hémorragies, hémorragies occultes ou non"
+   ],
+   [
+    "digestif",
+    "Celles-ci sont d'autant plus fréquentes que la posologie utilisée est élevée et la durée de traitement prolongée."
+   ],
+   [
+    "poumons",
+    "la survenue de crise d'asthme chez certains sujets peut être liée à une allergie à l'acide acétylsalicylique ou à un anti-inflammatoire non stéroïdien (voir rubrique 4.3)."
+   ],
+   [
+    "peau",
+    "Réactions indésirables cutanées sévères (SCAR) (y compris érythème polymorphe, dermatite exfoliative, réactions bulleuses (syndrome de Stevens-Johnson, syndrome de Lyell) et nécrolyse épidermique toxique)"
+   ],
+   [
+    "nerfs",
+    "L'ibuprofène peut exceptionnellement être responsable de vertiges, sensations vertigineuses et de céphalées."
+   ],
+   [
+    null,
+    "· Quelques rares cas de troubles de la vue ont été rapportés."
+   ],
+   [
+    null,
+    "· Oligurie, insuffisance rénale."
+   ],
+   [
+    null,
+    "· La découverte d'une méningite aseptique sous ibuprofène doit faire rechercher un lupus érythémateux disséminé ou une connectivité."
+   ],
+   [
+    "poumons",
+    "Quelques modifications biologiques ont pu être observées"
+   ]
+  ],
+  "fin": true,
+  "perdus": []
+ },
+ {
+  "cis": "64103828",
+  "nom": "MOPRAL 20 mg, gélule gastro-résistante",
+  "effets": [
+   {
+    "organe": "sang",
+    "frequence": "rare",
+    "effet": "Leucopénie"
+   },
+   {
+    "organe": "sang",
+    "frequence": "rare",
+    "effet": "thrombocytopénie"
+   },
+   {
+    "organe": "sang",
+    "frequence": "tres rare",
+    "effet": "Agranulocytose"
+   },
+   {
+    "organe": "sang",
+    "frequence": "tres rare",
+    "effet": "pancytopénie"
+   },
+   {
+    "organe": "immunite",
+    "frequence": "rare",
+    "effet": "Réactions d’hypersensibilité telles que fièvre"
+   },
+   {
+    "organe": "immunite",
+    "frequence": "rare",
+    "effet": "angio-œdème et réaction/choc anaphylactique"
+   },
+   {
+    "organe": "metabolisme",
+    "frequence": "rare",
+    "effet": "Hyponatrémie"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "peu frequent",
+    "effet": "Insomnie"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "rare",
+    "effet": "Agitation"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "rare",
+    "effet": "confusion"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "rare",
+    "effet": "dépression"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "tres rare",
+    "effet": "Agressivité"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "tres rare",
+    "effet": "hallucinations"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "frequent",
+    "effet": "Céphalées"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "peu frequent",
+    "effet": "Étourdissements"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "peu frequent",
+    "effet": "paresthésie"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "peu frequent",
+    "effet": "somnolence"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "rare",
+    "effet": "Troubles du goût"
+   },
+   {
+    "organe": "yeux",
+    "frequence": "rare",
+    "effet": "Vision trouble"
+   },
+   {
+    "organe": "oreilles",
+    "frequence": "peu frequent",
+    "effet": "Vertiges"
+   },
+   {
+    "organe": "poumons",
+    "frequence": "rare",
+    "effet": "Bronchospasme"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "frequent",
+    "effet": "Douleurs abdominales"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "frequent",
+    "effet": "constipation"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "frequent",
+    "effet": "diarrhée"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "frequent",
+    "effet": "flatulence"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "frequent",
+    "effet": "nausées/vomissements"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "frequent",
+    "effet": "polypes des glandes fundiques (bénins)"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "rare",
+    "effet": "Sécheresse buccale"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "rare",
+    "effet": "stomatite"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "rare",
+    "effet": "candidose gastro-intestinale"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "indeterminee",
+    "effet": "Colite microscopique"
+   },
+   {
+    "organe": "foie",
+    "frequence": "peu frequent",
+    "effet": "Augmentation des enzymes hépatiques"
+   },
+   {
+    "organe": "foie",
+    "frequence": "rare",
+    "effet": "Hépatite avec ou sans ictère"
+   },
+   {
+    "organe": "peau",
+    "frequence": "peu frequent",
+    "effet": "Dermatite"
+   },
+   {
+    "organe": "peau",
+    "frequence": "peu frequent",
+    "effet": "prurit"
+   },
+   {
+    "organe": "peau",
+    "frequence": "peu frequent",
+    "effet": "rash"
+   },
+   {
+    "organe": "peau",
+    "frequence": "peu frequent",
+    "effet": "urticaire"
+   },
+   {
+    "organe": "peau",
+    "frequence": "rare",
+    "effet": "Alopécie"
+   },
+   {
+    "organe": "peau",
+    "frequence": "rare",
+    "effet": "photosensibilité"
+   },
+   {
+    "organe": "peau",
+    "frequence": "rare",
+    "effet": "pustulose exanthématique aiguë généralisée (PEAG)"
+   },
+   {
+    "organe": "peau",
+    "frequence": "rare",
+    "effet": "réaction médicamenteuse avec éosinophilie et symptômes systémiques (DRESS)"
+   },
+   {
+    "organe": "peau",
+    "frequence": "tres rare",
+    "effet": "Erythème polymorphe"
+   },
+   {
+    "organe": "peau",
+    "frequence": "tres rare",
+    "effet": "syndrome de Stevens-Johnson (SSJ)"
+   },
+   {
+    "organe": "peau",
+    "frequence": "tres rare",
+    "effet": "nécrolyse épidermique toxique (NET)"
+   },
+   {
+    "organe": "peau",
+    "frequence": "indeterminee",
+    "effet": "Lupus Erythémateux cutané subaigu (voir rubrique 4.4)"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "peu frequent",
+    "effet": "Fracture de la hanche, du poignet ou des vertèbres"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "rare",
+    "effet": "Arthralgies"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "rare",
+    "effet": "myalgies"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "tres rare",
+    "effet": "Faiblesses musculaires"
+   },
+   {
+    "organe": "reins",
+    "frequence": "rare",
+    "effet": "Néphrite tubulo-interstitielle (avec évolution possible vers une insuffisance rénale)"
+   },
+   {
+    "organe": "reproduction",
+    "frequence": "tres rare",
+    "effet": "Gynécomastie"
+   },
+   {
+    "organe": "general",
+    "frequence": "peu frequent",
+    "effet": "Malaise"
+   },
+   {
+    "organe": "general",
+    "frequence": "peu frequent",
+    "effet": "œdème périphérique"
+   },
+   {
+    "organe": "general",
+    "frequence": "rare",
+    "effet": "Augmentation de la sudation"
+   }
+  ],
+  "cote": [
+   [
+    null,
+    "Résumé du profil de sécurité"
+   ],
+   [
+    null,
+    "Les effets indésirables les plus fréquents (1 à 10% des patients) sont les céphalées, les douleurs abdominales, la constipation, la diarrhée, les flatulences et les nausées/vomissements."
+   ],
+   [
+    null,
+    "Des réactions indésirables cutanées sévères (SCAR), incluant le syndrome de Stevens-Johnson (SSJ), la nécrolyse épidermique toxique (NET), la réaction médicamenteuse avec éosinophilie et symptômes systémiques (DRESS) et la pustulose exanthématique aiguë généralisée (PEAG) ont été rapportées en association avec le traitement par oméprazole (voir rubrique 4.4)."
+   ],
+   [
+    null,
+    "Tableau des effets indésirables"
+   ],
+   [
+    null,
+    "Les effets indésirables suivants ont été rapportés ou suspectés au cours des essais cliniques de l’oméprazole et depuis sa mise sur le marché. Aucun des effets n’a été dose-dépendant. Les effets indésirables sont classés par fréquence et par classe de système d’organes. La fréquence est définie par la convention suivante : très fréquent (≥ 1/10), fréquent (≥ 1/100 à < 1/10), peu fréquent (≥ 1/1 000 à < 1/100), rare (≥ 1/10 000 à < 1/1 000), très rare (< 1/10 000), fréquence indéterminée (ne peut être estimée sur la base des données disponibles)."
+   ],
+   [
+    "metabolisme",
+    "Hypomagnésémie ; une hypomagnésémie sévère peut conduire à une hypocalcémie"
+   ],
+   [
+    "metabolisme",
+    "Une hypomagnésémie peut également être associée à une hypokaliémie."
+   ],
+   [
+    "foie",
+    "Insuffisance hépatique, encéphalopathie chez les patients ayant une insuffisance hépatique préexistante"
+   ],
+   [
+    null,
+    "Population pédiatrique :"
+   ],
+   [
+    null,
+    "La tolérance de l’oméprazole a été évaluée chez 310 enfants âgés de 0 à 16 ans souffrant de maladies liées à l’acidité gastrique. Les données sur l’usage à long terme sont limitées et proviennent de 46 enfants ayant reçu un traitement d’entretien par oméprazole lors d’une étude clinique dans l’œsophagite érosive sévère pendant une durée allant jusqu’à 749 jours. Le profil des événements indésirables a été généralement identique à celui observé chez les adultes, aussi bien dans les traitements à court et long terme. Il n’existe pas de données à long terme concernant les effets d’un traitement par oméprazole sur la puberté et la croissance."
+   ]
+  ],
+  "fin": true,
+  "perdus": []
+ },
+ {
+  "cis": "60424338",
+  "nom": "AMOXICILLINE VIATRIS 500 mg, gélule",
+  "effets": [
+   {
+    "organe": "infections",
+    "frequence": "tres rare",
+    "effet": "Candidose cutanéo-muqueuse"
+   },
+   {
+    "organe": "sang",
+    "frequence": "tres rare",
+    "effet": "Leucopénie réversible (y compris agranulocytose ou neutropénie sévère)"
+   },
+   {
+    "organe": "sang",
+    "frequence": "tres rare",
+    "effet": "anémie hémolytique et thrombocytopénie réversibles"
+   },
+   {
+    "organe": "sang",
+    "frequence": "tres rare",
+    "effet": "Prolongation du temps de saignement et du temps de Quick (voir rubrique 4.4)"
+   },
+   {
+    "organe": "immunite",
+    "frequence": "tres rare",
+    "effet": "Des réactions allergiques sévères, incluant œdème de Quincke"
+   },
+   {
+    "organe": "immunite",
+    "frequence": "tres rare",
+    "effet": "anaphylaxie"
+   },
+   {
+    "organe": "immunite",
+    "frequence": "tres rare",
+    "effet": "maladie sérique et vascularite d’hypersensibilité (voir rubrique 4.4)"
+   },
+   {
+    "organe": "immunite",
+    "frequence": "indeterminee",
+    "effet": "Réaction de Jarisch-Herxheimer (voir rubrique 4.4)"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "tres rare",
+    "effet": "Hyperkinésie"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "tres rare",
+    "effet": "vertiges et convulsions (voir rubrique 4.4)"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "indeterminee",
+    "effet": "Méningite aseptique"
+   },
+   {
+    "organe": "coeur",
+    "frequence": "indeterminee",
+    "effet": "Syndrome de Kounis (voir rubrique 4.4)"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "frequent",
+    "effet": "Diarrhées et nausées"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "peu frequent",
+    "effet": "Vomissements"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "tres rare",
+    "effet": "Colite associée aux antibiotiques (incluant colite pseudo-membraneuse et colite hémorragique, voir rubrique 4.4)"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "tres rare",
+    "effet": "Langue noire chevelue"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "indeterminee",
+    "effet": "Syndrome d’entérocolite induite par les médicaments (voir rubrique 4.4)"
+   },
+   {
+    "organe": "foie",
+    "frequence": "tres rare",
+    "effet": "Hépatite et ictère cholestatique"
+   },
+   {
+    "organe": "foie",
+    "frequence": "tres rare",
+    "effet": "Augmentation modérée des ASAT et/ou des ALAT"
+   },
+   {
+    "organe": "peau",
+    "frequence": "frequent",
+    "effet": "Eruption cutanée"
+   },
+   {
+    "organe": "peau",
+    "frequence": "peu frequent",
+    "effet": "Urticaire et prurit"
+   },
+   {
+    "organe": "peau",
+    "frequence": "tres rare",
+    "effet": "Réactions cutanées telles qu’érythème polymorphe"
+   },
+   {
+    "organe": "peau",
+    "frequence": "tres rare",
+    "effet": "syndrome de Stevens-Johnson"
+   },
+   {
+    "organe": "peau",
+    "frequence": "tres rare",
+    "effet": "nécrolyse épidermique toxique"
+   },
+   {
+    "organe": "peau",
+    "frequence": "tres rare",
+    "effet": "dermatite bulleuse et exfoliative"
+   },
+   {
+    "organe": "peau",
+    "frequence": "tres rare",
+    "effet": "pustulose exanthématique aiguë généralisée (PEAG) et syndrome d’hypersensibilité médicamenteuse (DRESS) (voir rubrique 4.4)"
+   },
+   {
+    "organe": "peau",
+    "frequence": "indeterminee",
+    "effet": "Dermatose à IgA linéaire"
+   },
+   {
+    "organe": "peau",
+    "frequence": "indeterminee",
+    "effet": "Exanthème intertrigineux et de flexion symétrique lié au médicament (SDRIFE) (syndrome du babouin) (voir rubrique 4.4)"
+   },
+   {
+    "organe": "reins",
+    "frequence": "tres rare",
+    "effet": "Néphrite interstitielle"
+   },
+   {
+    "organe": "reins",
+    "frequence": "indeterminee",
+    "effet": "Cristallurie (incluant des lésions rénales aiguës) (voir rubriques 4.4 et 4.9)"
+   }
+  ],
+  "cote": [
+   [
+    null,
+    "Les effets indésirables les plus fréquents sont les diarrhées, les nausées et les éruptions cutanées."
+   ],
+   [
+    null,
+    "Les effets indésirables identifiés dans les études cliniques et depuis la commercialisation de l’amoxicilline sont mentionnés ci-dessous selon la classification MedDRA par système-organe."
+   ],
+   [
+    null,
+    "La terminologie suivante est utilisée pour classer les effets indésirables en fonction de leur fréquence :"
+   ],
+   [
+    "reins",
+    "* La fréquence des ces EI a été déterminée d’après les données des études cliniques portant sur un total d’environ 6 000 patients adultes et pédiatriques sous amoxicilline."
+   ]
+  ],
+  "fin": true,
+  "perdus": [
+   "etre",
+   "peut"
+  ]
+ },
+ {
+  "cis": "68416845",
+  "nom": "LEVOTHYROX 100 microgrammes, comprimé sécable",
+  "effets": [],
+  "cote": [
+   [
+    null,
+    "· Aggravation de toute cardiopathie (insuffisance cardiaque, angor, troubles du rythme...)."
+   ],
+   [
+    null,
+    "· Des signes d’hyperthyroïdie, tels que tachycardie, tremblements, troubles du rythme cardiaque, insomnie, excitabilité, élévation de la température, sueurs, amaigrissement rapide, diarrhée, doivent faire pratiquer un dosage hormonal, diminuer ou interrompre pendant plusieurs jours le traitement qui sera repris ensuite à doses plus faibles."
+   ],
+   [
+    null,
+    "· Chez l’enfant, possibilité d’hypercalciurie."
+   ],
+   [
+    null,
+    "· Des réactions d’hypersensibilité, aux excipients et/ou à la substance active, ont été rapportées. Les signes et symptômes les plus fréquents sont : éruption cutanée, urticaire, prurit, angio-œdème, dyspnée, érythème."
+   ]
+  ],
+  "fin": true,
+  "perdus": []
+ },
+ {
+  "cis": "69902323",
+  "nom": "TAHOR 20 mg, comprimé pelliculé",
+  "effets": [
+   {
+    "organe": "infections",
+    "frequence": "frequent",
+    "effet": "nasopharyngite"
+   },
+   {
+    "organe": "sang",
+    "frequence": "rare",
+    "effet": "thrombocytopénie"
+   },
+   {
+    "organe": "immunite",
+    "frequence": "frequent",
+    "effet": "réactions allergiques"
+   },
+   {
+    "organe": "immunite",
+    "frequence": "tres rare",
+    "effet": "anaphylaxie"
+   },
+   {
+    "organe": "metabolisme",
+    "frequence": "frequent",
+    "effet": "hyperglycémie"
+   },
+   {
+    "organe": "metabolisme",
+    "frequence": "peu frequent",
+    "effet": "hypoglycémie"
+   },
+   {
+    "organe": "metabolisme",
+    "frequence": "peu frequent",
+    "effet": "prise de poids"
+   },
+   {
+    "organe": "metabolisme",
+    "frequence": "peu frequent",
+    "effet": "anorexie"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "peu frequent",
+    "effet": "cauchemars"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "peu frequent",
+    "effet": "insomnie"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "frequent",
+    "effet": "céphalées"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "peu frequent",
+    "effet": "vertiges"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "peu frequent",
+    "effet": "paresthésies"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "peu frequent",
+    "effet": "hypoesthésie"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "peu frequent",
+    "effet": "dysgueusie"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "peu frequent",
+    "effet": "amnésie"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "rare",
+    "effet": "neuropathie périphérique"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "indeterminee",
+    "effet": "myasthénie"
+   },
+   {
+    "organe": "yeux",
+    "frequence": "peu frequent",
+    "effet": "vision floue"
+   },
+   {
+    "organe": "yeux",
+    "frequence": "rare",
+    "effet": "troubles visuels"
+   },
+   {
+    "organe": "yeux",
+    "frequence": "indeterminee",
+    "effet": "myasthénie oculaire"
+   },
+   {
+    "organe": "oreilles",
+    "frequence": "peu frequent",
+    "effet": "acouphènes"
+   },
+   {
+    "organe": "oreilles",
+    "frequence": "tres rare",
+    "effet": "perte d'audition"
+   },
+   {
+    "organe": "poumons",
+    "frequence": "frequent",
+    "effet": "douleur pharyngolaryngée"
+   },
+   {
+    "organe": "poumons",
+    "frequence": "frequent",
+    "effet": "épistaxis"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "frequent",
+    "effet": "constipation"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "frequent",
+    "effet": "flatulences"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "frequent",
+    "effet": "dyspepsie"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "frequent",
+    "effet": "nausées"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "frequent",
+    "effet": "diarrhée"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "peu frequent",
+    "effet": "vomissements"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "peu frequent",
+    "effet": "douleurs abdominales hautes et basses"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "peu frequent",
+    "effet": "éructation"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "peu frequent",
+    "effet": "pancréatite"
+   },
+   {
+    "organe": "foie",
+    "frequence": "peu frequent",
+    "effet": "hépatite"
+   },
+   {
+    "organe": "foie",
+    "frequence": "rare",
+    "effet": "cholestase"
+   },
+   {
+    "organe": "foie",
+    "frequence": "tres rare",
+    "effet": "insuffisance hépatique"
+   },
+   {
+    "organe": "peau",
+    "frequence": "peu frequent",
+    "effet": "urticaire"
+   },
+   {
+    "organe": "peau",
+    "frequence": "peu frequent",
+    "effet": "éruption cutanée"
+   },
+   {
+    "organe": "peau",
+    "frequence": "peu frequent",
+    "effet": "prurit"
+   },
+   {
+    "organe": "peau",
+    "frequence": "peu frequent",
+    "effet": "alopécie"
+   },
+   {
+    "organe": "peau",
+    "frequence": "rare",
+    "effet": "œdème angioneurotique"
+   },
+   {
+    "organe": "peau",
+    "frequence": "rare",
+    "effet": "dermatose bulleuse dont érythème polymorphe"
+   },
+   {
+    "organe": "peau",
+    "frequence": "rare",
+    "effet": "syndrome de Stevens-Johnson"
+   },
+   {
+    "organe": "peau",
+    "frequence": "rare",
+    "effet": "syndrome de Lyell et réaction lichénoïde d’origine médicamenteuse"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "frequent",
+    "effet": "myalgies"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "frequent",
+    "effet": "arthralgies"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "frequent",
+    "effet": "douleur des extrémités"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "frequent",
+    "effet": "spasmes musculaires"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "frequent",
+    "effet": "gonflement des articulations"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "frequent",
+    "effet": "douleur dorsale"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "peu frequent",
+    "effet": "douleur cervicale"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "peu frequent",
+    "effet": "fatigue musculaire"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "rare",
+    "effet": "myopathie"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "rare",
+    "effet": "myosite"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "rare",
+    "effet": "rhabdomyolyse"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "rare",
+    "effet": "rupture musculaire"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "rare",
+    "effet": "tendinopathie, parfois compliquée d’une rupture"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "tres rare",
+    "effet": "syndrome lupoïde"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "indeterminee",
+    "effet": "myopathie nécrosante à médiation auto-immune (voir la rubrique 4.4)"
+   },
+   {
+    "organe": "reproduction",
+    "frequence": "tres rare",
+    "effet": "gynécomastie"
+   },
+   {
+    "organe": "vaisseaux",
+    "frequence": "rare",
+    "effet": "vascularite"
+   },
+   {
+    "organe": "general",
+    "frequence": "peu frequent",
+    "effet": "malaise"
+   },
+   {
+    "organe": "general",
+    "frequence": "peu frequent",
+    "effet": "asthénie"
+   },
+   {
+    "organe": "general",
+    "frequence": "peu frequent",
+    "effet": "douleur thoracique"
+   },
+   {
+    "organe": "general",
+    "frequence": "peu frequent",
+    "effet": "œdème périphérique"
+   },
+   {
+    "organe": "general",
+    "frequence": "peu frequent",
+    "effet": "fatigue"
+   },
+   {
+    "organe": "general",
+    "frequence": "peu frequent",
+    "effet": "pyrexie"
+   },
+   {
+    "organe": "examens",
+    "frequence": "frequent",
+    "effet": "anomalies des tests de la fonction hépatique"
+   },
+   {
+    "organe": "examens",
+    "frequence": "frequent",
+    "effet": "augmentation du taux sanguin de la créatine phosphokinase"
+   },
+   {
+    "organe": "examens",
+    "frequence": "peu frequent",
+    "effet": "leucocyturie"
+   }
+  ],
+  "cote": [
+   [
+    null,
+    "Dans les études cliniques contrôlées ayant comparé l’effet de l’atorvastatine à un placebo chez 16 066 patients (8 755 patients traités par TAHOR versus 7 311 patients recevant un placebo) traités pendant une durée moyenne de 53 semaines, 5,2 % des patients traités par atorvastatine ont arrêté le traitement en raison d’effets indésirables, contre 4,0 % des patients recevant un placebo."
+   ],
+   [
+    null,
+    "Les effets indésirables présentés ci-après sont issus d'études cliniques et de l'importante expérience acquise depuis la commercialisation de TAHOR."
+   ],
+   [
+    null,
+    "Les fréquences estimées des effets indésirables sont classées selon la convention suivante : fréquent (≥ 1/100, < 1/10) ; peu fréquent (≥ 1/1 000, < 1/100) ; rare (≥ 1/10 000, < 1/1 000) ; très rare (< 1/10 000) ; fréquence indéterminée (ne peut être estimée sur la base des données disponibles)."
+   ],
+   [
+    "examens",
+    "Comme avec les autres inhibiteurs de l’HMG-CoA réductase, des augmentations du taux sérique des transaminases ont été rapportées chez des patients recevant TAHOR. Ces modifications ont été habituellement légères et transitoires et n'ont pas nécessité d’interruption du traitement"
+   ],
+   [
+    "examens",
+    "Des augmentations cliniquement significatives (> 3 fois la limite supérieure de la normale) du taux des transaminases sériques ont été observées chez 0,8 % des patients traités par TAHOR. Ces augmentations étaient dose-dépendantes et réversibles chez tous les patients."
+   ],
+   [
+    "examens",
+    "Une augmentation du taux sérique de la créatine phosphokinase (CPK) de plus de trois fois la limite supérieure de la normale a été observée chez 2,5 % des patients sous TAHOR, proportion similaire à celle observée avec les autres inhibiteurs de l’HMG-CoA réductase au cours d’études cliniques"
+   ],
+   [
+    "examens",
+    "Des taux sériques supérieurs à dix fois la limite supérieure de la normale ont été constatés chez 0,4 % des patients traités par TAHOR (voir rubrique 4.4)."
+   ],
+   [
+    null,
+    "Population pédiatrique"
+   ],
+   [
+    null,
+    "Des enfants âgés de 10 à 17 ans traités par atorvastatine ont un profil d’effets indésirables généralement similaire à celui des patients traités par placebo ; les effets indésirables le plus fréquemment observés dans les deux groupes étaient des infections, indépendamment de l’évaluation de la causalité. Aucun effet cliniquement significatif sur la croissance et la maturation sexuelle n’a été observé au cours d’une étude de 3 ans basée sur l’évaluation de la maturation et du développement globaux, l’évaluation selon la classification de Tanner et la mesure de la taille et du poids. Le profil de sécurité et de tolérance chez les patients pédiatriques était similaire au profil de sécurité connu de l’atorvastatine chez les patients adultes."
+   ],
+   [
+    null,
+    "La base de données cliniques de pharmacovigilance comprend des données de sécurité pour 520 patients pédiatriques ayant reçu de l’atorvastatine, parmi lesquels 7 patients étaient âgés de moins de 6 ans, 121 patients étaient dans une tranche d’âge de 6 à 9 ans, et 392 patients étaient dans une tranche d’âge de 10 à 17 ans. Sur la base des données disponibles, la fréquence, le type et la sévérité des réactions indésirables sont similaires chez l’enfant et l’adulte."
+   ],
+   [
+    null,
+    "Les évènements indésirables suivants ont été rapportés avec certaines statines :"
+   ],
+   [
+    null,
+    "· Troubles sexuels."
+   ],
+   [
+    null,
+    "· Dépression."
+   ],
+   [
+    null,
+    "· Cas exceptionnels de pneumopathie interstitielle, particulièrement au cours d’un traitement à long terme (voir rubrique 4.4)."
+   ],
+   [
+    null,
+    "· Diabète : La fréquence dépend de la présence ou non de facteurs de risques (glycémie à jeun ≥ 5,6 mmol/L, IMC > 30 kg/m², augmentation du taux des triglycérides, antécédents hypertension artérielle)."
+   ]
+  ],
+  "fin": true,
+  "perdus": []
+ },
+ {
+  "cis": "63424425",
+  "nom": "METFORMINE EG 1000 mg, comprimé pelliculé sécable",
+  "effets": [
+   {
+    "organe": "metabolisme",
+    "frequence": "frequent",
+    "effet": "diminution/carence en vitamine B12 (voir rubrique 4.4)"
+   },
+   {
+    "organe": "metabolisme",
+    "frequence": "tres rare",
+    "effet": "acidose lactique (voir rubrique 4.4)"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "frequent",
+    "effet": "perturbation du goût"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "tres frequent",
+    "effet": "troubles gastro-intestinaux, notamment nausées"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "tres frequent",
+    "effet": "vomissements"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "tres frequent",
+    "effet": "diarrhée"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "tres frequent",
+    "effet": "douleurs abdominales et perte d’appétit"
+   },
+   {
+    "organe": "peau",
+    "frequence": "tres rare",
+    "effet": "réactions cutanées comme érythème"
+   },
+   {
+    "organe": "peau",
+    "frequence": "tres rare",
+    "effet": "prurit"
+   },
+   {
+    "organe": "peau",
+    "frequence": "tres rare",
+    "effet": "urticaire"
+   }
+  ],
+  "cote": [
+   [
+    null,
+    "Les effets indésirables les plus fréquents au début du traitement sont les suivants : nausées, vomissements, diarrhées, douleurs abdominales et perte d’appétit qui disparaissent spontanément dans la plupart des cas. Pour prévenir ces effets indésirables, il est recommandé de fractionner la dose de metformine en 2 ou 3 prises quotidiennes et d’augmenter progressivement les doses."
+   ],
+   [
+    null,
+    "Les effets indésirables suivants peuvent apparaître sous traitement par la metformine. La fréquence est définie de la manière suivante : très fréquent : ≥ 1/10 ; fréquent : ≥ 1/100, < 1/10 ; peu fréquent : ≥ 1/1000, < 1/100, rare : ≥ 1/10 000, < 1/1000 ; très rare : < 1/10 000."
+   ],
+   [
+    null,
+    "Au sein de chaque groupe de fréquence, les effets indésirables sont présentés suivant un ordre décroissant de gravité."
+   ],
+   [
+    "digestif",
+    "Ces effets indésirables surviennent le plus souvent lors de l’instauration du traitement, et régressent spontanément dans la plupart des cas"
+   ],
+   [
+    "digestif",
+    "Pour les prévenir, il est recommandé d’administrer la metformine en 2 ou 3 prises dans la journée, au cours ou à la fin des repas"
+   ],
+   [
+    "digestif",
+    "Une augmentation progressive de la posologie peut aussi permettre d’améliorer la tolérance gastro-intestinale."
+   ],
+   [
+    "foie",
+    "· cas isolés d’anomalies des tests de la fonction hépatique ou hépatite disparaissant à l’arrêt du traitement par la metformine."
+   ],
+   [
+    null,
+    "Population pédiatrique"
+   ],
+   [
+    null,
+    "Dans les données publiées et post-marketing ainsi que dans les études cliniques menées dans une population pédiatrique d’effectif limité, âgée de 10 à 16 ans et traitée pendant un an, les effets indésirables rapportés étaient similaires à ceux rapportés chez les adultes en termes de nature et de sévérité."
+   ]
+  ],
+  "fin": true,
+  "perdus": []
+ },
+ {
+  "cis": "69847791",
+  "nom": "XANAX 0,25 mg, comprimé sécable",
+  "effets": [
+   {
+    "organe": "hormones",
+    "frequence": "indeterminee",
+    "effet": "Hyperprolactinémie"
+   },
+   {
+    "organe": "metabolisme",
+    "frequence": "frequent",
+    "effet": "Diminution de l’appétit"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "tres frequent",
+    "effet": "Dépression"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "frequent",
+    "effet": "Etat confusionnel"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "frequent",
+    "effet": "modification de la libido"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "frequent",
+    "effet": "anxiété"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "frequent",
+    "effet": "insomnie"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "frequent",
+    "effet": "nervosité"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "peu frequent",
+    "effet": "Hallucination"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "peu frequent",
+    "effet": "colère"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "peu frequent",
+    "effet": "agitation"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "peu frequent",
+    "effet": "dépendance"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "indeterminee",
+    "effet": "Agression"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "indeterminee",
+    "effet": "comportement hostile"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "indeterminee",
+    "effet": "pensée anormale"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "indeterminee",
+    "effet": "abus"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "tres frequent",
+    "effet": "Sédation"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "tres frequent",
+    "effet": "somnolence"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "tres frequent",
+    "effet": "ataxie"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "tres frequent",
+    "effet": "perte de mémoire"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "tres frequent",
+    "effet": "dysarthrie"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "tres frequent",
+    "effet": "sensations vertigineuses"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "tres frequent",
+    "effet": "céphalées"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "frequent",
+    "effet": "Trouble de l’équilibre"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "frequent",
+    "effet": "trouble de la coordination"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "frequent",
+    "effet": "troubles de la concentration"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "frequent",
+    "effet": "tremblement"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "peu frequent",
+    "effet": "Amnésie antérograde"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "indeterminee",
+    "effet": "Déséquilibre du système nerveux autonome"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "indeterminee",
+    "effet": "dystonie"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "indeterminee",
+    "effet": "manifestations végétatives"
+   },
+   {
+    "organe": "yeux",
+    "frequence": "frequent",
+    "effet": "Vision trouble"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "tres frequent",
+    "effet": "Constipation"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "frequent",
+    "effet": "Nausée"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "peu frequent",
+    "effet": "Vomissements"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "indeterminee",
+    "effet": "Troubles gastro-intestinaux"
+   },
+   {
+    "organe": "foie",
+    "frequence": "indeterminee",
+    "effet": "Hépatite"
+   },
+   {
+    "organe": "foie",
+    "frequence": "indeterminee",
+    "effet": "fonction hépatique anormale"
+   },
+   {
+    "organe": "foie",
+    "frequence": "indeterminee",
+    "effet": "ictère"
+   },
+   {
+    "organe": "peau",
+    "frequence": "frequent",
+    "effet": "Dermatite"
+   },
+   {
+    "organe": "peau",
+    "frequence": "indeterminee",
+    "effet": "Œdème de Quincke"
+   },
+   {
+    "organe": "peau",
+    "frequence": "indeterminee",
+    "effet": "réaction de photosensibilité"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "peu frequent",
+    "effet": "Faiblesse musculaire"
+   },
+   {
+    "organe": "reins",
+    "frequence": "peu frequent",
+    "effet": "Incontinence"
+   },
+   {
+    "organe": "reins",
+    "frequence": "indeterminee",
+    "effet": "Rétention urinaire"
+   },
+   {
+    "organe": "reproduction",
+    "frequence": "frequent",
+    "effet": "Dysfonction sexuelle"
+   },
+   {
+    "organe": "reproduction",
+    "frequence": "peu frequent",
+    "effet": "Irrégularité menstruelle"
+   },
+   {
+    "organe": "general",
+    "frequence": "tres frequent",
+    "effet": "Fatigue"
+   },
+   {
+    "organe": "general",
+    "frequence": "tres frequent",
+    "effet": "irritabilité"
+   },
+   {
+    "organe": "general",
+    "frequence": "peu frequent",
+    "effet": "Syndrome de sevrage"
+   },
+   {
+    "organe": "general",
+    "frequence": "indeterminee",
+    "effet": "Œdème périphérique"
+   },
+   {
+    "organe": "examens",
+    "frequence": "frequent",
+    "effet": "Perte de poids"
+   },
+   {
+    "organe": "examens",
+    "frequence": "frequent",
+    "effet": "prise de poids"
+   },
+   {
+    "organe": "examens",
+    "frequence": "indeterminee",
+    "effet": "Augmentation de la pression intraoculaire"
+   }
+  ],
+  "cote": [
+   [
+    null,
+    "Les effets indésirables associés au traitement par l’alprazolam chez les patients participant aux études cliniques contrôlées et ceux survenus après la commercialisation sont les suivants :"
+   ],
+   [
+    null,
+    "Les effets indésirables sont en rapport avec la dose ingérée et la sensibilité individuelle du patient."
+   ],
+   [
+    null,
+    "*Effet indésirable identifié après la commercialisation."
+   ],
+   [
+    null,
+    "L’utilisation, même à doses thérapeutiques, peut favoriser la survenue d’une dépendance physique avec syndrome de sevrage ou de rebond à l’arrêt du traitement. Une dépendance psychique peut survenir."
+   ],
+   [
+    null,
+    "Des cas d’abus avec les benzodiazépines ont été rapportés (voir rubrique 4.4)."
+   ]
+  ],
+  "fin": true,
+  "perdus": [
+   "etre",
+   "peut"
+  ]
+ },
+ {
+  "cis": "60160707",
+  "nom": "DEROXAT 20 mg, comprimé pelliculé sécable",
+  "effets": [
+   {
+    "organe": "sang",
+    "frequence": "peu frequent",
+    "effet": "saignements anormaux, principalement cutanéo-muqueux (incluant des ecchymoses et des saignements d’origine gynécologique)"
+   },
+   {
+    "organe": "sang",
+    "frequence": "peu frequent",
+    "effet": "leucopénie"
+   },
+   {
+    "organe": "sang",
+    "frequence": "tres rare",
+    "effet": "thrombocytopénie"
+   },
+   {
+    "organe": "immunite",
+    "frequence": "tres rare",
+    "effet": "réactions allergiques sévères et potentiellement fatales (incluant réactions anaphylactoïdes et œdème de Quincke)"
+   },
+   {
+    "organe": "hormones",
+    "frequence": "tres rare",
+    "effet": "syndrome de sécrétion inappropriée de l’hormone anti-diurétique (SIADH)"
+   },
+   {
+    "organe": "metabolisme",
+    "frequence": "frequent",
+    "effet": "augmentation de la cholestérolémie"
+   },
+   {
+    "organe": "metabolisme",
+    "frequence": "frequent",
+    "effet": "diminution de l’appétit"
+   },
+   {
+    "organe": "metabolisme",
+    "frequence": "rare",
+    "effet": "hyponatrémie"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "frequent",
+    "effet": "somnolence"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "frequent",
+    "effet": "insomnie"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "frequent",
+    "effet": "agitation"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "frequent",
+    "effet": "rêves anormaux (y compris cauchemars)"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "peu frequent",
+    "effet": "confusion"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "peu frequent",
+    "effet": "hallucinations"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "rare",
+    "effet": "réactions maniaques"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "rare",
+    "effet": "anxiété"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "rare",
+    "effet": "dépersonnalisation"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "rare",
+    "effet": "attaques de panique"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "rare",
+    "effet": "akathisie (voir rubrique 4.4)"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "indeterminee",
+    "effet": "idées"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "indeterminee",
+    "effet": "comportements suicidaires"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "indeterminee",
+    "effet": "agression"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "indeterminee",
+    "effet": "bruxisme"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "frequent",
+    "effet": "sensations vertigineuses"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "frequent",
+    "effet": "tremblements"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "frequent",
+    "effet": "céphalées"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "frequent",
+    "effet": "difficultés de concentration"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "peu frequent",
+    "effet": "syndromes extrapyramidaux"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "rare",
+    "effet": "convulsions"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "rare",
+    "effet": "syndrome des jambes sans repos"
+   },
+   {
+    "organe": "yeux",
+    "frequence": "frequent",
+    "effet": "vision trouble"
+   },
+   {
+    "organe": "yeux",
+    "frequence": "peu frequent",
+    "effet": "mydriase (voir rubrique 4.4)"
+   },
+   {
+    "organe": "yeux",
+    "frequence": "tres rare",
+    "effet": "glaucome aigu"
+   },
+   {
+    "organe": "oreilles",
+    "frequence": "indeterminee",
+    "effet": "acouphènes"
+   },
+   {
+    "organe": "coeur",
+    "frequence": "peu frequent",
+    "effet": "tachycardie sinusale"
+   },
+   {
+    "organe": "coeur",
+    "frequence": "rare",
+    "effet": "bradycardie"
+   },
+   {
+    "organe": "vaisseaux",
+    "frequence": "peu frequent",
+    "effet": "élévations ou diminutions transitoires de la pression artérielle"
+   },
+   {
+    "organe": "vaisseaux",
+    "frequence": "peu frequent",
+    "effet": "hypotension orthostatique"
+   },
+   {
+    "organe": "poumons",
+    "frequence": "frequent",
+    "effet": "bâillements"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "tres frequent",
+    "effet": "nausées"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "frequent",
+    "effet": "constipation"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "frequent",
+    "effet": "diarrhée"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "frequent",
+    "effet": "vomissements"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "frequent",
+    "effet": "sécheresse buccale"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "tres rare",
+    "effet": "saignements gastro-intestinaux"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "indeterminee",
+    "effet": "colite microscopique"
+   },
+   {
+    "organe": "foie",
+    "frequence": "rare",
+    "effet": "élévation des enzymes hépatiques"
+   },
+   {
+    "organe": "foie",
+    "frequence": "tres rare",
+    "effet": "atteintes hépatiques (telles que hépatites, parfois associées à un ictère et/ou une insuffisance hépatocellulaire)"
+   },
+   {
+    "organe": "peau",
+    "frequence": "frequent",
+    "effet": "hypersudation"
+   },
+   {
+    "organe": "peau",
+    "frequence": "peu frequent",
+    "effet": "éruption cutanée"
+   },
+   {
+    "organe": "peau",
+    "frequence": "peu frequent",
+    "effet": "prurit"
+   },
+   {
+    "organe": "peau",
+    "frequence": "tres rare",
+    "effet": "réactions cutanées graves (y compris érythème polymorphe, syndrome de Stevens-Johnson et nécrolyse épidermique toxique ou syndrome de Lyell)"
+   },
+   {
+    "organe": "peau",
+    "frequence": "tres rare",
+    "effet": "urticaire"
+   },
+   {
+    "organe": "peau",
+    "frequence": "tres rare",
+    "effet": "réactions de photosensibilisation"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "rare",
+    "effet": "arthralgie"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "rare",
+    "effet": "myalgie"
+   },
+   {
+    "organe": "reins",
+    "frequence": "peu frequent",
+    "effet": "rétention urinaire"
+   },
+   {
+    "organe": "reins",
+    "frequence": "peu frequent",
+    "effet": "incontinence urinaire"
+   },
+   {
+    "organe": "reproduction",
+    "frequence": "tres frequent",
+    "effet": "dysfonction sexuelle"
+   },
+   {
+    "organe": "reproduction",
+    "frequence": "rare",
+    "effet": "hyperprolactinémie/galactorrhée"
+   },
+   {
+    "organe": "reproduction",
+    "frequence": "rare",
+    "effet": "troubles menstruels (incluant ménorragie, métrorragie, aménorrhée, retard de règles et règles irrégulières)"
+   },
+   {
+    "organe": "reproduction",
+    "frequence": "tres rare",
+    "effet": "priapisme"
+   },
+   {
+    "organe": "reproduction",
+    "frequence": "indeterminee",
+    "effet": "hémorragie du post-partum"
+   },
+   {
+    "organe": "general",
+    "frequence": "frequent",
+    "effet": "asthénie"
+   },
+   {
+    "organe": "general",
+    "frequence": "frequent",
+    "effet": "prise de poids"
+   },
+   {
+    "organe": "general",
+    "frequence": "tres rare",
+    "effet": "œdèmes périphériques"
+   },
+   {
+    "organe": "general",
+    "frequence": "tres rare",
+    "effet": "Symptômes de sevrage à l’arrêt du traitement"
+   },
+   {
+    "organe": "general",
+    "frequence": "frequent",
+    "effet": "sensations vertigineuses"
+   },
+   {
+    "organe": "general",
+    "frequence": "frequent",
+    "effet": "troubles sensoriels"
+   },
+   {
+    "organe": "general",
+    "frequence": "frequent",
+    "effet": "troubles du sommeil"
+   },
+   {
+    "organe": "general",
+    "frequence": "frequent",
+    "effet": "anxiété"
+   },
+   {
+    "organe": "general",
+    "frequence": "frequent",
+    "effet": "céphalées"
+   },
+   {
+    "organe": "general",
+    "frequence": "peu frequent",
+    "effet": "agitation"
+   },
+   {
+    "organe": "general",
+    "frequence": "peu frequent",
+    "effet": "nausées"
+   },
+   {
+    "organe": "general",
+    "frequence": "peu frequent",
+    "effet": "tremblements"
+   },
+   {
+    "organe": "general",
+    "frequence": "peu frequent",
+    "effet": "confusion"
+   },
+   {
+    "organe": "general",
+    "frequence": "peu frequent",
+    "effet": "hypersudation"
+   },
+   {
+    "organe": "general",
+    "frequence": "peu frequent",
+    "effet": "instabilité émotionnelle"
+   },
+   {
+    "organe": "general",
+    "frequence": "peu frequent",
+    "effet": "troubles visuels"
+   },
+   {
+    "organe": "general",
+    "frequence": "peu frequent",
+    "effet": "palpitations"
+   },
+   {
+    "organe": "general",
+    "frequence": "peu frequent",
+    "effet": "diarrhée"
+   },
+   {
+    "organe": "general",
+    "frequence": "peu frequent",
+    "effet": "irritabilité"
+   },
+   {
+    "organe": "general",
+    "frequence": "peu frequent",
+    "effet": "EFFETS INDESIRABLES AU COURS DES ESSAIS CLINIQUES PEDIATRIQUES"
+   },
+   {
+    "organe": "general",
+    "frequence": "peu frequent",
+    "effet": "Une hostilité accrue survenait en particulier chez des enfants présentant des troubles obsessionnels compulsifs et principalement chez des enfants de moins de 12 ans"
+   },
+   {
+    "organe": "general",
+    "frequence": "peu frequent",
+    "effet": "Voir rubrique 5.1 pour de plus amples informations sur les études cliniques pédiatriques"
+   }
+  ],
+  "cote": [
+   [
+    null,
+    "Certains des effets indésirables listés ci-dessous peuvent diminuer en intensité et en fréquence en cas de poursuite du traitement et ne nécessitent pas, en général, l’arrêt du traitement. Les effets indésirables sont listés ci-dessous par système organe et fréquence."
+   ],
+   [
+    null,
+    "Les fréquences sont définies comme suit : très fréquents (≥ 1/10), fréquents (≥ 1/100 à < 1/10), peu fréquents (≥ 1/1000 à < 1/100), rares (≥ 1/10000 à < 1/1000), très rares (< 1/10000), indéterminés (ne pouvant être estimés avec les données disponibles)."
+   ],
+   [
+    "metabolisme",
+    "une modification du contrôle glycémique a été rapportée chez les patients diabétiques (voir rubrique 4.4)."
+   ],
+   [
+    "metabolisme",
+    "La plupart des cas ont été décrits chez des patients âgés et sont parfois dus à un syndrome de sécrétion inappropriée de l’hormone anti-diurétique (SIADH)."
+   ],
+   [
+    "psychisme",
+    "Des cas d’idées et de comportements suicidaires ont été rapportés durant le traitement par la paroxétine ou peu après son arrêt (voir rubrique 4.4)."
+   ],
+   [
+    "psychisme",
+    "Des cas d’agression ont été observés lors de l’expérience après la mise sur le marché."
+   ],
+   [
+    "psychisme",
+    "Ces symptômes peuvent également être dus à la pathologie sous-jacente."
+   ],
+   [
+    "nerfs",
+    "syndrome sérotoninergique (les symptômes peuvent inclure agitation, confusion, hypersudation, hallucinations, hyperréflexie, myoclonie, frissons, tachycardie et tremblements)."
+   ],
+   [
+    "nerfs",
+    "Des syndromes extra-pyramidaux incluant des dyskinésies bucco-faciales ont été rapportés chez des patients ayant parfois des mouvements anormaux sous-jacents ou chez des patients traités par des neuroleptiques."
+   ],
+   [
+    "vaisseaux",
+    "Des cas d’élévations ou de diminutions transitoires de la pression artérielle ont été rapportés à la suite d’un traitement par la paroxétine, habituellement chez des patients ayant une hypertension artérielle ou une anxiété pré-existantes."
+   ],
+   [
+    "foie",
+    "Des cas d’élévation d’enzymes hépatiques ont été rapportés"
+   ],
+   [
+    "foie",
+    "Très rarement, des cas d’hépatites, parfois associées à un ictère et/ou une insuffisance hépatocellulaire ont été rapportés après la commercialisation de la paroxétine"
+   ],
+   [
+    "foie",
+    "En cas d’élévation prolongée des résultats des tests de la fonction hépatique, l’arrêt du traitement doit être envisagé."
+   ],
+   [
+    "muscles",
+    "Des études épidémiologiques, menées principalement chez des patients âgés de 50 ans et plus, indiquent une augmentation du risque de fractures chez les patients qui prennent des ISRS et des antidépresseurs tricycliques"
+   ],
+   [
+    "muscles",
+    "Le mécanisme entraînant ce risque n’est pas connu."
+   ],
+   [
+    "reproduction",
+    "Des hémorragies du post-partum ont été signalées pour la classe thérapeutique des ISRS/INSRS (voir rubriques 4.4 et 4.6)."
+   ],
+   [
+    "general",
+    "L’arrêt du traitement par la paroxétine, particulièrement quand il est brutal, entraîne fréquemment des symptômes de sevrage"
+   ],
+   [
+    "general",
+    "Ont été observés : sensations vertigineuses, troubles sensoriels (incluant paresthésies et sensations à type de décharges électriques et acouphènes), troubles du sommeil (incluant rêves intenses), agitation ou anxiété, nausées, tremblements, confusion, hypersudation, céphalées, diarrhée, palpitations, instabilité émotionnelle, irritabilité et troubles visuels."
+   ],
+   [
+    "general",
+    "Généralement, ces effets sont d’intensité légère à modérée et spontanément résolutifs ; cependant, chez certains patients, ils peuvent être sévères et/ou prolongés"
+   ],
+   [
+    "general",
+    "Il est donc recommandé de diminuer progressivement les doses de paroxétine lorsque le traitement n’est plus nécessaire (voir rubriques 4.2 et 4.4)."
+   ],
+   [
+    "general",
+    "Les évènements indésirables suivants ont été observés : une augmentation des comportements suicidaires (y compris des tentatives de suicides et des pensées suicidaires), des comportements auto-agressifs et une hostilité plus importante."
+   ],
+   [
+    "general",
+    "Des pensées suicidaires et des tentatives de suicide ont été principalement observées dans le cadre d’études cliniques portant sur des adolescents présentant un trouble dépressif majeur"
+   ],
+   [
+    "general",
+    "Autres évènements observés : diminution de l’appétit, tremblements, transpiration excessive, hyperkinésie, agitation, labilité émotionnelle (y compris pleurs et humeur fluctuante), évènements indésirables en relation avec des saignements, principalement au niveau de la peau et des muqueuses."
+   ],
+   [
+    "general",
+    "Les évènements observés après l’arrêt / la diminution de la paroxétine sont les suivants : labilité émotionnelle (y compris pleurs, modifications de l’humeur, auto-agressivité, pensées suicidaires et tentatives de suicide), nervosité, sensations vertigineuses, nausées et douleurs abdominales (voir rubrique 4.4)."
+   ]
+  ],
+  "fin": true,
+  "perdus": []
+ },
+ {
+  "cis": "60807297",
+  "nom": "CETIRIZINE EG 10 mg, comprimé pelliculé sécable",
+  "effets": [
+   {
+    "organe": "sang",
+    "frequence": "tres rare",
+    "effet": "thrombocytopénie"
+   },
+   {
+    "organe": "immunite",
+    "frequence": "rare",
+    "effet": "hypersensibilité"
+   },
+   {
+    "organe": "immunite",
+    "frequence": "tres rare",
+    "effet": "choc anaphylactique"
+   },
+   {
+    "organe": "metabolisme",
+    "frequence": "indeterminee",
+    "effet": "augmentation de l’appétit"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "peu frequent",
+    "effet": "agitation"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "rare",
+    "effet": "agressivité"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "rare",
+    "effet": "confusion"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "rare",
+    "effet": "dépression"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "rare",
+    "effet": "hallucination"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "rare",
+    "effet": "insomnie"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "tres rare",
+    "effet": "tics"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "indeterminee",
+    "effet": "idées suicidaires"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "indeterminee",
+    "effet": "cauchemars"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "peu frequent",
+    "effet": "paresthésie"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "rare",
+    "effet": "convulsions"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "tres rare",
+    "effet": "dysgueusie"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "tres rare",
+    "effet": "syncope"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "tres rare",
+    "effet": "tremblements"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "tres rare",
+    "effet": "dystonie"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "tres rare",
+    "effet": "dyskinésie"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "indeterminee",
+    "effet": "amnésie"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "indeterminee",
+    "effet": "troubles de la mémoire"
+   },
+   {
+    "organe": "yeux",
+    "frequence": "tres rare",
+    "effet": "troubles de l'accommodation"
+   },
+   {
+    "organe": "yeux",
+    "frequence": "tres rare",
+    "effet": "vision floue"
+   },
+   {
+    "organe": "yeux",
+    "frequence": "tres rare",
+    "effet": "crises oculogyres"
+   },
+   {
+    "organe": "oreilles",
+    "frequence": "indeterminee",
+    "effet": "vertige"
+   },
+   {
+    "organe": "coeur",
+    "frequence": "rare",
+    "effet": "tachycardie"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "peu frequent",
+    "effet": "diarrhée"
+   },
+   {
+    "organe": "foie",
+    "frequence": "rare",
+    "effet": "anomalie du bilan hépatique (augmentation des enzymes hépatiques: transaminases, phosphatases alcalines, gamma-GT et bilirubine)"
+   },
+   {
+    "organe": "peau",
+    "frequence": "peu frequent",
+    "effet": "prurit"
+   },
+   {
+    "organe": "peau",
+    "frequence": "peu frequent",
+    "effet": "éruption cutanée"
+   },
+   {
+    "organe": "peau",
+    "frequence": "rare",
+    "effet": "urticaire"
+   },
+   {
+    "organe": "peau",
+    "frequence": "tres rare",
+    "effet": "œdème angioneurotique"
+   },
+   {
+    "organe": "peau",
+    "frequence": "tres rare",
+    "effet": "érythème pigmenté fixe"
+   },
+   {
+    "organe": "peau",
+    "frequence": "indeterminee",
+    "effet": "pustulose exanthématique aiguë généralisée"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "indeterminee",
+    "effet": "arthralgie"
+   },
+   {
+    "organe": "reins",
+    "frequence": "tres rare",
+    "effet": "dysurie"
+   },
+   {
+    "organe": "reins",
+    "frequence": "tres rare",
+    "effet": "énurésie"
+   },
+   {
+    "organe": "reins",
+    "frequence": "indeterminee",
+    "effet": "rétention urinaire"
+   },
+   {
+    "organe": "general",
+    "frequence": "peu frequent",
+    "effet": "asthénie"
+   },
+   {
+    "organe": "general",
+    "frequence": "peu frequent",
+    "effet": "malaise"
+   },
+   {
+    "organe": "general",
+    "frequence": "rare",
+    "effet": "œdème"
+   },
+   {
+    "organe": "general",
+    "frequence": "indeterminee",
+    "effet": "syndrome de sevrage, y compris prurit et démangeaisons"
+   },
+   {
+    "organe": "examens",
+    "frequence": "rare",
+    "effet": "prise de poids"
+   }
+  ],
+  "cote": [
+   [
+    null,
+    "Essais cliniques"
+   ],
+   [
+    null,
+    "Synthèse"
+   ],
+   [
+    null,
+    "Des effets indésirables sans gravité sur le système nerveux central, incluant somnolence, fatigue, sensations vertigineuses et céphalées ont été observés au cours des essais cliniques réalisés avec la cétirizine à la dose recommandée. Dans quelques cas, un effet paradoxal de stimulation du système nerveux central a été observé."
+   ],
+   [
+    null,
+    "Malgré un effet antagoniste sélectif des récepteurs H1 périphériques et une relativement faible activité anticholinergique, des cas isolés de difficulté mictionnelle, de problèmes d'accommodation et de sécheresse buccale ont été rapportés."
+   ],
+   [
+    null,
+    "Des cas d'anomalies de la fonction hépatique avec augmentation des enzymes hépatiques associée à une augmentation de la bilirubine ont été rapportés. Les anomalies ont régressé dans la plupart des cas avec l'arrêt du traitement par le dichlorhydrate de cétirizine."
+   ],
+   [
+    null,
+    "Liste des effets indésirables"
+   ],
+   [
+    null,
+    "Plus de 3200 sujets exposés à la cétirizine ont été inclus dans les essais cliniques contrôlés en double aveugle comparant la cétirizine à la posologie recommandée de 10 mg par jour, au placebo ou à d'autres antihistaminiques, pour lesquels des données quantifiées de tolérance sont disponibles."
+   ],
+   [
+    null,
+    "Les effets indésirables rapportés sous cétirizine 10 mg pour l’ensemble de cette population au cours des essais contrôlés versus placebo avec une incidence de 1,0% ou plus, ont été les suivants:"
+   ],
+   [
+    null,
+    "[tableau comparé au placebo] Effet indésirable (WHO-ART) | Cétirizine 10 mg (n = 3260) | Placebo (n = 3061)"
+   ],
+   [
+    null,
+    "[tableau comparé au placebo] Troubles généraux et anomalies au site d’administration |  | "
+   ],
+   [
+    null,
+    "[tableau comparé au placebo] Fatigue | 1,63% | 0,95%"
+   ],
+   [
+    null,
+    "[tableau comparé au placebo] Affections du système nerveux |  | "
+   ],
+   [
+    null,
+    "[tableau comparé au placebo] Sensations vertigineuses | 1,10% | 0,98%"
+   ],
+   [
+    null,
+    "[tableau comparé au placebo] Céphalées | 7,42% | 8,07%"
+   ],
+   [
+    null,
+    "[tableau comparé au placebo] Affections gastro-intestinales |  | "
+   ],
+   [
+    null,
+    "[tableau comparé au placebo] Douleur abdominale | 0,98% | 1,08%"
+   ],
+   [
+    null,
+    "[tableau comparé au placebo] Sécheresse buccale | 2,09% | 0,82%"
+   ],
+   [
+    null,
+    "[tableau comparé au placebo] Nausées | 1,07% | 1,14%"
+   ],
+   [
+    null,
+    "[tableau comparé au placebo] Affections psychiatriques |  | "
+   ],
+   [
+    null,
+    "[tableau comparé au placebo] Somnolence | 9,63% | 5,00%"
+   ],
+   [
+    null,
+    "[tableau comparé au placebo] Affections respiratoires, thoraciques et médiastinales |  | "
+   ],
+   [
+    null,
+    "[tableau comparé au placebo] Pharyngite | 1,29% | 1,34%"
+   ],
+   [
+    null,
+    "La somnolence était statistiquement plus fréquente que sous placebo, mais d'intensité légère à modérée dans la majorité des cas. Des tests objectifs, validés par d'autres études, ont montré, chez le jeune volontaire sain, que les activités quotidiennes habituelles ne sont pas affectées à la dose journalière recommandée."
+   ],
+   [
+    null,
+    "Population pédiatrique"
+   ],
+   [
+    null,
+    "Les effets indésirables rapportés avec une incidence de 1% ou plus chez les enfants âgés de 6 mois à 12 ans inclus dans les essais cliniques contrôlés versus placebo sont les suivants :"
+   ],
+   [
+    null,
+    "[tableau comparé au placebo] Effet indésirable (WHO-ART) | Cétirizine 10 mg (n = 1656) | Placebo (n = 1294)"
+   ],
+   [
+    null,
+    "[tableau comparé au placebo] Affections gastro-intestinales |  | "
+   ],
+   [
+    null,
+    "[tableau comparé au placebo] Diarrhée | 1,0% | 0,6%"
+   ],
+   [
+    null,
+    "[tableau comparé au placebo] Affections psychiatriques |  | "
+   ],
+   [
+    null,
+    "[tableau comparé au placebo] Somnolence | 1,8% | 1,4%"
+   ],
+   [
+    null,
+    "[tableau comparé au placebo] Affections respiratoires, thoraciques et médiastinales |  | "
+   ],
+   [
+    null,
+    "[tableau comparé au placebo] Rhinite | 1,4% | 1,1%"
+   ],
+   [
+    null,
+    "[tableau comparé au placebo] Troubles généraux et anomalies au site d’administration |  | "
+   ],
+   [
+    null,
+    "[tableau comparé au placebo] Fatigue | 1,0% | 0,3%"
+   ],
+   [
+    null,
+    "Effets indésirables rapportés depuis la commercialisation"
+   ],
+   [
+    null,
+    "En plus des effets indésirables rapportés au cours des essais cliniques et listés ci-dessus, les effets indésirables suivants ont été rapportés depuis la commercialisation du produit."
+   ],
+   [
+    null,
+    "Les effets indésirables sont décrits selon la convention MedDRA des classes de systèmes d’organes et par une estimation de leur fréquence depuis la commercialisation."
+   ],
+   [
+    null,
+    "Les fréquences sont définies de la manière suivante : très fréquent (≥ 1/10) ; fréquent (≥ 1/100, < 1/10) ; peu fréquent (≥ 1/1000, < 1/100) ; rare (≥ 1/10 000, < 1/1000) ; très rare (< 1/10 000) ; fréquence indéterminée (ne peut être estimée sur la base des données disponibles)."
+   ],
+   [
+    null,
+    "Description de certains effets indésirables"
+   ],
+   [
+    null,
+    "Des cas de prurit (démangeaisons intenses) et/ou d’urticaire ont été rapportés après l’arrêt du traitement par cétirizine."
+   ]
+  ],
+  "fin": true,
+  "perdus": []
+ },
+ {
+  "cis": "63226984",
+  "nom": "SOLUPRED 20 mg, comprimé orodispersible",
+  "effets": [
+   {
+    "organe": "infections",
+    "frequence": "indeterminee",
+    "effet": "augmentation de la sensibilité aux infections"
+   },
+   {
+    "organe": "immunite",
+    "frequence": "indeterminee",
+    "effet": "hypersensibilité"
+   },
+   {
+    "organe": "hormones",
+    "frequence": "indeterminee",
+    "effet": "syndrome de Cushing"
+   },
+   {
+    "organe": "hormones",
+    "frequence": "indeterminee",
+    "effet": "déficit en hormone adrénocorticotrope"
+   },
+   {
+    "organe": "hormones",
+    "frequence": "indeterminee",
+    "effet": "déficit ou insuffisance surrénalienne"
+   },
+   {
+    "organe": "hormones",
+    "frequence": "indeterminee",
+    "effet": "atrophie surrénalienne"
+   },
+   {
+    "organe": "hormones",
+    "frequence": "indeterminee",
+    "effet": "manifestation d'un diabète latent"
+   },
+   {
+    "organe": "hormones",
+    "frequence": "indeterminee",
+    "effet": "retard de croissance chez l'enfant"
+   },
+   {
+    "organe": "hormones",
+    "frequence": "indeterminee",
+    "effet": "syndrome de sevrage aux corticoïdes"
+   },
+   {
+    "organe": "metabolisme",
+    "frequence": "indeterminee",
+    "effet": "hypokaliémie"
+   },
+   {
+    "organe": "metabolisme",
+    "frequence": "indeterminee",
+    "effet": "alcalose métabolique"
+   },
+   {
+    "organe": "metabolisme",
+    "frequence": "indeterminee",
+    "effet": "rétention hydrosodée"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "frequent",
+    "effet": "humeur euphorique"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "frequent",
+    "effet": "insomnie"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "frequent",
+    "effet": "agitation (nervosité)"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "rare",
+    "effet": "accès d'allure maniaque"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "rare",
+    "effet": "états confusionnels ou confuso-oniriques"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "indeterminee",
+    "effet": "état dépressif à l'arrêt du traitement"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "indeterminee",
+    "effet": "augmentation de la pression intracrânienne avec œdème papillaire (hypertension intracrânienne idiopathique) généralement après l'arrêt du traitement"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "indeterminee",
+    "effet": "convulsions (voie systémique ou intrathécale)"
+   },
+   {
+    "organe": "yeux",
+    "frequence": "indeterminee",
+    "effet": "vision floue"
+   },
+   {
+    "organe": "yeux",
+    "frequence": "indeterminee",
+    "effet": "glaucome et cataractes (y compris sous-capsulaire)"
+   },
+   {
+    "organe": "yeux",
+    "frequence": "indeterminee",
+    "effet": "choriorétinopathies"
+   },
+   {
+    "organe": "coeur",
+    "frequence": "indeterminee",
+    "effet": "insuffisance cardiaque congestive"
+   },
+   {
+    "organe": "coeur",
+    "frequence": "indeterminee",
+    "effet": "cardiomyopathies hypertrophiques chez les nourrissons prématurés"
+   },
+   {
+    "organe": "vaisseaux",
+    "frequence": "indeterminee",
+    "effet": "hypertension"
+   },
+   {
+    "organe": "peau",
+    "frequence": "indeterminee",
+    "effet": "atrophie cutanée"
+   },
+   {
+    "organe": "peau",
+    "frequence": "indeterminee",
+    "effet": "acné"
+   },
+   {
+    "organe": "peau",
+    "frequence": "indeterminee",
+    "effet": "purpura"
+   },
+   {
+    "organe": "peau",
+    "frequence": "indeterminee",
+    "effet": "ecchymose"
+   },
+   {
+    "organe": "peau",
+    "frequence": "indeterminee",
+    "effet": "hypertrichose"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "indeterminee",
+    "effet": "ostéonécrose des têtes fémorales et humérales, et du genou"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "indeterminee",
+    "effet": "atrophie musculaire précédée par une faiblesse musculaire (augmentation du catabolisme protidique)"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "indeterminee",
+    "effet": "ostéoporose"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "indeterminee",
+    "effet": "fractures vertébrales par compression"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "indeterminee",
+    "effet": "fractures pathologiques des os longs"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "indeterminee",
+    "effet": "ruptures tendineuses"
+   },
+   {
+    "organe": "reins",
+    "frequence": "indeterminee",
+    "effet": "crise rénale sclérodermique"
+   },
+   {
+    "organe": "reproduction",
+    "frequence": "indeterminee",
+    "effet": "menstruations irrégulières"
+   },
+   {
+    "organe": "general",
+    "frequence": "indeterminee",
+    "effet": "retard de cicatrisation"
+   },
+   {
+    "organe": "examens",
+    "frequence": "indeterminee",
+    "effet": "diminution de la tolérance au glucose"
+   },
+   {
+    "organe": "examens",
+    "frequence": "indeterminee",
+    "effet": "augmentation de la pression intraoculaire"
+   },
+   {
+    "organe": "blessures",
+    "frequence": "indeterminee",
+    "effet": "contusion"
+   }
+  ],
+  "cote": [
+   [
+    null,
+    "Les effets indésirables sont répertoriés par classe de systèmes d'organes et peuvent survenir aux fréquences suivantes : Très fréquent (≥ 1/10), fréquent (≥ 1/100, < 1/10), peu fréquent (≥ 1/1 000, < 1/100), rare (≥ 1/10 000, < 1/1 000), très rare (< 1/10 000) et fréquence indéterminée (ne peut être estimée sur la base des données disponibles)."
+   ],
+   [
+    null,
+    "Les effets indésirables sont surtout à craindre à doses importantes ou lors d'un traitement prolongé sur plusieurs mois."
+   ],
+   [
+    "tumeurs",
+    "crises de phéochromocytome, des cas de syndrome de lyse tumorale ont été rapportés chez les patients présentant des hémopathies malignes (voir rubrique 4.4)"
+   ],
+   [
+    "digestif",
+    "ulcères gastroduodénaux, ulcère de l’intestin grêle, perforations et hémorragies digestives ; des pancréatites aiguës ont été signalées, surtout chez l'enfant"
+   ],
+   [
+    null,
+    "effet de la classe des corticostéroïdes – Voir rubrique 4.4 « Mises en garde spéciales et précautions d'emploi »"
+   ],
+   [
+    null,
+    "dans quelques cas exceptionnels, des ruptures tendineuses ont été décrites, notamment en cas d'administration concomitante de fluoroquinolones."
+   ],
+   [
+    null,
+    "crise rénale sclérodermique"
+   ],
+   [
+    null,
+    "qui est parfois permanent."
+   ],
+   [
+    null,
+    "Description des effets indésirables sélectionnés :"
+   ],
+   [
+    null,
+    "Crise rénale sclérodermique :"
+   ],
+   [
+    null,
+    "Le nombre d’occurrences d’une crise rénale sclérodermique varie parmi les différentes sous-populations. Le risque le plus élevé a été observé chez les patients souffrant de sclérose systémique diffuse. Le risque le plus faible a été observé chez les patients atteints de sclérose systémique limitée (2 %) et de sclérose systémique juvénile (1 %)."
+   ]
+  ],
+  "fin": true,
+  "perdus": []
+ },
+ {
+  "cis": "61644643",
+  "nom": "TRAMADOL BIOGARAN 50 mg, gélule",
+  "effets": [
+   {
+    "organe": "immunite",
+    "frequence": "rare",
+    "effet": "réactions allergiques (par exemple, dyspnée, bronchospasme, sifflement, œdème de Quincke) et anaphylaxie"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "rare",
+    "effet": "hallucinations"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "rare",
+    "effet": "confusion"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "rare",
+    "effet": "troubles du sommeil"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "rare",
+    "effet": "délire"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "rare",
+    "effet": "anxiété et cauchemars"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "tres frequent",
+    "effet": "vertiges"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "frequent",
+    "effet": "céphalées"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "frequent",
+    "effet": "somnolence"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "rare",
+    "effet": "paresthésie"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "rare",
+    "effet": "tremblements"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "rare",
+    "effet": "convulsions"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "rare",
+    "effet": "contractions musculaires involontaires"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "rare",
+    "effet": "anomalie de la coordination"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "rare",
+    "effet": "syncope"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "rare",
+    "effet": "trouble de l’élocution"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "indeterminee",
+    "effet": "pertes de connaissance"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "indeterminee",
+    "effet": "syndrome sérotoninergique"
+   },
+   {
+    "organe": "metabolisme",
+    "frequence": "rare",
+    "effet": "modification de l’appétit"
+   },
+   {
+    "organe": "metabolisme",
+    "frequence": "indeterminee",
+    "effet": "hypoglycémie"
+   },
+   {
+    "organe": "yeux",
+    "frequence": "rare",
+    "effet": "myosis"
+   },
+   {
+    "organe": "yeux",
+    "frequence": "rare",
+    "effet": "vision floue"
+   },
+   {
+    "organe": "yeux",
+    "frequence": "rare",
+    "effet": "mydriase"
+   },
+   {
+    "organe": "coeur",
+    "frequence": "peu frequent",
+    "effet": "effets sur la régulation cardiovasculaire (palpitations, tachycardie)"
+   },
+   {
+    "organe": "coeur",
+    "frequence": "rare",
+    "effet": "bradycardie"
+   },
+   {
+    "organe": "vaisseaux",
+    "frequence": "peu frequent",
+    "effet": "effets sur la régulation cardiovasculaire (hypotension artérielle orthostatique ou collapsus cardiovasculaire)"
+   },
+   {
+    "organe": "poumons",
+    "frequence": "rare",
+    "effet": "dépression respiratoire"
+   },
+   {
+    "organe": "poumons",
+    "frequence": "rare",
+    "effet": "dyspnée"
+   },
+   {
+    "organe": "poumons",
+    "frequence": "indeterminee",
+    "effet": "hoquet"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "tres frequent",
+    "effet": "nausées"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "frequent",
+    "effet": "constipation"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "frequent",
+    "effet": "sécheresse de la bouche"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "frequent",
+    "effet": "vomissements"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "peu frequent",
+    "effet": "haut-le-cœur"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "peu frequent",
+    "effet": "inconfort gastro-intestinal (sensation de pesanteur gastrique, flatulences)"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "peu frequent",
+    "effet": "diarrhées"
+   },
+   {
+    "organe": "peau",
+    "frequence": "frequent",
+    "effet": "hyperhidrose"
+   },
+   {
+    "organe": "peau",
+    "frequence": "peu frequent",
+    "effet": "réactions cutanées (par exemple, prurit, éruption cutanée, urticaire)"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "rare",
+    "effet": "faiblesse musculaire"
+   },
+   {
+    "organe": "reins",
+    "frequence": "rare",
+    "effet": "troubles mictionnels (dysurie et rétention urinaire)"
+   },
+   {
+    "organe": "general",
+    "frequence": "frequent",
+    "effet": "asthénie"
+   },
+   {
+    "organe": "examens",
+    "frequence": "rare",
+    "effet": "augmentation de la pression artérielle"
+   }
+  ],
+  "cote": [
+   [
+    null,
+    "Les effets indésirables les plus fréquemment rapportés sont des nausées et des vertiges qui sont observés chez plus de 10 % des patients."
+   ],
+   [
+    null,
+    "Les fréquences sont définies comme suit :"
+   ],
+   [
+    null,
+    "· Très fréquent : ≥ 1/10 ;"
+   ],
+   [
+    null,
+    "· Fréquent : ≥ 1/100 à < 1/10 ;"
+   ],
+   [
+    null,
+    "· Peu fréquent : ≥ 1/1000 à < 1/100 ;"
+   ],
+   [
+    null,
+    "· Rare : ≥ 1/10 000 à < 1/1000 ;"
+   ],
+   [
+    null,
+    "· Très rare : < 1/10 000 ;"
+   ],
+   [
+    null,
+    "· Fréquence indéterminée : ne peut pas être estimée à partir des données disponibles."
+   ],
+   [
+    "psychisme",
+    "On peut également observer après l’administration de TRAMADOL BIOGARAN différents effets secondaires psychiques dont l’intensité et la nature varient d’un patient à l’autre (en fonction de la réactivité individuelle et de la durée du traitement)"
+   ],
+   [
+    "psychisme",
+    "On peut aussi observer des troubles de l'humeur (habituellement une exaltation, occasionnellement une dysphorie), des modifications de l'activité (habituellement diminution de l'activité, occasionnellement un accroissement) et des modifications des capacités cognitive et sensorielle (par exemple, la capacité décisionnelle, des troubles de la perception)."
+   ],
+   [
+    "psychisme",
+    "Des cas d’abus et de dépendance ont été rapportés ainsi que des cas de syndrome de sevrage."
+   ],
+   [
+    "psychisme",
+    "Des symptômes de sevrage, analogues à ceux notés lors d'un sevrage aux opiacés, peuvent survenir tels que agitation, anxiété, nervosité, insomnie, hyperkinésie, tremblements et symptômes gastro‑intestinaux."
+   ],
+   [
+    "psychisme",
+    "D’autres symptômes de sevrage ont été très rarement rapportés, incluant : attaque de panique, anxiété sévère, hallucinations, paresthésies, acouphènes, autres troubles du SNC (comme par exemple confusion, délire, dépersonnalisation, déréalisation, paranoïa)."
+   ],
+   [
+    "nerfs",
+    "Des convulsions sont survenues principalement après administration de doses élevées de tramadol ou après un traitement concomitant par des médicaments qui peuvent abaisser le seuil convulsivant (voir rubriques 4.4 et 4.5)."
+   ],
+   [
+    "coeur",
+    "Ces effets indésirables peuvent survenir en particulier après une administration intraveineuse et chez les patients soumis à un stress physique."
+   ],
+   [
+    "vaisseaux",
+    "Ces effets indésirables peuvent survenir en particulier après une administration intraveineuse et chez les patients soumis à un stress physique."
+   ],
+   [
+    "poumons",
+    "Une dépression respiratoire peut survenir, si les doses administrées dépassent largement les doses recommandées et si d'autres médicaments dépresseurs centraux sont administrés de façon concomitante (voir rubrique 4.5)."
+   ],
+   [
+    "poumons",
+    "L'aggravation d'un asthme a été également signalée, bien qu'une relation de causalité n'ait pas été établie."
+   ],
+   [
+    "foie",
+    "Dans quelques cas isolés, une augmentation des enzymes hépatiques a été rapportée lors de l'utilisation thérapeutique du tramadol."
+   ],
+   [
+    null,
+    "L’utilisation répétée de TRAMADOL BIOGARAN peut entraîner une dépendance aux médicaments (pharmacodépendance), même aux doses thérapeutiques. Le risque de pharmacodépendance peut varier en fonction des facteurs de risque individuels du patient, de la posologie et de la durée du traitement par opioïdes (voir rubrique 4.4)."
+   ]
+  ],
+  "fin": true,
+  "perdus": []
+ },
+ {
+  "cis": "65606743",
+  "nom": "LASILIX 40 mg, comprimé sécable",
+  "effets": [
+   {
+    "organe": "oreilles",
+    "frequence": "peu frequent",
+    "effet": "Troubles auditifs"
+   },
+   {
+    "organe": "oreilles",
+    "frequence": "peu frequent",
+    "effet": "Surdité* (pouvant être irréversible)"
+   },
+   {
+    "organe": "oreilles",
+    "frequence": "rare",
+    "effet": "Acouphènes"
+   },
+   {
+    "organe": "peau",
+    "frequence": "peu frequent",
+    "effet": "Réactions cutanées d’origine allergique ou non"
+   },
+   {
+    "organe": "peau",
+    "frequence": "peu frequent",
+    "effet": "prurit"
+   },
+   {
+    "organe": "peau",
+    "frequence": "peu frequent",
+    "effet": "urticaire"
+   },
+   {
+    "organe": "peau",
+    "frequence": "peu frequent",
+    "effet": "réactions parfois bulleuses"
+   },
+   {
+    "organe": "peau",
+    "frequence": "peu frequent",
+    "effet": "pemphigoïde bulleuse/ pemphigoïde de Lever"
+   },
+   {
+    "organe": "peau",
+    "frequence": "peu frequent",
+    "effet": "purpura"
+   },
+   {
+    "organe": "peau",
+    "frequence": "peu frequent",
+    "effet": "photosensibilisation"
+   },
+   {
+    "organe": "peau",
+    "frequence": "peu frequent",
+    "effet": "érythème polymorphe"
+   },
+   {
+    "organe": "peau",
+    "frequence": "indeterminee",
+    "effet": "Syndrome de Stevens-Johnson"
+   },
+   {
+    "organe": "peau",
+    "frequence": "indeterminee",
+    "effet": "syndrome de Lyell"
+   },
+   {
+    "organe": "peau",
+    "frequence": "indeterminee",
+    "effet": "pustulose exanthématique aiguë généralisée (PEAG)"
+   },
+   {
+    "organe": "peau",
+    "frequence": "indeterminee",
+    "effet": "syndrome d’hypersensibilité médicamenteuse avec manifestations systémiques (syndrome de DRESS)"
+   },
+   {
+    "organe": "peau",
+    "frequence": "indeterminee",
+    "effet": "réactions lichénoïdes"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "indeterminee",
+    "effet": "Rhabdomyolyse"
+   },
+   {
+    "organe": "reins",
+    "frequence": "frequent",
+    "effet": "Diurèse"
+   },
+   {
+    "organe": "reins",
+    "frequence": "rare",
+    "effet": "Néphropathie interstitielle"
+   },
+   {
+    "organe": "reins",
+    "frequence": "indeterminee",
+    "effet": "Rétention d’urine"
+   },
+   {
+    "organe": "reins",
+    "frequence": "indeterminee",
+    "effet": "néphrocalcinose"
+   },
+   {
+    "organe": "reins",
+    "frequence": "indeterminee",
+    "effet": "lithiases intrarénales"
+   },
+   {
+    "organe": "immunite",
+    "frequence": "rare",
+    "effet": "Réactions anaphylactiques et/ou anaphylactoïdes"
+   },
+   {
+    "organe": "immunite",
+    "frequence": "indeterminee",
+    "effet": "Exacerbation ou activation d’un lupus érythémateux disséminé"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "frequent",
+    "effet": "Encéphalopathie hépatique"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "rare",
+    "effet": "Paresthésie"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "indeterminee",
+    "effet": "Vertiges"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "indeterminee",
+    "effet": "évanouissements et pertes de conscience céphalées"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "peu frequent",
+    "effet": "Nausée"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "rare",
+    "effet": "Vomissement"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "rare",
+    "effet": "diarrhée"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "tres rare",
+    "effet": "Pancréatite aiguë"
+   },
+   {
+    "organe": "sang",
+    "frequence": "frequent",
+    "effet": "Hémoconcentration"
+   },
+   {
+    "organe": "sang",
+    "frequence": "peu frequent",
+    "effet": "Thrombocytopénie"
+   },
+   {
+    "organe": "sang",
+    "frequence": "rare",
+    "effet": "Neutropénie"
+   },
+   {
+    "organe": "sang",
+    "frequence": "rare",
+    "effet": "hyperéosinophilie"
+   },
+   {
+    "organe": "sang",
+    "frequence": "tres rare",
+    "effet": "Agranulocytose"
+   },
+   {
+    "organe": "sang",
+    "frequence": "tres rare",
+    "effet": "aplasie médullaire"
+   },
+   {
+    "organe": "foie",
+    "frequence": "tres rare",
+    "effet": "Atteinte hépatique cholestatique"
+   },
+   {
+    "organe": "foie",
+    "frequence": "tres rare",
+    "effet": "augmentation des transaminases"
+   },
+   {
+    "organe": "vaisseaux",
+    "frequence": "tres frequent",
+    "effet": "Hypotension orthostatique"
+   },
+   {
+    "organe": "vaisseaux",
+    "frequence": "rare",
+    "effet": "Vascularite"
+   },
+   {
+    "organe": "vaisseaux",
+    "frequence": "indeterminee",
+    "effet": "Thrombose"
+   },
+   {
+    "organe": "metabolisme",
+    "frequence": "tres frequent",
+    "effet": "Perturbation hydro-électrolytique"
+   },
+   {
+    "organe": "metabolisme",
+    "frequence": "tres frequent",
+    "effet": "déshydratation"
+   },
+   {
+    "organe": "metabolisme",
+    "frequence": "tres frequent",
+    "effet": "hypovolémie"
+   },
+   {
+    "organe": "metabolisme",
+    "frequence": "tres frequent",
+    "effet": "augmentation de la créatininémie"
+   },
+   {
+    "organe": "metabolisme",
+    "frequence": "tres frequent",
+    "effet": "augmentation des triglycérides"
+   },
+   {
+    "organe": "metabolisme",
+    "frequence": "frequent",
+    "effet": "Hyponatrémie"
+   },
+   {
+    "organe": "metabolisme",
+    "frequence": "frequent",
+    "effet": "hypokaliémie"
+   },
+   {
+    "organe": "metabolisme",
+    "frequence": "frequent",
+    "effet": "augmentation du cholestérol"
+   },
+   {
+    "organe": "metabolisme",
+    "frequence": "frequent",
+    "effet": "augmentation de l’uricémie"
+   },
+   {
+    "organe": "metabolisme",
+    "frequence": "frequent",
+    "effet": "goutte"
+   },
+   {
+    "organe": "metabolisme",
+    "frequence": "peu frequent",
+    "effet": "Diminution de la tolérance glucidique"
+   },
+   {
+    "organe": "metabolisme",
+    "frequence": "indeterminee",
+    "effet": "Augmentation de l’urée sanguine"
+   },
+   {
+    "organe": "metabolisme",
+    "frequence": "indeterminee",
+    "effet": "alcalose métabolique"
+   },
+   {
+    "organe": "metabolisme",
+    "frequence": "indeterminee",
+    "effet": "Syndrome Pseudo-Bartter"
+   },
+   {
+    "organe": "general",
+    "frequence": "rare",
+    "effet": "Fièvre"
+   }
+  ],
+  "cote": [
+   [
+    null,
+    "Les fréquences des effets indésirables sont issues des données de la littérature se référant à des études cliniques où le furosémide a été utilisé chez un total de 1387 patients, toutes doses et indications confondues."
+   ],
+   [
+    null,
+    "Quand la catégorie de fréquence pour un même effet indésirable diffère, la catégorie de fréquence la plus élevée a été choisie."
+   ],
+   [
+    null,
+    "Quand cela est possible, la fréquence des effets indésirables est définie selon la convention suivante : très fréquent (≥10%), fréquent (≥ 1 à < 10%), peu fréquent (≥ 0,1 à < 1%), rare (≥ 0,01 à < 0,1%), très rare (< 0,01%), indéterminé (qui ne peut être déterminé d’après les données disponibles)."
+   ],
+   [
+    null,
+    "* Les effets indésirables avec un astérisque font l’objet d’une description particulière, voir ci-dessous."
+   ],
+   [
+    null,
+    "Une élévation de la glycémie est parfois observée, le plus souvent lors d’une administration intense et courte notamment par voie intraveineuse. Peu fréquemment des diminutions de la tolérance glucidique ont été rapportées."
+   ],
+   [
+    null,
+    "En cas de diabète, il peut être observé une perte de contrôle de la glycémie."
+   ],
+   [
+    null,
+    "De très fréquentes perturbations hydroélectrolytiques (en particulier fréquentes hypokaliémie et/ou hyponatrémie), déshydratations, hypovolémies accompagnées très fréquemment d’hypotension orthostatique et d’une alcalose métabolique (fréquence indéterminée) peuvent être observées en relation avec l’activité du produit, justifiant l’arrêt du médicament ou la réduction de la posologie."
+   ],
+   [
+    null,
+    "L’hypovolémie et la déshydratation, peuvent entraîner, particulièrement chez le sujet âgé, une hémoconcentration fréquente avec un risque de thrombose (fréquence indéterminée)."
+   ],
+   [
+    null,
+    "Ces perturbations hydroélectrolytiques sont favorisées par l’association à un régime désodé trop strict, par certaines pathologies (exemple : cirrhose, insuffisance cardiaque), par l’association à d’autres médicaments (voir rubrique 4.5), par des troubles digestifs et nutritionnels pouvant en particulier aggraver une hypokaliémie."
+   ],
+   [
+    null,
+    "Les hypokaliémies peuvent être associées ou non à une alcalose métabolique. Elles surviennent plus volontiers lors de l’utilisation de doses élevées ou chez les cirrhotiques, les dénutris et les insuffisants cardiaques (voir rubrique 4.4). Ces hypokaliémies peuvent être particulièrement graves chez les insuffisants cardiaques et peuvent, d’autre part, entraîner des troubles du rythme sévères en particulier des torsades de pointes (pouvant être mortelles) surtout lorsqu’il y a association avec des antiarythmiques du groupe de la quinidine."
+   ],
+   [
+    null,
+    "Un syndrome Pseudo-Bartter (qui inclut hypokaliémie, hypochlorémie, alcalose et hyperaldostéronisme) peut survenir dans un contexte de mésusage et/ou d’utilisation à long terme du produit (fréquence indéterminée)."
+   ],
+   [
+    null,
+    "L’augmentation fréquente de la diurèse peut provoquer ou aggraver une rétention d’urine (fréquence indéterminée) chez les patients présentant une obstruction et/ou une compression des voies urinaires."
+   ],
+   [
+    null,
+    "Le traitement par furosémide peut entraîner, de façon transitoire, une augmentation très fréquente de la créatininémie et de l’urée sanguine (fréquence indéterminée), mais également une augmentation fréquente du cholestérol et très fréquente des triglycérides dans le sang. Fréquemment une augmentation discrète de l’uricémie (de l’ordre de 10 à 30 mg/l) peut apparaître au cours du traitement et favoriser un accès de goutte."
+   ],
+   [
+    null,
+    "Des cas de néphrocalcinose et/ou de lithiases intra-rénales (fréquence indéterminée) associées à une hypercalciurie ont été observés chez de très grands prématurés traités par de fortes doses de furosémide injectable."
+   ],
+   [
+    null,
+    "En cas d’insuffisance hépatocellulaire, possibilité de survenue fréquente d’encéphalopathie hépatique (voir rubriques 4.3 et 4.4)."
+   ],
+   [
+    null,
+    "Des troubles auditifs peu fréquents, et de rares cas d’acouphènes, généralement transitoires, peuvent apparaître, particulièrement chez le sujet insuffisant rénal, hypoprotéinémique (syndrome néphrotique) (voir rubrique 4.4)."
+   ],
+   [
+    null,
+    "Des cas de surdité, parfois irréversibles, ont été rapportés peu fréquemment après administration orale ou intraveineuse du produit. La survenue peu fréquente d'atteinte de l'audition a été signalée lors de l'administration conjointe d'antibiotiques du groupe des aminosides."
+   ],
+   [
+    null,
+    "Des cas de rhabdomyolyse ont été rapportés, le plus souvent dans un contexte d’hypokaliémie sévère."
+   ]
+  ],
+  "fin": true,
+  "perdus": []
+ },
+ {
+  "cis": "63458349",
+  "nom": "AMLOR 5 mg, gélule",
+  "effets": [
+   {
+    "organe": "sang",
+    "frequence": "tres rare",
+    "effet": "Leucocytopénie"
+   },
+   {
+    "organe": "sang",
+    "frequence": "tres rare",
+    "effet": "thrombocytopénie"
+   },
+   {
+    "organe": "immunite",
+    "frequence": "tres rare",
+    "effet": "Réaction allergique"
+   },
+   {
+    "organe": "metabolisme",
+    "frequence": "tres rare",
+    "effet": "Hyperglycémie"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "peu frequent",
+    "effet": "Dépression"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "peu frequent",
+    "effet": "changement de l’humeur (y compris anxiété)"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "peu frequent",
+    "effet": "insomnie"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "rare",
+    "effet": "Confusion"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "frequent",
+    "effet": "Somnolence"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "frequent",
+    "effet": "sensation vertigineuse"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "frequent",
+    "effet": "céphalée (en particulier au début du traitement)"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "peu frequent",
+    "effet": "Tremblement"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "peu frequent",
+    "effet": "dysgueusie"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "peu frequent",
+    "effet": "syncope"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "peu frequent",
+    "effet": "hypoesthésie"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "peu frequent",
+    "effet": "paresthésie"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "tres rare",
+    "effet": "Hypertonie"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "tres rare",
+    "effet": "neuropathie périphérique"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "indeterminee",
+    "effet": "Trouble extrapyramidal"
+   },
+   {
+    "organe": "yeux",
+    "frequence": "frequent",
+    "effet": "Trouble visuel (y compris, diplopie)"
+   },
+   {
+    "organe": "oreilles",
+    "frequence": "peu frequent",
+    "effet": "Acouphène"
+   },
+   {
+    "organe": "coeur",
+    "frequence": "frequent",
+    "effet": "Palpitations"
+   },
+   {
+    "organe": "coeur",
+    "frequence": "peu frequent",
+    "effet": "Arythmie (y compris bradycardie, tachycardie ventriculaire et fibrillation auriculaire)"
+   },
+   {
+    "organe": "coeur",
+    "frequence": "tres rare",
+    "effet": "Infarctus du myocarde"
+   },
+   {
+    "organe": "vaisseaux",
+    "frequence": "frequent",
+    "effet": "Bouffée vasomotrice"
+   },
+   {
+    "organe": "vaisseaux",
+    "frequence": "peu frequent",
+    "effet": "Hypotension"
+   },
+   {
+    "organe": "vaisseaux",
+    "frequence": "tres rare",
+    "effet": "Vascularite"
+   },
+   {
+    "organe": "poumons",
+    "frequence": "frequent",
+    "effet": "Dyspnée"
+   },
+   {
+    "organe": "poumons",
+    "frequence": "peu frequent",
+    "effet": "Toux"
+   },
+   {
+    "organe": "poumons",
+    "frequence": "peu frequent",
+    "effet": "rhinite"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "frequent",
+    "effet": "Douleur abdominale"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "frequent",
+    "effet": "nausée"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "frequent",
+    "effet": "dyspepsie"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "frequent",
+    "effet": "troubles du transit (y compris diarrhée et constipation)"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "peu frequent",
+    "effet": "Vomissement"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "peu frequent",
+    "effet": "sécheresse buccale"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "tres rare",
+    "effet": "Pancréatite"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "tres rare",
+    "effet": "gastrite"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "tres rare",
+    "effet": "hyperplasie gingivale"
+   },
+   {
+    "organe": "foie",
+    "frequence": "tres rare",
+    "effet": "Hépatite"
+   },
+   {
+    "organe": "foie",
+    "frequence": "tres rare",
+    "effet": "ictère"
+   },
+   {
+    "organe": "foie",
+    "frequence": "tres rare",
+    "effet": "élévation de l’enzyme hépatique"
+   },
+   {
+    "organe": "peau",
+    "frequence": "peu frequent",
+    "effet": "Alopécie"
+   },
+   {
+    "organe": "peau",
+    "frequence": "peu frequent",
+    "effet": "purpura"
+   },
+   {
+    "organe": "peau",
+    "frequence": "peu frequent",
+    "effet": "changement de coloration cutanée"
+   },
+   {
+    "organe": "peau",
+    "frequence": "peu frequent",
+    "effet": "hyperhidrose"
+   },
+   {
+    "organe": "peau",
+    "frequence": "peu frequent",
+    "effet": "prurit"
+   },
+   {
+    "organe": "peau",
+    "frequence": "peu frequent",
+    "effet": "éruption cutanée"
+   },
+   {
+    "organe": "peau",
+    "frequence": "peu frequent",
+    "effet": "exanthème"
+   },
+   {
+    "organe": "peau",
+    "frequence": "peu frequent",
+    "effet": "urticaire"
+   },
+   {
+    "organe": "peau",
+    "frequence": "tres rare",
+    "effet": "Angio-œdème"
+   },
+   {
+    "organe": "peau",
+    "frequence": "tres rare",
+    "effet": "érythème polymorphe"
+   },
+   {
+    "organe": "peau",
+    "frequence": "tres rare",
+    "effet": "dermite exfoliante"
+   },
+   {
+    "organe": "peau",
+    "frequence": "tres rare",
+    "effet": "syndrome de Stevens-Johnson"
+   },
+   {
+    "organe": "peau",
+    "frequence": "tres rare",
+    "effet": "œdème de Quincke"
+   },
+   {
+    "organe": "peau",
+    "frequence": "tres rare",
+    "effet": "photosensibilité"
+   },
+   {
+    "organe": "peau",
+    "frequence": "indeterminee",
+    "effet": "Nécrolyse épidermique toxique"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "frequent",
+    "effet": "Œdème des chevilles"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "frequent",
+    "effet": "crampes musculaires"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "peu frequent",
+    "effet": "Arthralgie"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "peu frequent",
+    "effet": "myalgie"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "peu frequent",
+    "effet": "douleur dorsale"
+   },
+   {
+    "organe": "reins",
+    "frequence": "peu frequent",
+    "effet": "Trouble de la miction"
+   },
+   {
+    "organe": "reins",
+    "frequence": "peu frequent",
+    "effet": "nycturie"
+   },
+   {
+    "organe": "reins",
+    "frequence": "peu frequent",
+    "effet": "augmentation de la fréquence urinaire"
+   },
+   {
+    "organe": "reproduction",
+    "frequence": "peu frequent",
+    "effet": "Impuissance"
+   },
+   {
+    "organe": "reproduction",
+    "frequence": "peu frequent",
+    "effet": "gynécomastie"
+   },
+   {
+    "organe": "general",
+    "frequence": "tres frequent",
+    "effet": "Œdème"
+   },
+   {
+    "organe": "general",
+    "frequence": "frequent",
+    "effet": "Fatigue"
+   },
+   {
+    "organe": "general",
+    "frequence": "frequent",
+    "effet": "asthénie"
+   },
+   {
+    "organe": "general",
+    "frequence": "peu frequent",
+    "effet": "Douleur thoracique"
+   },
+   {
+    "organe": "general",
+    "frequence": "peu frequent",
+    "effet": "douleur"
+   },
+   {
+    "organe": "general",
+    "frequence": "peu frequent",
+    "effet": "malaise"
+   },
+   {
+    "organe": "examens",
+    "frequence": "peu frequent",
+    "effet": "Augmentation du poids"
+   },
+   {
+    "organe": "examens",
+    "frequence": "peu frequent",
+    "effet": "diminution du poids"
+   }
+  ],
+  "cote": [
+   [
+    null,
+    "Résumé du profil de sécurité"
+   ],
+   [
+    null,
+    "Les effets indésirables les plus fréquemment rapportés en cours de traitement sont des somnolences, des sensations vertigineuses, des céphalées, des palpitations, des bouffées vasomotrices, des douleurs abdominales, des nausées, des œdèmes des chevilles, des œdèmes et de la fatigue."
+   ],
+   [
+    null,
+    "Liste des effets indésirables"
+   ],
+   [
+    null,
+    "Les effets indésirables suivants ont été observés et rapportés au cours du traitement par l’amlodipine selon les fréquences suivantes : très fréquent (≥ 1/10) ; fréquent (≥ 1/100 à < 1/10) ; peu fréquent (≥ 1/1 000 à < 1/100) ; rare (≥ 1/10 000 à < 1/1 000) ; très rare (< 1/10 000) ; fréquence indéterminée (ne peut être estimée sur la base des données disponibles)."
+   ],
+   [
+    null,
+    "Dans chaque groupe de fréquence, les effets indésirables sont présentés par ordre de sévérité décroissante."
+   ],
+   [
+    null,
+    "* Évoquant généralement une choléstase."
+   ]
+  ],
+  "fin": true,
+  "perdus": []
+ },
+ {
+  "cis": "60265569",
+  "nom": "ISOTRETINOINE ACNETRAIT 20 mg, capsule molle",
+  "effets": [
+   {
+    "organe": "infections",
+    "frequence": "tres rare",
+    "effet": "Infection bactérienne (cutanéo-muqueuse) à germes Gram positif"
+   },
+   {
+    "organe": "sang",
+    "frequence": "tres frequent",
+    "effet": "Anémie"
+   },
+   {
+    "organe": "sang",
+    "frequence": "tres frequent",
+    "effet": "augmentation de la vitesse de sédimentation"
+   },
+   {
+    "organe": "sang",
+    "frequence": "tres frequent",
+    "effet": "thrombopénie"
+   },
+   {
+    "organe": "sang",
+    "frequence": "tres frequent",
+    "effet": "thrombocythémie"
+   },
+   {
+    "organe": "sang",
+    "frequence": "frequent",
+    "effet": "Neutropénie"
+   },
+   {
+    "organe": "sang",
+    "frequence": "tres rare",
+    "effet": "Lymphadénopathies"
+   },
+   {
+    "organe": "immunite",
+    "frequence": "rare",
+    "effet": "Réactions allergiques cutanées"
+   },
+   {
+    "organe": "immunite",
+    "frequence": "rare",
+    "effet": "réactions anaphylactiques"
+   },
+   {
+    "organe": "immunite",
+    "frequence": "rare",
+    "effet": "hypersensibilité"
+   },
+   {
+    "organe": "metabolisme",
+    "frequence": "tres rare",
+    "effet": "Diabète"
+   },
+   {
+    "organe": "metabolisme",
+    "frequence": "tres rare",
+    "effet": "hyperuricémie"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "rare",
+    "effet": "Dépression"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "rare",
+    "effet": "dépression aggravée"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "rare",
+    "effet": "tendances agressives"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "rare",
+    "effet": "anxiété"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "rare",
+    "effet": "changements de l’humeur"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "tres rare",
+    "effet": "Trouble psychotique"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "tres rare",
+    "effet": "comportement anormal"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "tres rare",
+    "effet": "idées suicidaires"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "tres rare",
+    "effet": "tentative de suicide"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "tres rare",
+    "effet": "suicide"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "frequent",
+    "effet": "Céphalées"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "tres rare",
+    "effet": "Hypertension intracrânienne bénigne"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "tres rare",
+    "effet": "convulsions"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "tres rare",
+    "effet": "somnolence"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "tres rare",
+    "effet": "vertiges"
+   },
+   {
+    "organe": "yeux",
+    "frequence": "tres frequent",
+    "effet": "Blépharite"
+   },
+   {
+    "organe": "yeux",
+    "frequence": "tres frequent",
+    "effet": "conjonctivite"
+   },
+   {
+    "organe": "yeux",
+    "frequence": "tres frequent",
+    "effet": "sécheresse oculaire"
+   },
+   {
+    "organe": "yeux",
+    "frequence": "tres frequent",
+    "effet": "irritation oculaire"
+   },
+   {
+    "organe": "yeux",
+    "frequence": "tres rare",
+    "effet": "Vision floue"
+   },
+   {
+    "organe": "yeux",
+    "frequence": "tres rare",
+    "effet": "troubles visuels"
+   },
+   {
+    "organe": "yeux",
+    "frequence": "tres rare",
+    "effet": "cataracte"
+   },
+   {
+    "organe": "yeux",
+    "frequence": "tres rare",
+    "effet": "achromatopsie (altération de la vision des couleurs)"
+   },
+   {
+    "organe": "yeux",
+    "frequence": "tres rare",
+    "effet": "intolérance au port des lentilles de contact"
+   },
+   {
+    "organe": "yeux",
+    "frequence": "tres rare",
+    "effet": "opacités cornéennes"
+   },
+   {
+    "organe": "yeux",
+    "frequence": "tres rare",
+    "effet": "baisse de la vision nocturne"
+   },
+   {
+    "organe": "yeux",
+    "frequence": "tres rare",
+    "effet": "kératite"
+   },
+   {
+    "organe": "yeux",
+    "frequence": "tres rare",
+    "effet": "œdème papillaire (témoignant d'une hypertension intracrânienne bénigne)"
+   },
+   {
+    "organe": "yeux",
+    "frequence": "tres rare",
+    "effet": "photophobie"
+   },
+   {
+    "organe": "oreilles",
+    "frequence": "tres rare",
+    "effet": "Baisse de l'acuité auditive"
+   },
+   {
+    "organe": "vaisseaux",
+    "frequence": "tres rare",
+    "effet": "Vascularite (par exemple maladie de Wegener, vascularite allergique)"
+   },
+   {
+    "organe": "poumons",
+    "frequence": "frequent",
+    "effet": "Epistaxis"
+   },
+   {
+    "organe": "poumons",
+    "frequence": "frequent",
+    "effet": "sécheresse nasale"
+   },
+   {
+    "organe": "poumons",
+    "frequence": "frequent",
+    "effet": "rhinopharyngite"
+   },
+   {
+    "organe": "poumons",
+    "frequence": "tres rare",
+    "effet": "Bronchospasme (en particulier chez les patients asthmatiques)"
+   },
+   {
+    "organe": "poumons",
+    "frequence": "tres rare",
+    "effet": "voix enrouée"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "tres rare",
+    "effet": "Colite"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "tres rare",
+    "effet": "iléite"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "tres rare",
+    "effet": "sécheresse de la gorge"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "tres rare",
+    "effet": "hémorragie digestive"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "tres rare",
+    "effet": "diarrhée sanglante et maladie inflammatoire digestive"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "tres rare",
+    "effet": "nausées"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "tres rare",
+    "effet": "pancréatite (voir rubrique 4.4)"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "indeterminee",
+    "effet": "Fissure anale"
+   },
+   {
+    "organe": "foie",
+    "frequence": "tres frequent",
+    "effet": "Elévation des transaminases (voir rubrique 4.4)"
+   },
+   {
+    "organe": "foie",
+    "frequence": "tres rare",
+    "effet": "Hépatite"
+   },
+   {
+    "organe": "peau",
+    "frequence": "tres frequent",
+    "effet": "Chéilite"
+   },
+   {
+    "organe": "peau",
+    "frequence": "tres frequent",
+    "effet": "dermites"
+   },
+   {
+    "organe": "peau",
+    "frequence": "tres frequent",
+    "effet": "sécheresse de la peau"
+   },
+   {
+    "organe": "peau",
+    "frequence": "tres frequent",
+    "effet": "desquamation localisée"
+   },
+   {
+    "organe": "peau",
+    "frequence": "tres frequent",
+    "effet": "prurit"
+   },
+   {
+    "organe": "peau",
+    "frequence": "tres frequent",
+    "effet": "éruption érythémateuse"
+   },
+   {
+    "organe": "peau",
+    "frequence": "tres frequent",
+    "effet": "fragilité cutanée (lésions dues aux frottements)"
+   },
+   {
+    "organe": "peau",
+    "frequence": "rare",
+    "effet": "Alopécie"
+   },
+   {
+    "organe": "peau",
+    "frequence": "tres rare",
+    "effet": "Acné fulminans"
+   },
+   {
+    "organe": "peau",
+    "frequence": "tres rare",
+    "effet": "aggravation de l'acné"
+   },
+   {
+    "organe": "peau",
+    "frequence": "tres rare",
+    "effet": "érythème (facial)"
+   },
+   {
+    "organe": "peau",
+    "frequence": "tres rare",
+    "effet": "exanthème"
+   },
+   {
+    "organe": "peau",
+    "frequence": "tres rare",
+    "effet": "anomalies de la texture des cheveux"
+   },
+   {
+    "organe": "peau",
+    "frequence": "tres rare",
+    "effet": "hirsutisme"
+   },
+   {
+    "organe": "peau",
+    "frequence": "tres rare",
+    "effet": "dystrophies unguéales"
+   },
+   {
+    "organe": "peau",
+    "frequence": "tres rare",
+    "effet": "péri-onyxis"
+   },
+   {
+    "organe": "peau",
+    "frequence": "tres rare",
+    "effet": "réaction de photosensibilité"
+   },
+   {
+    "organe": "peau",
+    "frequence": "tres rare",
+    "effet": "botriomycome"
+   },
+   {
+    "organe": "peau",
+    "frequence": "tres rare",
+    "effet": "hyperpigmentation"
+   },
+   {
+    "organe": "peau",
+    "frequence": "tres rare",
+    "effet": "hypersudation"
+   },
+   {
+    "organe": "peau",
+    "frequence": "indeterminee",
+    "effet": "Erythème polymorphe"
+   },
+   {
+    "organe": "peau",
+    "frequence": "indeterminee",
+    "effet": "syndrome de Stevens-Johnson"
+   },
+   {
+    "organe": "peau",
+    "frequence": "indeterminee",
+    "effet": "nécrolyse épidermique toxique"
+   },
+   {
+    "organe": "peau",
+    "frequence": "indeterminee",
+    "effet": "pustulose exanthématique aiguë généralisée (PEAG)"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "tres frequent",
+    "effet": "Arthralgies"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "tres frequent",
+    "effet": "myalgies"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "tres frequent",
+    "effet": "douleurs dorsales (notamment chez les adolescents)"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "tres rare",
+    "effet": "Arthrites"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "tres rare",
+    "effet": "calcifications (ligaments et tendons)"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "tres rare",
+    "effet": "soudure prématurée des épiphyses"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "tres rare",
+    "effet": "exostoses (hyperostose)"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "tres rare",
+    "effet": "réduction de la densité osseuse"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "tres rare",
+    "effet": "tendinites"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "tres rare",
+    "effet": "rhabdomyolyse"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "indeterminee",
+    "effet": "Sacro-iliite"
+   },
+   {
+    "organe": "reins",
+    "frequence": "tres rare",
+    "effet": "Glomérulonéphrite"
+   },
+   {
+    "organe": "reins",
+    "frequence": "indeterminee",
+    "effet": "Urétrite"
+   },
+   {
+    "organe": "reproduction",
+    "frequence": "indeterminee",
+    "effet": "Dysfonctionnement sexuel, y compris dysfonctionnement érectile et baisse de la libido"
+   },
+   {
+    "organe": "reproduction",
+    "frequence": "indeterminee",
+    "effet": "gynécomastie"
+   },
+   {
+    "organe": "reproduction",
+    "frequence": "indeterminee",
+    "effet": "sécheresse vulvo-vaginale"
+   },
+   {
+    "organe": "general",
+    "frequence": "tres rare",
+    "effet": "Formation accrue de tissus granulomateux"
+   },
+   {
+    "organe": "general",
+    "frequence": "tres rare",
+    "effet": "malaise"
+   },
+   {
+    "organe": "examens",
+    "frequence": "tres frequent",
+    "effet": "Elévation des triglycérides sanguins"
+   },
+   {
+    "organe": "examens",
+    "frequence": "tres frequent",
+    "effet": "diminution des HDL circulantes"
+   },
+   {
+    "organe": "examens",
+    "frequence": "frequent",
+    "effet": "Elévation du cholestérol sanguin"
+   },
+   {
+    "organe": "examens",
+    "frequence": "frequent",
+    "effet": "élévation de la glycémie"
+   },
+   {
+    "organe": "examens",
+    "frequence": "frequent",
+    "effet": "hématurie"
+   },
+   {
+    "organe": "examens",
+    "frequence": "frequent",
+    "effet": "protéinurie"
+   },
+   {
+    "organe": "examens",
+    "frequence": "tres rare",
+    "effet": "Augmentation du taux sanguin de la créatine phosphokinase"
+   }
+  ],
+  "cote": [
+   [
+    null,
+    "Résumé du profil de tolérance"
+   ],
+   [
+    null,
+    "Les effets indésirables les plus fréquemment observés lors du traitement par isotrétinoïne sont une sécheresse des muqueuses, notamment labiale (chéilite), nasale (épistaxis) et oculaire (conjonctivite), et une sécheresse de la peau. Ces effets indésirables, ainsi que certains autres, sont dose-dépendants. D'une manière générale, la plupart des effets indésirables sont réversibles après diminution de la posologie ou interruption du traitement, certains cependant persistent après l'arrêt du traitement."
+   ],
+   [
+    null,
+    "Liste tabulée des effets indésirables"
+   ],
+   [
+    null,
+    "Les effets indésirables sont listés ci-dessous selon la base de données MedDRA et par Classes de Systèmes d’Organes et par fréquence. Les fréquences sont définies en utilisant la classification suivante : très fréquent (≥ 1/10) ; fréquent (≥ 1/100 ; < 1/10) ; peu fréquent (≥ 1/1 000 ; < 1/100) ; rare (≥ 1/10 000 ; < 1/1 000), très rare (< 1/10 000), indéterminée (ne peut être estimée sur la base des données disponibles)."
+   ],
+   [
+    null,
+    "L'incidence des événements indésirables a été calculée à partir de données d'études cliniques poolées ayant inclus 824 patients et à partir de données post-marketing."
+   ]
+  ],
+  "fin": true,
+  "perdus": []
+ },
+ {
+  "cis": "62944693",
+  "nom": "SPASFON LYOC 80 mg, lyophilisat oral",
+  "effets": [
+   {
+    "organe": "peau",
+    "frequence": "indeterminee",
+    "effet": "Eruption"
+   },
+   {
+    "organe": "peau",
+    "frequence": "indeterminee",
+    "effet": "rarement urticaire"
+   },
+   {
+    "organe": "peau",
+    "frequence": "indeterminee",
+    "effet": "prurit"
+   },
+   {
+    "organe": "peau",
+    "frequence": "indeterminee",
+    "effet": "exceptionnellement œdème de Quincke choc anaphylactique (hypotension artérielle)"
+   },
+   {
+    "organe": "peau",
+    "frequence": "indeterminee",
+    "effet": "pustulose exanthématique aiguë généralisée"
+   }
+  ],
+  "cote": [],
+  "fin": true,
+  "perdus": [
+   "prefere",
+   "terme"
+  ]
+ },
+ {
+  "cis": "60870244",
+  "nom": "KETOPROFENE VIATRIS LP 100 mg, comprimé sécable à libération prolongée",
+  "effets": [
+   {
+    "organe": "digestif",
+    "frequence": "frequent",
+    "effet": "dyspepsie"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "frequent",
+    "effet": "nausées"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "frequent",
+    "effet": "douleurs abdominales"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "frequent",
+    "effet": "douleurs gastriques"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "frequent",
+    "effet": "vomissements"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "peu frequent",
+    "effet": "diarrhée"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "peu frequent",
+    "effet": "constipation"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "peu frequent",
+    "effet": "flatulence"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "peu frequent",
+    "effet": "gastrite"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "rare",
+    "effet": "stomatite"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "rare",
+    "effet": "ulcère peptique"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "rare",
+    "effet": "colite"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "indeterminee",
+    "effet": "exacerbation de colite et maladie de Crohn"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "indeterminee",
+    "effet": "hémorragie gastro‑intestinale et perforation"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "indeterminee",
+    "effet": "pancréatite"
+   },
+   {
+    "organe": "immunite",
+    "frequence": "indeterminee",
+    "effet": "œdème de Quincke"
+   },
+   {
+    "organe": "immunite",
+    "frequence": "indeterminee",
+    "effet": "réactions anaphylactiques (incluant le choc anaphylactique)"
+   },
+   {
+    "organe": "peau",
+    "frequence": "peu frequent",
+    "effet": "éruption"
+   },
+   {
+    "organe": "peau",
+    "frequence": "peu frequent",
+    "effet": "rash"
+   },
+   {
+    "organe": "peau",
+    "frequence": "peu frequent",
+    "effet": "prurit"
+   },
+   {
+    "organe": "peau",
+    "frequence": "indeterminee",
+    "effet": "urticaire"
+   },
+   {
+    "organe": "peau",
+    "frequence": "indeterminee",
+    "effet": "aggravation d’urticaire chronique"
+   },
+   {
+    "organe": "peau",
+    "frequence": "indeterminee",
+    "effet": "photosensibilité"
+   },
+   {
+    "organe": "peau",
+    "frequence": "indeterminee",
+    "effet": "alopécie et dermatoses bulleuses (syndrome de Stevens-Johnson et syndrome de Lyell)"
+   },
+   {
+    "organe": "peau",
+    "frequence": "indeterminee",
+    "effet": "érythème pigmenté fixe (EPF)"
+   },
+   {
+    "organe": "poumons",
+    "frequence": "rare",
+    "effet": "crise d'asthme"
+   },
+   {
+    "organe": "poumons",
+    "frequence": "indeterminee",
+    "effet": "bronchospasme"
+   },
+   {
+    "organe": "poumons",
+    "frequence": "indeterminee",
+    "effet": "en particulier chez les sujets allergiques à l'aspirine et aux autres AINS"
+   },
+   {
+    "organe": "poumons",
+    "frequence": "indeterminee",
+    "effet": "rhinites"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "peu frequent",
+    "effet": "céphalées"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "peu frequent",
+    "effet": "étourdissements"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "peu frequent",
+    "effet": "somnolence"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "rare",
+    "effet": "paresthésies"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "indeterminee",
+    "effet": "méningite aseptique"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "indeterminee",
+    "effet": "convulsions"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "indeterminee",
+    "effet": "vertige"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "indeterminee",
+    "effet": "troubles du goût"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "indeterminee",
+    "effet": "confusion"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "indeterminee",
+    "effet": "troubles de l'humeur"
+   },
+   {
+    "organe": "yeux",
+    "frequence": "rare",
+    "effet": "flou visuel"
+   },
+   {
+    "organe": "oreilles",
+    "frequence": "rare",
+    "effet": "acouphènes"
+   },
+   {
+    "organe": "reins",
+    "frequence": "indeterminee",
+    "effet": "rétention hydrosodée"
+   },
+   {
+    "organe": "reins",
+    "frequence": "indeterminee",
+    "effet": "Anomalies de la fonction rénale"
+   },
+   {
+    "organe": "sang",
+    "frequence": "rare",
+    "effet": "anémie due à une hémorragie"
+   },
+   {
+    "organe": "sang",
+    "frequence": "indeterminee",
+    "effet": "agranulocytose"
+   },
+   {
+    "organe": "sang",
+    "frequence": "indeterminee",
+    "effet": "thrombocytopénie"
+   },
+   {
+    "organe": "sang",
+    "frequence": "indeterminee",
+    "effet": "insuffisance médullaire"
+   },
+   {
+    "organe": "sang",
+    "frequence": "indeterminee",
+    "effet": "anémie hémolytique"
+   },
+   {
+    "organe": "sang",
+    "frequence": "indeterminee",
+    "effet": "leucopénie"
+   },
+   {
+    "organe": "foie",
+    "frequence": "rare",
+    "effet": "augmentation du taux des transaminases"
+   },
+   {
+    "organe": "foie",
+    "frequence": "rare",
+    "effet": "hépatite"
+   },
+   {
+    "organe": "foie",
+    "frequence": "rare",
+    "effet": "augmentation de la bilirubine liée à des troubles hépatiques"
+   },
+   {
+    "organe": "coeur",
+    "frequence": "peu frequent",
+    "effet": "œdème"
+   },
+   {
+    "organe": "coeur",
+    "frequence": "indeterminee",
+    "effet": "insuffisance cardiaque"
+   },
+   {
+    "organe": "vaisseaux",
+    "frequence": "indeterminee",
+    "effet": "hypertension"
+   },
+   {
+    "organe": "vaisseaux",
+    "frequence": "indeterminee",
+    "effet": "vasodilatation"
+   },
+   {
+    "organe": "vaisseaux",
+    "frequence": "indeterminee",
+    "effet": "vascularite (dont la vascularite leucocytoclasique)"
+   },
+   {
+    "organe": "general",
+    "frequence": "peu frequent",
+    "effet": "fatigue"
+   },
+   {
+    "organe": "general",
+    "frequence": "rare",
+    "effet": "prise de poids"
+   },
+   {
+    "organe": "metabolisme",
+    "frequence": "indeterminee",
+    "effet": "hyperkaliémie (voir rubriques 4.4 et 4.5)"
+   }
+  ],
+  "cote": [
+   [
+    null,
+    "Des études cliniques et des données épidémiologiques suggèrent que l'utilisation de certains AINS (surtout lorsqu'ils sont utilisés à doses élevées et sur une longue durée) peut être associée à une légère augmentation du risque d'évènement thrombotique artériel (par exemple, infarctus du myocarde ou accident vasculaire cérébral) (voir rubrique 4.4)."
+   ],
+   [
+    null,
+    "Les effets indésirables les plus fréquemment observés sont de nature gastro-intestinale. Des ulcères peptiques, perforations ou hémorragies gastro-intestinales, parfois fatales, peuvent survenir, en particulier chez le sujet âgé (voir rubrique 4.4)."
+   ],
+   [
+    null,
+    "Des nausées, vomissements, diarrhées, flatulences, constipation, dyspepsie, stomatite ulcérative, douleur abdominale, melæna, hématémèse, exacerbation d'une recto-colite ou d'une maladie de Crohn (voir rubrique 4.4) ont été rapportés à la suite de l'administration d'AINS. Moins fréquemment, des gastrites ont été observées."
+   ],
+   [
+    null,
+    "Œdème, hypertension et insuffisance cardiaque ont été rapportés en association au traitement par AINS. Très rarement des réactions bulleuses (syndrome de Stevens-Johnson, syndrome de Lyell) ont été observées."
+   ],
+   [
+    null,
+    "Les effets indésirables ont été classés en fonction de leur incidence en utilisant la classification suivante :"
+   ],
+   [
+    null,
+    "Très fréquent (≥ 1/10) ; fréquent (≥ 1/100, < 1/10) ; peu fréquent (≥ 1/1000, < 1/100) ; rare (≥ 1/10000, < 1/1000) ; très rare (< 1/10 000) ; fréquence indéterminée (ne peut être estimée sur la base des données disponibles)."
+   ],
+   [
+    "digestif",
+    "A la dose de 200 mg par jour, le kétoprofène par voie orale provoque une augmentation des pertes de sang digestives occultes : celles-ci sont d'autant plus fréquentes que la posologie utilisée est élevée et la durée de traitement prolongée."
+   ],
+   [
+    "reins",
+    "Insuffisance rénale aiguë (IRA) fonctionnelle chez les patients présentant des facteurs de risque (voir rubrique 4.4)."
+   ],
+   [
+    "reins",
+    "Atteintes rénales organiques pouvant se traduire par une IRA : des cas isolés de néphrite interstitielle, de nécrose tubulaire aiguë, de syndrome néphrotique, de nécrose papillaire ont été rapportés."
+   ]
+  ],
+  "fin": true,
+  "perdus": []
+ },
+ {
+  "cis": "65376705",
+  "nom": "VENTOLINE 2,5 mg/2,5 ml, solution pour inhalation par nébuliseur en récipient unidose",
+  "effets": [
+   {
+    "organe": "immunite",
+    "frequence": "tres rare",
+    "effet": "Réactions d’hypersensibilité incluant : œdème angioneurotique"
+   },
+   {
+    "organe": "immunite",
+    "frequence": "tres rare",
+    "effet": "urticaire"
+   },
+   {
+    "organe": "immunite",
+    "frequence": "tres rare",
+    "effet": "prurit"
+   },
+   {
+    "organe": "immunite",
+    "frequence": "tres rare",
+    "effet": "bronchospasme"
+   },
+   {
+    "organe": "immunite",
+    "frequence": "tres rare",
+    "effet": "hypotension"
+   },
+   {
+    "organe": "immunite",
+    "frequence": "tres rare",
+    "effet": "collapsus"
+   },
+   {
+    "organe": "metabolisme",
+    "frequence": "tres rare",
+    "effet": "Hypokaliémie"
+   },
+   {
+    "organe": "metabolisme",
+    "frequence": "tres rare",
+    "effet": "Acidose lactique"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "frequent",
+    "effet": "Céphalées"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "frequent",
+    "effet": "tremblements"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "tres rare",
+    "effet": "Troubles du comportement : nervosité"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "tres rare",
+    "effet": "agitation"
+   },
+   {
+    "organe": "coeur",
+    "frequence": "frequent",
+    "effet": "Tachycardie"
+   },
+   {
+    "organe": "coeur",
+    "frequence": "peu frequent",
+    "effet": "Palpitations"
+   },
+   {
+    "organe": "coeur",
+    "frequence": "tres rare",
+    "effet": "Arythmies cardiaques (incluant fibrillation auriculaire, tachycardie supraventriculaire et extrasystoles)"
+   },
+   {
+    "organe": "coeur",
+    "frequence": "indeterminee",
+    "effet": "Ischémies myocardiques*** (voir rubrique 4.4)"
+   },
+   {
+    "organe": "vaisseaux",
+    "frequence": "tres rare",
+    "effet": "Vasodilatation périphérique"
+   },
+   {
+    "organe": "poumons",
+    "frequence": "tres rare",
+    "effet": "Bronchospasme paradoxal"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "peu frequent",
+    "effet": "Irritation de la bouche et de la gorge"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "peu frequent",
+    "effet": "Crampes musculaires"
+   }
+  ],
+  "cote": [
+   [
+    null,
+    "Les effets secondaires sont cités ci-dessous, listés par classe organe et par fréquence."
+   ],
+   [
+    null,
+    "Les fréquences sont définies en très fréquent (≥1/10), fréquent (³1/100 et <1/10), peu fréquent (³1/1000 et <1/100), rare (≥1/10000 et <1/1000) et très rare (<1/10000) y compris les cas isolés."
+   ],
+   [
+    null,
+    "Les effets très fréquents et fréquents ont généralement été décrits dans les essais cliniques. Les effets indésirables rares et très rares sont généralement issus des notifications spontanées après commercialisation."
+   ],
+   [
+    null,
+    "* Les bêta-2 mimétiques à fortes doses peuvent entraîner des hyperglycémies des hypokaliémies réversibles à l’arrêt du traitement."
+   ],
+   [
+    null,
+    "** Des cas d'acidose lactique ont été très rarement rapportés chez des patients recevant du salbutamol par voie intraveineuse ou par voie inhalée par nébulisation pour le traitement d’exacerbations aiguës d'asthme."
+   ],
+   [
+    null,
+    "*** La fréquence de survenue des ischémies myocardiques ne peut être déterminée car les cas rapportés sont issus de notifications spontanées depuis la commercialisation."
+   ],
+   [
+    null,
+    "**** Comme avec d’autres produits inhalés, possibilité de survenue de toux et rarement de bronchospasme paradoxal à la suite de l’inhalation. Ne pas renouveler l’administration de ce médicament et utiliser un autre médicament bronchodilatateur à action rapide pour soulager le bronchospasme. Le traitement devra alors être réévalué pour envisager, le cas échéant, la prescription d’une alternative thérapeutique."
+   ],
+   [
+    null,
+    "Peuvent également être observés des troubles digestifs (nausées, vomissements)."
+   ]
+  ],
+  "fin": true,
+  "perdus": []
+ },
+ {
+  "cis": "64558256",
+  "nom": "MINIDRIL, comprimé enrobé",
+  "effets": [
+   {
+    "organe": "tumeurs",
+    "frequence": "tres rare",
+    "effet": "Carcinome hépatocellulaire"
+   },
+   {
+    "organe": "tumeurs",
+    "frequence": "tres rare",
+    "effet": "tumeurs hépatiques bénignes (par exemple : hyperplasie nodulaire focale, adénome hépatique)"
+   },
+   {
+    "organe": "infections",
+    "frequence": "frequent",
+    "effet": "Vaginite incluant candidose vaginale"
+   },
+   {
+    "organe": "immunite",
+    "frequence": "rare",
+    "effet": "Réactions anaphylactiques avec de très rares cas d'urticaire"
+   },
+   {
+    "organe": "immunite",
+    "frequence": "rare",
+    "effet": "angio-œdème"
+   },
+   {
+    "organe": "immunite",
+    "frequence": "rare",
+    "effet": "troubles circulatoire et respiratoire sévères"
+   },
+   {
+    "organe": "immunite",
+    "frequence": "tres rare",
+    "effet": "Exacerbation d'un lupus érythémateux disséminé"
+   },
+   {
+    "organe": "immunite",
+    "frequence": "indeterminee",
+    "effet": "Aggravation des symptômes d’un angio-œdème héréditaire ou acquis"
+   },
+   {
+    "organe": "metabolisme",
+    "frequence": "peu frequent",
+    "effet": "Modification de l'appétit (augmentation ou diminution)"
+   },
+   {
+    "organe": "metabolisme",
+    "frequence": "rare",
+    "effet": "Intolérance au glucose"
+   },
+   {
+    "organe": "metabolisme",
+    "frequence": "tres rare",
+    "effet": "Exacerbation d'une porphyrie"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "frequent",
+    "effet": "Modification de l'humeur incluant la dépression"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "frequent",
+    "effet": "modification de la libido"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "frequent",
+    "effet": "Nervosité"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "frequent",
+    "effet": "étourdissement"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "tres rare",
+    "effet": "Exacerbation d'une chorée"
+   },
+   {
+    "organe": "yeux",
+    "frequence": "rare",
+    "effet": "Irritation par les lentilles de contact"
+   },
+   {
+    "organe": "yeux",
+    "frequence": "tres rare",
+    "effet": "Névrite optique"
+   },
+   {
+    "organe": "vaisseaux",
+    "frequence": "peu frequent",
+    "effet": "Hypertension artérielle"
+   },
+   {
+    "organe": "vaisseaux",
+    "frequence": "rare",
+    "effet": "Thrombo-embolie veineuse et thrombo-embolie artérielle"
+   },
+   {
+    "organe": "vaisseaux",
+    "frequence": "tres rare",
+    "effet": "Aggravation des varices"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "frequent",
+    "effet": "Nausée"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "frequent",
+    "effet": "vomissement"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "frequent",
+    "effet": "douleur abdominale"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "peu frequent",
+    "effet": "Crampes abdominales"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "peu frequent",
+    "effet": "ballonnement"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "tres rare",
+    "effet": "Colite ischémique"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "indeterminee",
+    "effet": "Maladie inflammatoire du colon (maladie de Crohn, colite ulcéreuse)"
+   },
+   {
+    "organe": "foie",
+    "frequence": "rare",
+    "effet": "Ictère cholestatique"
+   },
+   {
+    "organe": "foie",
+    "frequence": "tres rare",
+    "effet": "Pancréatite"
+   },
+   {
+    "organe": "foie",
+    "frequence": "tres rare",
+    "effet": "lithiase biliaire"
+   },
+   {
+    "organe": "foie",
+    "frequence": "tres rare",
+    "effet": "cholestase"
+   },
+   {
+    "organe": "foie",
+    "frequence": "indeterminee",
+    "effet": "Atteinte hépatocellulaire (par exemple : hépatite, fonction hépatique anormale)"
+   },
+   {
+    "organe": "peau",
+    "frequence": "frequent",
+    "effet": "Acné"
+   },
+   {
+    "organe": "peau",
+    "frequence": "peu frequent",
+    "effet": "Rashs"
+   },
+   {
+    "organe": "peau",
+    "frequence": "peu frequent",
+    "effet": "chloasma (melasme) avec risque de persistance"
+   },
+   {
+    "organe": "peau",
+    "frequence": "peu frequent",
+    "effet": "hirsutisme"
+   },
+   {
+    "organe": "peau",
+    "frequence": "peu frequent",
+    "effet": "alopécie"
+   },
+   {
+    "organe": "peau",
+    "frequence": "rare",
+    "effet": "Erythème noueux"
+   },
+   {
+    "organe": "peau",
+    "frequence": "tres rare",
+    "effet": "Erythème polymorphe"
+   },
+   {
+    "organe": "reins",
+    "frequence": "tres rare",
+    "effet": "Syndrome hémolytique urémique"
+   },
+   {
+    "organe": "reproduction",
+    "frequence": "frequent",
+    "effet": "Douleur"
+   },
+   {
+    "organe": "reproduction",
+    "frequence": "frequent",
+    "effet": "tension"
+   },
+   {
+    "organe": "reproduction",
+    "frequence": "frequent",
+    "effet": "gonflement et sécrétions mammaires"
+   },
+   {
+    "organe": "reproduction",
+    "frequence": "frequent",
+    "effet": "dysménorrhée"
+   },
+   {
+    "organe": "reproduction",
+    "frequence": "frequent",
+    "effet": "modification des règles"
+   },
+   {
+    "organe": "reproduction",
+    "frequence": "frequent",
+    "effet": "modification d’un ectropion et des sécrétions vaginales"
+   },
+   {
+    "organe": "reproduction",
+    "frequence": "frequent",
+    "effet": "aménorrhée"
+   },
+   {
+    "organe": "general",
+    "frequence": "frequent",
+    "effet": "Rétention hydrique/œdème Modification du poids (augmentation ou diminution)"
+   },
+   {
+    "organe": "examens",
+    "frequence": "peu frequent",
+    "effet": "Modification des lipides plasmatiques, incluant une hypertriglycéridémie"
+   },
+   {
+    "organe": "examens",
+    "frequence": "peu frequent",
+    "effet": "augmentation de la pression artérielle"
+   },
+   {
+    "organe": "examens",
+    "frequence": "tres rare",
+    "effet": "Diminution du taux de folates sériques"
+   }
+  ],
+  "cote": [
+   [
+    null,
+    "Les effets indésirables suivants ont été observés pendant le traitement par contraceptifs estroprogestatifs oraux :"
+   ],
+   [
+    null,
+    "Pour les effets indésirables graves, tels que les accidents thromboemboliques veineux et artériels, les cancers du col de l’utérus, les cancers du sein et les tumeurs hépatiques malignes, voir rubrique 4.4."
+   ],
+   [
+    null,
+    "Une augmentation du risque d'événement thrombotique et thrombo-embolique artériel et veineux, incluant l’infarctus du myocarde, l’AVC, les accidents ischémiques transitoires, la thrombose veineuse et l’embolie pulmonaire, a été observée chez les femmes utilisant des CHC ; ceci est abordé plus en détails en rubrique 4.4."
+   ]
+  ],
+  "fin": true,
+  "perdus": []
+ },
+ {
+  "cis": "61799519",
+  "nom": "BISOPROLOL CRISTERS 2,5 mg, comprimé sécable",
+  "effets": [
+   {
+    "organe": "coeur",
+    "frequence": "tres frequent",
+    "effet": "bradycardie"
+   },
+   {
+    "organe": "coeur",
+    "frequence": "frequent",
+    "effet": "aggravation de l’insuffisance cardiaque"
+   },
+   {
+    "organe": "coeur",
+    "frequence": "peu frequent",
+    "effet": "troubles de la conduction auriculo-ventriculaire"
+   },
+   {
+    "organe": "examens",
+    "frequence": "rare",
+    "effet": "élévation des triglycérides"
+   },
+   {
+    "organe": "examens",
+    "frequence": "rare",
+    "effet": "élévation des enzymes hépatiques (ALAT, ASAT)"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "frequent",
+    "effet": "vertiges"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "frequent",
+    "effet": "céphalées"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "rare",
+    "effet": "syncope"
+   },
+   {
+    "organe": "yeux",
+    "frequence": "rare",
+    "effet": "sécheresse lacrymale (à prendre en compte si le patient porte des lentilles)"
+   },
+   {
+    "organe": "yeux",
+    "frequence": "tres rare",
+    "effet": "conjonctivite"
+   },
+   {
+    "organe": "oreilles",
+    "frequence": "rare",
+    "effet": "troubles de l’audition"
+   },
+   {
+    "organe": "poumons",
+    "frequence": "rare",
+    "effet": "rhinite allergique"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "frequent",
+    "effet": "troubles gastro-intestinaux de type nausées"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "frequent",
+    "effet": "vomissements"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "frequent",
+    "effet": "diarrhée"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "frequent",
+    "effet": "constipation"
+   },
+   {
+    "organe": "peau",
+    "frequence": "rare",
+    "effet": "réactions d’hypersensibilité (prurit, flush, rash et angiœdème)"
+   },
+   {
+    "organe": "peau",
+    "frequence": "tres rare",
+    "effet": "alopécie"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "peu frequent",
+    "effet": "faiblesse musculaire et crampes"
+   },
+   {
+    "organe": "vaisseaux",
+    "frequence": "frequent",
+    "effet": "sensation de froid ou d’engourdissement dans les extrémités"
+   },
+   {
+    "organe": "vaisseaux",
+    "frequence": "frequent",
+    "effet": "hypotension"
+   },
+   {
+    "organe": "vaisseaux",
+    "frequence": "peu frequent",
+    "effet": "hypotension orthostatique"
+   },
+   {
+    "organe": "general",
+    "frequence": "frequent",
+    "effet": "asthénie"
+   },
+   {
+    "organe": "general",
+    "frequence": "frequent",
+    "effet": "fatigue"
+   },
+   {
+    "organe": "foie",
+    "frequence": "rare",
+    "effet": "hépatite"
+   },
+   {
+    "organe": "reproduction",
+    "frequence": "rare",
+    "effet": "troubles de l’érection"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "peu frequent",
+    "effet": "troubles du sommeil"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "peu frequent",
+    "effet": "dépression"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "rare",
+    "effet": "cauchemars"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "rare",
+    "effet": "hallucinations"
+   }
+  ],
+  "cote": [
+   [
+    null,
+    "Les termes de fréquence utilisés ci-après répondent aux définitions suivantes :"
+   ],
+   [
+    "poumons",
+    "bronchospasme chez les patients souffrant d’asthme ou ayant des antécédents de troubles obstructifs des voies aériennes."
+   ],
+   [
+    "peau",
+    "Les bêta-bloquants peuvent provoquer ou aggraver un psoriasis ou induire un rash psoriasiforme."
+   ]
+  ],
+  "fin": true,
+  "perdus": [
+   "etre",
+   "peut"
+  ]
+ },
+ {
+  "cis": "60398167",
+  "nom": "SERTRALINE CRISTERS 50 mg, gélule",
+  "effets": [
+   {
+    "organe": "infections",
+    "frequence": "frequent",
+    "effet": "Infection du tractus respiratoire supérieur"
+   },
+   {
+    "organe": "infections",
+    "frequence": "frequent",
+    "effet": "pharyngite"
+   },
+   {
+    "organe": "infections",
+    "frequence": "frequent",
+    "effet": "rhinite"
+   },
+   {
+    "organe": "infections",
+    "frequence": "peu frequent",
+    "effet": "Gastro-entérite"
+   },
+   {
+    "organe": "infections",
+    "frequence": "peu frequent",
+    "effet": "otite moyenne"
+   },
+   {
+    "organe": "infections",
+    "frequence": "rare",
+    "effet": "Diverticulite"
+   },
+   {
+    "organe": "tumeurs",
+    "frequence": "peu frequent",
+    "effet": "Néoplasme"
+   },
+   {
+    "organe": "sang",
+    "frequence": "rare",
+    "effet": "Lymphadénopathie"
+   },
+   {
+    "organe": "sang",
+    "frequence": "rare",
+    "effet": "thrombocytopénie"
+   },
+   {
+    "organe": "sang",
+    "frequence": "rare",
+    "effet": "leucopénie"
+   },
+   {
+    "organe": "immunite",
+    "frequence": "peu frequent",
+    "effet": "Hypersensibilité"
+   },
+   {
+    "organe": "immunite",
+    "frequence": "rare",
+    "effet": "Réaction anaphylactoïde"
+   },
+   {
+    "organe": "hormones",
+    "frequence": "peu frequent",
+    "effet": "Hypothyroïdie"
+   },
+   {
+    "organe": "hormones",
+    "frequence": "rare",
+    "effet": "Hyperprolactinémie"
+   },
+   {
+    "organe": "hormones",
+    "frequence": "rare",
+    "effet": "sécrétion inappropriée de l'hormone antidiurétique"
+   },
+   {
+    "organe": "metabolisme",
+    "frequence": "frequent",
+    "effet": "Diminution de l’appétit"
+   },
+   {
+    "organe": "metabolisme",
+    "frequence": "frequent",
+    "effet": "augmentation de l'appétit"
+   },
+   {
+    "organe": "metabolisme",
+    "frequence": "rare",
+    "effet": "Hypercholestérolémie"
+   },
+   {
+    "organe": "metabolisme",
+    "frequence": "rare",
+    "effet": "diabète sucré"
+   },
+   {
+    "organe": "metabolisme",
+    "frequence": "rare",
+    "effet": "hypoglycémie"
+   },
+   {
+    "organe": "metabolisme",
+    "frequence": "rare",
+    "effet": "hyperglycémie"
+   },
+   {
+    "organe": "metabolisme",
+    "frequence": "rare",
+    "effet": "hyponatrémie"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "tres frequent",
+    "effet": "Insomnie"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "frequent",
+    "effet": "Anxiété"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "frequent",
+    "effet": "dépression"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "frequent",
+    "effet": "agitation"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "frequent",
+    "effet": "diminution de la libido"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "frequent",
+    "effet": "nervosité"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "frequent",
+    "effet": "dépersonnalisation"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "frequent",
+    "effet": "cauchemars"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "frequent",
+    "effet": "bruxisme"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "peu frequent",
+    "effet": "Idées/comportement suicidaires"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "peu frequent",
+    "effet": "trouble psychotique"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "peu frequent",
+    "effet": "pensées anormales"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "peu frequent",
+    "effet": "apathie"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "peu frequent",
+    "effet": "hallucinations"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "peu frequent",
+    "effet": "agressivité"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "peu frequent",
+    "effet": "humeur euphorique"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "peu frequent",
+    "effet": "paranoïa"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "rare",
+    "effet": "Trouble de conversion"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "rare",
+    "effet": "rêves morbides*§"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "rare",
+    "effet": "toxicomanie"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "rare",
+    "effet": "somnambulisme"
+   },
+   {
+    "organe": "psychisme",
+    "frequence": "rare",
+    "effet": "éjaculation précoce"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "tres frequent",
+    "effet": "Sensations vertigineuses"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "tres frequent",
+    "effet": "maux de tête"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "tres frequent",
+    "effet": "somnolence"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "frequent",
+    "effet": "Tremblements"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "frequent",
+    "effet": "perturbation des mouvements (y compris symptômes extrapyramidaux, notamment hyperkinésie, hypertonie, dystonie, grincements de dents ou troubles de la marche)"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "frequent",
+    "effet": "paresthésies"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "frequent",
+    "effet": "hypertonie"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "frequent",
+    "effet": "troubles de l’attention"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "frequent",
+    "effet": "dysgueusie"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "peu frequent",
+    "effet": "Amnésie"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "peu frequent",
+    "effet": "hypoesthésie"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "peu frequent",
+    "effet": "contractions musculaires involontaires"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "peu frequent",
+    "effet": "syncope"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "peu frequent",
+    "effet": "hyperkinésie"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "peu frequent",
+    "effet": "migraine"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "peu frequent",
+    "effet": "convulsions"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "peu frequent",
+    "effet": "vertiges orthostatiques"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "peu frequent",
+    "effet": "coordination anormale"
+   },
+   {
+    "organe": "nerfs",
+    "frequence": "peu frequent",
+    "effet": "troubles du langage"
+   },
+   {
+    "organe": "yeux",
+    "frequence": "frequent",
+    "effet": "Troubles visuels"
+   },
+   {
+    "organe": "yeux",
+    "frequence": "peu frequent",
+    "effet": "Mydriase"
+   },
+   {
+    "organe": "yeux",
+    "frequence": "rare",
+    "effet": "Scotome"
+   },
+   {
+    "organe": "yeux",
+    "frequence": "rare",
+    "effet": "glaucome"
+   },
+   {
+    "organe": "yeux",
+    "frequence": "rare",
+    "effet": "diplopie"
+   },
+   {
+    "organe": "yeux",
+    "frequence": "rare",
+    "effet": "photophobie"
+   },
+   {
+    "organe": "yeux",
+    "frequence": "rare",
+    "effet": "hyphéma"
+   },
+   {
+    "organe": "yeux",
+    "frequence": "rare",
+    "effet": "pupilles inégales"
+   },
+   {
+    "organe": "yeux",
+    "frequence": "rare",
+    "effet": "troubles de la vision"
+   },
+   {
+    "organe": "yeux",
+    "frequence": "rare",
+    "effet": "trouble de la sécrétion lacrymale"
+   },
+   {
+    "organe": "yeux",
+    "frequence": "indeterminee",
+    "effet": "Maculopathie"
+   },
+   {
+    "organe": "oreilles",
+    "frequence": "frequent",
+    "effet": "Acouphènes"
+   },
+   {
+    "organe": "oreilles",
+    "frequence": "peu frequent",
+    "effet": "Douleur auriculaire"
+   },
+   {
+    "organe": "coeur",
+    "frequence": "frequent",
+    "effet": "Palpitations"
+   },
+   {
+    "organe": "coeur",
+    "frequence": "peu frequent",
+    "effet": "Tachycardie"
+   },
+   {
+    "organe": "coeur",
+    "frequence": "peu frequent",
+    "effet": "troubles cardiaques"
+   },
+   {
+    "organe": "coeur",
+    "frequence": "rare",
+    "effet": "Infarctus du myocarde"
+   },
+   {
+    "organe": "coeur",
+    "frequence": "rare",
+    "effet": "torsade de pointes (voir rubriques 4.4, 4.5 et 5.1)"
+   },
+   {
+    "organe": "coeur",
+    "frequence": "rare",
+    "effet": "bradycardie"
+   },
+   {
+    "organe": "coeur",
+    "frequence": "rare",
+    "effet": "allongement de l’intervalle QTc* (voir rubriques 4.4, 4.5 et 5.1)"
+   },
+   {
+    "organe": "vaisseaux",
+    "frequence": "frequent",
+    "effet": "Bouffées de chaleur"
+   },
+   {
+    "organe": "vaisseaux",
+    "frequence": "peu frequent",
+    "effet": "Saignements anormaux (notamment saignement gastro- intestinal)"
+   },
+   {
+    "organe": "vaisseaux",
+    "frequence": "peu frequent",
+    "effet": "hypertension"
+   },
+   {
+    "organe": "vaisseaux",
+    "frequence": "peu frequent",
+    "effet": "bouffées vasomotrices"
+   },
+   {
+    "organe": "vaisseaux",
+    "frequence": "peu frequent",
+    "effet": "hématurie"
+   },
+   {
+    "organe": "vaisseaux",
+    "frequence": "rare",
+    "effet": "Ischémie périphérique"
+   },
+   {
+    "organe": "poumons",
+    "frequence": "frequent",
+    "effet": "Bâillement"
+   },
+   {
+    "organe": "poumons",
+    "frequence": "peu frequent",
+    "effet": "Dyspnée"
+   },
+   {
+    "organe": "poumons",
+    "frequence": "peu frequent",
+    "effet": "épistaxis"
+   },
+   {
+    "organe": "poumons",
+    "frequence": "peu frequent",
+    "effet": "bronchospasme"
+   },
+   {
+    "organe": "poumons",
+    "frequence": "rare",
+    "effet": "Hyperventilation"
+   },
+   {
+    "organe": "poumons",
+    "frequence": "rare",
+    "effet": "pneumopathie interstitielle"
+   },
+   {
+    "organe": "poumons",
+    "frequence": "rare",
+    "effet": "laryngospasme"
+   },
+   {
+    "organe": "poumons",
+    "frequence": "rare",
+    "effet": "dysphonie"
+   },
+   {
+    "organe": "poumons",
+    "frequence": "rare",
+    "effet": "stridor"
+   },
+   {
+    "organe": "poumons",
+    "frequence": "rare",
+    "effet": "hypoventilation"
+   },
+   {
+    "organe": "poumons",
+    "frequence": "rare",
+    "effet": "hoquet"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "tres frequent",
+    "effet": "Nausées"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "tres frequent",
+    "effet": "diarrhée"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "tres frequent",
+    "effet": "sécheresse buccale"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "frequent",
+    "effet": "Dyspepsie"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "frequent",
+    "effet": "constipation"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "frequent",
+    "effet": "douleur abdominale"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "frequent",
+    "effet": "vomissements"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "frequent",
+    "effet": "flatulences"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "peu frequent",
+    "effet": "Méléna"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "peu frequent",
+    "effet": "pathologie des dents"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "peu frequent",
+    "effet": "œsophagite"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "peu frequent",
+    "effet": "glossite"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "peu frequent",
+    "effet": "hémorroïdes"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "peu frequent",
+    "effet": "hypersécrétion salivaire"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "peu frequent",
+    "effet": "dysphagie"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "peu frequent",
+    "effet": "éructations"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "peu frequent",
+    "effet": "pathologie de la langue"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "rare",
+    "effet": "Ulcérations buccales"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "rare",
+    "effet": "pancréatite"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "rare",
+    "effet": "rectorragie"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "rare",
+    "effet": "ulcérations de la langue"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "rare",
+    "effet": "stomatite"
+   },
+   {
+    "organe": "digestif",
+    "frequence": "indeterminee",
+    "effet": "Colite microscopique"
+   },
+   {
+    "organe": "foie",
+    "frequence": "rare",
+    "effet": "Anomalies de la fonction hépatique"
+   },
+   {
+    "organe": "foie",
+    "frequence": "rare",
+    "effet": "effets hépatiques sévères (notamment hépatite, ictère et insuffisance hépatique)"
+   },
+   {
+    "organe": "peau",
+    "frequence": "frequent",
+    "effet": "Hyperhidrose"
+   },
+   {
+    "organe": "peau",
+    "frequence": "frequent",
+    "effet": "éruption cutanée"
+   },
+   {
+    "organe": "peau",
+    "frequence": "peu frequent",
+    "effet": "Œdème péri-orbital"
+   },
+   {
+    "organe": "peau",
+    "frequence": "peu frequent",
+    "effet": "urticaire"
+   },
+   {
+    "organe": "peau",
+    "frequence": "peu frequent",
+    "effet": "alopécie"
+   },
+   {
+    "organe": "peau",
+    "frequence": "peu frequent",
+    "effet": "prurit"
+   },
+   {
+    "organe": "peau",
+    "frequence": "peu frequent",
+    "effet": "purpura"
+   },
+   {
+    "organe": "peau",
+    "frequence": "peu frequent",
+    "effet": "dermatite"
+   },
+   {
+    "organe": "peau",
+    "frequence": "peu frequent",
+    "effet": "sécheresse de la peau"
+   },
+   {
+    "organe": "peau",
+    "frequence": "peu frequent",
+    "effet": "œdème du visage"
+   },
+   {
+    "organe": "peau",
+    "frequence": "peu frequent",
+    "effet": "sueurs froides"
+   },
+   {
+    "organe": "peau",
+    "frequence": "rare",
+    "effet": "Rares notifications de réactions indésirables cutanées graves : par exemple le syndrome de Stevens-Johnson* et syndrome de Lyell*§"
+   },
+   {
+    "organe": "peau",
+    "frequence": "rare",
+    "effet": "réaction cutanée*§"
+   },
+   {
+    "organe": "peau",
+    "frequence": "rare",
+    "effet": "photosensibilité"
+   },
+   {
+    "organe": "peau",
+    "frequence": "rare",
+    "effet": "angiœdème"
+   },
+   {
+    "organe": "peau",
+    "frequence": "rare",
+    "effet": "texture pileuse anormale"
+   },
+   {
+    "organe": "peau",
+    "frequence": "rare",
+    "effet": "odeur cutanée anormale"
+   },
+   {
+    "organe": "peau",
+    "frequence": "rare",
+    "effet": "dermatite bulleuse"
+   },
+   {
+    "organe": "peau",
+    "frequence": "rare",
+    "effet": "éruption folliculaire"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "frequent",
+    "effet": "Douleur dorsale"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "frequent",
+    "effet": "arthralgie"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "frequent",
+    "effet": "myalgie"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "peu frequent",
+    "effet": "Arthrose"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "peu frequent",
+    "effet": "contractions musculaires"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "peu frequent",
+    "effet": "crampes musculaires"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "peu frequent",
+    "effet": "faiblesse musculaire"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "rare",
+    "effet": "Rhabdomyolyse"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "rare",
+    "effet": "pathologie osseuse"
+   },
+   {
+    "organe": "muscles",
+    "frequence": "rare",
+    "effet": "trismus"
+   },
+   {
+    "organe": "reins",
+    "frequence": "peu frequent",
+    "effet": "Pollakiurie"
+   },
+   {
+    "organe": "reins",
+    "frequence": "peu frequent",
+    "effet": "trouble de la miction"
+   },
+   {
+    "organe": "reins",
+    "frequence": "peu frequent",
+    "effet": "rétention urinaire"
+   },
+   {
+    "organe": "reins",
+    "frequence": "peu frequent",
+    "effet": "incontinence urinaire"
+   },
+   {
+    "organe": "reins",
+    "frequence": "peu frequent",
+    "effet": "polyurie"
+   },
+   {
+    "organe": "reins",
+    "frequence": "peu frequent",
+    "effet": "nycturie"
+   },
+   {
+    "organe": "reins",
+    "frequence": "rare",
+    "effet": "Retard de la miction"
+   },
+   {
+    "organe": "reins",
+    "frequence": "rare",
+    "effet": "oligurie"
+   },
+   {
+    "organe": "reproduction",
+    "frequence": "tres frequent",
+    "effet": "Echec de l'éjaculation"
+   },
+   {
+    "organe": "reproduction",
+    "frequence": "frequent",
+    "effet": "Irrégularités menstruelles"
+   },
+   {
+    "organe": "reproduction",
+    "frequence": "frequent",
+    "effet": "trouble de l'érection"
+   },
+   {
+    "organe": "reproduction",
+    "frequence": "peu frequent",
+    "effet": "Dysfonctionne-ment sexuel"
+   },
+   {
+    "organe": "reproduction",
+    "frequence": "peu frequent",
+    "effet": "ménorragie"
+   },
+   {
+    "organe": "reproduction",
+    "frequence": "peu frequent",
+    "effet": "hémorragie vaginale"
+   },
+   {
+    "organe": "reproduction",
+    "frequence": "peu frequent",
+    "effet": "dysfonctionne-ment sexuel féminin"
+   },
+   {
+    "organe": "reproduction",
+    "frequence": "rare",
+    "effet": "Galactorrhée"
+   },
+   {
+    "organe": "reproduction",
+    "frequence": "rare",
+    "effet": "vulvo-vaginite atrophique"
+   },
+   {
+    "organe": "reproduction",
+    "frequence": "rare",
+    "effet": "écoulement génital"
+   },
+   {
+    "organe": "reproduction",
+    "frequence": "rare",
+    "effet": "balanoposthite"
+   },
+   {
+    "organe": "reproduction",
+    "frequence": "rare",
+    "effet": "gynécomastie"
+   },
+   {
+    "organe": "reproduction",
+    "frequence": "rare",
+    "effet": "priapisme"
+   },
+   {
+    "organe": "reproduction",
+    "frequence": "indeterminee",
+    "effet": "Hémorragie du post-partum"
+   },
+   {
+    "organe": "general",
+    "frequence": "tres frequent",
+    "effet": "Fatigue"
+   },
+   {
+    "organe": "general",
+    "frequence": "frequent",
+    "effet": "Malaise"
+   },
+   {
+    "organe": "general",
+    "frequence": "frequent",
+    "effet": "douleur thoracique"
+   },
+   {
+    "organe": "general",
+    "frequence": "frequent",
+    "effet": "asthénie"
+   },
+   {
+    "organe": "general",
+    "frequence": "frequent",
+    "effet": "pyrexie"
+   },
+   {
+    "organe": "general",
+    "frequence": "peu frequent",
+    "effet": "Œdème périphérique"
+   },
+   {
+    "organe": "general",
+    "frequence": "peu frequent",
+    "effet": "frissons"
+   },
+   {
+    "organe": "general",
+    "frequence": "peu frequent",
+    "effet": "trouble de la marche"
+   },
+   {
+    "organe": "general",
+    "frequence": "peu frequent",
+    "effet": "soif"
+   },
+   {
+    "organe": "general",
+    "frequence": "rare",
+    "effet": "Hernie"
+   },
+   {
+    "organe": "general",
+    "frequence": "rare",
+    "effet": "diminution de la tolérance au médicament"
+   },
+   {
+    "organe": "examens",
+    "frequence": "frequent",
+    "effet": "Augmentation du poids"
+   },
+   {
+    "organe": "examens",
+    "frequence": "peu frequent",
+    "effet": "Augmentation de l'alanine aminotransférase"
+   },
+   {
+    "organe": "examens",
+    "frequence": "peu frequent",
+    "effet": "augmentation de l'aspartate aminotransférase"
+   },
+   {
+    "organe": "examens",
+    "frequence": "peu frequent",
+    "effet": "diminution du poids"
+   },
+   {
+    "organe": "examens",
+    "frequence": "rare",
+    "effet": "Augmentation du cholestérol sanguin"
+   },
+   {
+    "organe": "examens",
+    "frequence": "rare",
+    "effet": "anomalies des paramètres biologiques"
+   },
+   {
+    "organe": "examens",
+    "frequence": "rare",
+    "effet": "anomalies du sperme"
+   },
+   {
+    "organe": "examens",
+    "frequence": "rare",
+    "effet": "altération de la fonction plaquettaire"
+   },
+   {
+    "organe": "blessures",
+    "frequence": "frequent",
+    "effet": "Blessure"
+   },
+   {
+    "organe": "blessures",
+    "frequence": "rare",
+    "effet": "Procédure de vasodilatation"
+   }
+  ],
+  "cote": [
+   [
+    null,
+    "Les nausées constituent l'effet indésirable le plus fréquent. Dans le traitement du trouble anxiété sociale, des dysfonctionnements sexuels (échec à l'éjaculation) chez l'homme sont survenus chez 14 % des sujets sous sertraline contre 0 % des patients recevant le placebo. Ces effets indésirables sont dépendants de la dose et souvent de nature transitoire lorsque le traitement se poursuit."
+   ],
+   [
+    null,
+    "Le profil des effets indésirables fréquemment observé au cours des études en double aveugle contrôlées par placebo, effectuées chez les patients atteints de TOC, de trouble panique, d'ESPT et de trouble anxiété sociale a été similaire à celui observé au cours des études cliniques menées chez les patients atteints de dépression."
+   ],
+   [
+    null,
+    "Le Tableau 1 présente les effets indésirables observés au cours de l'expérience post-commercialisation (fréquence indéterminée (ne peut être estimée sur la base des données disponibles)) et des études cliniques contrôlées par placebo (portant sur un total de 2542 patients sous sertraline et de 2145 patients sous placebo) portant sur la dépression, le TOC, le trouble panique, l'ESPT et le trouble anxiété sociale."
+   ],
+   [
+    null,
+    "L'intensité et la fréquence de certains des effets indésirables figurant dans le tableau 1 peuvent diminuer avec la poursuite du traitement, et ne conduisent généralement pas à l'interruption du traitement."
+   ],
+   [
+    null,
+    "Tableau 1 : Effets indésirables"
+   ],
+   [
+    null,
+    "Fréquence des effets indésirables observés au cours des études cliniques contrôlées par placebo portant sur la dépression, le TOC, le trouble panique, l’ESPT et le trouble anxiété sociale. Analyse groupée et expérience post-commercialisation."
+   ],
+   [
+    "nerfs",
+    "Coma*, akathisie (voir rubrique 4.4), dyskinésie, hyperesthésie, spasmes cérébro-vasculaires (y compris syndrome de vasoconstriction cérébrale réversible et un syndrome de Call-Fleming), agitation psychomotrice (voir rubrique 4.4), troubles sensoriels, choréo-athétose, ont également été rapportés des signes et des symptômes associés au Syndrome Sérotoninergique* ou au Syndrome Malin des Neuroleptiques : dans certains cas associés à l'utilisation concomitante de médicaments sérotoninergiques et incluant : agitation, confusion, diaphorèse, diarrhée, fièvre, hypertension, rigidité et tachycardie."
+   ],
+   [
+    null,
+    "* Effet indésirable identifié après la commercialisation.Des cas d'idées et de comportements suicidaires ont été notifiés au cours d'un traitement par la sertraline ou peu de temps après l'interruption du traitement (voir rubrique 4.4). Effet indésirable représenté par la limite supérieure estimée de l’intervalle de confiance à 95 % à l’aide de « La règle de 3 ». Cet événement a été rapporté pour la classe thérapeutique des ISRS/IRSNA (voir rubriques 4.4, 4.6)."
+   ],
+   [
+    null,
+    "Symptômes de sevrage observés lors de l’interruption du traitement par la sertraline"
+   ],
+   [
+    null,
+    "L'interruption de la sertraline (en particulier lorsqu'elle est brutale) entraîne généralement des symptômes de sevrage. Des sensations vertigineuses, des troubles sensoriels (tels que paresthésies), des troubles du sommeil (tels qu’insomnie et rêves intenses), une agitation ou une anxiété, des nausées et/ou des vomissements, des tremblements et des maux de tête sont parmi les symptômes les plus fréquemment notifiés. Généralement, ces événements sont de sévérité légère à modérée et sont spontanément résolutifs ; cependant, chez certains patients, ils peuvent être sévères et/ou prolongés. Il est par conséquent recommandé, lorsque le traitement par la sertraline n'est plus nécessaire, de procéder à une interruption progressive par une diminution graduelle de la posologie (voir rubriques 4.2 et 4.4)."
+   ],
+   [
+    null,
+    "Population âgée"
+   ],
+   [
+    null,
+    "Les ISRS et les IRSNA, y compris la sertraline, ont été associés à des cas d'hyponatrémie cliniquement significative chez les patients âgés, qui peuvent être exposés à un risque plus important de présenter cet événement indésirable (voir rubrique 4.4)."
+   ],
+   [
+    null,
+    "Population pédiatrique"
+   ],
+   [
+    null,
+    "Chez plus de 600 patients pédiatriques traités par la sertraline, le profil général des effets indésirables a généralement été similaire à celui observé dans les études chez l'adulte. Les effets indésirables suivants ont été notifiés au cours des études contrôlées (n = 281 patients traités par la sertraline) :"
+   ],
+   [
+    null,
+    "Très fréquent (≥ 1/10) : maux de tête (22 %), insomnie (21 %), diarrhée (11 %) et nausées (15 %)."
+   ],
+   [
+    null,
+    "Fréquent (≥ 1/100 à < 1/10) : douleur thoracique, manie, pyrexie, vomissements, anorexie, labilité émotionnelle, agressivité, agitation, nervosité, troubles de l'attention, sensations vertigineuses, hyperkinésie, migraine, somnolence, tremblements, troubles visuels, sécheresse buccale, dyspepsie, cauchemars, fatigue, incontinence urinaire, éruption cutanée, acné, épistaxis, flatulences."
+   ],
+   [
+    null,
+    "Peu fréquent (≥ 1/1 000 à < 1/100) : allongement de l'intervalle QT sur l'ECG (voir rubriques 4.4, 4.5 et 5.1), tentative de suicide, convulsions, troubles extrapyramidaux, paresthésies, dépression, hallucinations, purpura, hyperventilation, anémie, trouble de la fonction hépatique, augmentation de l'alanine aminotransférase, cystite, herpès simplex, otite externe, douleurs auriculaires, douleurs oculaires, mydriase, malaise, hématurie, éruption cutanée pustuleuse, rhinite, blessure, diminution du poids, contractions musculaires, rêves anormaux, apathie, albuminurie, pollakiurie, polyurie, douleur thoracique, troubles menstruels, alopécie, dermatite, troubles cutanés, odeur cutanée anormale, urticaire, bruxisme, bouffées vasomotrices."
+   ],
+   [
+    null,
+    "Fréquence indéterminée : énurésie."
+   ],
+   [
+    null,
+    "Effets de classe"
+   ],
+   [
+    null,
+    "Les études épidémiologiques, réalisées principalement chez les patients âgés de 50 ans et plus, montrent une augmentation du risque de fractures osseuses chez les patients recevant les ISRS et les antidépresseurs tricycliques. Le mécanisme expliquant ce risque est inconnu."
+   ]
+  ],
+  "fin": true,
+  "perdus": [
+   "etre",
+   "peut"
+  ]
+ }
+]

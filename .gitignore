@@ -1,0 +1,9 @@
+node_modules/
+dist/
+# Modèles d'origine (100 Mo) : npm run modeles
+corps/glb/
+extraction/echelle.json
+extraction/relecture.html
+__pycache__/
+.DS_Store
+.env
