@@ -10,7 +10,8 @@
     "modeles": "sh outils/telecharger.sh",
     "corps": "node outils/alleger.mjs homme & node outils/alleger.mjs muscles & node outils/alleger.mjs femme & node outils/alleger.mjs musclesf & wait",
     "verifier": "for f in homme femme muscles musclesf; do node outils/verifier.mjs corps/$f.bin; done; node outils/verifier-fins.mjs",
-    "effets": "node outils/effets.mjs"
+    "effets": "node outils/effets.mjs",
+    "relecture": "node outils/relecture.mjs"
   },
   "dependencies": {
     "@gltf-transform/core": "^4.5.1",
@@ -18,5 +19,8 @@
     "esbuild": "^0.28.2",
     "meshoptimizer": "^1.3.0",
     "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "docx": "^9.19.0"
   }
 }

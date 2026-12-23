@@ -10,3 +10,5 @@ __pycache__/
 # Documents officiels téléchargés (environ 700 Mo) : extraction/telecharger.py
 donnees/
 .venv/
+# Fiche de relecture : npm run relecture
+relecture/
