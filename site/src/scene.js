@@ -3,9 +3,7 @@ import {OrbitControls} from 'three/examples/jsm/controls/OrbitControls.js';
 import {RoomEnvironment} from 'three/examples/jsm/environments/RoomEnvironment.js';
 import {EffectComposer} from 'three/examples/jsm/postprocessing/EffectComposer.js';
 import {RenderPass} from 'three/examples/jsm/postprocessing/RenderPass.js';
-import {UnrealBloomPass} from 'three/examples/jsm/postprocessing/UnrealBloomPass.js';
 import {ShaderPass} from 'three/examples/jsm/postprocessing/ShaderPass.js';
-import {OutputPass} from 'three/examples/jsm/postprocessing/OutputPass.js';
 import {MeshoptDecoder} from 'meshoptimizer/decoder';
 const C=h=>new T.Color(h),V=(x,y,z)=>new T.Vector3(x,y,z);
 // couleur, rugosité, grain ; dedans = visible seulement quand on ouvre l'organe
@@ -39,10 +37,11 @@ export async function creer(toile,{progres,calme,petit}){
  const R=new T.WebGLRenderer({canvas:toile,antialias:true,powerPreference:'high-performance'});
  let dpr=Math.min(devicePixelRatio||1,petit?1.5:1.6);R.setPixelRatio(dpr);R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=1.0;R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;R.localClippingEnabled=true;
  const S=new T.Scene(),cam=new T.PerspectiveCamera(26,1,.02,20);
- {const c=document.createElement('canvas');c.width=512;c.height=512;const x=c.getContext('2d');let g=x.createLinearGradient(0,0,0,512);g.addColorStop(0,'#0b3f41');g.addColorStop(.6,'#072c30');g.addColorStop(1,'#041b1f');x.fillStyle=g;x.fillRect(0,0,512,512);g=x.createRadialGradient(256,210,10,256,230,300);g.addColorStop(0,'rgba(86,152,142,.42)');g.addColorStop(1,'rgba(86,152,142,0)');x.fillStyle=g;x.fillRect(0,0,512,512);const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;S.background=t}
- const pm=new T.PMREMGenerator(R);S.environment=pm.fromScene(new RoomEnvironment(),.04).texture;S.environmentIntensity=.3;
+ // le corps est dessiné sur du transparent, puis posé sur une couleur unie
+ R.setClearColor(0,0);const FOND=C('#edf1f2').convertLinearToSRGB();
+ const pm=new T.PMREMGenerator(R);S.environment=pm.fromScene(new RoomEnvironment(),.04).texture;S.environmentIntensity=.5;
  const cle=new T.DirectionalLight('#fff0dc',2.9);cle.position.set(-1.3,1.9,2.2);cle.target.position.set(0,.3,0);cle.castShadow=true;cle.shadow.mapSize.set(2048,2048);Object.assign(cle.shadow.camera,{left:-.36,right:.36,top:.72,bottom:-.5,near:.5,far:5});cle.shadow.bias=-.0004;cle.shadow.normalBias=.002;cle.shadow.radius=5;S.add(cle,cle.target);
- const dos=new T.DirectionalLight('#8fe0d2',2.4);dos.position.set(1.6,.9,-2);S.add(dos);const app=new T.DirectionalLight('#ffb48f',.7);app.position.set(2,-.4,1.4);S.add(app);
+ const dos=new T.DirectionalLight('#ffffff',1.5);dos.position.set(1.6,.9,-2);S.add(dos);const app=new T.DirectionalLight('#ffb48f',.7);app.position.set(2,-.4,1.4);S.add(app);
  const temps={value:0},mou={uTouche:{value:V(0,0,0)},uCreux:{value:V(0,0,0)},uRayon:{value:.02}},corps={},plan=new T.Plane(V(0,0,-1),9),moitie=new T.Plane(V(1,0,0),0);let organes={},peau,racine,nom;
  const matiere=(k,o)=>{const[b,r,g]=MAT[o],m=new T.MeshPhysicalMaterial({color:PIECE[k]?.[0]||b,roughness:r,clearcoat:o=='os'?.05:.55,clearcoatRoughness:.32,sheen:.35,sheenColor:C('#ff9d86'),sheenRoughness:.6,side:T.FrontSide});
   if(k=='yeux/cornee'){m.transparent=true;m.opacity=.05;m.roughness=.02}if(k=='yeux/pupille'){m.clearcoat=m.sheen=0;m.roughness=1}
@@ -56,7 +55,7 @@ export async function creer(toile,{progres,calme,petit}){
     float px=length(fwidth(vM));if(net&&uGrain>0.){l1=1.-smoothstep(.1,.32,px*1500.);l2=1.-smoothstep(.1,.32,px*5000.);bool mu=uFibre>.5;if(l1>0.)F1=gnd(vM*(mu?vec3(1500.,70.,1500.):vec3(1500.)));if(l2>0.)F2=gnd(vM*(mu?vec3(4800.,260.,4800.):vec3(5000.)));
      diffuseColor.rgb*=1.+l1*.16*F1.x+l2*.12*F2.x;if(uPores>0.)diffuseColor.rgb*=1.-l1*.17*smoothstep(.2,.55,-F1.x)-l2*.2*smoothstep(.2,.5,-F2.x);}
     if(net&&uFibre>.5){float fi=gn(vM*vec3(330.,26.,330.))+.5*gn(vM*vec3(720.,40.,720.));diffuseColor.rgb*=1.+fi*.42;diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.80,.70,.56)*(.8+.2*cr)*(1.+fi*.12),clamp(vTen*.92+smoothstep(.55,1.,fi)*.25,0.,1.));}
-    float lu=dot(diffuseColor.rgb,vec3(.3,.6,.1));diffuseColor.rgb=mix(diffuseColor.rgb,uTeinte*(.35+lu*1.7),uForce*.14);diffuseColor.rgb=mix(diffuseColor.rgb,vec3(lu)*vec3(.62,.86,.86),min(uFade*1.6,.82));`)
+    float lu=dot(diffuseColor.rgb,vec3(.3,.6,.1));diffuseColor.rgb=mix(diffuseColor.rgb,uTeinte*(.35+lu*1.7),uForce*.14);diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.10,.15,.17),min(uFade*1.6,.82));`)
    .replace('#include <normal_fragment_maps>',`#include <normal_fragment_maps>
     if(net&&uGrain>0.){vec3 q=vM*(uFibre>.5?vec3(330.,26.,330.):vec3(420.));vec3 gr=(gnd(q).yzw*.32+gnd(q*.35).yzw*.07)*(1.-.55*l1)+l1*.15*F1.yzw+l2*.1*F2.yzw;
      normal=normalize(normal-uGrain*1.5*(viewMatrix*vec4(gr,0.)).xyz);}`)
@@ -64,7 +63,7 @@ export async function creer(toile,{progres,calme,petit}){
     float on=uFlux*pow(.5+.5*sin(dd*62.-uTemps*4.2),6.);
     outgoingLight+=uTeinte*(uForce*(.012+.8*pow(fr,2.8))+on*.85+uSurvol*(uPiece<-.5||abs(vPid-uPiece)<.5?1.:0.)*(.1+.6*pow(fr,1.6)));
     if(uCoupe>.5&&!gl_FrontFacing){outgoingLight=${o=='cerveau'&&!PIECE[k]?.[1]?'vec3(.62,.52,.42)':'diffuseColor.rgb'}*(.62+.1*bt);}
-    diffuseColor.a*=mix(1.,.025+.4*pow(fr,2.6),uFade);
+    outgoingLight=mix(outgoingLight,vec3(.16,.22,.25),smoothstep(.3,.7,uFade));diffuseColor.a*=mix(1.,.012+.30*pow(fr,2.2),uFade);
     if(isnan(outgoingLight.r+outgoingLight.g+outgoingLight.b)||isinf(outgoingLight.r+outgoingLight.g+outgoingLight.b))outgoingLight=diffuseColor.rgb*.5;outgoingLight=clamp(outgoingLight,0.,40.);diffuseColor.a=isnan(diffuseColor.a)?0.:clamp(diffuseColor.a,0.,1.);
     #include <opaque_fragment>`)};
   return m};
@@ -82,23 +81,21 @@ export async function creer(toile,{progres,calme,petit}){
  const FINS=JSON.parse(__FINS__),fins=new Map(),enRoute=new Map(),paquets=new Map();
  const fine=c=>{const g=fins.get(c);if(g){fins.delete(c);fins.set(c,g);return Promise.resolve(g)}if(!FINS[c])return Promise.resolve(null);let p=enRoute.get(c);if(!p)enRoute.set(c,p=(window.FINS?.[c]?Promise.resolve():paquets.get(FINS[c][1])||(()=>{const n=FINS[c][1],q=script('fins/'+n+'.js').finally(()=>paquets.delete(n));paquets.set(n,q);return q})()).then(()=>{let r;decoder(octets(window.FINS[c]),true,(m,g)=>r=g);delete window.FINS[c];fins.set(c,r);let n=0;for(const k of fins.keys())n+=FINS[k][0];const pris=new Set(toutes().map(m=>m.geometry));for(const[k,g]of fins){if(n<=12e5)break;if(k==c||pris.has(g))continue;g.dispose();fins.delete(k);n-=FINS[k][0]}return r}).finally(()=>enRoute.delete(c)));return p};
  // peau de verre
- const pu={uT:{value:C('#ffb060')},uF:{value:0},uA:{value:1},uE:{value:0},uSexe:{value:1},uAis:{value:V(.168,.43,0)}};
+ const pu={uPeau:{value:C('#4f6a72')},uT:{value:C('#ffb060')},uF:{value:0},uA:{value:1},uE:{value:0},uSexe:{value:1},uAis:{value:V(.168,.43,0)}};
  const mp=new T.ShaderMaterial({uniforms:pu,transparent:true,depthWrite:false,vertexShader:`varying vec3 n,v,w;void main(){vec4 p=modelViewMatrix*vec4(position,1.);n=normalize(normalMatrix*normal);v=-p.xyz;w=position;gl_Position=projectionMatrix*p;}`,
-  fragmentShader:`varying vec3 n,v,w;uniform vec3 uT;uniform float uF,uA,uE,uSexe;uniform vec3 uAis;void main(){vec3 N=normalize(n),E=normalize(v);float f=clamp(1.-abs(dot(N,E)),0.,1.);vec3 L=normalize(vec3(-.5,.75,.75));float sp=pow(max(dot(reflect(-L,N),E),0.),26.);float b=max(dot(N,normalize(vec3(.75,.25,-.6))),0.);
-  vec3 c=mix(vec3(.36,.66,.66),vec3(.93,.95,.88),pow(f,1.6));c+=b*vec3(.2,.5,.45);c=mix(c,uT*1.25,uF*.75);c=mix(c,vec3(.80,.50,.38)*(.5+.75*max(dot(N,L),0.))+pow(f,2.)*vec3(.5,.42,.36),uE*.8);
-  float a=.03+.85*pow(f,2.3)+sp*.2+b*f*.35;a+=uE*(.3+.25*max(dot(N,L),0.));
-  float q=length((w-vec3(0.,-.045,.085))/vec3(.07,.085,.085));a*=mix(1.,mix(.12,1.,smoothstep(.75,1.25,q)),uSexe);float ai=length((vec3(abs(w.x),w.yz)-uAis)/vec3(.05,.085,.12));a*=mix(.1+.35*uE,1.,smoothstep(.55,1.2,ai));
+  fragmentShader:`varying vec3 n,v,w;uniform vec3 uT,uPeau;uniform float uF,uA,uE,uSexe;uniform vec3 uAis;void main(){vec3 N=normalize(n),E=normalize(v);float f=clamp(1.-abs(dot(N,E)),0.,1.);vec3 L=normalize(vec3(-.5,.75,.75));
+  vec3 c=mix(uPeau,uT,uF*.8);c=mix(c,vec3(.74,.40,.28)*(.28+.95*pow(.5+.5*dot(N,L),1.6))*(1.-.35*pow(f,3.)),uE*.95);float a=.05+.5*pow(f,1.9);a=mix(a,1.,uE);
+  float q=length((w-vec3(0.,-.045,.085))/vec3(.07,.085,.085));float net=mix(1.,smoothstep(.75,1.25,q),uSexe);c=mix(vec3(.76,.43,.31),c,max(net,1.-uE));a*=mix(mix(.12,1.,net),1.,uE);float ai=length((vec3(abs(w.x),w.yz)-uAis)/vec3(.05,.085,.12));a*=mix(mix(.1,1.,uE),1.,smoothstep(.55,1.2,ai));
   gl_FragColor=vec4(c,clamp(a*uA,0.,1.));}`});
  const vetir=c=>{c.mPeau=new T.Mesh(c.peau,mp);c.mPeau.renderOrder=5;c.racine.add(c.mPeau)};
  // repères lumineux
  const halo=(()=>{const c=document.createElement('canvas');c.width=c.height=128;const x=c.getContext('2d'),g=x.createRadialGradient(64,64,0,64,64,64);g.addColorStop(0,'rgba(255,255,255,1)');g.addColorStop(.18,'rgba(255,255,255,.75)');g.addColorStop(.4,'rgba(255,255,255,.18)');g.addColorStop(1,'rgba(255,255,255,0)');x.fillStyle=g;x.fillRect(0,0,128,128);return new T.CanvasTexture(c)})();
- let reperes={};const baliser=c=>{const y=c.organes.yeux.b,mi=(y.mn??y.min).clone().add(y.max).multiplyScalar(.5),t=(c.organes.os.m.find(m=>/^(tibia|jambes)$/.test(m.userData.p))).geometry.boundingBox,L={oreilles:[[.082,mi.y+.004,mi.z-.085],[-.082,mi.y+.004,mi.z-.085]],chevilles:[[t.max.x-.025,t.min.y+.05,(t.min.z)+.02],[t.min.x+.025,t.min.y+.05,(t.min.z)+.02]]};c.reperes={};for(const k in L)c.reperes[k]=L[k].map(p=>{const s=new T.Sprite(new T.SpriteMaterial({map:halo,transparent:true,depthTest:false,opacity:0,blending:T.AdditiveBlending}));s.position.set(...p);s.scale.setScalar(k=='oreilles'?.06:.13);s.renderOrder=9;c.racine.add(s);return s})};
+ let reperes={};const baliser=c=>{const y=c.organes.yeux.b,mi=(y.mn??y.min).clone().add(y.max).multiplyScalar(.5),t=(c.organes.os.m.find(m=>/^(tibia|jambes)$/.test(m.userData.p))).geometry.boundingBox,L={oreilles:[[.082,mi.y+.004,mi.z-.085],[-.082,mi.y+.004,mi.z-.085]],chevilles:[[t.max.x-.025,t.min.y+.05,(t.min.z)+.02],[t.min.x+.025,t.min.y+.05,(t.min.z)+.02]]};c.reperes={};for(const k in L)c.reperes[k]=L[k].map(p=>{const s=new T.Sprite(new T.SpriteMaterial({map:halo,transparent:true,depthTest:false,opacity:0,blending:T.NormalBlending}));s.position.set(...p);s.scale.setScalar(k=='oreilles'?.06:.13);s.renderOrder=9;c.racine.add(s);return s})};
  const installer=async(l,avance)=>{const buf=await lire(l,avance),c={organes:{},racine:new T.Group()};const avant=[organes,racine];organes=c.organes;racine=c.racine;peau=null;monter(buf,l);[organes,racine]=avant;c.peau=peau;vetir(c);baliser(c);c.racine.visible=false;S.add(c.racine);corps[l]=c};
  const choisir=l=>{for(const k in corps)corps[k].racine.visible=k==l;const c=corps[l];organes=c.organes;racine=c.racine;reperes=c.reperes;nom=l;isoler(null);foyer=null;pu.uSexe.value=l=='homme'?1:0;pu.uAis.value.set(...(l=='homme'?[.19,.42,-.02]:[.15,.29,-.01]));sale=true};
- const sol=new T.Mesh(new T.CircleGeometry(.62,96),new T.MeshBasicMaterial({map:halo,transparent:true,opacity:.3,color:'#7fc9bc',depthWrite:false}));sol.rotation.x=-Math.PI/2;sol.position.y=-.915;S.add(sol);
- const an=new T.Mesh(new T.RingGeometry(.5,.502,160),new T.MeshBasicMaterial({color:'#bfe3da',transparent:true,opacity:.4,side:T.DoubleSide}));an.rotation.x=-Math.PI/2;an.position.y=-.914;S.add(an);
+ const sol=new T.Mesh(new T.CircleGeometry(.62,96),new T.MeshBasicMaterial({map:halo,transparent:true,opacity:.22,color:'#1d2b2e',depthWrite:false}));sol.rotation.x=-Math.PI/2;sol.position.y=-.915;S.add(sol);
  const ctl=new OrbitControls(cam,toile);ctl.enableDamping=true;ctl.dampingFactor=.07;ctl.enablePan=false;ctl.zoomToCursor=true;ctl.minDistance=.02;ctl.maxDistance=5.5;ctl.rotateSpeed=.75;ctl.enableZoom=!petit;ctl.zoomSpeed=.8;toile.style.touchAction='pan-y';
- const comp=new EffectComposer(R,new T.WebGLRenderTarget(4,4,{type:T.HalfFloatType,samples:2}));comp.addPass(new RenderPass(S,cam));comp.addPass(new ShaderPass({uniforms:{tDiffuse:{value:null}},vertexShader:'varying vec2 u;void main(){u=uv;gl_Position=vec4(position.xy,0.,1.);}',fragmentShader:'uniform sampler2D tDiffuse;varying vec2 u;void main(){vec4 c=texture2D(tDiffuse,u);float s=c.r+c.g+c.b;gl_FragColor=(isnan(s)||isinf(s))?vec4(.05,.12,.12,1.):vec4(clamp(c.rgb,0.,40.),1.);}'}));const bl=new UnrealBloomPass(new T.Vector2(4,4),.26,.7,.82);{const t=bl.setSize.bind(bl);bl.setSize=(w,h)=>t(w/2,h/2)}comp.addPass(bl);comp.addPass(new OutputPass());
+ const comp=new EffectComposer(R,new T.WebGLRenderTarget(4,4,{type:T.HalfFloatType,samples:2}));comp.addPass(new RenderPass(S,cam));comp.addPass(new ShaderPass({uniforms:{tDiffuse:{value:null}},vertexShader:'varying vec2 u;void main(){u=uv;gl_Position=vec4(position.xy,0.,1.);}',fragmentShader:'uniform sampler2D tDiffuse;varying vec2 u;void main(){vec4 c=texture2D(tDiffuse,u);float s=c.r+c.g+c.b;gl_FragColor=(isnan(s)||isinf(s))?vec4(.05,.12,.12,1.):vec4(clamp(c.rgb,0.,40.),clamp(c.a,0.,1.));}'}));comp.addPass(new ShaderPass(new T.RawShaderMaterial({uniforms:{tDiffuse:{value:null},toneMappingExposure:{value:1.12},uFond:{value:FOND}},vertexShader:'precision highp float;attribute vec3 position;attribute vec2 uv;varying vec2 u;void main(){u=uv;gl_Position=vec4(position.xy,0.,1.);}',fragmentShader:'precision highp float;uniform sampler2D tDiffuse;uniform vec3 uFond;varying vec2 u;\n#include <tonemapping_pars_fragment>\n#include <colorspace_pars_fragment>\nvoid main(){vec4 c=texture2D(tDiffuse,u);vec3 k=c.a>.001?c.rgb/c.a:vec3(0.);k=sRGBTransferOETF(vec4(ACESFilmicToneMapping(k),1.)).rgb;gl_FragColor=vec4(mix(uFond,k,c.a),1.);}'})));
  let W=1,H=1,dec=0,decB=0,decY=0,vol=null,touche=false,foyer=null,ouvre=0,ouvB=0,sale=true;
  const taille=(w,h,d,dy)=>{W=w;H=h;decB=d;decY=dy||0;R.setPixelRatio(dpr);R.setSize(w,h,false);comp.setPixelRatio(dpr);comp.setSize(w,h);cam.aspect=w/h;sale=true};
  let chez={c:V(0,0,0),d:3};
@@ -110,7 +107,7 @@ export async function creer(toile,{progres,calme,petit}){
  // une pièce (ou un groupe) sortie du corps : de vrais maillages à part, qu'on tourne, ouvre et écarte
  let solo=null,ecart=0,ecB=0;
  const toutes=()=>Object.values(organes).flatMap(O=>O.m);
- function isoler(l){if(solo){racineSolo.clear();for(const m of solo.m){m.geometry.dispose();m.material.dispose();m.customDepthMaterial.dispose()}solo=null;eclairer(null)}ouvre=ouvB=0;ecart=ecB=0;coupe();sol.visible=an.visible=!l;ctl.minDistance=.02;ctl.enableZoom=!petit;ctl.enablePan=!!l;if(!l)return;
+ function isoler(l){if(solo){racineSolo.clear();for(const m of solo.m){m.geometry.dispose();m.material.dispose();m.customDepthMaterial.dispose()}solo=null;eclairer(null)}ouvre=ouvB=0;ecart=ecB=0;coupe();sol.visible=!l;ctl.minDistance=.02;ctl.enableZoom=!petit;ctl.enablePan=!!l;if(!l)return;
   const src=toutes().find(m=>m.userData.k==l.k);if(!src)return;const tri=geo=>{const A=geo.attributes,I=geo.index.array,seaux=new Map(),R=new Map();for(let i=0;i<I.length;i+=3){const q=A.pid.getX(I[i]);if(l.pid!=null&&q!=l.pid)continue;let s=seaux.get(q);if(!s)seaux.set(q,s=[]);s.push(I[i],I[i+1],I[i+2])}
   for(const[q,s]of seaux){const re=new Map(),ix=new Uint32Array(s.length);s.forEach((v,i)=>{let n=re.get(v);if(n===undefined)re.set(v,n=re.size);ix[i]=n});const g=new T.BufferGeometry(),vs=[...re.keys()];for(const a in A){const t=A[a],z=t.itemSize,x=new t.array.constructor(vs.length*z);vs.forEach((v,i)=>{for(let j=0;j<z;j++)x[i*z+j]=t.array[v*z+j]});g.setAttribute(a,new T.BufferAttribute(x,z,t.normalized))}g.setIndex(new T.BufferAttribute(ix,1));g.computeBoundingBox();R.set(q,g)}return R},cf=src.userData.fin,la=fins.get(cf),m=[],b=new T.Box3();for(const[q,g]of tri(la||src.userData.legere||src.geometry)){b.union(g.boundingBox);
    const{k,o,p,noms}=src.userData,e=new T.Mesh(g,matiere(k,o));e.userData={k,o,p,pid:q,nom:noms[q][0],c:g.boundingBox.getCenter(V(0,0,0))};e.castShadow=e.receiveShadow=true;ombre(e);racineSolo.add(e);m.push(e)}
@@ -183,7 +180,7 @@ export async function creer(toile,{progres,calme,petit}){
   for(const o in organes){const O=organes[o];O.g.visible=!(O.cache&&O.fade>.9);const v=calme?1e3:5.5;for(const k of['fade','force','flux'])O[k]=lisse(O[k],O.but[k],d,v);for(const m of O.m){const u=m.material.userData.u;u.uFade.value=O.fade;u.uForce.value=O.force;u.uFlux.value=O.flux;u.uSurvol.value=lisse(u.uSurvol.value,u.uSurvol.but||0,d,12);const tr=O.fade>.02||m.userData.p=='cornee';if(m.material.transparent!=tr){m.material.transparent=tr;m.material.needsUpdate=true}m.material.depthWrite=O.fade<.6&&m.userData.p!='cornee';const om=!/vaiss|coron/.test(m.userData.o)&&!m.userData.dedans&&O.fade<.5;if(m.castShadow!=om){m.castShadow=om}}}
   rebondir(d);
   if(solo){if(Math.abs(ecart-ecB)>.0005)ecart=calme?ecB:lisse(ecart,ecB,d,7);for(const m of solo.m){m.position.copy(m.userData.d).multiplyScalar(ecart*1.5);const u=m.material.userData.u;u.uSurvol.value=lisse(u.uSurvol.value,u.uSurvol.but||0,d,12)}}
-  corps[nom].mPeau.visible=pu.uA.value>.01;
+  corps[nom].mPeau.visible=pu.uA.value>.01;mp.depthWrite=pu.uE.value>.5;
   for(const r in reperes)for(const s of reperes[r])s.material.opacity=lisse(s.material.opacity,(s.userData.but||0)*(calme?.9:.75+.25*Math.sin(t*2.6)),d,6);
   for(const k of['uF','uA','uE'])pu[k].value=lisse(pu[k].value,pu[k].but??pu[k].value,d,calme?1e3:5);
   if(!calme){const c=(t*1.05)%1,bt=Math.exp(-Math.pow((c-.12)/.06,2))*.028+Math.exp(-Math.pow((c-.34)/.07,2))*.018;for(const[o,s,py]of[['coeur',1-bt,0],['coronaires',1-bt*.55,0],['poumons',1+.012*Math.sin(t*1.5),.05]]){const O=organes[o];if(!O)continue;const p=O.p??=organes[o=='poumons'?o:'coeur'].b.getCenter(V(0,0,0));O.g.scale.setScalar(s);O.g.position.set(p.x*(1-s),(p.y+py)*(1-s),p.z*(1-s))}}
