@@ -1552,5 +1552,543 @@
     "symptômes pseudo-grippaux"
    ]
   ]
- }
+ },
+ "67353712": {
+  "effets": [
+   [
+    "immunite",
+    "indeterminee",
+    "hypersensibilité"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "éruption cutanée"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "urticaire"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "dyspnée"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "angiœdème"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "céphalées"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "tremblements"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "hypertension intracrânienne (pseudotumeur cérébrale) notamment chez l’enfant"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "insomnie"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "nervosité"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "agitation"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "palpitations"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "tachycardie"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "arythmies cardiaques"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "angor"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "infarctus du myocarde"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "bouffées vasomotrices"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "vomissements"
+   ],
+   [
+    "peau",
+    "rare",
+    "réactions cutanées allergiques"
+   ],
+   [
+    "muscles",
+    "indeterminee",
+    "faiblesse musculaire"
+   ],
+   [
+    "muscles",
+    "indeterminee",
+    "crampes"
+   ],
+   [
+    "reproduction",
+    "indeterminee",
+    "irrégularités menstruelles"
+   ],
+   [
+    "hormones",
+    "indeterminee",
+    "hyperthyroïdie"
+   ],
+   [
+    "general",
+    "indeterminee",
+    "intolérance à la chaleur"
+   ],
+   [
+    "general",
+    "indeterminee",
+    "fièvre"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "hypercalciurie chez l’enfant"
+   ],
+   [
+    "examens",
+    "indeterminee",
+    "perte de poids"
+   ]
+  ]
+ },
+ "61871331": {
+  "remplace": {
+   "Fréquent": [],
+   "Crises de goutte": [],
+   "Modifications des paramètres biologiques": [],
+   "bursite": [],
+   "Éruptions (incluant éruptions de type varié rapportées avec une fréquence plus faible, voir ci-dessous)": [
+    "éruptions"
+   ]
+  },
+  "deplace": {
+   "examens": [
+    "Augmentation de l’amylasémie",
+    "diminution de la numération plaquettaire",
+    "diminution du nombre de globules blancs",
+    "diminution du nombre de lymphocytes",
+    "augmentation de la créatininémie",
+    "diminution de l’hémoglobinémie",
+    "augmentation de l’urémie",
+    "augmentation de la triglycéridémie",
+    "augmentation de la cholestérolémie",
+    "diminution de l’hématocrite",
+    "augmentation de la lactate déshydrogénase dans le sang",
+    "augmentation de la kaliémie",
+    "élévation de l’INR",
+    "Augmentation de la glycémie",
+    "allongement du temps de céphaline activée",
+    "diminution des globules rouges",
+    "augmentation des phosphatases alcalines dans le sang",
+    "augmentation des créatines phosphokinases dans le sang"
+   ]
+  },
+  "ajoute": [
+   [
+    "metabolisme",
+    "frequent",
+    "crises de goutte"
+   ],
+   [
+    "muscles",
+    "peu frequent",
+    "bursite"
+   ],
+   [
+    "peau",
+    "rare",
+    "syndrome d’hypersensibilité médicamenteuse avec éosinophilie et symptômes systémiques (syndrome DRESS)"
+   ]
+  ]
+ },
+ "61122200": {
+  "remplace": {
+   "76 mmol/L": [],
+   "25 mmol/L": [],
+   "Hypercalcémie supérieure à 2": [],
+   "Hypercalcémie supérieure à 3": [],
+   "manifestations légères et transitoires au site d’injection incluant douleur": [
+    "douleur au site d’injection"
+   ],
+   "gonflement": [
+    "gonflement au site d’injection"
+   ],
+   "hématomes localisés": [
+    "hématomes localisés au site d’injection"
+   ],
+   "prurit et saignement mineur": [
+    "prurit au site d’injection",
+    "saignement mineur au site d’injection"
+   ],
+   "Réactions allergiques possibles peu après l’injection : dyspnée aiguë": [
+    "réactions allergiques possibles peu après l’injection",
+    "dyspnée aiguë"
+   ]
+  },
+  "ajoute": [
+   [
+    "metabolisme",
+    "peu frequent",
+    "hypercalcémie supérieure à 2,76 mmol/L"
+   ],
+   [
+    "metabolisme",
+    "rare",
+    "hypercalcémie supérieure à 3,25 mmol/L"
+   ]
+  ]
+ },
+ "67365141": {
+  "remplace": {
+   "Symptômes gastro-intestinaux tels que nausées": [
+    "nausées"
+   ],
+   "douleurs abdominales et dyspepsie": [
+    "douleurs abdominales",
+    "dyspepsie"
+   ],
+   "comprenant des thromboses veineuses profondes": [
+    "thromboses veineuses profondes"
+   ],
+   "Symptômes mammaires légers tels que douleur": [
+    "douleur mammaire légère"
+   ],
+   "gonflement et tension mammaire": [
+    "gonflement mammaire",
+    "tension mammaire"
+   ]
+  }
+ },
+ "68593411": {
+  "remplace": {
+   "Hypersensibilité et réactions cutanées, incluant angio-œdème": [
+    "hypersensibilité et réactions cutanées",
+    "angio-œdème"
+   ],
+   "réactions cutanées bulleuses, parfois sévères incluant des cas isolés de syndrome de Stevens-Johnson": [
+    "réactions cutanées bulleuses, parfois sévères",
+    "syndrome de Stevens-Johnson"
+   ],
+   "de nécrolyse épidermique toxique et de vascularite leucocytoclasique": [
+    "nécrolyse épidermique toxique",
+    "vascularite leucocytoclasique"
+   ]
+  },
+  "retire_cote": [
+   "Dans une étude",
+   "Les effets indésirables",
+   "Dans la plupart",
+   "Incidence non",
+   "fréquence basée",
+   "les examens de laboratoire",
+   "Une diminution précoce"
+  ],
+  "ajoute": [
+   [
+    "examens",
+    "indeterminee",
+    "diminution précoce, transitoire, légère et asymptomatique des taux plasmatiques de calcium et phosphate"
+   ]
+  ]
+ },
+ "64683217": {
+  "remplace": {
+   "intracrâniens/intracéréb raux": [
+    "saignements intracrâniens/intracérébraux"
+   ],
+   "hémarthrose": []
+  },
+  "ajoute": [
+   [
+    "sang",
+    "frequent",
+    "hémarthrose"
+   ]
+  ]
+ },
+ "60513032": {
+  "remplace": {
+   "Atteinte hépato-cellulaire cholestase hépatique": [
+    "atteinte hépato-cellulaire",
+    "cholestase hépatique"
+   ]
+  },
+  "ajoute": [
+   [
+    "coeur",
+    "tres rare",
+    "angine de poitrine chez les patients ayant des antécédents de troubles coronariens"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "accidents ischémiques cérébraux chez les patients présentant des troubles cérébro-vasculaires sous-jacents"
+   ]
+  ],
+  "retire_cote": [
+   "Angine de poitrine",
+   "Accidents ischémiques"
+  ]
+ },
+ "61276045": {
+  "remplace": {
+   "Râlessibilants": [
+    "râles sibilants"
+   ],
+   "Trouble unguéal": []
+  },
+  "ajoute": [
+   [
+    "peau",
+    "tres frequent",
+    "trouble unguéal"
+   ]
+  ],
+  "ex": [
+   [
+    "Composition",
+    [
+     "Chlorhydrate d’histidine monohydraté",
+     "Histidine",
+     "α,α-tréhalose dihydraté",
+     "Polysorbate 20"
+    ]
+   ]
+  ]
+ },
+ "61237448": {
+  "remplace": {
+   "Arythmies cardiaques telles que : fibrillation auriculaire": [
+    "fibrillation auriculaire"
+   ],
+   "Signes ou symptômes d’effets systémiques des glucocorticoïdes tels que : Syndrome de Cushing": [
+    "syndrome de Cushing"
+   ],
+   "Réaction d’hypersensibilité immédiate et retardée, telle que : exanthème": [
+    "exanthème"
+   ],
+   "angioedème et réaction anaphylactique": [
+    "angioedème",
+    "réaction anaphylactique"
+   ],
+   "Cataracte et glaucome": [
+    "cataracte",
+    "glaucome"
+   ]
+  },
+  "ex": [
+   [
+    "Composition",
+    [
+     "Lactose monohydraté (contenant des protéines de lait)"
+    ]
+   ]
+  ]
+ },
+ "68964304": {
+  "remplace": {
+   "Réactions d’hypersensibilité incluant : rash": [
+    "réactions d’hypersensibilité",
+    "rash"
+   ],
+   "urticaire et prurit": [
+    "urticaire",
+    "prurit"
+   ],
+   "Rythme idioventriculaire accéléré": []
+  },
+  "ajoute": [
+   [
+    "coeur",
+    "peu frequent",
+    "rythme idioventriculaire accéléré"
+   ]
+  ]
+ },
+ "63047629": {
+  "remplace": {
+   "urticaire et éruption cutanée": [
+    "urticaire",
+    "éruption cutanée"
+   ]
+  }
+ },
+ "63545028": {
+  "remplace": {
+   "leucorrhée": []
+  },
+  "ajoute": [
+   [
+    "reproduction",
+    "peu frequent",
+    "leucorrhée"
+   ]
+  ]
+ },
+ "68578854": {
+  "remplace": {
+   "État de rêve": []
+  },
+  "ajoute": [
+   [
+    "nerfs",
+    "rare",
+    "état de rêve"
+   ]
+  ],
+  "ex": [
+   [
+    "Composition",
+    [
+     "Copolymère d’ammonio-méthacrylate, type B",
+     "Hydrogénophosphate de calcium dihydraté",
+     "Lactose monohydraté",
+     "Silice colloïdale anhydre",
+     "Talc",
+     "Stéarate de magnésium"
+    ]
+   ]
+  ]
+ },
+ "62828920": {
+  "deplace": {
+   "peau": [
+    "Eruption cutanée",
+    "Prurit",
+    "Urticaire",
+    "Infection cutanée/ulcération cutanée",
+    "Sécheresse cutanée"
+   ]
+  }
+ },
+ "68034607": {
+  "ajoute": [
+   [
+    "sang",
+    "rare",
+    "thrombopénie immuno-allergique avec thrombose"
+   ],
+   [
+    "peau",
+    "rare",
+    "vascularite cutanée"
+   ]
+  ],
+  "retire_cote": [
+   "thrombopénie immuno",
+   "Ils se résorbent",
+   "autre réaction au site",
+   "Ces réactions ont",
+   "vascularite cutanée",
+   "thrombopénie immuno-allergique"
+  ]
+ },
+ "63911098": {
+  "ex": [
+   [
+    "Contenu de la gélule",
+    [
+     "Amidon prégélatinisé (maïs)",
+     "Mannitol",
+     "Stéarate de magnésium",
+     "Laurylsulfate de sodium"
+    ]
+   ],
+   [
+    "Enveloppe de la gélule",
+    [
+     "Gélatine",
+     "Dioxyde de titane"
+    ]
+   ]
+  ]
+ },
+ "64256891": {
+  "ex": [
+   [
+    "Composition",
+    [
+     "Acide acétique glacial",
+     "Hydroxyde de sodium",
+     "Sorbitol",
+     "Polysorbate 20",
+     "Eau pour préparations injectables"
+    ]
+   ]
+  ]
+ },
+ "67801165": {
+  "ex": [
+   [
+    "Noyau du comprimé",
+    [
+     "Mannitol",
+     "Cellulose microcristalline",
+     "Povidone",
+     "Croscarmellose sodique",
+     "Dioxyde de silicium",
+     "Stéarate de magnésium"
+    ]
+   ],
+   [
+    "Pelliculage",
+    [
+     "Hypromellose",
+     "Cellulose microcristalline",
+     "Glycérol",
+     "Talc",
+     "Dioxyde de titane",
+     "Oxyde de fer rouge",
+     "Oxyde de fer noir"
+    ]
+   ]
+  ]
+ },
+ "_ex": "« ex » : composition réécrite quand le découpage automatique se trompe. « deplace » : effet rangé sous le mauvais titre du tableau."
 }

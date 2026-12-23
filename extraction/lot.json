@@ -4960,5 +4960,767 @@
     "KEYTRUDA 25 mg/mL, solution à diluer pour perfusion"
    ]
   ]
+ },
+ {
+  "atc": "M05BA07",
+  "substance": "risédronate",
+  "candidats": [
+   [
+    "68593411",
+    "RISEDRONATE ZENTIVA K.S. 35 mg, comprimé pelliculé"
+   ]
+  ]
+ },
+ {
+  "atc": "G03XC01",
+  "substance": "raloxifène",
+  "candidats": [
+   [
+    "67365141",
+    "EVISTA 60 mg, comprimé pelliculé"
+   ],
+   [
+    "61192704",
+    "RALOXIFENE EG 60 mg, comprimé pelliculé"
+   ],
+   [
+    "61542325",
+    "RALOXIFENE ARROW 60 mg, comprimé pelliculé"
+   ],
+   [
+    "67050747",
+    "RALOXIFENE TEVA 60 mg, comprimé pelliculé"
+   ],
+   [
+    "67392156",
+    "RALOXIFENE ZENTIVA 60 mg, comprimé pelliculé"
+   ],
+   [
+    "69243410",
+    "RALOXIFENE CRISTERS 60 mg, comprimé pelliculé"
+   ],
+   [
+    "67760715",
+    "RALOXIFENE BIOGARAN 60 mg, comprimé pelliculé"
+   ],
+   [
+    "67482059",
+    "RALOXIFENE VIATRIS 60 mg, comprimé pelliculé"
+   ]
+  ]
+ },
+ {
+  "atc": "M05BX04",
+  "substance": "dénosumab",
+  "candidats": [
+   [
+    "64256891",
+    "PROLIA 60 mg, solution injectable en seringue préremplie"
+   ],
+   [
+    "64626839",
+    "PONLIMSI 60 mg, solution injectable en seringue préremplie"
+   ],
+   [
+    "64972200",
+    "CONEXXENCE 60 mg, solution injectable en seringue préremplie"
+   ],
+   [
+    "65238348",
+    "OBODENCE 60 mg, solution injectable en seringue préremplie"
+   ],
+   [
+    "65397514",
+    "STOBOCLO 60 mg, solution injectable en seringue préremplie"
+   ],
+   [
+    "69747403",
+    "JUBBONTI 60 mg, solution injectable en seringue préremplie"
+   ],
+   [
+    "62647820",
+    "IZAMBY 60 mg, solution injectable en seringue préremplie"
+   ],
+   [
+    "62877426",
+    "ZADENVI 60 mg, solution injectable en seringue préremplie"
+   ],
+   [
+    "60292274",
+    "KEFDENSIS 60 mg, solution injectable en seringue préremplie"
+   ],
+   [
+    "60365651",
+    "ACVYBRA 60 mg, solution injectable en seringue préremplie"
+   ],
+   [
+    "62960231",
+    "OSVYRTI 60 mg, solution injectable en seringue préremplie"
+   ],
+   [
+    "67451302",
+    "EVFRAXY 60 mg, solution injectable en seringue préremplie"
+   ],
+   [
+    "69058988",
+    "JUBEREQ 120 mg, solution injectable"
+   ],
+   [
+    "62119584",
+    "WYOST 120 mg, solution injectable"
+   ],
+   [
+    "65105419",
+    "XGEVA 120 mg, solution injectable en seringue préremplie"
+   ]
+  ]
+ },
+ {
+  "atc": "H05AA02",
+  "substance": "tériparatide",
+  "candidats": [
+   [
+    "61122200",
+    "FORSTEO 20 microgrammes/80 microlitres, solution injectable en stylo prérempli"
+   ],
+   [
+    "68877066",
+    "TERIPARATIDE TEVA 20 microgrammes/80 microlitres, solution injectable en stylo prérempli"
+   ],
+   [
+    "65578240",
+    "TERROSA 20 microgrammes/80 microlitres, solution injectable en stylo prérempli"
+   ],
+   [
+    "66987514",
+    "TERIPARATIDE BIOGARAN 20 microgrammes/80 microlitres, solution injectable en stylo prérempli"
+   ],
+   [
+    "65852307",
+    "LIVOGIVA 20 microgrammesg/80 microlitres, solution injectable en stylo prérempli"
+   ],
+   [
+    "67114096",
+    "MOVYMIA 20 microgrammes/80 microlitres, solution injectable"
+   ]
+  ]
+ },
+ {
+  "atc": "N05CD06",
+  "substance": "lormétazépam",
+  "candidats": [
+   [
+    "60186584",
+    "LORMETAZEPAM ARROW 2 mg, comprimé sécable"
+   ],
+   [
+    "64821401",
+    "LORMETAZEPAM ARROW 1 mg, comprimé sécable"
+   ]
+  ]
+ },
+ {
+  "atc": "N05CH01",
+  "substance": "mélatonine",
+  "candidats": [
+   [
+    "68578854",
+    "CIRCADIN 2 mg, comprimé à libération prolongée"
+   ],
+   [
+    "60930912",
+    "ADAFLEX 3 mg, comprimé"
+   ],
+   [
+    "63820563",
+    "ADAFLEX 2 mg, comprimé"
+   ],
+   [
+    "64378226",
+    "MELATONINE ZENTIVA LP 2 mg, comprimé à libération prolongée"
+   ],
+   [
+    "65769968",
+    "ADAFLEX 0,5 mg, comprimé"
+   ],
+   [
+    "66177154",
+    "ADAFLEX 4 mg, comprimé"
+   ],
+   [
+    "66266560",
+    "ADAFLEX 5 mg, comprimé"
+   ],
+   [
+    "67474429",
+    "ADAFLEX 1 mg, comprimé"
+   ],
+   [
+    "61177257",
+    "MELATONINE ARROW LP 2 mg, comprimé à libération prolongée"
+   ],
+   [
+    "66035906",
+    "MELATONINE VENIPHARM LP 2 mg, comprimé à libération prolongée"
+   ],
+   [
+    "69601761",
+    "MELATONINE VIATRIS LP 2 mg, comprimé à libération prolongée"
+   ]
+  ]
+ },
+ {
+  "atc": "N05CJ03",
+  "substance": "daridorexant",
+  "candidats": [
+   [
+    "67801165",
+    "QUVIVIQ 25 mg, comprimé pelliculé"
+   ],
+   [
+    "69661089",
+    "QUVIVIQ 50 mg, comprimé pelliculé"
+   ]
+  ]
+ },
+ {
+  "atc": "M04AA03",
+  "substance": "fébuxostat",
+  "candidats": [
+   [
+    "61871331",
+    "ADENURIC 80 mg, comprimé pelliculé"
+   ],
+   [
+    "64493890",
+    "ADENURIC 120 mg, comprimé pelliculé"
+   ],
+   [
+    "68106558",
+    "FEBUXOSTAT VIATRIS 80 mg, comprimé pelliculé"
+   ],
+   [
+    "60685046",
+    "FEBUXOSTAT TEVA SANTE 80 mg, comprimé pelliculé"
+   ],
+   [
+    "61509909",
+    "FÉBUXOSTAT ARROW 80 mg, comprimé pelliculé"
+   ],
+   [
+    "63881349",
+    "FEBUXOSTAT EG 80 mg, comprimé pelliculé"
+   ],
+   [
+    "64305057",
+    "FEBUXOSTAT EVOLUGEN 80 mg, comprimé pelliculé"
+   ],
+   [
+    "65861594",
+    "FEBUXOSTAT SANDOZ 80 mg, comprimé pelliculé"
+   ],
+   [
+    "67041972",
+    "FEBUXOSTAT ALMUS 80 mg, comprimé pelliculé"
+   ],
+   [
+    "67508504",
+    "FEBUXOSTAT BIOGARAN 80 mg, comprimé pelliculé"
+   ],
+   [
+    "68220323",
+    "FEBUXOSTAT ZYDUS FRANCE 80 mg, comprimé pelliculé"
+   ],
+   [
+    "69742203",
+    "FEBUXOSTAT ZENTIVA LAB 80 mg, comprimé pelliculé"
+   ],
+   [
+    "61532847",
+    "FEBUXOSTAT VIATRIS 120 mg, comprimé pelliculé"
+   ],
+   [
+    "60141614",
+    "FÉBUXOSTAT ARROW 120 mg, comprimé pelliculé"
+   ],
+   [
+    "65290583",
+    "FEBUXOSTAT ZYDUS FRANCE 120 mg, comprimé pelliculé"
+   ]
+  ]
+ },
+ {
+  "atc": "B01AB05",
+  "substance": "énoxaparine",
+  "candidats": [
+   [
+    "68034607",
+    "ENOXAPARINE BECAT 4 000 UI (40 mg)/0,4 mL, solution injectable en seringue préremplie"
+   ],
+   [
+    "61679306",
+    "ENOXAPARINE BECAT 10 000 UI (100 mg)/1 mL, solution injectable en seringue préremplie"
+   ],
+   [
+    "64769036",
+    "ENOXAPARINE BECAT 2 000 UI (20 mg)/0,2 mL, solution injectable en seringue préremplie"
+   ],
+   [
+    "66785854",
+    "ENOXAPARINE CRUSIA 4 000 UI (40 mg)/0,4 mL, solution injectable en seringue préremplie"
+   ],
+   [
+    "64936745",
+    "ENOXAPARINE CRUSIA 6 000 UI (60 mg)/0,6 mL, solution injectable en seringue préremplie"
+   ],
+   [
+    "65510809",
+    "ENOXAPARINE BECAT 6 000 UI (60 mg)/0,6 mL, solution injectable en seringue préremplie"
+   ],
+   [
+    "65727442",
+    "ENOXAPARINE CRUSIA 8 000 UI (80 mg)/0,8 mL, solution injectable en seringue préremplie"
+   ],
+   [
+    "68192016",
+    "ENOXAPARINE BECAT 8 000 UI (80 mg)/0,8 mL, solution injectable en seringue préremplie"
+   ],
+   [
+    "60385789",
+    "ENOXAPARINE CRUSIA 10 000 UI (100 mg)/1 mL, solution injectable en seringue préremplie"
+   ],
+   [
+    "60434745",
+    "ENOXAPARINE BIOGARAN 8 000 UI (80 mg)/0,8 mL, solution injectable en seringue préremplie"
+   ],
+   [
+    "60451456",
+    "ENOXAPARINE ARROW 6 000 UI (60 mg)/0,6 mL, solution injectable en seringue préremplie"
+   ],
+   [
+    "61796551",
+    "ENOXAPARINE EG 2 000 UI (20 mg)/0,2 mL, solution injectable en seringue préremplie"
+   ],
+   [
+    "62437494",
+    "ENOXAPARINE VENIPHARM 10 000 UI (100 mg)/1 mL, solution injectable en seringue préremplie"
+   ],
+   [
+    "63009219",
+    "ENOXAPARINE VENIPHARM 6000 UI (60 mg)/0,6 mL, solution injectable en seringue préremplie"
+   ],
+   [
+    "63600670",
+    "ENOXAPARINE ARROW 4 000 UI (40 mg)/0,4 mL, solution injectable en seringue préremplie"
+   ]
+  ]
+ },
+ {
+  "atc": "B01AB10",
+  "substance": "tinzaparine",
+  "candidats": [
+   [
+    "67167017",
+    "INNOHEP 10 000 UI anti-Xa/0,5 ml, solution injectable en seringue préremplie"
+   ],
+   [
+    "62007966",
+    "INNOHEP 3 500 UI anti-Xa/0,35 ml, solution injectable en seringue préremplie"
+   ],
+   [
+    "62849220",
+    "INNOHEP 2 500 UI anti-Xa/0,25 ml, solution injectable en seringue préremplie"
+   ],
+   [
+    "63252648",
+    "INNOHEP 18 000 UI anti-Xa/0,9 ml, solution injectable en seringue préremplie"
+   ],
+   [
+    "65547106",
+    "INNOHEP 14 000 UI anti-Xa/0,7 ml, solution injectable en seringue préremplie"
+   ]
+  ]
+ },
+ {
+  "atc": "B01AX05",
+  "substance": "fondaparinux",
+  "candidats": [
+   [
+    "64683217",
+    "ARIXTRA 2,5 mg/0,5 ml, solution injectable en seringue pré-remplie"
+   ],
+   [
+    "67164882",
+    "ARIXTRA 5 mg/0,4 ml, solution injectable en seringue pré-remplie"
+   ],
+   [
+    "61469681",
+    "ARIXTRA 10 mg/0,8 ml, solution injectable en seringue pré-remplie"
+   ],
+   [
+    "66048056",
+    "ARIXTRA 7,5 mg/0,6 ml, solution injectable en seringue pré-remplie"
+   ]
+  ]
+ },
+ {
+  "atc": "R03BB04",
+  "substance": "tiotropium",
+  "candidats": [
+   [
+    "62828920",
+    "SPIRIVA RESPIMAT 2,5 microgrammes/dose, solution à inhaler"
+   ],
+   [
+    "63653114",
+    "TIOTROPIUM VIATRIS 18 microgrammes, poudre pour inhalation en gélule"
+   ]
+  ]
+ },
+ {
+  "atc": "R03BB07",
+  "substance": "uméclidinium",
+  "candidats": [
+   [
+    "68964304",
+    "INCRUSE ELLIPTA 55 microgrammes, poudre pour inhalation en récipient unidose"
+   ]
+  ]
+ },
+ {
+  "atc": "R03AK07",
+  "substance": "budésonide et formotérol",
+  "candidats": [
+   [
+    "61237448",
+    "SYMBICORT TURBUHALER 200 microgrammes/6 microgrammes par dose, poudre pour inhalation"
+   ],
+   [
+    "66057945",
+    "SYMBICORT RAPIHALER 200/6 microgrammes par dose, suspension pour inhalation en flacon pressurisé"
+   ],
+   [
+    "61331495",
+    "DUORESP SPIROMAX 320 microgrammes/9 microgrammes, poudre pour inhalation"
+   ],
+   [
+    "64579414",
+    "GIBITER EASYHALER, 160 microgrammes/4,5 microgrammes/dose, poudre pour inhalation"
+   ],
+   [
+    "65082080",
+    "SYMBICORT RAPIHALER 100/3 microgrammes par dose, suspension pour inhalation en flacon pressurisé"
+   ],
+   [
+    "65441590",
+    "GIBITER EASYHALER, 320 microgrammes/9 microgrammes/dose, poudre pour inhalation"
+   ],
+   [
+    "67916395",
+    "SYMBICORT TURBUHALER 100 microgrammes/6 microgrammes par dose, poudre pour inhalation"
+   ],
+   [
+    "68984844",
+    "GIBITER EASYHALER, 80 microgrammes/4,5 microgrammes/dose, poudre pour inhalation"
+   ],
+   [
+    "60038525",
+    "BUDESONIDE/FORMOTEROL SANDOZ FORSPIRO 320 microgrammes/9 microgrammes/dose, poudre pour inhalation en récipient unidose"
+   ],
+   [
+    "64275087",
+    "SYMBICORT TURBUHALER 400 microgrammes/12 microgrammes par dose, poudre pour inhalation"
+   ],
+   [
+    "69728399",
+    "BUDESONIDE/FORMOTEROL SANDOZ FORSPIRO 160 microgrammes/4,5 microgrammes/dose, poudre pour inhalation en récipient unidose"
+   ],
+   [
+    "67827270",
+    "DUORESP SPIROMAX 160 microgrammes/4,5 microgrammes, poudre pour inhalation"
+   ]
+  ]
+ },
+ {
+  "atc": "R03AL08",
+  "substance": "fluticasone, uméclidinium et vilantérol",
+  "candidats": [
+   [
+    "63047629",
+    "TRELEGY ELLIPTA 92 microgrammes/55 microgrammes/22 microgrammes, poudre pour inhalation en récipient unidose"
+   ],
+   [
+    "67180242",
+    "ELEBRATO ELLIPTA 92 microgrammes/55 microgrammes/22 microgrammes, poudre pour inhalation en récipient unidose"
+   ]
+  ]
+ },
+ {
+  "atc": "G04CA01",
+  "substance": "alfuzosine",
+  "candidats": [
+   [
+    "60513032",
+    "ALFUZOSINE VIATRIS L.P. 10 mg, comprimé à libération prolongée"
+   ],
+   [
+    "69490193",
+    "ALFUZOSINE CRISTERS PHARMA LP 10 mg, comprimé à libération prolongée"
+   ]
+  ]
+ },
+ {
+  "atc": "G04CA04",
+  "substance": "silodosine",
+  "candidats": [
+   [
+    "63911098",
+    "SILODYX 8 mg, gélule"
+   ],
+   [
+    "61605245",
+    "SILODYX 4 mg, gélule"
+   ],
+   [
+    "65024515",
+    "UROREC 4 mg, gélule"
+   ],
+   [
+    "69141416",
+    "UROREC 8 mg, gélule"
+   ],
+   [
+    "60021928",
+    "SILODOSINE VIATRIS 8 mg, gélule"
+   ],
+   [
+    "60054312",
+    "SILODOSINE SANDOZ 4 mg, gélule"
+   ],
+   [
+    "62078365",
+    "SILODOSINE BIOGARAN 4 mg, gélule"
+   ],
+   [
+    "62493774",
+    "SILODOSINE BIOGARAN 8 mg, gélule"
+   ],
+   [
+    "63168424",
+    "SILODOSINE VIATRIS 4 mg, gélule"
+   ],
+   [
+    "63206729",
+    "SILODOSINE EG 8 mg, gélule"
+   ],
+   [
+    "66450806",
+    "SILODOSINE EG 4 mg, gélule"
+   ],
+   [
+    "66597902",
+    "SILODOSINE TEVA 8 mg, gélule"
+   ],
+   [
+    "67496824",
+    "SILODOSINE ARROW 4 mg, gélule"
+   ],
+   [
+    "67692214",
+    "SILODOSINE ARROW 8 mg, gélule"
+   ],
+   [
+    "68992257",
+    "SILODOSINE TEVA 4 mg, gélule"
+   ]
+  ]
+ },
+ {
+  "atc": "G04CX02",
+  "substance": "palmier de Floride",
+  "candidats": [
+   [
+    "63398507",
+    "PERMIXON 160 mg, gélule"
+   ],
+   [
+    "68808732",
+    "SEREPROSTA 160 mg, gélule"
+   ]
+  ]
+ },
+ {
+  "atc": "L02BG03",
+  "substance": "anastrozole",
+  "candidats": [
+   [
+    "62303214",
+    "ARIMIDEX 1 mg, comprimé pelliculé"
+   ],
+   [
+    "63568984",
+    "ANASTROZOLE EVOLUGEN 1 mg, comprimé pelliculé"
+   ],
+   [
+    "63917756",
+    "ANASTROZOLE ZYDUS 1 mg, comprimé pelliculé"
+   ],
+   [
+    "67160962",
+    "ANASTROZOLE VIATRIS 1 mg, comprimé pelliculé"
+   ],
+   [
+    "67271293",
+    "ANASTROZOLE CRISTERS 1 mg, comprimé pelliculé"
+   ],
+   [
+    "67354892",
+    "ANASTROZOLE BLUEFISH 1 mg, comprimé pelliculé"
+   ],
+   [
+    "68434537",
+    "ANASTROZOLE BIOGARAN 1 mg, comprimé pelliculé"
+   ],
+   [
+    "68900650",
+    "ANASTROZOLE SUBSTIPHARM 1 mg, comprimé pelliculé"
+   ],
+   [
+    "69367995",
+    "ANASTROZOLE ZENTIVA 1 mg, comprimé pelliculé"
+   ],
+   [
+    "64163818",
+    "ANASTROZOLE ARROW LAB 1 mg, comprimé pelliculé"
+   ],
+   [
+    "65664198",
+    "ANASTROZOLE SANDOZ 1 mg, comprimé pelliculé"
+   ],
+   [
+    "60968852",
+    "ANASTROZOLE EG 1 mg, comprimé pelliculé"
+   ],
+   [
+    "61355076",
+    "ANASTROZOLE TEVA 1 mg, comprimé pelliculé"
+   ],
+   [
+    "60002283",
+    "ANASTROZOLE ACCORD 1 mg, comprimé pelliculé"
+   ]
+  ]
+ },
+ {
+  "atc": "L02BA03",
+  "substance": "fulvestrant",
+  "candidats": [
+   [
+    "63545028",
+    "FASLODEX 250 mg, solution injectable"
+   ],
+   [
+    "69289895",
+    "FULVESTRANT MYLAN 250 mg, solution injectable en seringue préremplie"
+   ],
+   [
+    "66855936",
+    "FULVESTRANT ACCORD 250 mg, solution injectable en seringue pré-remplie"
+   ],
+   [
+    "64519965",
+    "FULVESTRANT BIOGARAN 250 mg, solution injectable en seringue préremplie"
+   ],
+   [
+    "66475706",
+    "FULVESTRANT ARROW 250 mg, solution injectable en seringue pré-remplie"
+   ],
+   [
+    "68787149",
+    "FULVESTRANT HIKMA 250 mg, solution injectable en seringue pré-remplie"
+   ],
+   [
+    "62062457",
+    "FULVESTRANT SANDOZ 250 mg, solution injectable en seringue pré-remplie"
+   ],
+   [
+    "63053767",
+    "FULVESTRANT TEVA 250 mg, solution injectable en seringue préremplie"
+   ],
+   [
+    "63572534",
+    "FULVESTRANT ZENTIVA 250 mg, solution injectable en seringue préremplie"
+   ],
+   [
+    "65606558",
+    "FULVESTRANT EG LABO 250 mg, solution injectable en seringue préremplie"
+   ]
+  ]
+ },
+ {
+  "atc": "L01EF03",
+  "substance": "abémaciclib",
+  "candidats": [
+   [
+    "67160229",
+    "VERZENIOS 150 mg, comprimé pelliculé"
+   ],
+   [
+    "64453084",
+    "VERZENIOS 100 mg, comprimé pelliculé"
+   ],
+   [
+    "67393660",
+    "VERZENIOS 50 mg, comprimé pelliculé"
+   ]
+  ]
+ },
+ {
+  "atc": "L01FD01",
+  "substance": "trastuzumab",
+  "candidats": [
+   [
+    "61276045",
+    "HERCEPTIN 150 mg, poudre pour solution à diluer pour perfusion"
+   ],
+   [
+    "60924642",
+    "ZERCEPAC 150 mg, poudre pour solution à diluer pour perfusion"
+   ],
+   [
+    "61193788",
+    "KANJINTI 420 mg, poudre pour solution à diluer pour perfusion"
+   ],
+   [
+    "61529324",
+    "KANJINTI 150 mg, poudre pour solution à diluer pour perfusion"
+   ],
+   [
+    "69892199",
+    "ZERCEPAC 420 mg, poudre pour solution à diluer pour perfusion"
+   ],
+   [
+    "60990496",
+    "OGIVRI 150 mg, poudre pour solution à diluer pour perfusion"
+   ],
+   [
+    "65643371",
+    "OGIVRI 420 mg, poudre pour solution à diluer pour perfusion"
+   ],
+   [
+    "62712079",
+    "HERCEPTIN 600 mg, solution injectable en flacon"
+   ]
+  ]
+ },
+ {
+  "atc": "H03AA02",
+  "substance": "liothyronine",
+  "candidats": [
+   [
+    "67353712",
+    "CYNOMEL 0,025 mg, comprimé sécable"
+   ]
+  ]
  }
 ]

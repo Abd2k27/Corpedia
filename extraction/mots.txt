@@ -623,3 +623,185 @@ hallucination visuelle|Voir des choses qui n’existent pas
 trouble tendineux|Tendons abîmés
 alteration de la fonction hepatique ; fonction hepatique alteree ; anomalie de la fonction hepatique ; fonction hepatique anormale|Foie qui fonctionne mal
 myasthenie grave|Maladie où les muscles se fatiguent anormalement vite
+accidents ischemiques cerebraux chez les patients presentant des troubles cerebro-vasculaires sous-jacents|AVC, chez des personnes aux artères du cerveau déjà malades
+accident vasculaire cerebral fatal ; accidents vasculaires cerebraux fatals|AVC mortel
+accidents thrombo-emboliques veineux ; thrombo-embolies veineuses|Caillots dans les veines
+accidents thromboemboliques arteriels|Caillots dans les artères
+affections ungueales ; trouble ungueal ; troubles des ongles|Ongles abîmés
+allongement du temps de cephaline activee|Sang qui met plus de temps à coaguler
+angine de poitrine chez les patients ayant des antecedents de troubles coronariens|Douleur dans la poitrine venant du cœur, chez des personnes déjà cardiaques
+angor|Douleur dans la poitrine venant du cœur
+anomalie des tests hepatiques ; tests de fonction hepatique anormaux|Bilan du foie anormal
+anomalie plaquettaire|Plaquettes anormales
+anomalies de l'ecg|Électrocardiogramme anormal
+anemie hemorragique|Manque de globules rouges dû à un saignement
+arthralgie/raideur articulaire|Articulations douloureuses ou raides
+atteinte hepato-cellulaire ; atteinte hepatocellulaire ; atteintes hepatocellulaires|Cellules du foie abîmées
+augmentation de la glycemie|Trop de sucre dans le sang
+augmentation de la lactate deshydrogenase dans le sang|Enzyme LDH élevée dans le sang
+augmentation de la secretion lacrymale ; augmentation du larmoiement ; larmoiement accru|Yeux qui pleurent
+augmentation de la triglyceridemie|Trop de triglycérides (graisses) dans le sang
+augmentation de l'amylasemie|Enzyme du pancréas élevée dans le sang
+augmentation de l'uremie|Trop d’urée dans le sang
+augmentation des creatines phosphokinases dans le sang|Enzyme des muscles (CPK) élevée dans le sang
+augmentation des phosphatases alcalines dans le sang|Enzyme des os et du foie élevée dans le sang
+augmentations des taux de gamma-gt et de bilirubine|Bilan du foie anormal (gamma-GT et bilirubine élevées)
+augmentations des taux de phosphatases alcalines, d'alanine aminotransferase et d'aspartate aminotransferase ; enzymes hepatiques elevees ; elevation de l'alanine aminotransferase ; elevation de l'aspartate aminotransferase ; gamma-gt elevee ; gamma-glutamyltransferases augmentees ; taux d'enzyme hepatique eleve|Enzymes du foie élevées
+azote non proteique (anp) augmente|Trop de déchets azotés dans le sang
+bilirubine elevee ; hyperbilirubinemie ; bilirubinemie|Trop de bilirubine (pigment jaune) dans le sang
+bradyphrenie|Pensée ralentie
+bruit de gallop|Bruit anormal du cœur à l’écoute
+bursite|Inflammation d’une petite poche de liquide près d’une articulation
+candidose buccale et pharyngee ; candidose oro-pharyngee ; candidose oropharyngee|Mycose de la bouche et de la gorge
+cardiomyopathie|Maladie du muscle du cœur
+cervicalgie|Mal au cou
+choc cardiogenique|Cœur qui n’arrive plus à pomper assez de sang (urgence vitale)
+cholestase hepatique|Bile qui s’écoule mal du foie
+cholelithiase|Calculs dans la vésicule biliaire
+cloques au niveau de la muqueuse buccale|Cloques dans la bouche
+dermatose|Maladie de la peau
+dermite des mains|Peau des mains irritée
+diminution de la densite minerale osseuse|Os moins denses
+diminution de la fraction d'ejection|Cœur qui pompe moins bien
+diminution de la numeration plaquettaire ; numeration plaquettaire reduite|Manque de plaquettes
+diminution de l'hemoglobinemie|Moins d’hémoglobine dans le sang
+diminution du nombre de globules blancs/leucopenie|Manque de globules blancs
+diminution du nombre de lymphocytes ; lymphopenie|Manque de lymphocytes (globules blancs)
+diminution precoce, transitoire, legere et asymptomatique des taux plasmatiques de calcium et phosphate|Un peu moins de calcium et de phosphate dans le sang, passager et sans symptôme
+diverticulite|Infection de petites poches de l’intestin
+doigt a ressort|Doigt qui se bloque quand on le plie
+douleur abdominale superieure|Mal en haut du ventre
+douleur musculosquelettique ; douleurs articulaires et musculosquelettiques|Douleurs des muscles, des os ou des articulations
+douleur oropharyngee|Mal à la gorge
+douleur osseuse|Mal aux os
+duodenite|Début de l’intestin irrité
+dyspnee aigue|Essoufflement brutal
+desaturation en oxygene ; hypoxie|Manque d’oxygène dans le sang
+ecchymoses et purpura|Bleus et petites taches rouges sur la peau
+emission reduite ou nulle de sperme|Peu ou pas de sperme à l’éjaculation
+emphyseme|Poumons distendus, aux alvéoles abîmées
+epanchement pleural|Liquide autour des poumons
+epanchement pericardique|Liquide autour du cœur
+erythrodysesthesie palmo-plantaire|Paumes et plantes rouges et douloureuses
+erytheme au site d'injection|Rougeur là où la piqûre a été faite
+extrasystoles ; extrasystoles supraventriculaires|Battements du cœur en trop
+extremites douloureuses|Mal aux mains, aux pieds, aux bras ou aux jambes
+fibrose pulmonaire|Poumons qui durcissent (cicatrices)
+flush|Rougeur soudaine du visage
+flutter cardiaque|Oreillettes du cœur qui battent beaucoup trop vite
+fractures femorales atypiques ; fractures femorales atypiques sous-trochanteriennes et diaphysaires|Fractures inhabituelles de l’os de la cuisse
+glomerulonephrite membraneuse ; nephropathie glomerulaire|Filtres des reins abîmés
+gene gastro-intestinale ; gene gastrointestinale|Inconfort au ventre
+halitose|Mauvaise haleine
+hernie hiatale|Haut de l’estomac qui remonte dans la poitrine
+herpes zoster|Zona
+hypercalciurie chez l'enfant|Trop de calcium dans les urines, chez l’enfant
+hypercalcemie superieure a 2,76 mmol/l|Trop de calcium dans le sang (plus de 2,76 mmol/L)
+hypercalcemie superieure a 3,25 mmol/l|Beaucoup trop de calcium dans le sang (plus de 3,25 mmol/L)
+hypersensibilite et reactions cutanees|Allergie et réactions de la peau
+hypersensibilite medicamenteuse|Allergie au médicament
+hyperthyroidie|Thyroïde qui travaille trop
+hypoplasie pulmonaire|Poumons pas assez développés (bébé à naître)
+hypoplasie renale|Reins pas assez développés (bébé à naître)
+hypoprothrombinemie|Manque d’une protéine qui fait coaguler le sang
+hyposmie|Odorat affaibli
+hematome intrarachidien|Poche de sang dans la colonne vertébrale, qui peut paralyser
+hemiparesie|Faiblesse d’un côté du corps
+hemorragie retinienne|Saignement au fond de l’œil
+hemorragie utero-vaginale|Saignement de l’utérus ou du vagin
+infiltration pulmonaire|Zones anormales dans les poumons
+inflammation de l'orbite|Inflammation autour de l’œil
+inflammation du sein/mastite|Sein enflammé
+inhibition des fonctions surrenaliennes|Glandes surrénales qui fonctionnent moins
+insuffisance respiratoire|Poumons qui n’apportent plus assez d’oxygène
+insuffisance renale/dysfonction renale|Reins qui fonctionnent mal
+ionogramme sanguin anormal|Sels du sang (sodium, potassium…) anormaux
+iritis ; uveite|Inflammation à l’intérieur de l’œil
+keratite|Inflammation de la cornée (devant de l’œil)
+langue gonflee et oedeme pharynge|Langue et gorge gonflées
+laryngite|Inflammation du larynx (voix)
+leucorrhee|Pertes blanches
+lithiase renale|Calculs dans les reins
+miction imperieuse|Envie d’uriner urgente
+moniliase vaginale|Mycose du vagin
+mort subite cardiaque|Mort subite d’origine cardiaque
+neutropenie avec sepsis|Manque de globules blancs avec infection grave dans tout le corps
+neutropenie febrile|Manque de globules blancs avec fièvre (urgence)
+nodules au site d'injection|Petites boules là où la piqûre a été faite
+necrose cutanee au site d'injection|Peau qui meurt là où la piqûre a été faite
+necrose de la peau|Peau qui meurt par endroits
+nevralgie|Douleur d’un nerf
+occlusion de l'artere retinienne|Artère de l’œil bouchée (perte de vue)
+occlusion intestinale, y compris ileus paralytique|Intestin bloqué
+oedeme aigu du poumon ; oedeme pulmonaire|Eau dans les poumons
+oedeme larynge|Larynx gonflé, qui peut gêner la respiration
+oligohydramnios|Trop peu de liquide autour du bébé pendant la grossesse
+onychoclasie|Ongles qui cassent
+orthopnee|Essoufflement en position allongée
+osteonecrose du conduit auditif externe|Os du conduit de l’oreille qui meurt
+osteoporose lors d'un traitement prolonge|Os fragilisés, si le traitement dure plus de 3 mois
+perforation gastro-intestinale|Trou dans l’estomac ou l’intestin
+pid/pneumopathie inflammatoire|Inflammation des poumons
+prostatite|Prostate enflammée
+prurit au site d'injection|Démangeaison là où la piqûre a été faite
+prurit generalise|Démangeaisons sur tout le corps
+pseudopolyarthrite rhizomelique|Épaules et hanches raides et douloureuses
+psychose aigue|Perte soudaine du contact avec la réalité
+raideur musculo-squelettique|Raideur des muscles et des articulations
+rash cutane|Boutons ou plaques sur la peau
+rash generalise|Boutons sur tout le corps
+rash prurigineux|Boutons qui démangent
+rhinopharyngite|Rhume
+rythme idioventriculaire accelere|Rythme du cœur anormal, parti des ventricules
+rales sibilants|Sifflements en respirant
+reaction liee a la perfusion|Réaction pendant ou après la perfusion
+reactions anaphylactiques/anaphylactoides, y compris choc|Allergie grave, pouvant aller jusqu’au choc
+reactions cutanees bulleuses, parfois severes|Cloques sur la peau, parfois graves
+saignement gastrointestinal|Saignement de l’estomac ou de l’intestin
+saignement gingival|Gencives qui saignent
+saignements hepatiques|Saignement du foie
+saignements intracraniens/intracerebraux|Saignement dans la tête
+saignements retroperitoneaux|Saignement au fond du ventre, près des reins
+sensibilite du foie a la palpation|Foie sensible quand on appuie
+souffle cardiaque|Bruit de souffle dans le cœur
+stenose oesophagienne|Œsophage rétréci
+suicides (revelation d'une depression preexistante)|Suicide, chez des personnes déjà dépressives
+syndrome de la coiffe des rotateurs|Tendons de l’épaule abîmés
+syndrome de lyse tumorale|Déchets de la tumeur détruite qui envahissent le sang (urgence)
+syndrome de l'iris flasque peroperatoire ; syndrome de l'iris hypotonique peroperatoire|Iris trop mou pendant une opération de la cataracte
+syndrome du canal carpien|Nerf comprimé au poignet
+syndrome pseudo-grippal|Comme une grippe
+tachy-arythmie supra-ventriculaire ; tachyarythmie supraventriculaire ; tachycardie supraventriculaire|Cœur qui s’emballe
+thrombocytopenie immune|Plaquettes détruites par les défenses du corps
+thrombophlebites veineuses superficielles|Caillots dans les veines sous la peau
+thrombopenie immuno-allergique avec thrombose|Allergie à l’héparine : plaquettes qui chutent et caillots
+thrombopenie induite par l'heparine d'origine immune|Allergie à l’héparine : plaquettes qui chutent
+thromboses veineuses profondes|Caillots dans les veines profondes (phlébite)
+thromboses veineuses retiniennes|Caillots dans les veines de l’œil
+trouble de la coagulation|Sang qui coagule mal
+tsh sanguine augmentee|Hormone qui commande la thyroïde (TSH) élevée
+tumefaction articulaire|Articulation gonflée
+ulcere oesophagien|Plaie dans l’œsophage
+vascularite leucocytoclasique ; vasculite d'hypersensibilite|Petits vaisseaux de la peau enflammés
+vertige positionnel|Vertige en bougeant la tête
+elevation de l'inr|Sang qui coagule moins vite (INR élevé)
+eruption cutanee toxique|Réaction grave de la peau
+eruption exfoliative|Peau qui pèle
+eruption folliculaire|Boutons autour des poils
+eruption generalisee (grave)|Boutons sur tout le corps (grave)
+eruption maculaire|Taches sur la peau
+eruption maculo-papuleuse|Taches et boutons rouges
+eruption morbilliforme|Boutons comme ceux de la rougeole
+eruption papuleuse|Petits boutons en relief
+eruption pustuleuse|Boutons avec du pus
+eruption vesiculaire|Petites cloques
+eruption erythemateuse|Plaques rouges
+eruption d'origine medicamenteuse|Boutons dus au médicament
+eruptions medicamenteuses lichenoides|Plaques violacées qui démangent
+oedeme buccal|Bouche gonflée
+oedeme bucco-facial|Bouche et visage gonflés
+oedeme de la langue|Langue gonflée
+oedeme facial|Visage gonflé
+oedeme genital|Organes génitaux gonflés
+oedeme labial|Lèvres gonflées
+oedeme papillaire|Nerf de l’œil gonflé

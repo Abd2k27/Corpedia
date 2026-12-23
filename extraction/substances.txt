@@ -95,3 +95,26 @@ N06AX21 duloxétine
 G04BE08 tadalafil
 C01EB17 ivabradine
 L01FF02 pembrolizumab
+M05BA07 risédronate =68593411
+G03XC01 raloxifène =67365141
+M05BX04 dénosumab =64256891
+H05AA02 tériparatide =61122200
+N05CD06 lormétazépam
+N05CH01 mélatonine =68578854
+N05CJ03 daridorexant
+M04AA03 fébuxostat =61871331
+B01AB05 énoxaparine =68034607
+B01AB10 tinzaparine =67167017
+B01AX05 fondaparinux =64683217
+R03BB04 tiotropium =62828920
+R03BB07 uméclidinium
+R03AK07 budésonide et formotérol =61237448
+R03AL08 fluticasone, uméclidinium et vilantérol =63047629
+G04CA01 alfuzosine
+G04CA04 silodosine =63911098
+G04CX02 palmier de Floride =63398507
+L02BG03 anastrozole =62303214
+L02BA03 fulvestrant =63545028
+L01EF03 abémaciclib =67160229
+L01FD01 trastuzumab =61276045
+H03AA02 liothyronine =67353712

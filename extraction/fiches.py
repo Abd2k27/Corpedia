@@ -23,7 +23,7 @@ def usages(c):
 def meme(substance,act):
     """la substance annoncée par le code ATC est bien celle, et la seule, de la composition officielle"""
     t=[mots.N(a) for a,_ in act];r=[mots.N(w)[:6] for w in re.findall(r"[\w-]{6,}",substance)]
-    return all(any(w in x for x in t) for w in r) and len(set(t))==len(substance.split(' et '))
+    return all(any(w in x for x in t) for w in r) and len(set(t))==len(re.split(', | et ',substance))
 def dose(l,nom):
     """entre substance et fraction active, celle dont la dose est écrite dans le nom ; sinon la substance, si elle a une dose"""
     val=lambda x:re.sub(r',0+$|(?<=,\d)0+$','',re.sub(r'\s','',re.match(r'[\d\s,]*',x[1])[0])) if x else '';noms={re.sub(r',0+$|(?<=,\d)0+$','',re.sub(r'\s','',q)) for q in re.findall(r'\d[\d\s]*(?:,\d+)?',nom)}
@@ -45,8 +45,12 @@ def corriger(c,k):
     r={mots.N(a):b for a,b in q.get('remplace',{}).items()};l=[]
     for e in k.e: l+=[{**e,'effet':x} for x in r.pop(mots.N(e['effet']),[e['effet']])]
     if r: print('correction sans objet :',c,list(r))
+    # « deplace » : effets rangés sous le titre voisin par la lecture automatique → {bonne zone : [effets]}
+    d={mots.N(x):o for o,v in q.get('deplace',{}).items() for x in v}
+    for e in l: e['organe']=d.pop(mots.N(e['effet']),e['organe'])
+    if d: print('déplacement sans objet :',c,list(d))
     k.cote=[x for x in k.cote if not any(x[1].startswith(d) for d in q.get('retire_cote',[]))]
-    return l+[{'organe':o,'frequence':f,'effet':x} for o,f,x in q.get('ajoute',[])]
+    return l+[{'organe':o,'frequence':f,'effet':x,'sur':1} for o,f,x in q.get('ajoute',[])]
 def usage_atc(a,t):
     k=max((k for k in t if a.startswith(k)),key=len);return t[k]
 def fiche(m,D,U,ex,act,notoires):
@@ -57,6 +61,7 @@ def fiche(m,D,U,ex,act,notoires):
     brut=re.sub(r'[^a-z0-9]','',mots.N(brut));k.e=corriger(c,k)
     cote=[[o,mots.propre(x)] for o,x in k.cote if o];lus=[]
     for e in k.e:
+        if e.get('sur'): lus.append(e);continue
         l=mots.decoller(e['effet'],brut,lambda x:D.simple(mots.propre(x)))
         if l is None: cote.append([e['organe'],mots.propre(e['effet'])]);continue
         if len(l)>1: print('décollé',m['nom'][:22],l)
@@ -65,7 +70,7 @@ def fiche(m,D,U,ex,act,notoires):
         lus+=[{**e,'effet':x} for x in l]
     for e in lus:
         t=mots.propre(e['effet'])
-        if mots.rejeter(t):
+        if mots.rejeter(t) and not e.get('sur'):
             if t: cote.append([e['organe'],t])
             continue
         if e['frequence'] is None: cote.append([e['organe'],t]);continue
@@ -78,6 +83,7 @@ def fiche(m,D,U,ex,act,notoires):
         eff.append([e['organe'],F.index(e['frequence']),s or T,T]+([[F.index(q) for q in e['selon']]] if e.get('selon') else []));vus[cle]=eff[-1]
     eff.sort(key=lambda x:x[1]);u=usages(c)
     if len(eff)<5 or len({e[0] for e in eff})<3: err.append('trop peu d’effets lus')
+    cote=[x for x in cote if not any(mots.N(x[1]).startswith(mots.N(d)) for d in COR.get(c,{}).get('retire_cote',[]))]
     if len(cote)>.35*len(eff): err.append(f'{len(cote)} phrases non rangées pour {len(eff)} effets')
     if not u: err.append('indications introuvables')
     if not act[c]: err.append('substance active introuvable')
@@ -88,6 +94,8 @@ def fiche(m,D,U,ex,act,notoires):
     for partie,lib,trace in ex[c]:
         lib=lib[0].upper()+lib[1:]
         if lib not in parts[partie or 'Composition']: parts[partie or 'Composition'].append(lib)
+    # composition mal découpée, réécrite document sous les yeux
+    if 'ex' in COR.get(c,{}): parts=dict(COR[c]['ex'])
     # excipients à effet notoire déclarés par l'ANSM
     note=sorted({l for v in parts.values() for l in v if mots.N(l) in map(mots.N,notoires[c])})
     return err,{'cis':c,'atc':m['atc'],'n':(d[1] if d else m['nom']).strip(' ,'),'d':d[2] if d else '','s':m['substance'],'pour':pour,'zones':[x for x in z.split(',') if x],**({'corps':corps} if corps else {}),

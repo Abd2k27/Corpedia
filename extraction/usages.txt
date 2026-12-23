@@ -40,3 +40,11 @@ L04A|immunite|Rhumatismes et maladies inflammatoires
 C01EB17|coeur|Angine de poitrine, insuffisance cardiaque
 L01FF||Certains cancers
 H03A|thyroide|Thyroïde qui ne produit pas assez d’hormones
+G03XC|muscles|Os fragilisés|femme
+H05AA|muscles|Os fragilisés
+R03AK|poumons|Asthme et BPCO
+R03AL|poumons|BPCO
+R03BB|poumons|BPCO
+G04CX|reproduction|Prostate|homme
+L01EF||Cancer du sein
+L01FD||Cancer du sein et de l’estomac
