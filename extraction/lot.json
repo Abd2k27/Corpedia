@@ -1,0 +1,3456 @@
+[
+ {
+  "atc": "M01AE01",
+  "substance": "ibuprofène",
+  "candidats": [
+   [
+    "67899241",
+    "PROFEMIGR 150 mg, comprimé sécable"
+   ],
+   [
+    "61471853",
+    "NUROFENCAPS 400 mg, capsule molle"
+   ],
+   [
+    "65780135",
+    "IBUPROFENE CRISTERS CONSEIL 400 mg, comprimé pelliculé"
+   ],
+   [
+    "62434473",
+    "IBUPROFENE ZENTIVA LAB 400 mg, comprimé pelliculé"
+   ],
+   [
+    "62525923",
+    "IBUPROFENE ZENTIVA CONSEIL 400 mg, comprimé pelliculé"
+   ],
+   [
+    "68527443",
+    "IBUPROFENE VIATRIS 200 mg, comprimé enrobé"
+   ],
+   [
+    "61788736",
+    "IBUPROFENE BIOGARAN CONSEIL 200 mg, comprimé pelliculé"
+   ],
+   [
+    "64481322",
+    "IBUPROFENE ZENTIVA FRANCE 400 mg, comprimé pelliculé"
+   ],
+   [
+    "68337369",
+    "IBUPROFENE BIOGARAN 200 mg, comprimé pelliculé"
+   ],
+   [
+    "64594722",
+    "IBUPROFENE VIATRIS CONSEIL 400 mg, comprimé pelliculé"
+   ],
+   [
+    "60961886",
+    "IBUPROFENE SANDOZ CONSEIL 200 mg, comprimé enrobé"
+   ],
+   [
+    "61834404",
+    "IBUPROFENE SANDOZ 200 mg, comprimé enrobé"
+   ],
+   [
+    "61136221",
+    "IBUPROFENE VIATRIS 20 mg/mL ENFANTS ET NOURRISSONS sans sucre, suspension buvable édulcorée au maltitol et à la saccharine sodique"
+   ],
+   [
+    "63528064",
+    "IBUPROFENE ARROW CONSEIL 400 mg, capsule molle"
+   ]
+  ]
+ },
+ {
+  "atc": "M01AB05",
+  "substance": "diclofénac",
+  "candidats": [
+   [
+    "60980979",
+    "VOLTARENE L.P. 75 mg, comprimé enrobé à libération prolongée"
+   ],
+   [
+    "62431527",
+    "VOLTARENE 50 mg, comprimé enrobé gastro-résistant"
+   ],
+   [
+    "62504861",
+    "DICLOFENAC EG 50 mg,comprimé gastro-résistant"
+   ],
+   [
+    "62815360",
+    "DICLOFENAC BIOGARAN LP 75 mg, comprimé enrobé à libération prolongée"
+   ],
+   [
+    "64497629",
+    "DICLOFENAC TEVA 25 mg, comprimé enrobé gastro-résistant"
+   ],
+   [
+    "66488326",
+    "DICLOFENAC VIATRIS LP 75 mg, comprimé enrobé à libération prolongée"
+   ],
+   [
+    "67411717",
+    "DICLOFENAC ARROW 50 mg, comprimé gastro-résistant"
+   ],
+   [
+    "67436923",
+    "DICLOFENAC TEVA 50 mg, comprimé enrobé gastro-résistant"
+   ]
+  ]
+ },
+ {
+  "atc": "M01AE03",
+  "substance": "kétoprofène",
+  "candidats": [
+   [
+    "61165486",
+    "BI PROFENID LP 100 mg, comprimé sécable à libération prolongée"
+   ],
+   [
+    "66771790",
+    "PROFENID 100 mg, comprimé pelliculé"
+   ],
+   [
+    "67225100",
+    "PROFENID 50 mg, gélule"
+   ],
+   [
+    "62473063",
+    "KETOPROFENE SANDOZ LP 100 mg, comprimé sécable à libération prolongée"
+   ],
+   [
+    "68267981",
+    "KETOPROFENE ARROW LP 100 mg, comprimé sécable à libération prolongée"
+   ],
+   [
+    "60494614",
+    "KETOPROFENE ZENTIVA LP 100 mg, comprimé sécable à libération prolongée"
+   ],
+   [
+    "60554125",
+    "KETOPROFENE CRISTERS 100 mg, comprimé pelliculé"
+   ],
+   [
+    "60870244",
+    "KETOPROFENE VIATRIS LP 100 mg, comprimé sécable à libération prolongée"
+   ],
+   [
+    "61712279",
+    "KETOPROFENE CRISTERS 50 mg, gélule"
+   ],
+   [
+    "61927417",
+    "KETOPROFENE EG LP 100 mg, comprimé sécable à libération prolongée"
+   ],
+   [
+    "62013467",
+    "KETOPROFENE CRISTERS LP 200 mg, comprimé enrobé à libération prolongée"
+   ],
+   [
+    "63114896",
+    "KETOPROFENE TEVA LP 100 mg, comprimé sécable à libération prolongée"
+   ],
+   [
+    "63586338",
+    "KETOPROFENE BIOGARAN LP 100 mg, comprimé sécable à libération prolongée"
+   ],
+   [
+    "64552068",
+    "KETOPROFENE CRISTERS LP 100 mg, comprimé sécable à libération prolongée"
+   ],
+   [
+    "69159834",
+    "KETUM 100 mg, comprimé pelliculé"
+   ]
+  ]
+ },
+ {
+  "atc": "N02AX02",
+  "substance": "tramadol",
+  "candidats": [
+   [
+    "64395332",
+    "TOPALGIC LP 200 mg, comprimé à libération prolongée"
+   ],
+   [
+    "66219621",
+    "TOPALGIC LP 150 mg, comprimé à libération prolongée"
+   ],
+   [
+    "68303979",
+    "TOPALGIC LP 100 mg, comprimé à libération prolongée"
+   ],
+   [
+    "61662919",
+    "CONTRAMAL LP 150 mg, comprimé à libération prolongée"
+   ],
+   [
+    "63435884",
+    "TOPALGIC 50 mg, gélule"
+   ],
+   [
+    "65657321",
+    "CONTRAMAL LP 200 mg, comprimé à libération prolongée"
+   ],
+   [
+    "68655884",
+    "CONTRAMAL 50 mg, gélule"
+   ],
+   [
+    "68951381",
+    "CONTRAMAL LP 100 mg, comprimé à libération prolongée"
+   ],
+   [
+    "62355702",
+    "TOPALGIC 100 mg/2 ml, solution injectable en ampoule"
+   ],
+   [
+    "62711493",
+    "CONTRAMAL 100 mg/2 ml, solution injectable"
+   ],
+   [
+    "60041560",
+    "TRAMADOL CRISTERS LP 150 mg, comprimé pelliculé à libération prolongée"
+   ],
+   [
+    "62475071",
+    "TRAMADOL CRISTERS LP 200 mg, comprimé pelliculé à libération prolongée"
+   ],
+   [
+    "63144569",
+    "TRAMADOL TEVA L.P. 200 mg, comprimé pelliculé à libération prolongée"
+   ],
+   [
+    "63399491",
+    "TRAMADOL CRISTERS LP 100 mg, comprimé pelliculé à libération prolongée"
+   ],
+   [
+    "64515956",
+    "TRAMADOL EVOLUGEN 50 mg, gélule"
+   ]
+  ]
+ },
+ {
+  "atc": "C09AA05",
+  "substance": "ramipril",
+  "candidats": [
+   [
+    "60168465",
+    "RAMIPRIL KRKA 5 mg, comprimé"
+   ],
+   [
+    "63852657",
+    "RAMIPRIL KRKA 1,25 mg, comprimé"
+   ],
+   [
+    "68537633",
+    "RAMIPRIL KRKA 10 mg, comprimé"
+   ],
+   [
+    "69048652",
+    "RAMIPRIL KRKA 2,5 mg, comprimé"
+   ]
+  ]
+ },
+ {
+  "atc": "C09AA04",
+  "substance": "périndopril",
+  "candidats": [
+   [
+    "64156542",
+    "PERINDOPRIL ARGININE VIATRIS 5 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "68445366",
+    "PERINDOPRIL ARGININE VIATRIS 2,5 mg, comprimé pelliculé"
+   ],
+   [
+    "68919953",
+    "PERINDOPRIL ARGININE VIATRIS 10 mg, comprimé pelliculé"
+   ],
+   [
+    "65119657",
+    "PERINDOPRIL SANDOZ 8 mg, comprimé"
+   ],
+   [
+    "67026340",
+    "PERINDOPRIL SANDOZ 4 mg, comprimé sécable"
+   ],
+   [
+    "69699257",
+    "PERINDOPRIL SANDOZ 2 mg, comprimé"
+   ]
+  ]
+ },
+ {
+  "atc": "C09AA02",
+  "substance": "énalapril",
+  "candidats": [
+   [
+    "64371242",
+    "RENITEC 5 mg, comprimé"
+   ],
+   [
+    "68128273",
+    "RENITEC 20 mg, comprimé"
+   ],
+   [
+    "62246560",
+    "ENALAPRIL SANDOZ 5 mg, comprimé sécable"
+   ],
+   [
+    "62259814",
+    "ENALAPRIL BIOGARAN 5 mg, comprimé sécable"
+   ],
+   [
+    "62788988",
+    "ENALAPRIL BIOGARAN 20 mg, comprimé sécable"
+   ],
+   [
+    "63429842",
+    "ENALAPRIL VIATRIS 5 mg, comprimé sécable"
+   ],
+   [
+    "63458160",
+    "ENALAPRIL ARROW LAB 20 mg, comprimé sécable"
+   ],
+   [
+    "65306863",
+    "ENALAPRIL VIATRIS 20 mg, comprimé sécable"
+   ],
+   [
+    "65314422",
+    "ENALAPRIL ARROW LAB 5 mg, comprimé sécable"
+   ],
+   [
+    "65471270",
+    "ENALAPRIL TEVA SANTE 20 mg, comprimé sécable"
+   ],
+   [
+    "66834290",
+    "ENALAPRIL SANDOZ 20 mg, comprimé sécable"
+   ],
+   [
+    "67205012",
+    "ENALAPRIL TEVA SANTE 5 mg, comprimé sécable"
+   ],
+   [
+    "69468186",
+    "ENALAPRIL ACCORD 20 mg, comprimé"
+   ],
+   [
+    "60111813",
+    "ENALAPRIL ZENTIVA 20 mg, comprimé sécable"
+   ],
+   [
+    "60748062",
+    "ENALAPRIL ZENTIVA 5 mg, comprimé sécable"
+   ]
+  ]
+ },
+ {
+  "atc": "C09CA03",
+  "substance": "valsartan",
+  "candidats": [
+   [
+    "61823653",
+    "TAREG 160 mg, comprimé pelliculé"
+   ],
+   [
+    "69557432",
+    "TAREG 80 mg, comprimé pelliculé"
+   ],
+   [
+    "67813947",
+    "TAREG 40 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "62207600",
+    "VALSARTAN TEVA 80 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "62582582",
+    "VALSARTAN TEVA 160 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "65780473",
+    "VALSARTAN EG 80 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "67519721",
+    "VALSARTAN EG 160 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "68751498",
+    "VALSARTAN EG 40 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "60375880",
+    "VALSARTAN BIOGARAN 40 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "66383663",
+    "VALSARTAN BIOGARAN 160 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "67357066",
+    "VALSARTAN SANDOZ 160 mg, comprimé pelliculé"
+   ],
+   [
+    "60282789",
+    "VALSARTAN ZENTIVA 160 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "62241816",
+    "VALSARTAN ARROW LAB 40 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "62435881",
+    "VALSARTAN SANDOZ 80 mg, comprimé pelliculé"
+   ],
+   [
+    "62925789",
+    "VALSARTAN ZENTIVA 80 mg, comprimé pelliculé sécable"
+   ]
+  ]
+ },
+ {
+  "atc": "C09CA04",
+  "substance": "irbésartan",
+  "candidats": [
+   [
+    "61606055",
+    "IRBESARTAN VIATRIS 150 mg, comprimé"
+   ],
+   [
+    "62872607",
+    "IRBESARTAN SANDOZ 75 mg, comprimé pelliculé"
+   ],
+   [
+    "65513666",
+    "IRBESARTAN EVOLUGEN 75 mg, comprimé pelliculé"
+   ],
+   [
+    "66842294",
+    "IRBESARTAN SANDOZ 150 mg, comprimé pelliculé"
+   ],
+   [
+    "67229700",
+    "IRBESARTAN EVOLUGEN 150 mg, comprimé pelliculé"
+   ],
+   [
+    "68370547",
+    "IRBESARTAN SANDOZ 300 mg, comprimé pelliculé"
+   ],
+   [
+    "68420651",
+    "IRBESARTAN VIATRIS 75 mg, comprimé"
+   ],
+   [
+    "68699820",
+    "IRBESARTAN EVOLUGEN 300 mg, comprimé pelliculé"
+   ],
+   [
+    "68789755",
+    "IRBESARTAN VIATRIS 300 mg, comprimé"
+   ],
+   [
+    "60595232",
+    "IRBESARTAN ZYDUS 150 mg, comprimé pelliculé"
+   ],
+   [
+    "64593129",
+    "IRBESARTAN BGR 75 mg, comprimé pelliculé"
+   ],
+   [
+    "66411408",
+    "IRBESARTAN ZYDUS 75 mg, comprimé pelliculé"
+   ],
+   [
+    "66849787",
+    "IRBESARTAN BGR 300 mg, comprimé pelliculé"
+   ],
+   [
+    "68251475",
+    "IRBESARTAN BGR 150 mg, comprimé pelliculé"
+   ],
+   [
+    "61200414",
+    "IRBESARTAN ARROW 75 mg, comprimé"
+   ]
+  ]
+ },
+ {
+  "atc": "C09CA06",
+  "substance": "candésartan",
+  "candidats": [
+   [
+    "60323969",
+    "KENZEN 4 mg, comprimé sécable"
+   ],
+   [
+    "65969730",
+    "ATACAND 4 mg, comprimé sécable"
+   ],
+   [
+    "69641318",
+    "KENZEN 32 mg, comprimé sécable"
+   ],
+   [
+    "61315306",
+    "KENZEN 8 mg, comprimé sécable"
+   ],
+   [
+    "65430708",
+    "KENZEN 16 mg, comprimé sécable"
+   ],
+   [
+    "66950291",
+    "ATACAND 16 mg, comprimé sécable"
+   ],
+   [
+    "69015780",
+    "ATACAND 8 mg, comprimé sécable"
+   ],
+   [
+    "60506970",
+    "CANDESARTAN EG LABO 32 mg, comprimé sécable"
+   ],
+   [
+    "61074008",
+    "CANDESARTAN EG LABO 8 mg, comprimé sécable"
+   ],
+   [
+    "61501937",
+    "CANDESARTAN BIOGARAN 32 mg, comprimé sécable"
+   ],
+   [
+    "61511543",
+    "CANDESARTAN EVOLUGEN 16 mg, comprimé sécable"
+   ],
+   [
+    "62044434",
+    "CANDESARTAN BIOGARAN 4 mg, comprimé sécable"
+   ],
+   [
+    "62186857",
+    "CANDESARTAN EG LABO 4 mg, comprimé sécable"
+   ],
+   [
+    "62929435",
+    "CANDESARTAN EVOLUGEN 4 mg, comprimé sécable"
+   ],
+   [
+    "62931863",
+    "CANDESARTAN VIATRIS SANTE 8 mg, comprimé sécable"
+   ]
+  ]
+ },
+ {
+  "atc": "C07AB03",
+  "substance": "aténolol",
+  "candidats": [
+   [
+    "65366472",
+    "TENORMINE 50 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "66739636",
+    "TENORMINE 100 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "60244913",
+    "ATENOLOL EVOLUGEN PHARMA 50 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "60277920",
+    "ATENOLOL EVOLUGEN PHARMA 100 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "60699494",
+    "ATENOLOL ZYDUS 50 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "61019517",
+    "ATENOLOL CRISTERS 50 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "61945162",
+    "ATENOLOL ZYDUS 100 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "62022861",
+    "ATENOLOL VIATRIS 100 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "62215045",
+    "ATENOLOL SANDOZ 100 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "63815000",
+    "ATENOLOL TEVA 50 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "64360281",
+    "ATENOLOL EG 50 mg, comprimé sécable"
+   ],
+   [
+    "64615248",
+    "ATENOLOL ZENTIVA 100 mg, comprimé sécable"
+   ],
+   [
+    "64672313",
+    "ATENOLOL SANDOZ 50 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "64900101",
+    "ATENOLOL ARROW 50 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "65597002",
+    "ATENOLOL BIOGARAN 50 mg, comprimé sécable"
+   ]
+  ]
+ },
+ {
+  "atc": "C07AA05",
+  "substance": "propranolol",
+  "candidats": [
+   [
+    "63003440",
+    "PROPRANOLOL ARROW 40 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "65135519",
+    "PROPRANOLOL ACCORD 40 mg, comprimé pelliculé"
+   ]
+  ]
+ },
+ {
+  "atc": "C07AB12",
+  "substance": "nébivolol",
+  "candidats": [
+   [
+    "62794286",
+    "NEBILOX 5 mg, comprimé quadrisécable"
+   ],
+   [
+    "67113350",
+    "TEMERIT 5 mg, comprimé quadrisécable"
+   ],
+   [
+    "60927460",
+    "NEBIVOLOL VIATRIS 5 mg, comprimé quadrisécable"
+   ],
+   [
+    "61788775",
+    "NEBIVOLOL KRKA 5 mg, comprimé sécable"
+   ],
+   [
+    "62107482",
+    "NEBIVOLOL SANDOZ 5 mg, comprimé quadrisécable"
+   ],
+   [
+    "65664967",
+    "NEBIVOLOL TEVA 5 mg, comprimé quadrisécable"
+   ],
+   [
+    "68029656",
+    "NEBIVOLOL EG 5 mg, comprimé quadrisécable"
+   ],
+   [
+    "60437428",
+    "NEBIVOLOL EVOLUGEN 5 mg, comprimé quadrisécable"
+   ],
+   [
+    "62247908",
+    "NEBIVOLOL ARROW LAB 5 mg, comprimé quadrisécable"
+   ],
+   [
+    "62257717",
+    "NEBIVOLOL ZYDUS 5 mg, comprimé quadrisécable"
+   ],
+   [
+    "65471103",
+    "NEBIVOLOL BIOGARAN 5 mg, comprimé quadrisécable"
+   ],
+   [
+    "66132910",
+    "NEBIVOLOL ZENTIVA 5 mg, comprimé quadrisécable"
+   ],
+   [
+    "67856966",
+    "NEBIVOLOL ALMUS 5 mg, comprimé quadrisécable"
+   ],
+   [
+    "62698206",
+    "NEBIVOLOL CRISTERS 5 mg, comprimé quadrisécable"
+   ]
+  ]
+ },
+ {
+  "atc": "C03DA01",
+  "substance": "spironolactone",
+  "candidats": [
+   [
+    "67368301",
+    "ALDACTONE 50 mg, comprimé sécable"
+   ],
+   [
+    "68492540",
+    "ALDACTONE 75 mg, comprimé sécable"
+   ],
+   [
+    "60021127",
+    "SPIRONOLACTONE VIATRIS 75 mg, comprimé pelliculé"
+   ],
+   [
+    "60337762",
+    "SPIRONOLACTONE TEVA 75 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "60464076",
+    "SPIRONOLACTONE VIATRIS 25 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "60625921",
+    "SPIRONOLACTONE BIOGARAN 25 mg, comprimé sécable"
+   ],
+   [
+    "62465928",
+    "SPIRONOLACTONE BIOGARAN 50 mg, comprimé sécable"
+   ],
+   [
+    "63603104",
+    "SPIRONOLACTONE ZENTIVA 25 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "64322708",
+    "SPIRONOLACTONE VIATRIS 50 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "64347259",
+    "SPIRONOLACTONE EG 75 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "64431166",
+    "SPIRONOLACTONE ZYDUS 50 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "64640867",
+    "SPIRONOLACTONE BIOGARAN 75 mg, comprimé sécable"
+   ],
+   [
+    "64802027",
+    "SPIRONOLACTONE TEVA 25 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "65696662",
+    "SPIRONOLACTONE CRISTERS 50 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "68800618",
+    "SPIRONOLACTONE TEVA 50 mg, comprimé pelliculé sécable"
+   ]
+  ]
+ },
+ {
+  "atc": "C03AA03",
+  "substance": "hydrochlorothiazide",
+  "candidats": [
+   [
+    "66153192",
+    "ESIDREX 25 mg, comprimé sécable"
+   ],
+   [
+    "65097011",
+    "HYDROCHLOROTHIAZIDE BIOGARAN 25 mg,  comprimé sécable"
+   ],
+   [
+    "66058837",
+    "HYDROCHLOROTHIAZIDE ARROW 25 mg, comprimé sécable"
+   ]
+  ]
+ },
+ {
+  "atc": "C03BA11",
+  "substance": "indapamide",
+  "candidats": [
+   [
+    "61631770",
+    "FLUDEX 1,5 mg, comprimé pelliculé à libération prolongée"
+   ],
+   [
+    "69784540",
+    "FLUDEX 2,5 mg, comprimé pelliculé"
+   ],
+   [
+    "60342439",
+    "INDAPAMIDE ARROW 1,5 mg, comprimé pelliculé à libération prolongée"
+   ],
+   [
+    "60862062",
+    "INDAPAMIDE KRKA LP 1,5 mg, comprimé pelliculé à libération prolongée"
+   ],
+   [
+    "67031711",
+    "INDAPAMIDE BIOGARAN 2,5 mg, comprimé pelliculé"
+   ],
+   [
+    "68356857",
+    "INDAPAMIDE EG LP 1,5 mg, comprimé pelliculé à libération prolongée"
+   ],
+   [
+    "69733040",
+    "INDAPAMIDE ZENTIVA LP 1,5 mg, comprimé pelliculé à libération prolongée"
+   ],
+   [
+    "69740017",
+    "INDAPAMIDE BIOGARAN 1,5 mg, comprimé pelliculé à libération prolongée"
+   ],
+   [
+    "69867826",
+    "INDAPAMIDE CRISTERS LP 1,5 mg, comprimé pelliculé à libération prolongée"
+   ],
+   [
+    "63274491",
+    "INDAPAMIDE TEVA SANTE LP 1,5 mg, comprimé pelliculé à libération prolongée"
+   ],
+   [
+    "69477687",
+    "INDAPAMIDE VIATRIS LP 1,5 mg, comprimé pelliculé à libération prolongée"
+   ]
+  ]
+ },
+ {
+  "atc": "C08DB01",
+  "substance": "diltiazem",
+  "candidats": [
+   [
+    "62255584",
+    "MONO TILDIEM LP 200 mg, gélule à libération prolongée"
+   ],
+   [
+    "63367821",
+    "MONO TILDIEM LP 300 mg, gélule à libération prolongée"
+   ],
+   [
+    "63692245",
+    "TILDIEM 60 mg, comprimé"
+   ],
+   [
+    "65662076",
+    "BI TILDIEM L.P. 120 mg, comprimé enrobé à libération prolongée"
+   ],
+   [
+    "68227652",
+    "BI TILDIEM L.P. 90 mg, comprimé enrobé à libération prolongée"
+   ],
+   [
+    "63541827",
+    "DILTIAZEM TEVA SANTE LP 300 mg, gélule à libération prolongée"
+   ],
+   [
+    "65588277",
+    "DILTIAZEM TEVA SANTE LP 200 mg, gélule à libération prolongée"
+   ],
+   [
+    "60319789",
+    "DILTIAZEM ZENTIVA LAB LP 300 mg, gélule à libération prolongée"
+   ],
+   [
+    "61381352",
+    "DILTIAZEM ARROW LP 300 mg, gélule à libération prolongée"
+   ],
+   [
+    "64121915",
+    "DILTIAZEM BGR LP 300 mg, gélule à libération prolongée"
+   ],
+   [
+    "64159780",
+    "DILTIAZEM TEVA L.P. 120 mg, gélule à libération prolongée"
+   ],
+   [
+    "64285537",
+    "CHLORHYDRATE DE DILTIAZEM VIATRIS 60 mg, comprimé"
+   ],
+   [
+    "64336921",
+    "DILTIAZEM VIATRIS LP 200 mg, gélule à libération prolongée"
+   ],
+   [
+    "65642287",
+    "DILTIAZEM BGR LP 200 mg, gélule à libération prolongée"
+   ],
+   [
+    "66511935",
+    "DILTIAZEM VIATRIS LP 300 mg, gélule à libération prolongée"
+   ]
+  ]
+ },
+ {
+  "atc": "C08CA13",
+  "substance": "lercanidipine",
+  "candidats": [
+   [
+    "60483685",
+    "LERCAN 10 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "66394873",
+    "ZANIDIP 10 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "67143411",
+    "LERCAN 20 mg, comprimé pelliculé"
+   ],
+   [
+    "69025707",
+    "ZANIDIP 20 mg, comprimé pelliculé"
+   ],
+   [
+    "60171874",
+    "LERCANIDIPINE ACCORD 10 mg, comprimé pelliculé"
+   ],
+   [
+    "61297395",
+    "LERCANIDIPINE ACCORD 20 mg, comprimé pelliculé"
+   ],
+   [
+    "60587100",
+    "LERCANIDIPINE CRISTERS 20 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "61420022",
+    "LERCANIDIPINE TEVA 10 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "61803711",
+    "LERCANIDIPINE EVOLUGEN 20 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "62121667",
+    "LERCANIDIPINE EG 10 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "62842464",
+    "LERCANIDIPINE SANDOZ 10 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "62978795",
+    "LERCANIDIPINE EG 20 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "63233181",
+    "LERCANIDIPINE TEVA 20 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "64528829",
+    "LERCANIDIPINE VIATRIS 10 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "64807138",
+    "LERCANIDIPINE SANDOZ 20 mg, comprimé pelliculé sécable"
+   ]
+  ]
+ },
+ {
+  "atc": "C10AA03",
+  "substance": "pravastatine",
+  "candidats": [
+   [
+    "60619174",
+    "PRAVASTATINE EVOLUGEN PHARMA 40 mg, comprimé sécable"
+   ],
+   [
+    "61370516",
+    "PRAVASTATINE ALMUS 20 mg, comprimé sécable"
+   ],
+   [
+    "61624936",
+    "PRAVASTATINE CRISTERS PHARMA 20 mg, comprimé sécable"
+   ],
+   [
+    "61650728",
+    "PRAVASTATINE ACCORD 10 mg, comprimé"
+   ],
+   [
+    "63141886",
+    "PRAVASTATINE ALMUS 40 mg, comprimé sécable"
+   ],
+   [
+    "67344026",
+    "PRAVASTATINE ACCORD 20 mg, comprimé"
+   ],
+   [
+    "68669720",
+    "PRAVASTATINE EVOLUGEN PHARMA 10 mg, comprimé sécable"
+   ],
+   [
+    "68811073",
+    "PRAVASTATINE CRISTERS 10 mg, comprimé sécable"
+   ],
+   [
+    "69214818",
+    "PRAVASTATINE ACCORD 40 mg, comprimé"
+   ],
+   [
+    "69318400",
+    "PRAVASTATINE EVOLUGEN PHARMA 20 mg, comprimé sécable"
+   ],
+   [
+    "69922952",
+    "PRAVASTATINE CRISTERS PHARMA 40 mg, comprimé sécable"
+   ],
+   [
+    "61353972",
+    "PRAVASTATINE TEVA 40 mg, comprimé sécable"
+   ],
+   [
+    "62164533",
+    "PRAVASTATINE TEVA 10 mg, comprimé sécable"
+   ],
+   [
+    "62182990",
+    "PRAVASTATINE EG 40 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "64414658",
+    "PRAVASTATINE SANDOZ 20 mg, comprimé sécable"
+   ]
+  ]
+ },
+ {
+  "atc": "C10AA01",
+  "substance": "simvastatine",
+  "candidats": [
+   [
+    "64607301",
+    "ZOCOR 40 mg, comprimé pelliculé"
+   ],
+   [
+    "67037301",
+    "ZOCOR 20 mg, comprimé pelliculé"
+   ],
+   [
+    "60791672",
+    "SIMVASTATINE TEVA 40 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "61411685",
+    "SIMVASTATINE TEVA 20 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "67709496",
+    "SIMVASTATINE TEVA 10 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "66399710",
+    "SIMVASTATINE EG 40 mg, comprimé pelliculé"
+   ],
+   [
+    "68355730",
+    "SIMVASTATINE EG 20 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "60583269",
+    "SIMVASTATINE ALMUS 40 mg, comprimé pelliculé"
+   ],
+   [
+    "61510021",
+    "SIMVASTATINE ZYDUS FRANCE 10 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "62039768",
+    "SIMVASTATINE ALMUS 20 mg, comprimé pelliculé"
+   ],
+   [
+    "63025508",
+    "SIMVASTATINE CRISTERS PHARMA 20 mg, comprimé pelliculé"
+   ],
+   [
+    "66952723",
+    "SIMVASTATINE EVOLUGEN 20 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "67364616",
+    "SIMVASTATINE BIOGARAN 10 mg, comprimé pelliculé"
+   ],
+   [
+    "69094525",
+    "SIMVASTATINE BIOGARAN 20 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "69095463",
+    "SIMVASTATINE CRISTERS 10 mg, comprimé pelliculé"
+   ]
+  ]
+ },
+ {
+  "atc": "C10AX09",
+  "substance": "ézétimibe",
+  "candidats": [
+   [
+    "60981789",
+    "EZETROL 10 mg, comprimé"
+   ],
+   [
+    "69068516",
+    "EZETIMIBE BIOGARAN 10 mg, comprimé"
+   ],
+   [
+    "60977940",
+    "EZETIMIBE ZENTIVA 10 mg, comprimé"
+   ],
+   [
+    "68607455",
+    "EZETIMIBE KRKA 10 mg, comprimé"
+   ],
+   [
+    "60887592",
+    "EZETIMIBE ALMUS 10 mg, comprimé"
+   ],
+   [
+    "65639202",
+    "EZETIMIBE ARROW 10 mg, comprimé"
+   ],
+   [
+    "68139818",
+    "EZETIMIBE EVOLUGEN 10 mg, comprimé"
+   ],
+   [
+    "63964962",
+    "EZETIMIBE ACCORD 10 mg, comprimé"
+   ]
+  ]
+ },
+ {
+  "atc": "B01AC04",
+  "substance": "clopidogrel",
+  "candidats": [
+   [
+    "66324953",
+    "CLOPIDOGREL ARROW 75 mg, comprimé pelliculé"
+   ],
+   [
+    "60124999",
+    "CLOPIDOGREL ZF 75 mg, comprimé pelliculé"
+   ],
+   [
+    "62806062",
+    "CLOPIDOGREL CRISTERS 75 mg, comprimé pelliculé"
+   ],
+   [
+    "67233727",
+    "CLOPIDOGREL EG LABO 75 mg, comprimé pelliculé"
+   ],
+   [
+    "67971897",
+    "CLOPIDOGREL ACCORD 75 mg, comprimé pelliculé"
+   ],
+   [
+    "68045849",
+    "CLOPIDOGREL BIOGARAN 75 mg, comprimé pelliculé"
+   ],
+   [
+    "68348757",
+    "CLOPIDOGREL EVOLUGEN 75 mg, comprimé pelliculé"
+   ],
+   [
+    "67036338",
+    "CLOPIDOGREL SANDOZ 75 mg, comprimé pelliculé"
+   ],
+   [
+    "68437921",
+    "CLOPIDOGREL ALMUS PHARMA 75 mg, comprimé pelliculé"
+   ]
+  ]
+ },
+ {
+  "atc": "B01AF01",
+  "substance": "rivaroxaban",
+  "candidats": [
+   [
+    "60378887",
+    "RIVAROXABAN ZENTIVA 2,5 mg, comprimé pelliculé"
+   ],
+   [
+    "60556471",
+    "RIVAROXABAN ZYDUS 10 mg, comprimé pelliculé"
+   ],
+   [
+    "61332572",
+    "RIVAROXABAN EG 10 mg, comprimé pelliculé"
+   ],
+   [
+    "62879701",
+    "RIVAROXABAN CRISTERS 10 mg, comprimé pelliculé"
+   ],
+   [
+    "63038441",
+    "RIVAROXABAN ZENTIVA 10 mg, comprimé pelliculé"
+   ],
+   [
+    "64140958",
+    "RIVAROXABAN TEVA 10 mg, comprimé pelliculé"
+   ],
+   [
+    "65265249",
+    "RIVAROXABAN BIOGARAN 10 mg, comprimé pelliculé"
+   ],
+   [
+    "62215294",
+    "RIVAROXABAN ALMUS 10 mg, comprimé pelliculé"
+   ],
+   [
+    "63348326",
+    "RIVAROXABAN EVOLUGEN 10 mg, comprimé pelliculé"
+   ],
+   [
+    "63905526",
+    "RIVAROXABAN TEVA 15 mg, comprimé pelliculé"
+   ],
+   [
+    "66050790",
+    "RIVAROXABAN ZYDUS 20 mg, comprimé pelliculé"
+   ],
+   [
+    "63186536",
+    "RIVAROXABAN ZENTIVA 15 mg, comprimé pelliculé"
+   ],
+   [
+    "63787298",
+    "RIVAROXABAN TEVA 20 mg, comprimé pelliculé"
+   ],
+   [
+    "64330217",
+    "RIVAROXABAN ZENTIVA 20 mg, comprimé pelliculé"
+   ],
+   [
+    "66514529",
+    "RIVAROXABAN ZYDUS 15 mg, comprimé pelliculé"
+   ]
+  ]
+ },
+ {
+  "atc": "A02BC02",
+  "substance": "pantoprazole",
+  "candidats": [
+   [
+    "65220275",
+    "INIPOMP 20 mg, comprimé gastro-résistant"
+   ],
+   [
+    "67560860",
+    "INIPOMP 40 mg, comprimé gastro-résistant"
+   ],
+   [
+    "60550568",
+    "EUPANTOL 40 mg, poudre pour solution injectable (IV)"
+   ],
+   [
+    "62034970",
+    "PANTOPRAZOLE CRISTERS PHARMA 40 mg, comprimé gastro-résistant"
+   ],
+   [
+    "64544018",
+    "PANTOPRAZOLE VIATRIS 20 mg, comprimé gastro-résistant"
+   ],
+   [
+    "66187344",
+    "PANTOPRAZOLE CRISTERS PHARMA 20 mg, comprimé gastro-résistant"
+   ],
+   [
+    "60065294",
+    "PANTOPRAZOLE ZF 20 mg, comprimé gastro-résistant"
+   ],
+   [
+    "60670457",
+    "PANTOPRAZOLE ZENTIVA 20 mg, comprimé gastro-résistant"
+   ],
+   [
+    "60905873",
+    "PANTOPRAZOLE EG 20 mg, comprimé gastro-résistant"
+   ],
+   [
+    "61101010",
+    "PANTOPRAZOLE TEVA SANTE 40 mg, comprimé gastro-résistant"
+   ],
+   [
+    "62257471",
+    "PANTOPRAZOLE SANDOZ 20 mg, comprimé gastro-résistant"
+   ],
+   [
+    "62541436",
+    "PANTOPRAZOLE ZYDUS FRANCE 40 mg, comprimé gastro-résistant"
+   ],
+   [
+    "63387090",
+    "PANTOPRAZOLE SANDOZ 40 mg, comprimé gastro-résistant"
+   ],
+   [
+    "63873893",
+    "PANTOPRAZOLE ALMUS 20 mg, comprimé gastro-résistant"
+   ],
+   [
+    "63896963",
+    "PANTOPRAZOLE TEVA SANTE 20 mg, comprimé gastro-résistant"
+   ]
+  ]
+ },
+ {
+  "atc": "A02BC05",
+  "substance": "ésoméprazole",
+  "candidats": [
+   [
+    "62824142",
+    "INEXIUM 40 mg, comprimé gastro-résistant"
+   ],
+   [
+    "64578892",
+    "INEXIUM 20 mg, comprimé gastro-résistant"
+   ],
+   [
+    "63451237",
+    "INEXIUM 10 mg, granulés pour suspension buvable gastrorésistante en sachet"
+   ],
+   [
+    "64742740",
+    "INEXIUM 40 mg, poudre pour solution injectable ou pour perfusion"
+   ],
+   [
+    "65039289",
+    "ESOMEPRAZOLE VIATRIS CONSEIL 20 mg, gélule gastro-résistante"
+   ],
+   [
+    "60454662",
+    "ESOMEPRAZOLE VIATRIS 20 mg, gélule gastro-résistante"
+   ],
+   [
+    "65021832",
+    "ESOMEPRAZOLE TEVA 20 mg, gélule gastro-résistante"
+   ],
+   [
+    "66114830",
+    "ESOMEPRAZOLE BIOGARAN CONSEIL 20 mg, gélule gastrorésistante"
+   ],
+   [
+    "68631851",
+    "ESOMEPRAZOLE TEVA 40 mg, gélule gastro-résistant"
+   ],
+   [
+    "69441755",
+    "ESOMEPRAZOLE VIATRIS 40 mg, gélule gastro-résistante"
+   ],
+   [
+    "61071859",
+    "ESOMEPRAZOLE ZYDUS 20 mg, gélule gastro-résistante"
+   ],
+   [
+    "61471344",
+    "ESOMEPRAZOLE ALMUS 20 mg, gélule gastro-résistante"
+   ],
+   [
+    "62358997",
+    "ESOMEPRAZOLE ARROW LAB 40 mg, gélule gastro-résistante"
+   ],
+   [
+    "62796554",
+    "ESOMEPRAZOLE ARROW CONSEIL 20 mg, gélule gastro-résistante"
+   ],
+   [
+    "62964589",
+    "ESOMEPRAZOLE CRISTERS PHARMA 40 mg, comprimé gastro-résistant"
+   ]
+  ]
+ },
+ {
+  "atc": "A02BC03",
+  "substance": "lansoprazole",
+  "candidats": [
+   [
+    "62367067",
+    "LANSOPRAZOLE VIATRIS 30 mg, comprimé orodispersible"
+   ],
+   [
+    "64726711",
+    "LANSOPRAZOLE VIATRIS 15 mg, comprimé orodispersible"
+   ],
+   [
+    "60793029",
+    "LANSOPRAZOLE EG 30 mg, gélule gastro-résistante"
+   ],
+   [
+    "61387348",
+    "LANSOPRAZOLE TEVA SANTE 15 mg, gélule gastro-résistante"
+   ],
+   [
+    "61671430",
+    "LANSOPRAZOLE CRISTERS 30 mg, gélule gastro-résistante"
+   ],
+   [
+    "63062321",
+    "LANSOPRAZOLE BIOGARAN 30 mg, comprimé orodispersible"
+   ],
+   [
+    "63466680",
+    "LANSOPRAZOLE EG 15 mg, gélule gastro-résistante"
+   ],
+   [
+    "65874385",
+    "LANSOPRAZOLE TEVA SANTE 30 mg, gélule gastro-résistante"
+   ],
+   [
+    "66513612",
+    "LANSOPRAZOLE ZYDUS 15 mg, comprimé orodispersible"
+   ],
+   [
+    "66769501",
+    "LANSOPRAZOLE BIOGARAN 15 mg, comprimé orodispersible"
+   ],
+   [
+    "68035506",
+    "LANSOPRAZOLE ZYDUS 30 mg, comprimé orodispersible"
+   ],
+   [
+    "69499833",
+    "LANSOPRAZOLE CRISTERS 15 mg, gélule gastro-résistante"
+   ],
+   [
+    "60316818",
+    "LANSOPRAZOLE ZYDUS FRANCE 30 mg, gélule gastro-résistante"
+   ],
+   [
+    "60622537",
+    "LANSOPRAZOLE VIATRIS 15 mg, gélule gastro-résistante"
+   ],
+   [
+    "61090941",
+    "LANSOPRAZOLE EVOLUGEN 30 mg, gélule gastro-résistante"
+   ]
+  ]
+ },
+ {
+  "atc": "A03FA03",
+  "substance": "dompéridone",
+  "candidats": [
+   [
+    "60764337",
+    "DOMPERIDONE EG 10 mg, comprimé orodispersible"
+   ],
+   [
+    "68427304",
+    "DOMPERIDONE ARROW 10 mg, comprimé pelliculé"
+   ],
+   [
+    "62128302",
+    "DOMPERIDONE ARROW 10 mg, comprimé orodispersible"
+   ],
+   [
+    "63333858",
+    "DOMPERIDONE BIOGARAN 10 mg, comprimé orodispersible"
+   ],
+   [
+    "63394334",
+    "DOMPERIDONE BIOGARAN 10 mg, comprimé pelliculé"
+   ],
+   [
+    "66585953",
+    "DOMPERIDONE TEVA 10 mg, comprimé pelliculé"
+   ],
+   [
+    "68054595",
+    "DOMPERIDONE ZYDUS 10 mg, comprimé pelliculé"
+   ],
+   [
+    "66398576",
+    "DOMPERIDONE VIATRIS 10 mg, comprimé pelliculé"
+   ]
+  ]
+ },
+ {
+  "atc": "A07DA03",
+  "substance": "lopéramide",
+  "candidats": [
+   [
+    "61203061",
+    "IMODIUMCAPS 2 mg, gélule"
+   ],
+   [
+    "65678867",
+    "LOPERAMIDE BGR CONSEIL 2 mg, comprimé orodispersible"
+   ],
+   [
+    "69537045",
+    "LOPERAMIDE ARROW CONSEIL 2 mg, gélule"
+   ],
+   [
+    "61370480",
+    "LOPERAMIDE BIOGARAN CONSEIL 2 mg, gélule"
+   ],
+   [
+    "62144356",
+    "LOPERAMIDE ZENTIVA CONSEIL 2 mg, gélule"
+   ],
+   [
+    "66680020",
+    "LOPERAMIDE TEVA CONSEIL 2 mg, gélule"
+   ],
+   [
+    "68668013",
+    "LOPERAMIDE VIATRIS CONSEIL 2 mg, gélule"
+   ],
+   [
+    "61450026",
+    "LOPERAMIDE ARROW LAB 2 mg, gélule"
+   ],
+   [
+    "62179122",
+    "LOPERAMIDE TEVA 2 mg, comprimé pelliculé"
+   ],
+   [
+    "63178870",
+    "LOPERAMIDE VIATRIS 2 mg, gélule"
+   ],
+   [
+    "65181566",
+    "LOPERAMIDE ZENTIVA 2 mg, gélule"
+   ],
+   [
+    "68578473",
+    "LOPERAMIDE EG 2 mg, gélule"
+   ],
+   [
+    "69119195",
+    "LOPERAMIDE SANDOZ 2 mg, gélule"
+   ],
+   [
+    "61257269",
+    "LOPERAMIDE ALMUS 2 mg, gélule"
+   ],
+   [
+    "63029111",
+    "LOPERAMIDE BIOGARAN 2 mg, gélule"
+   ]
+  ]
+ },
+ {
+  "atc": "A10BB09",
+  "substance": "gliclazide",
+  "candidats": [
+   [
+    "60300340",
+    "GLICLAZIDE TEVA 30 mg, comprimé à libération modifiée"
+   ],
+   [
+    "61480507",
+    "GLICLAZIDE SANDOZ 60 mg, comprimé sécable à libération modifiée"
+   ]
+  ]
+ },
+ {
+  "atc": "A10BH01",
+  "substance": "sitagliptine",
+  "candidats": [
+   [
+    "68953254",
+    "SITAGLIPTINE ALMUS 100 mg, comprimé pelliculé"
+   ],
+   [
+    "69875634",
+    "SITAGLIPTINE ALMUS 50 mg, comprimé pelliculé"
+   ],
+   [
+    "62678189",
+    "SITAGLIPTINE SANDOZ 100 mg, comprimé pelliculé"
+   ],
+   [
+    "67156800",
+    "SITAGLIPTINE CRISTERS 100 mg, comprimé pelliculé"
+   ],
+   [
+    "67284967",
+    "SITAGLIPTINE EVOLUGEN 100 mg, comprimé pelliculé"
+   ],
+   [
+    "67978361",
+    "SITAGLIPTINE EVOLUGEN 50 mg, comprimé pelliculé"
+   ],
+   [
+    "68605397",
+    "SITAGLIPTINE CRISTERS 50 mg, comprimé pelliculé"
+   ],
+   [
+    "69252822",
+    "SITAGLIPTINE SANDOZ 50 mg, comprimé pelliculé"
+   ],
+   [
+    "69288409",
+    "SITAGLIPTINE BGR 100 mg, comprimé pelliculé"
+   ],
+   [
+    "69554265",
+    "SITAGLIPTINE BGR 50 mg, comprimé pelliculé"
+   ],
+   [
+    "61698826",
+    "SITAGLIPTINE VIATRIS 50 mg, comprimé pelliculé"
+   ],
+   [
+    "61797226",
+    "SITAGLIPTINE ZYDUS 50 mg, comprimé pelliculé"
+   ],
+   [
+    "62018795",
+    "SITAGLIPTINE ZENTIVA K.S 50 mg, comprimé pelliculé"
+   ],
+   [
+    "62145198",
+    "SITAGLIPTINE TEVA 100 mg, comprimé pelliculé"
+   ],
+   [
+    "63219840",
+    "SITAGLIPTINE ZYDUS 100 mg, comprimé pelliculé"
+   ]
+  ]
+ },
+ {
+  "atc": "H02AB06",
+  "substance": "prednisolone",
+  "candidats": [
+   [
+    "63226984",
+    "SOLUPRED 20 mg, comprimé orodispersible"
+   ],
+   [
+    "62597050",
+    "PREDNISOLONE BIOGARAN 20 mg, comprimé effervescent sécable"
+   ],
+   [
+    "65788737",
+    "PREDNISOLONE SANDOZ 20 mg, comprimé orodispersible"
+   ],
+   [
+    "66203873",
+    "PREDNISOLONE VIATRIS 20 mg, comprimé orodispersible"
+   ],
+   [
+    "66216486",
+    "PREDNISOLONE BIOGARAN 20 mg, comprimé orodispersible"
+   ],
+   [
+    "66730562",
+    "PREDNISOLONE EG 20 mg, comprimé orodispersible"
+   ],
+   [
+    "67537107",
+    "PREDNISOLONE VIATRIS 20 mg, comprimé effervescent sécable"
+   ],
+   [
+    "67652611",
+    "PREDNISOLONE ZENTIVA LAB 20 mg, comprimé orodispersible"
+   ],
+   [
+    "69864424",
+    "PREDNISOLONE SANDOZ 20 mg, comprimé effervescent sécable"
+   ],
+   [
+    "61335351",
+    "PREDNISOLONE ARROW 20 mg, comprimé effervescent sécable"
+   ],
+   [
+    "65009278",
+    "PREDNISOLONE ARROW 20 mg, comprimé orodispersible"
+   ]
+  ]
+ },
+ {
+  "atc": "H02AB07",
+  "substance": "prednisone",
+  "candidats": [
+   [
+    "60118715",
+    "CORTANCYL 1 mg, comprimé"
+   ],
+   [
+    "60492702",
+    "CORTANCYL 5 mg, comprimé sécable"
+   ],
+   [
+    "62390849",
+    "CORTANCYL 20 mg, comprimé sécable"
+   ],
+   [
+    "60779182",
+    "PREDNISONE EG 20 mg, comprimé sécable"
+   ],
+   [
+    "61162248",
+    "PREDNISONE SANDOZ 20 mg, comprimé sécable"
+   ],
+   [
+    "62171435",
+    "PREDNISONE VIATRIS 20 mg, comprimé sécable"
+   ],
+   [
+    "62440298",
+    "PREDNISONE VIATRIS 5 mg, comprimé sécable"
+   ],
+   [
+    "63552695",
+    "PREDNISONE ZENTIVA 1 mg, comprimé"
+   ],
+   [
+    "64233693",
+    "PREDNISONE ARROW 20 mg, comprimé sécable"
+   ],
+   [
+    "64793934",
+    "PREDNISONE BIOGARAN 20 mg, comprimé sécable"
+   ],
+   [
+    "65163486",
+    "PREDNISONE EG 5 mg, comprimé sécable"
+   ],
+   [
+    "65537934",
+    "PREDNISONE ZENTIVA 20 mg, comprimé sécable"
+   ],
+   [
+    "66297189",
+    "PREDNISONE BIOGARAN 5 mg, comprimé sécable"
+   ],
+   [
+    "66640556",
+    "PREDNISONE ARROW 5 mg, comprimé sécable"
+   ],
+   [
+    "67187799",
+    "PREDNISONE SANDOZ 5 mg, comprimé sécable"
+   ]
+  ]
+ },
+ {
+  "atc": "N05BA12",
+  "substance": "alprazolam",
+  "candidats": [
+   [
+    "60647049",
+    "XANAX 0,50 mg, comprimé sécable"
+   ],
+   [
+    "69847791",
+    "XANAX 0,25 mg, comprimé sécable"
+   ],
+   [
+    "67904496",
+    "ALPRAZOLAM ZENTIVA 0,50 mg, comprimé sécable"
+   ],
+   [
+    "60994320",
+    "ALPRAZOLAM EVOLUGEN PHARMA 0,25 mg, comprimé"
+   ],
+   [
+    "61200859",
+    "ALPRAZOLAM VIATRIS 0,50 mg, comprimé sécable"
+   ],
+   [
+    "61346771",
+    "ALPRAZOLAM CRISTERS 0,25 mg, comprimé sécable"
+   ],
+   [
+    "61736700",
+    "ALPRAZOLAM BIOGARAN 0,25 mg, comprimé sécable"
+   ],
+   [
+    "63113171",
+    "ALPRAZOLAM TEVA 0,25 mg, comprimé sécable"
+   ],
+   [
+    "63143645",
+    "ALPRAZOLAM ZENTIVA 0,25 mg, comprimé sécable"
+   ],
+   [
+    "63372551",
+    "ALPRAZOLAM ARROW LAB 0,25 mg, comprimé sécable"
+   ],
+   [
+    "64838265",
+    "ALPRAZOLAM EVOLUGEN PHARMA 0,5 mg, comprimé"
+   ],
+   [
+    "65585384",
+    "ALPRAZOLAM EG 0,50 mg, comprimé sécable"
+   ],
+   [
+    "65589692",
+    "ALPRAZOLAM BIOGARAN 0,50 mg, comprimé sécable"
+   ],
+   [
+    "65868763",
+    "ALPRAZOLAM CRISTERS 0,50 mg, comprimé sécable"
+   ],
+   [
+    "65991463",
+    "ALPRAZOLAM ZYDUS 0,25 mg, comprimé sécable"
+   ]
+  ]
+ },
+ {
+  "atc": "N05BA04",
+  "substance": "oxazépam",
+  "candidats": [
+   [
+    "60351986",
+    "SERESTA 50 mg, comprimé sécable"
+   ],
+   [
+    "68269975",
+    "SERESTA 10 mg, comprimé"
+   ],
+   [
+    "64266138",
+    "OXAZEPAM BIOGARAN 50 mg, comprimé sécable"
+   ],
+   [
+    "69891695",
+    "OXAZEPAM BIOGARAN 10 mg, comprimé"
+   ]
+  ]
+ },
+ {
+  "atc": "N05BA06",
+  "substance": "lorazépam",
+  "candidats": [
+   [
+    "67177709",
+    "TEMESTA 2,5 mg, comprimé sécable"
+   ],
+   [
+    "67917629",
+    "TEMESTA 1 mg, comprimé sécable"
+   ],
+   [
+    "62505828",
+    "LORAZEPAM VIATRIS 1 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "63159891",
+    "LORAZEPAM VIATRIS 2,5 mg, comprimé pelliculé sécable"
+   ]
+  ]
+ },
+ {
+  "atc": "N05CF02",
+  "substance": "zolpidem",
+  "candidats": [
+   [
+    "63179285",
+    "STILNOX 10 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "61705683",
+    "ZOLPIDEM ALMUS 10 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "62370693",
+    "ZOLPIDEM TEVA SANTE 10 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "62969974",
+    "ZOLPIDEM BIOGARAN 10 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "63784416",
+    "ZOLPIDEM SANDOZ 10 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "69329603",
+    "ZOLPIDEM CRISTERS 10 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "61843104",
+    "ZOLPIDEM ZYDUS 10 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "64517099",
+    "ZOLPIDEM ARROW 10 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "66822683",
+    "ZOLPIDEM VIATRIS 10 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "68414328",
+    "ZOLPIDEM ZENTIVA 10 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "69019024",
+    "ZOLPIDEM EG 10 mg, comprimé pelliculé sécable"
+   ]
+  ]
+ },
+ {
+  "atc": "N05CF01",
+  "substance": "zopiclone",
+  "candidats": [
+   [
+    "68508795",
+    "IMOVANE 7,5 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "60642949",
+    "ZOPICLONE ARROW LAB 7,5 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "61271518",
+    "ZOPICLONE ARROW LAB 3,75 mg, comprimé pelliculé"
+   ],
+   [
+    "60365740",
+    "ZOPICLONE CRISTERS PHARMA 7,5 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "61438166",
+    "ZOPICLONE EVOLUGEN 7,5 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "62048087",
+    "ZOPICLONE BIOGARAN 7,5 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "64218385",
+    "ZOPICLONE VIATRIS 7,5 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "65066770",
+    "ZOPICLONE ZENTIVA 7,5 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "65883886",
+    "ZOPICLONE ZYDUS 7,5 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "66473032",
+    "ZOPICLONE SANDOZ 7,5 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "69624532",
+    "ZOPICLONE TEVA SANTE 7,5 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "60976557",
+    "ZOPICLONE EG 7,5 mg, comprimé pelliculé sécable"
+   ]
+  ]
+ },
+ {
+  "atc": "N06AB06",
+  "substance": "sertraline",
+  "candidats": [
+   [
+    "60155788",
+    "ZOLOFT 25 mg, gélule"
+   ],
+   [
+    "60683198",
+    "ZOLOFT 50 mg, gélule"
+   ],
+   [
+    "60996271",
+    "SERTRALINE ZYDUS FRANCE 50 mg, gélule"
+   ],
+   [
+    "61343825",
+    "SERTRALINE CRISTERS PHARMA 50 mg, gélule"
+   ],
+   [
+    "61358656",
+    "SERTRALINE EG 50 mg, gélule"
+   ],
+   [
+    "62973200",
+    "SERTRALINE CRISTERS PHARMA 25 mg, gélule"
+   ],
+   [
+    "63063793",
+    "SERTRALINE BIOGARAN 50 mg, gélule"
+   ],
+   [
+    "63417060",
+    "SERTRALINE VIATRIS 50 mg, gélule"
+   ],
+   [
+    "64276748",
+    "SERTRALINE ARROW LAB 50 mg, gélule"
+   ],
+   [
+    "65090846",
+    "SERTRALINE ARROW LAB 25 mg, gélule"
+   ],
+   [
+    "66544294",
+    "SERTRALINE ZYDUS FRANCE 25 mg, gélule"
+   ],
+   [
+    "66614337",
+    "SERTRALINE VIATRIS 25 mg, gélule"
+   ],
+   [
+    "67019171",
+    "SERTRALINE BIOGARAN 25 mg, gélule"
+   ],
+   [
+    "67392284",
+    "SERTRALINE ZENTIVA 25 mg, gélule"
+   ],
+   [
+    "68353989",
+    "SERTRALINE ZENTIVA 50 mg, gélule"
+   ]
+  ]
+ },
+ {
+  "atc": "N06AB05",
+  "substance": "paroxétine",
+  "candidats": [
+   [
+    "60160707",
+    "DEROXAT 20 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "60945451",
+    "PAROXETINE SANDOZ 20 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "61726243",
+    "PAROXETINE TEVA SANTE 20 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "65058275",
+    "PAROXETINE ALMUS PHARMA 20 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "67889927",
+    "PAROXETINE CRISTERS PHARMA 20 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "64657756",
+    "PAROXETINE ZYDUS 20 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "65320578",
+    "PAROXETINE ARROW 20 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "66176497",
+    "PAROXETINE EG 20 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "60546662",
+    "PAROXETINE VIATRIS 20 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "67057229",
+    "PAROXETINE BGR 20 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "69314170",
+    "PAROXETINE ZENTIVA 20 mg, comprimé pelliculé sécable"
+   ]
+  ]
+ },
+ {
+  "atc": "N06AB10",
+  "substance": "escitalopram",
+  "candidats": [
+   [
+    "60474889",
+    "SEROPLEX 15 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "60958897",
+    "SEROPLEX 5 mg, comprimé pelliculé"
+   ],
+   [
+    "65503782",
+    "SEROPLEX 20 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "62111790",
+    "SEROPLEX 20 mg/ml, solution buvable en gouttes"
+   ],
+   [
+    "64780520",
+    "ESCITALOPRAM EG 20 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "66157988",
+    "ESCITALOPRAM EG 10 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "66902841",
+    "ESCITALOPRAM EG 15 mg, comprimé pelliculé"
+   ],
+   [
+    "68429942",
+    "ESCITALOPRAM EG 5 mg, comprimé pelliculé"
+   ],
+   [
+    "60139563",
+    "ESCITALOPRAM ZENTIVA 5 mg, comprimé pelliculé"
+   ],
+   [
+    "64344697",
+    "ESCITALOPRAM ZENTIVA 10 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "66170487",
+    "ESCITALOPRAM KRKA 10 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "67576423",
+    "ESCITALOPRAM ZENTIVA 15 mg, comprimé pelliculé"
+   ],
+   [
+    "68396830",
+    "ESCITALOPRAM KRKA 15 mg, comprimé pelliculé"
+   ],
+   [
+    "69451151",
+    "ESCITALOPRAM ZENTIVA 20 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "61214570",
+    "ESCITALOPRAM CRISTERS PHARMA 5 mg, comprimé pelliculé"
+   ]
+  ]
+ },
+ {
+  "atc": "N06AB03",
+  "substance": "fluoxétine",
+  "candidats": [
+   [
+    "66683810",
+    "FLUOXETINE CRISTERS 20 mg, gélule"
+   ],
+   [
+    "68791941",
+    "FLUOXETINE ZENTIVA 20 mg, comprimé dispersible sécable"
+   ],
+   [
+    "60681934",
+    "FLUOXETINE TEVA 20 mg, gélule"
+   ],
+   [
+    "60848874",
+    "FLUOXETINE SANDOZ 20 mg, gélule"
+   ],
+   [
+    "65436675",
+    "FLUOXETINE TEVA SANTE 20 mg, comprimé dispersible sécable"
+   ],
+   [
+    "66221750",
+    "FLUOXETINE ARROW 20 mg, comprimé dispersible sécable"
+   ],
+   [
+    "66652957",
+    "FLUOXETINE ARROW LAB 20 mg, gélule"
+   ],
+   [
+    "67006875",
+    "FLUOXETINE ZENTIVA 20 mg, gélule"
+   ],
+   [
+    "60338857",
+    "FLUOXETINE BIOGARAN 20 mg, comprimé dispersible sécable"
+   ],
+   [
+    "62931849",
+    "FLUOXETINE SANDOZ 20 mg, comprimé dispersible sécable"
+   ],
+   [
+    "63517071",
+    "FLUOXETINE BIOGARAN 20 mg, gélule"
+   ],
+   [
+    "63686057",
+    "FLUOXETINE ACCORD 20 mg, gélule"
+   ],
+   [
+    "63730233",
+    "FLUOXETINE ALMUS 20 mg, gélule"
+   ],
+   [
+    "64521852",
+    "FLUOXETINE ZYDUS 20 mg, comprimé dispersible sécable"
+   ],
+   [
+    "66375339",
+    "FLUOXETINE EG 20 mg, comprimé dispersible sécable"
+   ]
+  ]
+ },
+ {
+  "atc": "N06AX16",
+  "substance": "venlafaxine",
+  "candidats": [
+   [
+    "61403425",
+    "EFFEXOR L.P. 75 mg, gélule à libération prolongée"
+   ],
+   [
+    "66430942",
+    "EFFEXOR L.P. 37,5 mg, gélule à libération prolongée"
+   ],
+   [
+    "61422183",
+    "VENLAFAXINE BLUEFISH LP 75 mg, gélule à libération prolongée"
+   ],
+   [
+    "65301147",
+    "VENLAFAXINE BLUEFISH LP 37,5 mg, gélule à libération prolongée"
+   ],
+   [
+    "69347028",
+    "VENLAFAXINE VIATRIS LP 75 mg, gélule à libération prolongée"
+   ],
+   [
+    "68880233",
+    "VENLAFAXINE VIATRIS 50 mg, comprimé pelliculé"
+   ],
+   [
+    "60767155",
+    "VENLAFAXINE ZYDUS FRANCE LP 37,5 mg, gélule à libération prolongée"
+   ],
+   [
+    "61499240",
+    "VENLAFAXINE EG LABO LP 75 mg, gélule à libération prolongée"
+   ],
+   [
+    "61556809",
+    "VENLAFAXINE KRKA L.P. 37,5 mg, gélule à libération prolongée"
+   ],
+   [
+    "63326881",
+    "VENLAFAXINE ARROW GENERIQUES LP 37,5 mg, gélule à libération prolongée"
+   ],
+   [
+    "64847937",
+    "VENLAFAXINE EG LABO LP 37,5 mg, gélule à libération prolongée"
+   ],
+   [
+    "64860361",
+    "VENLAFAXINE VIATRIS LP 37,5 mg, gélule à libération prolongée"
+   ],
+   [
+    "64959295",
+    "VENLAFAXINE ARROW GENERIQUES LP 75 mg, gélule à libération prolongée"
+   ],
+   [
+    "66125702",
+    "VENLAFAXINE ARROW GENERIQUES LP 150 mg, gélule à libération prolongée"
+   ],
+   [
+    "67164971",
+    "VENLAFAXINE TEVA SANTE L.P. 37,5 mg, gélule à libération prolongée"
+   ]
+  ]
+ },
+ {
+  "atc": "N06AA09",
+  "substance": "amitriptyline",
+  "candidats": [
+   [
+    "68969066",
+    "LAROXYL 40 mg/ml, solution buvable"
+   ],
+   [
+    "60082938",
+    "AMITRIPTYLINE SUBSTIPHARM 40 mg/mL, solution buvable en gouttes"
+   ],
+   [
+    "67100659",
+    "AMITRIPTYLINE BIOGARAN 40 mg/mL, solution buvable en gouttes"
+   ]
+  ]
+ },
+ {
+  "atc": "N02BF01",
+  "substance": "gabapentine",
+  "candidats": [
+   [
+    "61022591",
+    "NEURONTIN 400 mg, gélule"
+   ],
+   [
+    "62283270",
+    "NEURONTIN 600 mg, comprimé pelliculé"
+   ],
+   [
+    "62678755",
+    "NEURONTIN 100 mg, gélule"
+   ],
+   [
+    "66043963",
+    "NEURONTIN 800 mg, comprimé pelliculé"
+   ],
+   [
+    "67298504",
+    "NEURONTIN 300 mg, gélule"
+   ],
+   [
+    "62211367",
+    "GABAPENTINE CRISTERS PHARMA 600 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "62828906",
+    "GABAPENTINE CRISTERS PHARMA 300 mg, gélule"
+   ],
+   [
+    "60105162",
+    "GABAPENTINE ZENTIVA 600 mg, comprimé pelliculé"
+   ],
+   [
+    "61010094",
+    "GABAPENTINE ZYDUS FRANCE 600 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "61081636",
+    "GABAPENTINE ARROW GENERIQUES 600 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "61521911",
+    "GABAPENTINE VIATRIS 100 mg, gélule"
+   ],
+   [
+    "62086554",
+    "GABAPENTINE EVOLUGEN PHARMA 100 mg, gélule"
+   ],
+   [
+    "62484063",
+    "GABAPENTINE CRISTERS PHARMA 100 mg, gélule"
+   ],
+   [
+    "62854527",
+    "GABAPENTINE EG LABO 400 mg, gélule"
+   ],
+   [
+    "63072454",
+    "GABAPENTINE BIOGARAN 300 mg, gélule"
+   ]
+  ]
+ },
+ {
+  "atc": "N02BF02",
+  "substance": "prégabaline",
+  "candidats": [
+   [
+    "60165394",
+    "PREGABALINE CRISTERS PHARMA 25 mg, gélule"
+   ],
+   [
+    "60061602",
+    "PREGABALINE TEVA SANTE 200 mg, gélule"
+   ],
+   [
+    "61236257",
+    "PREGABALINE EVOLUGEN PHARMA 150 mg, gélule"
+   ],
+   [
+    "61954421",
+    "PREGABALINE TEVA SANTE 150 mg, gélule"
+   ],
+   [
+    "62767168",
+    "PREGABALINE TEVA SANTE 25 mg, gélule"
+   ],
+   [
+    "63710978",
+    "PREGABALINE EVOLUGEN PHARMA 200 mg, gélule"
+   ],
+   [
+    "64317561",
+    "PREGABALINE EG LABO 200 mg, gélule"
+   ],
+   [
+    "64748031",
+    "PREGABALINE EG LABO 25 mg, gélule"
+   ],
+   [
+    "65395901",
+    "PREGABALINE EVOLUGEN PHARMA 300 mg, gélule"
+   ],
+   [
+    "66368704",
+    "PREGABALINE EVOLUGEN PHARMA 50 mg, gélule"
+   ],
+   [
+    "68615772",
+    "PREGABALINE TEVA SANTE 75 mg, gélule"
+   ],
+   [
+    "68916601",
+    "PREGABALINE EVOLUGEN PHARMA 100 mg, gélule"
+   ],
+   [
+    "69619873",
+    "PREGABALINE EVOLUGEN PHARMA 25 mg, gélule"
+   ],
+   [
+    "69656583",
+    "PREGABALINE TEVA SANTE 300 mg, gélule"
+   ],
+   [
+    "69802255",
+    "PREGABALINE EVOLUGEN PHARMA 75 mg, gélule"
+   ]
+  ]
+ },
+ {
+  "atc": "N03AX09",
+  "substance": "lamotrigine",
+  "candidats": [
+   [
+    "60038468",
+    "LAMOTRIGINE ARROW LAB 200 mg, comprimé dispersible ou à croquer"
+   ],
+   [
+    "61065653",
+    "LAMOTRIGINE VIATRIS 25 mg, comprimé dispersible"
+   ],
+   [
+    "61626015",
+    "LAMOTRIGINE TEVA 5 mg, comprimé dispersible ou à croquer"
+   ],
+   [
+    "61699593",
+    "LAMOTRIGINE ARROW LAB 100 mg, comprimé dispersible ou à croquer"
+   ],
+   [
+    "62000092",
+    "LAMOTRIGINE ARROW LAB 50 mg, comprimé dispersible ou à croquer"
+   ],
+   [
+    "63118161",
+    "LAMOTRIGINE VIATRIS 200 mg, comprimé dispersible"
+   ],
+   [
+    "65131079",
+    "LAMOTRIGINE TEVA 200 mg, comprimé dispersible ou à croquer"
+   ],
+   [
+    "65503120",
+    "LAMOTRIGINE TEVA 25 mg, comprimé dispersible ou à croquer"
+   ],
+   [
+    "69356080",
+    "LAMOTRIGINE TEVA 100 mg, comprimé dispersible ou à croquer"
+   ],
+   [
+    "69377288",
+    "LAMOTRIGINE TEVA 50 mg, comprimé dispersible ou à croquer"
+   ],
+   [
+    "69967246",
+    "LAMOTRIGINE VIATRIS 100 mg, comprimé dispersible"
+   ],
+   [
+    "60659891",
+    "LAMOTRIGINE BIOGARAN 50 mg, comprimé dispersible"
+   ],
+   [
+    "62897973",
+    "LAMOTRIGINE BIOGARAN 25 mg, comprimé dispersible"
+   ],
+   [
+    "65386749",
+    "LAMOTRIGINE BIOGARAN 100 mg, comprimé dispersible"
+   ],
+   [
+    "65772003",
+    "LAMOTRIGINE VIATRIS 50 mg, comprimé dispersible"
+   ]
+  ]
+ },
+ {
+  "atc": "N05AX08",
+  "substance": "rispéridone",
+  "candidats": [
+   [
+    "60260497",
+    "RISPERDAL 2 mg, comprimé pelliculé"
+   ],
+   [
+    "63605525",
+    "RISPERDAL 1 mg, comprimé pelliculé"
+   ],
+   [
+    "69556750",
+    "RISPERDAL 4 mg, comprimé pelliculé"
+   ],
+   [
+    "65893318",
+    "RISPERDALCONSTA L.P. 50 mg/2 ml, poudre et solvant pour suspension injectable à libération prolongée en seringue préremplie"
+   ],
+   [
+    "68878549",
+    "RISPERDALCONSTA L.P. 25 mg/2 ml, poudre et solvant pour suspension injectable à libération prolongée en seringue préremplie"
+   ],
+   [
+    "68901873",
+    "RISPERDALCONSTA L.P. 37,5 mg/2 ml, poudre et solvant pour suspension injectable à libération prolongée en seringue préremplie"
+   ],
+   [
+    "69505147",
+    "RISPERDAL 1 mg/ml, solution buvable"
+   ],
+   [
+    "62706119",
+    "RISPERIDONE SANDOZ 0,5 mg, comprimé orodispersible"
+   ],
+   [
+    "65225870",
+    "RISPERIDONE SANDOZ 4 mg, comprimé orodispersible"
+   ],
+   [
+    "66377660",
+    "RISPERIDONE SANDOZ 2 mg, comprimé orodispersible"
+   ],
+   [
+    "66390978",
+    "RISPERIDONE SANDOZ 1 mg, comprimé orodispersible"
+   ],
+   [
+    "60608384",
+    "RISPERIDONE ZYDUS 1 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "60812134",
+    "RISPERIDONE ZENTIVA 4 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "61015084",
+    "RISPERIDONE SANDOZ 2 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "61485002",
+    "RISPERIDONE EVOLUGEN 1 mg, comprimé pelliculé sécable"
+   ]
+  ]
+ },
+ {
+  "atc": "N05AH04",
+  "substance": "quétiapine",
+  "candidats": [
+   [
+    "64296341",
+    "XEROQUEL LP 400 mg, comprimé à libération prolongée"
+   ],
+   [
+    "66429235",
+    "XEROQUEL LP 300 mg, comprimé à libération prolongée"
+   ],
+   [
+    "67101782",
+    "XEROQUEL LP 50 mg, comprimé à libération prolongée"
+   ],
+   [
+    "65983662",
+    "QUETIAPINE TEVA LP 400 mg, comprimé à libération prolongée"
+   ],
+   [
+    "67357301",
+    "QUETIAPINE VIATRIS LP 400 mg, comprimé à libération prolongée"
+   ],
+   [
+    "68198108",
+    "QUETIAPINE VIATRIS LP 300 mg, comprimé à libération prolongée"
+   ],
+   [
+    "68843886",
+    "QUETIAPINE TEVA LP 50 mg, comprimé à libération prolongée"
+   ],
+   [
+    "69054687",
+    "QUETIAPINE VIATRIS LP 50 mg, comprimé à libération prolongée"
+   ],
+   [
+    "60624171",
+    "QUETIAPINE EG LP 300 mg, comprimé à libération prolongée"
+   ],
+   [
+    "60985570",
+    "QUETIAPINE KRKA LP 300 mg, comprimé à libération prolongée"
+   ],
+   [
+    "63121061",
+    "QUETIAPINE BIOGARAN LP 300 mg, comprimé à libération prolongée"
+   ],
+   [
+    "64420401",
+    "QUETIAPINE BIOGARAN LP 50 mg, comprimé à libération prolongée"
+   ],
+   [
+    "65761302",
+    "QUETIAPINE EG LP 400 mg, comprimé à libération prolongée"
+   ],
+   [
+    "65820455",
+    "QUETIAPINE BIOGARAN LP 400 mg, comprimé à libération prolongée"
+   ],
+   [
+    "66437367",
+    "QUETIAPINE SANDOZ LP 300 mg, comprimé à libération prolongée"
+   ]
+  ]
+ },
+ {
+  "atc": "R06AE07",
+  "substance": "cétirizine",
+  "candidats": [
+   [
+    "64949486",
+    "ZYRTECSET 10 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "65016707",
+    "ZYRTEC 10 mg/ml, solution buvable en gouttes"
+   ],
+   [
+    "64939766",
+    "REACTINE 10 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "64487688",
+    "CETIRIZINE ARROW CONSEIL 10 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "69835020",
+    "HUMEX ALLERGIE CETIRIZINE 10 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "66283563",
+    "CETIRIZINE TEVA SANTE 10 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "63455641",
+    "CETIRIZINE EVOLUGEN 10 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "64873825",
+    "CETIRIZINE TEVA SANTE CONSEIL 10 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "60807297",
+    "CETIRIZINE EG 10 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "61665908",
+    "CETIRIZINE BIOGARAN 10 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "61788565",
+    "CETIRIZINE SANDOZ 10 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "62005883",
+    "CETIRIZINE ALMUS 10 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "62437067",
+    "CETIRIZINE VIATRIS CONSEIL 10 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "62475527",
+    "CETIRIZINE SANDOZ CONSEIL 10 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "64989281",
+    "CETIRIZINE VIATRIS 10 mg, comprimé pelliculé sécable"
+   ]
+  ]
+ },
+ {
+  "atc": "R06AX27",
+  "substance": "desloratadine",
+  "candidats": [
+   [
+    "69924355",
+    "DESLORATADINE EG 5 mg, comprimé pelliculé"
+   ],
+   [
+    "60604546",
+    "DESLORATADINE ARROW CONSEIL 5 mg, comprimé pelliculé"
+   ],
+   [
+    "60764223",
+    "DESLORATADINE ARROW LAB 5 mg, comprimé pelliculé"
+   ],
+   [
+    "60805549",
+    "DESLORATADINE ALMUS 5 mg, comprimé pelliculé"
+   ],
+   [
+    "61223605",
+    "DESLORATADINE BIOGARAN 5 mg, comprimé pelliculé"
+   ],
+   [
+    "63820969",
+    "DESLORATADINE KRKA 5 mg, comprimé pelliculé"
+   ],
+   [
+    "69723039",
+    "DESLORATADINE VIATRIS 5 mg, comprimé pelliculé"
+   ],
+   [
+    "63929363",
+    "DESLORATADINE SANDOZ 5 mg, comprimé pelliculé"
+   ],
+   [
+    "64199376",
+    "DESLORATADINE EVOLUGEN PHARMA 5 mg, comprimé pelliculé"
+   ],
+   [
+    "67643224",
+    "DESLORATADINE CRISTERS 5 mg, comprimé pelliculé"
+   ],
+   [
+    "68344004",
+    "DESLORATADINE TEVA SANTE 5 mg, comprimé pelliculé"
+   ],
+   [
+    "60273352",
+    "DESLORATADINE URGO 5 mg, comprimé pelliculé"
+   ]
+  ]
+ },
+ {
+  "atc": "R06AX13",
+  "substance": "loratadine",
+  "candidats": [
+   [
+    "65268042",
+    "LORATADINE SANDOZ 10 mg, comprimé"
+   ],
+   [
+    "65768745",
+    "LORATADINE SANDOZ CONSEIL 10 mg, comprimé"
+   ],
+   [
+    "61007493",
+    "LORATADINE VIATRIS 10 mg, comprimé pelliculé"
+   ],
+   [
+    "61010258",
+    "LORATADINE TEVA 10 mg, comprimé"
+   ]
+  ]
+ },
+ {
+  "atc": "J01FA10",
+  "substance": "azithromycine",
+  "candidats": [
+   [
+    "62059468",
+    "ZITHROMAX MONODOSE 250 mg, comprimé pelliculé"
+   ],
+   [
+    "65740799",
+    "ZITHROMAX 250 mg, comprimé pelliculé"
+   ],
+   [
+    "63269291",
+    "AZITHROMYCINE EG 250 mg, comprimé pelliculé"
+   ],
+   [
+    "60514878",
+    "AZITHROMYCINE CRISTERS PHARMA 250 mg, comprimé pelliculé"
+   ],
+   [
+    "61765641",
+    "AZITHROMYCINE MONODOSE SANDOZ 250 mg, comprimé pelliculé"
+   ],
+   [
+    "62293332",
+    "AZITHROMYCINE VIATRIS 250 mg, comprimé pelliculé"
+   ],
+   [
+    "62295625",
+    "AZITHROMYCINE KRKA 250 mg, comprimé pelliculé"
+   ],
+   [
+    "62930042",
+    "AZITHROMYCINE BGR 250 mg, comprimé pelliculé"
+   ],
+   [
+    "64150906",
+    "AZITHROMYCINE ZYDUS 250 mg, comprimé pelliculé"
+   ],
+   [
+    "67637794",
+    "AZITHROMYCINE PFIZER 250 mg, comprimé pelliculé"
+   ],
+   [
+    "67769625",
+    "AZITHROMYCINE SANDOZ 250 mg, comprimé pelliculé"
+   ],
+   [
+    "69801139",
+    "AZITHROMYCINE ZENTIVA 250 mg, comprimé pelliculé"
+   ]
+  ]
+ },
+ {
+  "atc": "J01FA09",
+  "substance": "clarithromycine",
+  "candidats": [
+   [
+    "67997205",
+    "ZECLAR 500 mg, comprimé pelliculé"
+   ],
+   [
+    "63671347",
+    "ZECLAR 250 mg, comprimé pelliculé"
+   ],
+   [
+    "62311321",
+    "ZECLAR 50 mg/ml, granulés pour suspension buvable"
+   ],
+   [
+    "62901197",
+    "ZECLAR 25 mg/ml, granulés pour suspension buvable"
+   ],
+   [
+    "60726518",
+    "CLARITHROMYCINE ARROW 500 mg, comprimé pelliculé à libération modifiée"
+   ],
+   [
+    "60814021",
+    "CLARITHROMYCINE ARROW 500 mg, comprimé pelliculé"
+   ],
+   [
+    "61394570",
+    "CLARITHROMYCINE TEVA 250 mg, comprimé pelliculé"
+   ],
+   [
+    "61904023",
+    "CLARITHROMYCINE VIATRIS 500 mg, comprimé pelliculé"
+   ],
+   [
+    "61966605",
+    "CLARITHROMYCINE EG 500 mg, comprimé pelliculé à libération modifiée"
+   ],
+   [
+    "64255017",
+    "CLARITHROMYCINE EG 500 mg, comprimé pelliculé"
+   ],
+   [
+    "64419694",
+    "CLARITHROMYCINE BIOGARAN 250 mg, comprimé pelliculé"
+   ],
+   [
+    "64430025",
+    "CLARITHROMYCINE ALMUS 250 mg, comprimé pelliculé"
+   ],
+   [
+    "64712373",
+    "CLARITHROMYCINE ZYDUS 500 mg, comprimé pelliculé"
+   ],
+   [
+    "64888574",
+    "CLARITHROMYCINE EVOLUGEN 500 mg, comprimé pelliculé"
+   ],
+   [
+    "64907971",
+    "CLARITHROMYCINE EVOLUGEN 250 mg, comprimé pelliculé"
+   ]
+  ]
+ },
+ {
+  "atc": "J01MA02",
+  "substance": "ciprofloxacine",
+  "candidats": [
+   [
+    "65636245",
+    "CIFLOX 500 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "65126598",
+    "CIFLOX 200 mg/100 mL, solution pour perfusion (IV)"
+   ],
+   [
+    "63431715",
+    "CIPROFLOXACINE ACCORD 500 mg, comprimé pelliculé"
+   ],
+   [
+    "61161203",
+    "CIPROFLOXACINE TEVA 250 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "61378274",
+    "CIPROFLOXACINE EG 500 mg, comprimé pelliculé"
+   ],
+   [
+    "61456011",
+    "CIPROFLOXACINE EG 250 mg, comprimé pelliculé"
+   ],
+   [
+    "62445726",
+    "CIPROFLOXACINE SANDOZ 500 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "62450285",
+    "CIPROFLOXACINE VIATRIS 500 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "63652083",
+    "CIPROFLOXACINE SANDOZ 250 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "64988770",
+    "CIPROFLOXACINE CRISTERS PHARMA 500 mg, comprimé pelliculé"
+   ],
+   [
+    "65101513",
+    "CIPROFLOXACINE TEVA 500 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "66182315",
+    "CIPROFLOXACINE VIATRIS 250 mg, comprimé pelliculé"
+   ],
+   [
+    "66754951",
+    "CIPROFLOXACINE ZENTIVA 250 mg, comprimé pelliculé"
+   ],
+   [
+    "67706265",
+    "CIPROFLOXACINE BIOGARAN 500 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "67984909",
+    "CIPROFLOXACINE EVOLUGEN 500 mg, comprimé pelliculé"
+   ]
+  ]
+ },
+ {
+  "atc": "J01MA12",
+  "substance": "lévofloxacine",
+  "candidats": [
+   [
+    "66377564",
+    "LEVOFLOXACINE CRISTERS 500 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "60326538",
+    "LEVOFLOXACINE ZYDUS 500 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "61684812",
+    "LEVOFLOXACINE BIOGARAN 500 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "62059557",
+    "LEVOFLOXACINE TEVA 500 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "65819403",
+    "LEVOFLOXACINE VIATRIS 500 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "65982158",
+    "LEVOFLOXACINE ZENTIVA 500 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "67418601",
+    "LEVOFLOXACINE SANDOZ 500 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "67647226",
+    "LEVOFLOXACINE EVOLUGEN 500 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "67699080",
+    "LEVOFLOXACINE ARROW LAB 500 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "68932922",
+    "LEVOFLOXACINE KRKA 500 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "69588470",
+    "LEVOFLOXACINE EG 500 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "69602023",
+    "LEVOFLOXACINE ACCORD HEALTHCARE 500 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "67660704",
+    "LEVOFLOXACINE ARROW 5 mg/mL, solution pour perfusion en poche"
+   ]
+  ]
+ },
+ {
+  "atc": "J01DD08",
+  "substance": "céfixime",
+  "candidats": [
+   [
+    "66928213",
+    "CEFIXIME SANDOZ 200 mg, comprimé pelliculé"
+   ]
+  ]
+ },
+ {
+  "atc": "J05AB11",
+  "substance": "valaciclovir",
+  "candidats": [
+   [
+    "67396382",
+    "ZELITREX 500 mg, comprimé pelliculé"
+   ],
+   [
+    "63213595",
+    "VALACICLOVIR CRISTERS PHARMA 500 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "69077892",
+    "VALACICLOVIR BLUEFISH 500 mg, comprimé pelliculé"
+   ],
+   [
+    "60311269",
+    "VALACICLOVIR VIATRIS 500 mg, comprimé pelliculé"
+   ],
+   [
+    "64914777",
+    "VALACICLOVIR TEVA 500 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "65662763",
+    "VALACICLOVIR SANDOZ 500 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "65993012",
+    "VALACICLOVIR ZYDUS 500 mg, comprimé pelliculé"
+   ],
+   [
+    "62357468",
+    "VALACICLOVIR BIOGARAN 500 mg, comprimé pelliculé"
+   ],
+   [
+    "68070731",
+    "VALACICLOVIR ALMUS 500 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "69976277",
+    "VALACICLOVIR ZENTIVA 500 mg, comprimé pelliculé"
+   ],
+   [
+    "69520448",
+    "VALACICLOVIR EG 500 mg, comprimé pelliculé"
+   ],
+   [
+    "65775864",
+    "VALACICLOVIR ARROW 500 mg, comprimé pelliculé sécable"
+   ]
+  ]
+ },
+ {
+  "atc": "J02AC01",
+  "substance": "fluconazole",
+  "candidats": [
+   [
+    "61173013",
+    "TRIFLUCAN 100 mg, gélule"
+   ],
+   [
+    "63206323",
+    "FLUCONAZOLE PFIZER 150 mg, gélule"
+   ],
+   [
+    "64080646",
+    "TRIFLUCAN 50 mg, gélule"
+   ],
+   [
+    "65826650",
+    "TRIFLUCAN 200 mg, gélule"
+   ],
+   [
+    "60747996",
+    "TRIFLUCAN 2 mg/ml, solution pour perfusion"
+   ],
+   [
+    "63868864",
+    "TRIFLUCAN 10 mg/mL, poudre pour suspension buvable"
+   ],
+   [
+    "64053193",
+    "FLUCONAZOLE EVOLUGEN 100 mg, gélule"
+   ],
+   [
+    "60560861",
+    "FLUCONAZOLE EVOLUGEN 50 mg, gélule"
+   ],
+   [
+    "60981248",
+    "FLUCONAZOLE EVOLUGEN PHARMA 50 mg, gélule"
+   ],
+   [
+    "61026006",
+    "FLUCONAZOLE SANDOZ 150 mg, gélule"
+   ],
+   [
+    "61527330",
+    "FLUCONAZOLE ARROW LAB 200 mg, gélule"
+   ],
+   [
+    "61958697",
+    "FLUCONAZOLE CRISTERS 200 mg, gélule"
+   ],
+   [
+    "62033904",
+    "FLUCONAZOLE SANDOZ 200 mg, gélule"
+   ],
+   [
+    "62156636",
+    "FLUCONAZOLE ZYDUS 200 mg, gélule"
+   ],
+   [
+    "62160200",
+    "FLUCONAZOLE ZENTIVA 50 mg, gélule"
+   ]
+  ]
+ },
+ {
+  "atc": "M04AA01",
+  "substance": "allopurinol",
+  "candidats": [
+   [
+    "60470499",
+    "ZYLORIC 300 mg, comprimé"
+   ],
+   [
+    "64148136",
+    "ZYLORIC 100 mg, comprimé"
+   ],
+   [
+    "62949893",
+    "ZYLORIC 200 mg, comprimé"
+   ],
+   [
+    "61461179",
+    "ALLOPURINOL VIATRIS 200 mg, comprimé"
+   ],
+   [
+    "62194918",
+    "ALLOPURINOL SANDOZ 300 mg, comprimé"
+   ],
+   [
+    "62311307",
+    "ALLOPURINOL VIATRIS 100 mg, comprimé"
+   ],
+   [
+    "64308320",
+    "ALLOPURINOL VIATRIS 300 mg, comprimé"
+   ],
+   [
+    "64661021",
+    "ALLOPURINOL ARROW LAB 100 mg, comprimé"
+   ],
+   [
+    "65481357",
+    "ALLOPURINOL ARROW LAB 200 mg, comprimé"
+   ],
+   [
+    "65670322",
+    "ALLOPURINOL SANDOZ 200 mg, comprimé"
+   ],
+   [
+    "66363543",
+    "ALLOPURINOL SANDOZ 100 mg, comprimé"
+   ],
+   [
+    "69273791",
+    "ALLOPURINOL ARROW LAB 300 mg, comprimé"
+   ],
+   [
+    "61060033",
+    "ALLOPURINOL ZENTIVA 100 mg, comprimé"
+   ],
+   [
+    "63056731",
+    "ALLOPURINOL BIOGARAN 100 mg, comprimé"
+   ],
+   [
+    "65936584",
+    "ALLOPURINOL ZENTIVA 300 mg, comprimé"
+   ]
+  ]
+ },
+ {
+  "atc": "M05BA04",
+  "substance": "acide alendronique",
+  "candidats": [
+   [
+    "62158815",
+    "FOSAMAX 70 mg, comprimé"
+   ],
+   [
+    "68229767",
+    "ACIDE ALENDRONIQUE EG 70 mg, comprimé"
+   ],
+   [
+    "63281774",
+    "ACIDE ALENDRONIQUE BIOGARAN 70 mg, comprimé"
+   ],
+   [
+    "63525488",
+    "ACIDE ALENDRONIQUE ZENTIVA 70 mg, comprimé"
+   ],
+   [
+    "68659822",
+    "ACIDE ALENDRONIQUE TEVA SANTE 70 mg, comprimé"
+   ],
+   [
+    "63174719",
+    "ACIDE ALENDRONIQUE VIATRIS 70 mg, comprimé"
+   ],
+   [
+    "67464926",
+    "ACIDE ALENDRONIQUE CRISTERS 70 mg, comprimé"
+   ],
+   [
+    "60365142",
+    "ACIDE ALENDRONIQUE ARROW LAB 70 mg, comprimé"
+   ]
+  ]
+ },
+ {
+  "atc": "G04CA02",
+  "substance": "tamsulosine",
+  "candidats": [
+   [
+    "65603633",
+    "TAMSULOSINE VIATRIS LP 0,4 mg, comprimé à libération prolongée"
+   ],
+   [
+    "66479505",
+    "TAMSULOSINE EG LP 0,4 mg, comprimé à libération prolongée"
+   ],
+   [
+    "66894145",
+    "TAMSULOSINE BIOGARAN LP 0,4 mg, comprimé à libération prolongée"
+   ],
+   [
+    "64240990",
+    "TAMSULOSINE VIATRIS SANTE LP 0,4 mg, gélule à libération prolongée"
+   ],
+   [
+    "69198367",
+    "TAMSULOSINE EG LABO LP 0,4 mg, gélule à libération prolongée"
+   ],
+   [
+    "65795735",
+    "TAMSULOSINE ARROW LAB LP 0,4 mg, gélule à libération prolongée"
+   ],
+   [
+    "68470152",
+    "TAMSULOSINE ARROW LP 0,4 mg, comprimé à libération prolongée"
+   ],
+   [
+    "68735615",
+    "TAMSULOSINE SANDOZ LP 0,4 mg, gélule à libération prolongée"
+   ],
+   [
+    "62145376",
+    "TAMSULOSINE TEVA L.P. 0,4 mg, comprimé pelliculé à libération prolongée"
+   ],
+   [
+    "60133973",
+    "TAMSULOSINE ZYDUS FRANCE LP 0,4 mg, gélule à libération prolongée"
+   ],
+   [
+    "67957958",
+    "TAMSULOSINE SANDOZ LP 0,4 mg, comprimé pelliculé à libération prolongée"
+   ],
+   [
+    "68655083",
+    "TAMSULOSINE TEVA LP 0,4 mg, gélule à libération prolongée"
+   ],
+   [
+    "66305159",
+    "TAMSULOSINE KRKA LP 0,4 mg, gélule à libération prolongée"
+   ]
+  ]
+ },
+ {
+  "atc": "G04BE03",
+  "substance": "sildénafil",
+  "candidats": [
+   [
+    "61712585",
+    "SILDENAFIL ALMUS 100 mg, comprimé pelliculé"
+   ],
+   [
+    "64070919",
+    "SILDENAFIL ALMUS 50 mg, comprimé pelliculé"
+   ],
+   [
+    "64407293",
+    "CETINOR 100 mg, comprimé pelliculé"
+   ],
+   [
+    "65140886",
+    "SILDENAFIL ZYDUS 50 mg, comprimé pelliculé"
+   ],
+   [
+    "66152667",
+    "SILDENAFIL ACCORD 100 mg, comprimé pelliculé"
+   ],
+   [
+    "66711829",
+    "SILDENAFIL EVOLUGEN 50 mg, comprimé pelliculé"
+   ],
+   [
+    "66984016",
+    "SILDENAFIL ACCORD 25 mg, comprimé pelliculé"
+   ],
+   [
+    "67526662",
+    "SILDENAFIL BIOGARAN 50 mg, comprimé pelliculé"
+   ],
+   [
+    "67952772",
+    "SILDENAFIL BIOGARAN 100 mg, comprimé pelliculé"
+   ],
+   [
+    "68616842",
+    "CETINOR 50 mg, comprimé pelliculé"
+   ],
+   [
+    "69085330",
+    "SILDENAFIL ACCORD 50 mg, comprimé pelliculé"
+   ],
+   [
+    "69580349",
+    "SILDENAFIL EVOLUGEN 100 mg, comprimé pelliculé"
+   ],
+   [
+    "69710020",
+    "SILDENAFIL ZYDUS 100 mg, comprimé pelliculé"
+   ],
+   [
+    "60286346",
+    "SILDENAFIL EG 50 mg, comprimé pelliculé"
+   ],
+   [
+    "61572425",
+    "SILDENAFIL SANDOZ 25 mg, comprimé"
+   ]
+  ]
+ },
+ {
+  "atc": "L04AX03",
+  "substance": "méthotrexate",
+  "candidats": [
+   [
+    "67791835",
+    "IMENOR 2,5 mg, comprimé"
+   ]
+  ]
+ },
+ {
+  "atc": "L02BA01",
+  "substance": "tamoxifène",
+  "candidats": [
+   [
+    "60328432",
+    "NOLVADEX 20 mg, comprimé enrobé"
+   ],
+   [
+    "61961476",
+    "NOLVADEX 10 mg, comprimé pelliculé"
+   ],
+   [
+    "62147950",
+    "TAMOXIFENE ARROW 20 mg, comprimé"
+   ],
+   [
+    "69392468",
+    "TAMOXIFENE EG 20 mg, comprimé"
+   ],
+   [
+    "60230550",
+    "TAMOXIFENE BIOGARAN 20 mg, comprimé"
+   ],
+   [
+    "60859059",
+    "TAMOXIFENE EG 10 mg, comprimé"
+   ],
+   [
+    "69203907",
+    "TAMOXIFENE BIOGARAN 10 mg, comprimé"
+   ]
+  ]
+ },
+ {
+  "atc": "L02BG04",
+  "substance": "létrozole",
+  "candidats": [
+   [
+    "64492112",
+    "FEMARA 2,5 mg, comprimé pelliculé"
+   ],
+   [
+    "60791099",
+    "LETROZOLE EG 2,5 mg, comprimé pelliculé"
+   ],
+   [
+    "63255320",
+    "LETROZOLE ZYDUS 2,5 mg, comprimé pelliculé"
+   ],
+   [
+    "65035967",
+    "LETROZOLE CRISTERS PHARMA 2,5 mg, comprimé pelliculé"
+   ],
+   [
+    "69034542",
+    "LETROZOLE ZENTIVA 2,5 mg, comprimé pelliculé"
+   ],
+   [
+    "64849151",
+    "LETROZOLE EVOLUGEN 2,5 mg, comprimé pelliculé"
+   ],
+   [
+    "69489312",
+    "LETROZOLE ACCORD HEALTHCARE 2,5 mg, comprimé pelliculé"
+   ],
+   [
+    "60293216",
+    "LETROZOLE ARROW LAB 2,5 mg, comprimé pelliculé"
+   ],
+   [
+    "65478037",
+    "LETROZOLE TEVA 2,5 mg, comprimé pelliculé"
+   ],
+   [
+    "67399300",
+    "LETROZOLE ALMUS 2,5 mg, comprimé pelliculé"
+   ],
+   [
+    "65224722",
+    "LETROZOLE SANDOZ 2.5 mg, comprimé pelliculé"
+   ],
+   [
+    "66801276",
+    "LETROZOLE VIATRIS 2,5 mg, comprimé pelliculé"
+   ],
+   [
+    "66935695",
+    "LETROZOLE BIOGARAN 2,5 mg, comprimé peliculé"
+   ]
+  ]
+ }
+]

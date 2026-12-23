@@ -2,7 +2,7 @@
 
 Un corps humain en 3D qui montre ce qu'un médicament soigne, les organes qu'il peut toucher et à quelle fréquence, puis ce qu'il contient.
 
-**État : maquette.** Huit médicaments : AMLOR, AMOXICILLINE VIATRIS, BISOPROLOL CRISTERS, LASILIX, METFORMINE EG, MOPRAL, TAHOR et VENTOLINE (solution pour nébuliseur). Ce n'est pas un avis médical, et aucun pharmacien n'a encore relu les textes.
+**État : maquette.** 73 médicaments : 65 fiches lues automatiquement et 8 écrites à la main (AMLOR, AMOXICILLINE VIATRIS, BISOPROLOL CRISTERS, LASILIX, METFORMINE EG, MOPRAL, TAHOR et VENTOLINE, solution pour nébuliseur). Ce n'est pas un avis médical, et aucun pharmacien n'a encore relu les textes.
 
 ## Lancer le site
 
@@ -46,6 +46,22 @@ npm run effets
 ```
 
 Règle : ce qui n'est pas compris est mis « de côté », jamais deviné.
+
+### Fiches automatiques
+
+```sh
+PY=../Excipedia/.venv/bin/python
+$PY extraction/lot.py ../Excipedia       # choisit les documents, à partir de substances.txt
+$PY extraction/fiches.py ../Excipedia    # écrit site/med/, une fiche par médicament
+$PY extraction/verifier.py ../Excipedia  # relit tout avec un second lecteur et compare
+```
+
+- `substances.txt` : substances visées, choisies à la main ; `mots.txt` : dictionnaire en mots simples ; `usages.txt` : zone visée selon le code ATC. Les deux derniers sont à relire par un pharmacien.
+- Un terme absent du dictionnaire garde son nom officiel. Un effet grave n'est jamais adouci (« parfois grave »).
+- Une fiche est refusée si la substance n'est pas celle de la composition, si trop peu d'effets ou trop de phrases mal rangées sont lus, ou si les indications, la substance ou les excipients manquent. Le document suivant de la même substance est alors essayé.
+- Limite : seuls les documents déjà téléchargés par Excipedia sont lus (médicaments liés au répertoire des génériques), soit 716 des 2 564 compositions commercialisées. Le paracétamol seul (Doliprane) n'y est pas.
+
+### Fiches écrites à la main
 
 Ajouter un médicament :
 

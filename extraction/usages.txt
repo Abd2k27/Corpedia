@@ -1,0 +1,33 @@
+# Début du code ATC (OMS) | zones du corps visées | en deux mots | corps concerné, si un seul. Le préfixe le plus long gagne. À relire par un pharmacien.
+# Sert à la recherche et à allumer une zone ; le texte affiché reste celui du document officiel.
+M01A|muscles|Douleur, inflammation
+N02A|nerfs|Douleur
+N02BF|nerfs|Douleurs des nerfs, épilepsie
+C09|vaisseaux|Tension
+C07|coeur,vaisseaux|Cœur, tension
+C03|reins,vaisseaux|Tension, excès d’eau dans le corps
+C08|vaisseaux|Tension
+C08D|coeur,vaisseaux|Cœur, tension
+C10|foie,vaisseaux|Cholestérol
+B01|vaisseaux|Caillots dans les vaisseaux
+C01B|coeur|Rythme du cœur
+A02B|digestif|Acidité de l’estomac
+A03F|digestif|Nausées, vomissements
+A07D|digestif|Diarrhée
+A10|metabolisme|Diabète de type 2
+H02|immunite|Inflammation, allergies
+N05A|psychisme|Troubles psychiques
+N05B|psychisme|Anxiété
+N05C|psychisme|Insomnie
+N06A|psychisme|Dépression
+N03|nerfs|Épilepsie
+R06|immunite|Allergies
+J01|infections|Infections par des bactéries
+J02|infections|Infections par des champignons
+J05AB|infections|Herpès, zona
+M04A|muscles|Goutte
+M05B|muscles|Os fragilisés
+G04CA|reproduction|Prostate|homme
+G04BE|reproduction|Troubles de l’érection|homme
+L04AX03|immunite|Polyarthrite, psoriasis
+L02B||Cancer du sein

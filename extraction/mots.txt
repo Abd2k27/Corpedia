@@ -1,0 +1,625 @@
+# Terme officiel (sans accent ni majuscule) | mots simples. À relire par un pharmacien.
+leucocytopenie|Baisse des globules blancs
+leucopenie|Baisse des globules blancs
+thrombocytopenie|Baisse des plaquettes, qui aident le sang à coaguler
+agranulocytose|Chute grave de certains globules blancs
+pancytopenie|Baisse de toutes les cellules du sang
+reaction allergique|Réaction allergique
+reactions allergiques|Réactions allergiques
+anaphylaxie|Réaction allergique grave
+angio-oedeme et reaction/choc anaphylactique|Gonflement du visage et réaction allergique grave
+reactions d'hypersensibilite telles que fievre|Réaction de type allergique, avec fièvre
+hyperglycemie|Trop de sucre dans le sang
+hypoglycemie|Pas assez de sucre dans le sang
+hyponatremie|Manque de sodium dans le sang
+anorexie|Perte d’appétit
+prise de poids|Prise de poids
+depression|Dépression
+changement de l'humeur (y compris anxiete)|Changement d’humeur, anxiété
+insomnie|Difficulté à dormir
+confusion|Confusion
+agitation|Agitation
+agressivite|Agressivité
+hallucinations|Hallucinations
+cauchemars|Cauchemars
+somnolence|Envie de dormir
+sensation vertigineuse|Tête qui tourne
+cephalee (en particulier au debut du traitement)|Mal de tête, surtout au début du traitement
+cephalees|Maux de tête
+etourdissements|Étourdissements
+paresthesie|Fourmillements
+paresthesies|Fourmillements
+hypoesthesie|Sens du toucher diminué
+troubles du gout|Goût modifié
+dysgueusie|Goût modifié
+tremblement|Tremblements
+syncope|Évanouissement
+hypertonie|Muscles trop tendus
+neuropathie peripherique|Atteinte des nerfs des bras ou des jambes
+trouble extrapyramidal|Mouvements anormaux, raideur
+amnesie|Trous de mémoire
+vertiges|Vertiges
+myasthenie|Muscles qui se fatiguent anormalement vite
+myasthenie oculaire|Faiblesse des muscles des yeux
+trouble visuel (y compris, diplopie)|Vue troublée, vision double
+vision trouble|Vue trouble
+vision floue|Vue floue
+troubles visuels|Troubles de la vue
+acouphene|Bourdonnements d’oreille
+acouphenes|Bourdonnements d’oreille
+perte d'audition|Perte d’audition
+palpitations|Cœur qui bat fort ou vite
+arythmie (y compris bradycardie, tachycardie ventriculaire et fibrillation auriculaire)|Cœur qui bat trop lentement, trop vite ou irrégulièrement
+infarctus du myocarde|Crise cardiaque
+bouffee vasomotrice|Bouffées de chaleur, rougeur
+hypotension|Tension trop basse
+vascularite|Inflammation des vaisseaux
+dyspnee|Essoufflement
+toux|Toux
+rhinite|Nez qui coule ou bouché
+bronchospasme|Bronches qui se resserrent
+nasopharyngite|Rhume, gorge irritée
+douleur pharyngolaryngee|Mal de gorge
+epistaxis|Saignement de nez
+douleur abdominale|Mal au ventre
+douleurs abdominales|Mal au ventre
+douleurs abdominales hautes et basses|Mal au ventre
+nausee|Envie de vomir
+nausees|Envie de vomir
+nausees/vomissements|Envie de vomir, vomissements
+vomissement|Vomissements
+vomissements|Vomissements
+dyspepsie|Digestion difficile
+troubles du transit (y compris diarrhee et constipation)|Diarrhée ou constipation
+constipation|Constipation
+diarrhee|Diarrhée
+flatulence|Gaz
+flatulences|Gaz
+eructation|Rots
+polypes des glandes fundiques (benins)|Petites excroissances bénignes dans l’estomac
+secheresse buccale|Bouche sèche
+stomatite|Inflammation de la bouche
+candidose gastro-intestinale|Infection digestive par un champignon
+colite microscopique|Inflammation du gros intestin
+pancreatite|Inflammation du pancréas
+gastrite|Inflammation de l’estomac
+hyperplasie gingivale|Gencives qui gonflent
+hepatite|Inflammation du foie
+hepatite avec ou sans ictere|Inflammation du foie, avec ou sans jaunisse
+ictere|Jaunisse
+cholestase|Bile qui s’écoule mal
+insuffisance hepatique|Foie qui ne fonctionne plus assez
+elevation de l'enzyme hepatique|Analyses du foie perturbées
+augmentation des enzymes hepatiques|Analyses du foie perturbées
+anomalies des tests de la fonction hepatique|Analyses du foie anormales
+alopecie|Chute de cheveux
+purpura|Taches rouges ou violettes sur la peau
+changement de coloration cutanee|Couleur de peau modifiée
+hyperhidrose|Transpiration excessive
+augmentation de la sudation|Transpiration plus forte
+prurit|Démangeaisons
+eruption cutanee|Boutons ou plaques
+rash|Boutons ou plaques
+dermatite|Peau irritée
+exantheme|Rougeurs étendues
+urticaire|Urticaire
+photosensibilite|Peau plus sensible au soleil
+angio-oedeme|Gonflement du visage ou de la gorge
+oedeme de quincke|Gonflement brutal du visage ou de la gorge
+oedeme angioneurotique|Gonflement brutal du visage ou de la gorge
+erytheme polymorphe|Plaques rouges en forme de cible
+dermite exfoliante|Peau qui pèle sur une grande surface
+dermatose bulleuse dont erytheme polymorphe|Bulles ou plaques rouges sur la peau
+syndrome de stevens-johnson|Réaction grave de la peau, avec bulles
+syndrome de stevens-johnson (ssj)|Réaction grave de la peau, avec bulles
+necrolyse epidermique toxique|Décollement grave de la peau
+necrolyse epidermique toxique (net)|Décollement grave de la peau
+syndrome de lyell et reaction lichenoide d'origine medicamenteuse|Décollement grave de la peau, plaques violacées
+pustulose exanthematique aigue generalisee (peag)|Éruption soudaine de petits boutons à pus
+reaction medicamenteuse avec eosinophilie et symptomes systemiques (dress)|Réaction grave au médicament : éruption, fièvre, organes touchés
+lupus erythemateux cutane subaigu|Plaques rouges liées à une réaction immunitaire
+oedeme des chevilles|Chevilles gonflées
+crampes musculaires|Crampes
+spasmes musculaires|Contractions des muscles
+arthralgie|Douleurs des articulations
+arthralgies|Douleurs des articulations
+myalgie|Douleurs des muscles
+myalgies|Douleurs des muscles
+douleur dorsale|Mal de dos
+douleur cervicale|Mal au cou
+douleur des extremites|Douleur des mains ou des pieds
+gonflement des articulations|Articulations gonflées
+fatigue musculaire|Muscles fatigués
+faiblesses musculaires|Muscles affaiblis
+fracture de la hanche, du poignet ou des vertebres|Fracture de la hanche, du poignet ou d’une vertèbre
+myopathie|Maladie des muscles
+myosite|Inflammation des muscles
+rhabdomyolyse|Destruction grave du muscle
+rupture musculaire|Déchirure d’un muscle
+tendinopathie, parfois compliquee d'une rupture|Tendon abîmé, parfois rompu
+syndrome lupoide|Réaction qui ressemble à un lupus
+myopathie necrosante a mediation auto-immune|Atteinte grave des muscles, d’origine immunitaire
+trouble de la miction|Difficulté à uriner
+nycturie|Se lever la nuit pour uriner
+augmentation de la frequence urinaire|Uriner plus souvent
+nephrite tubulo-interstitielle (avec evolution possible vers une insuffisance renale)|Inflammation des reins
+impuissance|Troubles de l’érection
+gynecomastie|Seins qui gonflent chez l’homme
+oedeme|Gonflement dû à l’eau retenue
+oedeme peripherique|Bras ou jambes gonflés
+fatigue|Fatigue
+asthenie|Manque de force
+douleur thoracique|Douleur dans la poitrine
+douleur|Douleur
+malaise|Malaise
+pyrexie|Fièvre
+augmentation du poids|Prise de poids
+diminution du poids|Perte de poids
+augmentation du taux sanguin de la creatine phosphokinase|Signe de souffrance des muscles dans le sang
+leucocyturie|Globules blancs dans les urines
+diminution/carence en vitamine b12|Manque de vitamine B12
+acidose lactique|Trop d’acide dans le sang, une urgence
+perturbation du gout|Goût modifié
+perte d'appetit|Perte d’appétit
+erytheme|Rougeurs de la peau
+bradycardie|Cœur qui bat trop lentement
+aggravation de l'insuffisance cardiaque|Insuffisance cardiaque qui s’aggrave
+troubles de la conduction auriculo-ventriculaire|Signal électrique du cœur ralenti ou bloqué
+elevation des triglycerides|Plus de graisses dans le sang
+elevation des enzymes hepatiques (alat, asat)|Signe de souffrance du foie dans le sang
+secheresse lacrymale (a prendre en compte si le patient porte des lentilles)|Yeux secs, gênant avec des lentilles
+conjonctivite|Œil rouge et irrité
+troubles de l'audition|Troubles de l’audition
+rhinite allergique|Nez qui coule ou bouché, comme une allergie
+bronchospasme chez les patients souffrant d'asthme ou ayant des antecedents de troubles obstructifs des voies aeriennes|Bronches qui se resserrent, en cas d’asthme ou de bronches fragiles
+reactions d'hypersensibilite (prurit, flush, rash et angioedeme)|Réaction allergique : démangeaisons, rougeurs, gonflement
+psoriasis (provoque ou aggrave)|Psoriasis qui apparaît ou s’aggrave
+rash psoriasiforme|Plaques qui ressemblent à du psoriasis
+faiblesse musculaire|Muscles affaiblis
+crampes|Crampes
+sensation de froid ou d'engourdissement dans les extremites|Mains ou pieds froids ou engourdis
+hypotension orthostatique|Tension qui chute quand on se lève
+troubles de l'erection|Troubles de l’érection
+troubles du sommeil|Troubles du sommeil
+collapsus|Chute brutale de la tension
+hypokaliemie|Manque de potassium dans le sang
+hyperglycemies (a fortes doses)|Trop de sucre dans le sang, à fortes doses
+tremblements|Tremblements
+nervosite|Nervosité
+tachycardie|Cœur qui bat trop vite
+arythmies cardiaques (incluant fibrillation auriculaire, tachycardie supraventriculaire et extrasystoles)|Cœur qui bat irrégulièrement
+ischemies myocardiques|Cœur mal alimenté en oxygène
+vasodilatation peripherique|Vaisseaux des bras et des jambes élargis
+bronchospasme paradoxal|Bronches qui se resserrent au lieu de s’ouvrir
+toux (a la suite de l'inhalation)|Toux après l’inhalation
+irritation de la bouche et de la gorge|Bouche et gorge irritées
+troubles auditifs|Troubles de l’audition
+surdite (pouvant etre irreversible)|Surdité, parfois définitive
+reactions cutanees d'origine allergique ou non|Réactions de la peau, allergiques ou non
+reactions parfois bulleuses|Réactions de la peau, parfois avec des cloques
+pemphigoide bulleuse / pemphigoide de lever|Maladie de la peau avec de grosses cloques
+photosensibilisation|Peau trop sensible au soleil
+syndrome de lyell|Peau qui se décolle, une urgence
+syndrome d'hypersensibilite medicamenteuse avec manifestations systemiques (syndrome de dress)|Réaction allergique grave qui touche la peau et des organes
+syndrome d'hypersensibilite medicamenteuse (dress)|Réaction allergique grave qui touche la peau et des organes
+reactions lichenoides|Petites plaques violacées qui démangent
+diurese|Uriner davantage
+nephropathie interstitielle|Atteinte des reins
+nephrite interstitielle|Inflammation des reins
+retention d'urine|Difficulté à vider la vessie
+nephrocalcinose|Calcium déposé dans les reins, vu chez de grands prématurés
+lithiases intrarenales|Calculs dans les reins, vus chez de grands prématurés
+reactions anaphylactiques et/ou anaphylactoides|Réaction allergique grave
+exacerbation ou activation d'un lupus erythemateux dissemine|Lupus qui apparaît ou s’aggrave
+encephalopathie hepatique|Cerveau perturbé, quand le foie fonctionne déjà mal
+evanouissements et pertes de conscience|Évanouissement
+pancreatite aigue|Inflammation brutale du pancréas
+hemoconcentration|Sang plus concentré
+neutropenie|Baisse de certains globules blancs
+hypereosinophilie|Hausse de certains globules blancs
+aplasie medullaire|La moelle osseuse ne fabrique plus assez de sang
+atteinte hepatique cholestatique|Foie atteint, bile qui s’écoule mal
+augmentation des transaminases|Signe de souffrance du foie dans le sang
+thrombose|Caillot dans un vaisseau
+perturbation hydro-electrolytique|Eau et sels du corps déséquilibrés
+deshydratation|Déshydratation
+hypovolemie|Pas assez de sang en circulation
+augmentation de la creatininemie|Créatinine en hausse, à surveiller pour les reins
+augmentation des triglycerides|Plus de graisses dans le sang
+augmentation du cholesterol|Plus de cholestérol dans le sang
+augmentation de l'uricemie|Plus d’acide urique dans le sang
+goutte|Crise de goutte
+diminution de la tolerance glucidique|Sucre moins bien régulé
+elevation de la glycemie|Trop de sucre dans le sang
+perte de controle de la glycemie (en cas de diabete)|Diabète moins bien équilibré
+augmentation de l'uree sanguine|Urée en hausse, à surveiller pour les reins
+alcalose metabolique|Sang pas assez acide
+syndrome pseudo-bartter|Sels du corps très déséquilibrés, après un mauvais usage ou un usage long
+fievre|Fièvre
+troubles du rythme severes, en particulier des torsades de pointes (en cas d'hypokaliemie)|Rythme du cœur gravement perturbé, si le potassium est trop bas
+candidose cutaneo-muqueuse|Mycose de la peau, de la bouche ou des parties intimes
+leucopenie reversible (y compris agranulocytose ou neutropenie severe)|Baisse des globules blancs, qui revient à la normale
+anemie hemolytique reversible|Globules rouges détruits, retour à la normale ensuite
+thrombocytopenie reversible|Baisse des plaquettes, retour à la normale ensuite
+prolongation du temps de saignement et du temps de quick|Sang plus lent à coaguler
+maladie serique|Réaction allergique retardée : fièvre, douleurs, boutons
+vascularite d'hypersensibilite|Inflammation des vaisseaux, d’origine allergique
+reaction de jarisch-herxheimer|Fièvre et frissons au début du traitement de certaines infections
+hyperkinesie|Agitation du corps, mouvements excessifs
+convulsions|Convulsions
+meningite aseptique|Méningite sans microbe
+syndrome de kounis|Douleur ou crise cardiaque déclenchée par une allergie
+diarrhees|Diarrhée
+colite associee aux antibiotiques (incluant colite pseudo-membraneuse et colite hemorragique)|Inflammation du gros intestin, avec forte diarrhée
+langue noire chevelue|Langue noire d’aspect poilu
+syndrome d'enterocolite induite par les medicaments|Vomissements répétés, d’origine allergique
+ictere cholestatique|Jaunisse, bile qui s’écoule mal
+augmentation moderee des asat et/ou des alat|Signe de souffrance du foie dans le sang
+dermatite bulleuse et exfoliative|Peau qui pèle ou fait des cloques
+dermatose a iga lineaire|Maladie de la peau avec des cloques
+exantheme intertrigineux et de flexion symetrique lie au medicament (sdrife) (syndrome du babouin)|Rougeurs dans les plis et sur les fesses
+cristallurie (incluant des lesions renales aigues)|Cristaux dans les urines, qui peuvent abîmer les reins
+reaction anaphylactique ; reaction anaphylactoide ; choc anaphylactique ; reaction anaphylactique ou anaphylactoide ; choc anaphylactoide|Réaction allergique grave
+anxiete|Anxiété, nervosité
+anemie|Manque de globules rouges
+angioedeme|Gonflement soudain du visage ou de la gorge
+hypersensibilite ; reaction d'hypersensibilite|Réaction allergique
+reaction de photosensibilite ; reaction de photosensibilisation|Peau qui réagit trop au soleil
+bouche seche ; secheresse de la bouche|Bouche sèche
+retention urinaire|Difficulté à vider la vessie
+hypertension ; hypertension arterielle ; augmentation de la pression arterielle|Tension trop haute
+irritabilite|Irritabilité
+diminution de l'appetit|Moins d’appétit
+thrombopenie ; diminution du nombre de plaquettes ; diminution du nombre des plaquettes|Baisse des plaquettes, qui aident le sang à coaguler
+ataxie ; trouble de la coordination ; coordination anormale ; anomalie de la coordination|Mouvements mal coordonnés
+eosinophilie|Hausse de certains globules blancs, les éosinophiles
+etat confusionnel ; confusion mentale|Confusion
+desorientation|Impression d’être perdu dans le temps ou l’espace
+hyperkaliemie ; augmentation du potassium serique ; augmentation de la kaliemie|Trop de potassium dans le sang
+diplopie|Vision double
+anemie hemolytique|Globules rouges détruits trop vite
+mydriase|Pupilles dilatées
+myosis|Pupilles rétrécies
+reve anormal ; reves anormaux|Rêves inhabituels
+dysarthrie ; trouble de l'elocution|Difficulté à articuler
+augmentation de l'appetit|Plus d’appétit
+insuffisance renale ; dysfonctionnement renal ; anomalie de la fonction renale ; alteration de la fonction renale ; trouble de la fonction renale|Reins qui fonctionnent mal
+insuffisance renale aigue|Reins qui cessent brusquement de bien fonctionner
+perte de poids|Perte de poids
+bouffee de chaleur ; bouffee congestive|Bouffées de chaleur
+dysphagie|Difficulté à avaler
+dyskinesie ; mouvement anormal ; mouvements anormaux|Mouvements involontaires
+dyskinesie tardive|Mouvements involontaires, surtout du visage, après un usage long
+delire|Idées délirantes ou confusion aiguë
+diminution de la libido ; baisse de la libido ; perte de la libido|Moins de désir sexuel
+trouble de la libido ; modification de la libido|Désir sexuel modifié
+augmentation de la libido|Plus de désir sexuel
+elevation des enzymes hepatiques ; enzyme hepatique augmentee ; elevation des taux d'enzymes hepatiques ; anomalie du bilan hepatique ; elevation des transaminases ; augmentation du taux des transaminases ; elevation des taux de transaminases ; transaminase augmentee ; augmentation des alat et/ou asat ; augmentation de l'aspartate aminotransferase ; augmentation de l'alanine aminotransferase ; anomalie du test fonctionnel hepatique ; elevation des valeurs de la fonction hepatique|Signe de souffrance du foie dans le sang
+torsade de pointes ; torsades de pointes|Trouble grave du rythme du cœur
+hematurie|Sang dans les urines
+ecchymose ; contusion|Bleus
+galactorrhee ; ecoulement mammaire|Écoulement de lait par les seins
+depersonnalisation|Impression d’être détaché de soi
+priapisme|Érection prolongée et douloureuse
+frisson|Frissons
+eruption|Boutons ou plaques
+insuffisance cardiaque ; insuffisance cardiaque congestive|Cœur qui pompe mal
+vasodilatation|Vaisseaux élargis, avec rougeurs
+glossite|Langue enflammée
+depression respiratoire|Respiration trop faible
+agueusie|Perte du goût
+trouble de l'equilibre|Perte d’équilibre
+chute|Chutes
+secheresse oculaire|Yeux secs
+douleur mammaire ; mastodynie|Douleur aux seins
+acne|Acné
+incontinence urinaire|Fuites d’urine
+manie ; acces d'allure maniaque|Excitation et énergie excessives
+hypomanie|Excitation inhabituelle
+dysurie|Difficulté ou douleur en urinant
+trouble mictionnel ; miction anormale|Difficulté à uriner
+retention hydrosodee|Eau et sel gardés par le corps
+accident vasculaire cerebral|Accident vasculaire cérébral (AVC)
+hemorragie gastro-intestinale ; hemorragie du tractus gastro-intestinal|Saignement de l’estomac ou de l’intestin
+dermatite bulleuse ; eruption bulleuse ; dermatose bulleuse|Cloques sur la peau
+dermatite exfoliative ; dermatite exfoliatrice ; exfoliation cutanee|Peau qui pèle
+erythrodermie|Rougeur de presque toute la peau
+trouble de l'attention|Difficulté à se concentrer
+arythmie ; trouble du rythme|Rythme du cœur irrégulier
+jaunisse|Jaunisse
+dorsalgie|Mal de dos
+trouble de la vision ; trouble visuel ; alteration de la vision ; perturbation visuelle|Vue perturbée
+flou visuel|Vue floue
+anemie aplasique ; insuffisance medullaire ; depression medullaire|Moelle osseuse qui ne produit plus assez de cellules du sang
+pollakiurie|Envie d’uriner très souvent
+polyurie ; augmentation du volume d'urine|Urines très abondantes
+hyperprolactinemie ; augmentation de la prolactinemie|Trop de prolactine, l’hormone du lait
+agression ; comportement agressif|Agressivité
+idee suicidaire ; ideation suicidaire ; pensee suicidaire|Idées de suicide
+comportement suicidaire|Gestes ou idées de suicide
+pharyngite|Mal de gorge
+bruxisme|Grincement des dents
+baillement|Bâillements
+akathisie ; impatience|Besoin de bouger sans arrêt
+allongement de l'intervalle qt ; allongement de l'intervalle qt a l'electrocardiogramme ; allongement de l'intervalle qtc ; intervalle qt prolonge a l'electrocardiogramme|Rythme électrique du cœur modifié à l’électrocardiogramme
+hyperactivite psychomotrice|Agitation excessive
+myoclonie|Secousses musculaires brusques
+trouble de la memoire ; perte de memoire ; alteration de la memoire|Trous de mémoire
+amnesie anterograde|Oubli de ce qui se passe après la prise
+colite|Gros intestin enflammé
+erytheme pigmente fixe|Tache rouge ou brune qui revient au même endroit
+necrose hepatique|Destruction de cellules du foie
+necrose hepatique fulminante ; hepatite fulminante|Destruction très rapide du foie
+insuffisance hepatocellulaire ; insuffisance hepatique fatale ou non ; insuffisance hepatique fatale ou non fatale|Foie qui ne fonctionne plus assez
+insuffisance hepatique aigue|Foie qui cesse brusquement de fonctionner
+lesion hepatocellulaire|Cellules du foie abîmées
+hepatite aigue|Inflammation soudaine du foie
+hepatite cytolytique ; hepatite cholestatique ; hepatite cytolytique ou cholestatique ; hepatite cholestatique ou cytolytique ; hepatite hepatocellulaire ou cholestatique ; hepatite/ictere|Inflammation du foie
+cholestase intrahepatique|Bile qui s’écoule mal
+syndrome serotoninergique|Excès de sérotonine : agitation, fièvre, tremblements
+parosmie|Odeurs perçues autrement
+anosmie|Perte de l’odorat
+congestion nasale|Nez bouché
+rhinorrhee|Nez qui coule
+oligurie ; anurie/oligurie|Urines très peu abondantes
+angioedeme intestinal ; angio-oedeme intestinal ; angio-oedeme de l'intestin grele|Gonflement de la paroi de l’intestin
+bloc auriculo-ventriculaire|Signal électrique ralenti entre les étages du cœur
+bloc sino-auriculaire ; arret sinusal|Signal de départ du battement bloqué ou en pause
+maux de tete ; mal de tete|Mal de tête
+dysfonctionnement erectile ; dysfonction erectile ; dyserection ; trouble de l'erection|Difficulté à avoir une érection
+trouble sexuel ; dysfonction sexuelle ; dysfonctionnement sexuel|Troubles sexuels
+trouble de l'ejaculation|Troubles de l’éjaculation
+anorgasmie|Absence d’orgasme
+arthrite|Articulations enflammées
+arthrose|Usure des articulations
+augmentation de la bilirubine ; bilirubine sanguine augmentee ; elevation de la bilirubine ; elevation de la bilirubine serique ; elevation de la bilirubine conjuguee|Bilirubine en hausse, à surveiller pour le foie
+syndrome d'hypersensibilite medicamenteuse avec eosinophilie et symptomes systemiques ; reaction medicamenteuse avec eosinophilie et symptomes systemiques ; reaction cutanee medicamenteuse avec eosinophilie et symptomes systemiques ; rash medicamenteux avec eosinophilie et symptomes systemiques ; syndrome dress ; syndrome de dress ; syndrome d'hypersensibilite medicamenteuse|Allergie grave : boutons, fièvre et organes touchés
+distension abdominale ; ballonnement|Ventre gonflé
+gene abdominale ; inconfort abdominal ; inconfort gastro-intestinal|Ventre inconfortable
+osteoporose|Os fragilisés
+dystonie|Contractions musculaires qui tordent une partie du corps
+coma|Coma
+coma hypoglycemique|Coma par manque de sucre dans le sang
+trouble du comportement|Comportement inhabituel
+gastro-enterite|Gastro-entérite
+hemorragie du post-partum|Saignement important après l’accouchement
+trouble de la marche|Difficulté à marcher
+soif|Soif
+attaque de panique|Crise de panique
+hypersudation ; hyperhydrose ; transpiration ; diaphorese ; sueurs|Transpiration excessive
+sueur froide|Sueurs froides
+trouble menstruel ; irregularite menstruelle ; trouble de la menstruation ; menstruations irregulieres|Règles perturbées
+amenorrhee|Arrêt des règles
+menorragie|Règles trop abondantes
+metrorragie ; hemorragie vaginale|Saignements en dehors des règles
+infection|Infection
+infection virale|Infection par un virus
+infection urinaire|Infection urinaire
+infection respiratoire|Infection des voies respiratoires
+infection vaginale|Infection vaginale
+ecoulement vaginal|Pertes vaginales
+cystite|Vessie enflammée
+cellulite|Infection sous la peau
+oedeme de la face ; oedeme du visage|Visage gonflé
+oedeme generalise|Gonflement de tout le corps
+oedeme localise|Gonflement à un endroit
+oedeme des membres inferieurs|Jambes gonflées
+trouble psychotique ; psychose ; reaction psychotique|Perte de contact avec la réalité
+paranoia|Impression d’être persécuté
+hematemese|Vomissement de sang
+melena ; melaena|Selles noires, signe de saignement
+hemoptysie|Crachats de sang
+eczema|Eczéma
+dermatite allergique|Peau irritée par une allergie
+contraction musculaire involontaire ; contraction musculaire|Contractions des muscles
+contracture musculaire|Muscles contractés
+hypotonie musculaire|Muscles trop relâchés
+syndrome de secretion inappropriee d'hormone antidiuretique ; syndrome de secretion inappropriee de l'hormone antidiuretique ; secretion d'hormone antidiuretique inappropriee ; secretion inappropriee de l'hormone antidiuretique ; syndrome de secretion d'hormone antidiuretique inappropriee|Hormone qui fait garder trop d’eau au corps
+humeur depressive|Humeur triste, dépression
+trouble de l'humeur ; modification de l'humeur ; changement d'humeur|Humeur changeante
+colere|Colère
+apathie|Manque d’envie et d’énergie
+euphorie ; humeur euphorique|Euphorie
+hallucination|Voir ou entendre des choses qui n’existent pas
+lethargie|Grande torpeur
+sedation|Endormissement
+stupeur|Absence presque totale de réaction
+diminution du niveau de conscience ; alteration de la conscience ; modification de la conscience|Moins de vigilance ou de conscience
+perte de conscience ; perte de connaissance|Évanouissement
+pensee anormale|Pensées inhabituelles
+somnambulisme|Somnambulisme
+sensation ebrieuse ; sensation d'ebriete|Impression d’être ivre
+sensation anormale|Sensations inhabituelles
+bronchite|Bronchite
+sinusite|Sinusite
+pneumonie|Infection du poumon
+pneumopathie|Maladie du poumon
+pneumopathie interstitielle ; maladie pulmonaire interstitielle ; infiltrat pulmonaire|Poumons enflammés en profondeur
+pneumonie eosinophilique ; pneumopathie a eosinophiles ; pneumonie a eosinophiles|Poumons enflammés par une réaction allergique
+embolie pulmonaire|Caillot dans un vaisseau du poumon
+angine de poitrine|Douleur du cœur qui manque d’oxygène
+syndrome de raynaud ; phenomene de raynaud|Doigts qui deviennent blancs et froids
+extremites froides ; refroidissement des extremites|Mains et pieds froids
+diminution de l'hematocrite ; diminution de l'hemoglobine ; diminution du taux d'hemoglobine ; diminution du nombre d'hematies ; diminution de l'hemoglobine et de l'hematocrite|Moins de globules rouges dans le sang
+diminution du nombre de leucocytes ; diminution de la numeration des globules blancs ; leucopenie/neutropenie ; granulocytopenie|Baisse des globules blancs
+diminution du nombre de neutrophiles|Baisse des globules blancs qui combattent les bactéries
+lymphadenopathie|Ganglions gonflés
+thrombocytose ; thrombocytemie|Trop de plaquettes dans le sang
+ileus ; ileus paralytique|Intestin qui ne bouge plus
+vertige orthostatique ; sensation vertigineuse orthostatique|Vertige en se levant
+etourdissement ; etourdissement/vertige|Tête qui tourne
+douleur musculo-squelettique|Douleurs des muscles et des os
+trouble gastro-intestinal ; troubles gastro-intestinaux ; trouble digestif|Troubles de la digestion
+hypertrichose ; hirsutisme|Poils plus abondants
+hypomagnesemie|Pas assez de magnésium dans le sang
+hypercalcemie|Trop de calcium dans le sang
+hypocalcemie|Pas assez de calcium dans le sang
+hypochloremie|Pas assez de chlore dans le sang
+diminution de la natremie|Pas assez de sodium dans le sang
+desequilibre electrolytique|Sels du corps déséquilibrés
+arret cardiaque|Arrêt du cœur
+fibrillation auriculaire|Battements rapides et irréguliers du cœur
+fibrillation ventriculaire ; tachycardie ventriculaire ; arythmie ventriculaire|Trouble grave du rythme du cœur
+tachycardie sinusale|Cœur qui bat trop vite
+pustulose exanthematique aigue generalisee|Éruption soudaine de petits boutons de pus, avec fièvre
+douleur abdominale haute ; douleur epigastrique ; epigastralgie ; douleur gastrique|Mal à l’estomac
+crampe abdominale|Crampes au ventre
+irritation gastrique|Estomac irrité
+reflux gastro-oesophagien|Remontées acides
+oesophagite|Œsophage enflammé
+dyspepsie/brulure d'estomac ; dyspepsie/pyrosis ; pyrosis|Digestion difficile, brûlures d’estomac
+ulcere peptique ; ulcere gastro-duodenal ; ulcere gastroduodenal ; ulcere gastro-intestinal ; ulcere gastrique et ulcere duodenal|Ulcère de l’estomac ou de l’intestin
+perforation ou hemorragie digestive ; hemorragie gastro-intestinale et perforation|Saignement ou trou dans le tube digestif
+colite ischemique|Gros intestin mal irrigué
+colite pseudo-membraneuse ; colite associee aux antibiotiques|Inflammation du gros intestin, avec forte diarrhée
+diarrhee hemorragique|Diarrhée avec du sang
+exacerbation de colite et maladie de crohn ; exacerbation de colite ulcereuse ou d'une maladie de crohn|Maladie de l’intestin qui s’aggrave
+stomatite aphteuse ; ulceration buccale ; aphte|Aphtes
+gingivite|Gencives enflammées
+gingivorragie|Gencives qui saignent
+hypertrophie gingivale|Gencives gonflées
+gonflement de la langue|Langue gonflée
+haut-le-coeur|Haut-le-cœur
+hoquet|Hoquet
+nausee et vomissement|Nausées, vomissements
+nephrite tubulo-interstitielle|Reins enflammés
+glomerulonephrite|Filtres du rein enflammés
+proteinurie|Protéines dans les urines
+glycosurie|Sucre dans les urines
+douleur renale|Mal aux reins
+alteration du gout ; dysgeusie|Goût modifié
+petechie|Petits points rouges sous la peau
+syndrome des jambes sans repos|Besoin irrésistible de bouger les jambes
+vascularite cutanee ; vascularite leucocytoclastique|Petits vaisseaux de la peau enflammés
+vasculite|Vaisseaux enflammés
+stenose vasculaire|Vaisseau rétréci
+augmentation de la pression intraoculaire|Pression trop forte dans l’œil
+glaucome|Pression dans l’œil qui abîme la vue
+glaucome aigu ; glaucome aigu a angle ferme|Hausse soudaine et douloureuse de la pression dans l’œil
+photophobie|Lumière mal supportée
+photopsie|Éclairs lumineux dans la vue
+myopie|Vue de loin floue
+cataracte|Œil dont le cristallin devient opaque
+douleur oculaire|Mal aux yeux
+irritation oculaire|Yeux irrités
+trouble de l'accommodation|Difficulté à faire la mise au point
+diminution de l'acuite visuelle|Vue qui baisse
+hemorragie oculaire ; saignement oculaire|Saignement dans l’œil
+nystagmus|Yeux qui bougent tout seuls
+crise oculogyre|Yeux bloqués vers le haut
+epanchement choroidien|Liquide au fond de l’œil
+maculopathie ; retinopathie|Fond de l’œil abîmé
+dependance physique et psychique ; dependance au medicament|Dépendance
+syndrome de sevrage|Malaise à l’arrêt du médicament
+hypothermie|Corps trop froid
+hypercholesterolemie ; augmentation du cholesterol sanguin ; augmentation de la cholesterolemie|Plus de cholestérol dans le sang
+hyperlipidemie|Trop de graisses dans le sang
+hypertriglyceridemie|Plus de graisses dans le sang
+hyperuricemie ; elevation de l'uricemie|Plus d’acide urique dans le sang
+diabete sucre|Diabète
+hypothyroidie|Thyroïde trop lente
+trouble du langage|Difficulté à parler
+dysphonie ; enrouement|Voix enrouée
+mal de gorge et enrouement|Mal de gorge, voix enrouée
+syndrome malin des neuroleptiques|Réaction grave : forte fièvre, raideur, confusion
+surdite|Perte de l’audition
+alteration de l'audition ; alteration de l'ouie|Audition qui baisse
+bourdonnement d'oreilles|Oreilles qui sifflent
+douleur auriculaire|Mal aux oreilles
+otite moyenne|Otite
+rupture de tendon|Tendon qui se rompt
+tendinite|Tendon enflammé
+osteonecrose de la machoire|Os de la mâchoire qui s’abîme
+crise d'asthme ; asthme ; bronchospasme / asthme|Crise d’asthme
+essoufflement|Essoufflement
+hyperventilation|Respiration trop rapide
+trouble respiratoire ; detresse respiratoire|Difficulté à respirer
+syndrome de detresse respiratoire aigue|Respiration gravement atteinte
+reaction cutanee|Réaction de la peau
+sensation de brulure|Sensation de brûlure
+onycholyse|Ongles qui se décollent
+pemphigus ; pemphigoide ; pemphigoide bulleuse|Maladie de la peau avec des cloques
+elevation de la creatininemie ; creatinine sanguine augmentee ; elevation de la creatinine serique ; augmentation de la creatinine serique|Créatinine en hausse, à surveiller pour les reins
+uree sanguine augmentee ; elevation de l'uree sanguine ; augmentation de l'uree plasmatique|Urée en hausse, à surveiller pour les reins
+blessure|Blessures
+reaction cutanee psoriasiforme ; dermatite psoriasiforme|Plaques qui ressemblent à du psoriasis
+psoriasis aggrave ; aggravation du psoriasis ; aggravation d'un psoriasis ; exacerbation d'un psoriasis ; exacerbation du psoriasis|Psoriasis qui s’aggrave
+syndrome de type lupus ; syndrome pseudo-lupique erythemateux ; reaction de type lupus erythemateux|Maladie qui ressemble au lupus
+reactivation d'un lupus erythemateux|Lupus qui revient
+rash erythemateux|Plaques rouges
+eruption maculopapuleuse ; rash maculopapuleux|Taches et petits boutons rouges
+erytheme multiforme|Taches rouges en forme de cible
+hematome|Bleus, sang sous la peau
+allongement du temps de saignement|Saignements plus longs à s’arrêter
+syndrome de steven johnson ; syndrome de stevens- johnson ; syndrome de stevens-johnson/necrolyse epidermique toxique|Peau et muqueuses qui se décollent, urgence grave
+retard de croissance chez l'enfant|Croissance ralentie chez l’enfant
+atrophie cutanee|Peau amincie
+retard de cicatrisation|Plaies lentes à guérir
+atrophie musculaire|Muscles qui fondent
+diminution de la tolerance au glucose|Sucre moins bien régulé
+aggravation du diabete metabolique|Diabète moins bien équilibré
+migraine|Migraine
+trouble sensoriel|Sensations perturbées
+hypoesthesie orale|Bouche engourdie
+hemorragie des muqueuses|Saignement des muqueuses, comme la bouche ou le nez
+augmentation de la phosphatase alcaline sanguine ; elevation des phosphatases alcalines sanguines|Signe dans le sang d’un problème du foie ou des os
+augmentation de la creatine phosphokinase sanguine ; augmentation des cpk|Signe de souffrance des muscles dans le sang
+hypokinesie|Mouvements ralentis
+hypertrophie mammaire|Seins gonflés
+tic|Tics
+secheresse cutanee|Peau sèche
+toxidermie|Réaction de la peau au médicament
+crise convulsive ; crise d'epilepsie|Convulsions
+augmentation de l'inr|Sang plus lent à coaguler
+encephalopathie|Cerveau qui fonctionne mal
+purpura allergique ; purpura rhumatoide|Taches violettes sur la peau, d’origine allergique
+modification de l'appetit|Appétit modifié
+tumeur benigne du sein|Boule bénigne dans le sein
+cancer de la peau non melanome|Certains cancers de la peau
+eruption lichenoide ; eruption lichenoide d'origine medicamenteuse ; eruption lichenoide induite par le medicament ; lichen plan|Petits boutons violets qui démangent
+polyneuropathie peripherique|Nerfs des mains et des pieds abîmés
+dermatomyosite|Muscles et peau enflammés
+lithiase biliaire|Calculs dans la vésicule
+cholecystite|Vésicule biliaire enflammée
+douleur a la poitrine|Douleur dans la poitrine
+purpura thrombopenique thrombotique|Petits caillots dans tout le corps, urgence grave
+hemorragie grave|Saignement grave
+saignement des voies respiratoires|Saignement des voies respiratoires
+hemorragie cerebrale et intracranienne ; hemorragie intracranienne ; hemorragie cerebrale|Saignement dans le cerveau
+hemorragie cutanee et sous-cutanee|Saignement dans la peau
+hemarthrose|Saignement dans une articulation
+hemorragie musculaire|Saignement dans un muscle
+hemorragie post-operatoire|Saignement après une opération
+saignement au point d'injection|Saignement à l’endroit de la piqûre
+retention hydrosodee avec possibilite d'oedeme|Eau et sel gardés par le corps, gonflements possibles
+immunosuppression|Défenses affaiblies
+nephropathie liee aux anticoagulants|Reins abîmés par un sang trop fluide
+trouble de l'humeur ou du sommeil|Humeur ou sommeil perturbés
+aggravation d'urticaire chronique|Urticaire ancienne qui s’aggrave
+syndrome de cushing ; syndrome de cushing iatrogene|Trop de cortisone dans le corps
+tentative de suicide|Tentative de suicide
+saute d'humeur ; saut d'humeur|Humeur qui change vite
+trouble de la concentration|Difficulté à se concentrer
+chute de cheveux|Chute de cheveux
+baisse de la vigilance ; baisse de vigilance|Moins de vigilance
+eruption maculopapulaire|Taches et petits boutons rouges
+augmentation des γ-gt ; elevation des γ-gt ; augmentation des gamma-gt|Signe de souffrance du foie dans le sang
+apnee|Pauses dans la respiration
+troubles extrapyramidaux ; symptomes extrapyramidaux|Raideur, tremblements ou mouvements involontaires
+deficit ou insuffisance surrenalienne|Glandes surrénales qui ne produisent plus assez d’hormones
+rupture tendineuse|Tendon qui se rompt
+collapsus circulatoire|Tension qui s’effondre
+dependance|Dépendance
+incontinence|Fuites d’urine ou de selles
+variation de poids|Poids qui change
+hypersecretion salivaire|Trop de salive
+rectorragie|Sang rouge dans les selles
+hemorroide|Hémorroïdes
+hypoventilation|Respiration trop faible
+hemorragie retro-peritoneale|Saignement à l’arrière du ventre
+augmentation des phosphatases alcalines|Signe dans le sang d’un problème du foie ou des os
+hypertension intracranienne|Pression trop forte dans le crâne
+hallucination visuelle|Voir des choses qui n’existent pas
+trouble tendineux|Tendons abîmés
+alteration de la fonction hepatique ; fonction hepatique alteree ; anomalie de la fonction hepatique ; fonction hepatique anormale|Foie qui fonctionne mal
+myasthenie grave|Maladie où les muscles se fatiguent anormalement vite
