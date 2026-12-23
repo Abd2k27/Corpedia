@@ -21,7 +21,7 @@ Puis ouvrir http://localhost:4192
 
 | Dossier | Rôle |
 |---|---|
-| `site/` | la page, la scène 3D (`src/scene.js`), l'interface (`src/app.js`) et les effets affichés (`src/effets.json`) |
+| `site/` | la page et son style (`index.html`), la navigation et les cinq pages (`src/app.js`), la scène 3D (`src/scene.js`), les zones et les noms des pièces (`src/donnees.js`), les textes sur les organes, les maladies et l'aide (`src/textes.js`), les effets affichés (`src/effets.json`) |
 | `corps/` | les corps allégés (`homme.bin`, `muscles.bin`, `femme.bin`, `musclesf.bin`) et la liste des modèles d'origine (`modeles-*.txt`) |
 | `outils/` | allègement des modèles, traduction des effets en mots simples, construction du site |
 | `extraction/` | lecture des effets indésirables dans les documents officiels |
@@ -86,6 +86,7 @@ Résultats au 23 décembre 2026 : 19 médicaments sur 20 lisibles ; sur 8 685 do
 
 ## Reste à faire
 
+- Faire relire `site/src/textes.js` par un professionnel de santé : ces textes sur les organes et les maladies sont écrits à la main, sans document officiel.
 - Faire relire les mots simples et les résumés « Ce qu'il soigne » par un pharmacien. Ces résumés, écrits à la main d'après les rubriques 4.1 et 5.1, sont dans `site/src/medicaments.js`.
 - Vérifier les conditions d'usage des termes MedDRA.
 - Trier les phrases mises de côté, avec validation humaine.

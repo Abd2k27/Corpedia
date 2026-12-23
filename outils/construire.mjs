@@ -8,7 +8,11 @@ for(const[l,n]of Object.entries(MORCEAUX)){const b=fs.readFileSync(path.join(R,'
 // versions détaillées : rangées par organe en paquets d'environ 1 Mo ; FINS donne le nombre de triangles et le paquet
 const FINS={};fs.mkdirSync(path.join(D,'fins'));let paquet=[],poids=0,no=0,organe='';const fermer=()=>{if(paquet.length)fs.writeFileSync(path.join(D,'fins',no+++'.js'),'window.FINS??={};'+paquet.join(';'));paquet=[];poids=0};
 for(const l of Object.keys(MORCEAUX))for(const f of fs.readdirSync(path.join(R,'corps/fins',l)).sort()){const b=fs.readFileSync(path.join(R,'corps/fins',l,f)),[m]=JSON.parse(b.subarray(4,4+b.readUInt32LE(0))),c=l+'/'+m.k,o=c.slice(0,c.lastIndexOf('/')),t=b.length*4/3;if(o!=organe||poids+t>13e5)fermer();organe=o;poids+=t;FINS[c]=[Math.round(m.i/3),no];paquet.push(`FINS["${c}"]="${b.toString('base64')}"`)}fermer();
-await build({entryPoints:[path.join(R,'site/src/app.js')],bundle:true,format:'iife',minify:true,define:{__MORCEAUX__:JSON.stringify(MORCEAUX),__FINS__:JSON.stringify(JSON.stringify(FINS))},outfile:path.join(D,'app.js'),logLevel:'warning'});
+// résumé de chaque médicament : zones soignées et, par zone, la fréquence du plus courant de ses effets
+const lire=f=>JSON.parse(fs.readFileSync(path.join(R,f),'utf8')),EFF=lire('site/src/effets.json'),{D:MAIN}=await import(path.join(R,'site/src/medicaments.js')),haut=l=>{const r={};for(const[z,q]of l)r[z]=Math.min(r[z]??9,q);return r};
+const RESUME=[...Object.entries(MAIN).map(([k,m])=>({k,n:m.n,s:m.s,pour:m.pour,z:Object.keys(m.soin.z),e:haut(EFF[k].effets)})),...lire('site/med/index.json').map(x=>{const f=lire(`site/med/${x.cis}.json`);return{k:x.cis,n:x.n,s:x.s,pour:x.pour,z:f.zones,e:haut(f.effets)}})].sort((a,b)=>a.n.localeCompare(b.n,'fr'));
+const resume={name:'resume',setup(b){b.onResolve({filter:/^#resume$/},()=>({path:'resume',namespace:'resume'}));b.onLoad({filter:/./,namespace:'resume'},()=>({contents:JSON.stringify(RESUME),loader:'json'}))}};
+await build({entryPoints:[path.join(R,'site/src/app.js')],bundle:true,format:'iife',minify:true,plugins:[resume],define:{__MORCEAUX__:JSON.stringify(MORCEAUX),__FINS__:JSON.stringify(JSON.stringify(FINS))},outfile:path.join(D,'app.js'),logLevel:'warning'});
 fs.copyFileSync(path.join(R,'site/index.html'),path.join(D,'index.html'));
 // une fiche par médicament, chargée quand on la choisit
 fs.cpSync(path.join(R,'site/med'),path.join(D,'med'),{recursive:true});
