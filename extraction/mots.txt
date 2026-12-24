@@ -817,5 +817,5 @@ irritation rectale et anale|Irritation de l’anus et du rectum
 sensation de brulure pharyngee|Gorge qui brûle
 hepatotoxicite|Foie abîmé par le médicament
 elevation des transaminases hepatiques ; augmentation des taux de transaminases hepatiques ; taux accrus des transaminases hepatiques ; elevation des taux de transaminases hepatiques|Signe de souffrance du foie dans le sang
-sudation|Transpiration
+sudation|Transpiration excessive
 lesions hepatiques|Foie abîmé
