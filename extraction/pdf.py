@@ -71,7 +71,7 @@ COURTS='a à au aux ce ces d de des du en et la le les ne ni ou où par pas sa s
 @lru_cache
 def lexique():
     """mots courants des documents de l'ANSM (en minuscules, vus dans au moins 4 documents) : sert à recoller un mot coupé"""
-    f=pathlib.Path(__file__).parent.parent/'donnees/lexique.json'
+    f=pathlib.Path(__file__).parent/'lexique.json'
     if not f.exists():
         import telecharger as T,html;from collections import Counter;n=Counter()
         for d in sorted((T.R/'data/brut/rcp').iterdir())[::3][:600]:
@@ -80,7 +80,7 @@ def lexique():
                 try: t=b.decode()
                 except UnicodeDecodeError: t=b.decode('cp1252','replace')
                 n.update(set(re.findall(r'(?<![A-Za-zÀ-ÿœŒ])[a-zà-ÿœ]+(?![A-Za-zÀ-ÿœŒ])',html.unescape(re.sub(r'<[^>]+>',' ',t)).replace('\x9c','œ').replace('\x92','’'))))
-        f.parent.mkdir(exist_ok=True);json.dump(sorted(w for w,k in n.items() if k>=4),open(f,'w'),ensure_ascii=False)
+        json.dump(sorted(w for w,k in n.items() if k>=4),open(f,'w'),ensure_ascii=False)
     return frozenset(json.load(open(f)))
 MOT='[A-Za-zÀ-ÿœŒ]+'
 def coller(a,b):

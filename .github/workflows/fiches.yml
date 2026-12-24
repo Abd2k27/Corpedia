@@ -1,0 +1,118 @@
+# Le passage automatique : le mardi et le vendredi, et à la main (onglet Actions → Fiches → Run workflow).
+# Le mardi, car Excipedia, dont on reprend la liste des excipients, se met à jour le lundi.
+#
+# Il regarde si l'ANSM ou l'EMA a publié du nouveau. Si des fiches changent, il range les nouvelles dans la branche
+# « proposition-fiches » et ouvre un ticket avec le compte rendu. Il ne touche jamais à main : rien n'est mis en ligne
+# tant que quelqu'un n'a pas accepté.
+#
+# Les documents officiels (≈ 450 Mo) sont gardés dans le cache de GitHub Actions, pas dans le dépôt. Deux passages par
+# semaine, car GitHub efface un cache non lu pendant 7 jours. S'il est perdu, tout est redemandé lentement (≈ 50 min).
+#
+# Si la tâche échoue, GitHub prévient par e-mail ; rien n'est proposé.
+name: Fiches
+
+on:
+  schedule:
+    - cron: "20 5 * * 2,5"
+  workflow_dispatch:
+
+permissions:
+  contents: write  # pousser la branche « proposition-fiches »
+  issues: write    # ouvrir le ticket
+
+concurrency:
+  group: fiches
+  cancel-in-progress: false
+
+jobs:
+  fiches:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    defaults:
+      run:
+        working-directory: Corpedia
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: Corpedia
+      # Les scripts se servent du code d'Excipedia, figé à une version connue. Ses données ne sont pas là.
+      - uses: actions/checkout@v4
+        with:
+          repository: Abd2k27/Excipedia
+          ref: 5ac67f88ad85ed25d47cc0d5bc2f096b90bd3d9e
+          path: Excipedia
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: Corpedia/extraction/requirements.txt
+      - run: pip install -r extraction/requirements.txt
+      - run: python -m unittest discover tests
+
+      - name: Excipients de la dernière publication d'Excipedia
+        run: gh release download -R Abd2k27/Excipedia -p excipients.parquet -p presences.parquet -D ../Excipedia/data/publication
+
+      - name: Reprendre les documents déjà téléchargés
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            Corpedia/donnees/ansm
+            Corpedia/donnees/rcp
+            Corpedia/donnees/ema
+            Corpedia/donnees/index-ema
+            Corpedia/donnees/passage.json
+          key: documents-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: documents-
+
+      - name: Passage
+        id: passage
+        run: python -m pipeline.passage
+
+      - name: Ranger les fiches proposées dans une branche à part
+        if: steps.passage.outputs.fichiers == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c proposition-fiches
+          git add site/med extraction/lot.json extraction/empreintes.json
+          git commit -m "$TITRE"
+          git push --force origin proposition-fiches
+        env:
+          TITRE: ${{ steps.passage.outputs.titre }}
+
+      # Un seul ticket ouvert à la fois : une proposition plus récente contient la précédente et la remplace.
+      - name: Ouvrir ou mettre à jour le ticket
+        if: steps.passage.outputs.proposer == 'true'
+        run: |
+          gh label create fiches --description "Proposition du passage automatique" --color 7fb8e6 --force
+          n=$(gh issue list --state open --label fiches --limit 1 --json number --jq '.[0].number // empty')
+          if [ -z "$n" ]; then
+            n=$(gh issue create --title "$TITRE" --label fiches --body "Compte rendu en cours d'écriture." | grep -oE '[0-9]+$')
+          else
+            gh issue comment "$n" --body "Un nouveau passage a remplacé la proposition : relire le compte rendu ci-dessus."
+          fi
+          sed -i "s/%23NUMERO/%23$n/" donnees/ticket.md
+          gh issue edit "$n" --title "$TITRE" --body-file donnees/ticket.md
+        env:
+          TITRE: ${{ steps.passage.outputs.titre }}
+
+      - name: Retenir ce qui a été vu
+        if: steps.passage.outputs.nouveau == 'true'
+        run: python -m pipeline.passage fini
+
+      # Même après un échec : ce qui a été téléchargé ne sera pas à redemander.
+      - name: Garder les documents pour la prochaine fois
+        if: always() && steps.passage.outcome != 'skipped' && steps.passage.outputs.nouveau != 'false'
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            Corpedia/donnees/ansm
+            Corpedia/donnees/rcp
+            Corpedia/donnees/ema
+            Corpedia/donnees/index-ema
+            Corpedia/donnees/passage.json
+          key: documents-${{ github.run_id }}-${{ github.run_attempt }}

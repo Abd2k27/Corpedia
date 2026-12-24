@@ -13,6 +13,7 @@
     "effets": "node outils/effets.mjs",
     "relecture": "node outils/relecture.mjs",
     "pipeline": ".venv/bin/python -m pipeline.lancer",
+    "passage": ".venv/bin/python -m pipeline.passage",
     "pipeline:voir": ".venv/bin/python -m pipeline.lancer voir",
     "pipeline:accepter": ".venv/bin/python -m pipeline.accepter"
   },

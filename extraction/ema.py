@@ -8,7 +8,7 @@ RUBRIQUES={'4.1':(r'4\.1\.?\s+Indications',r'4\.2\.?\s+Posologie'),'4.8':(r'4\.8
 def index():
     """{cis: (nom, url, fichier)} des médicaments vendus sans document ANSM, dont le PDF est sur le disque"""
     rcp={d['cis'] for d in T.lire('document') if d['type']=='rcp'};r={}
-    fr=T.rcp_fr_par_code(json.load(open(max((T.R/'data/brut/ema/documents').glob('*.json')))))
+    fr=T.rcp_fr_par_code(json.load(open(T.index_ema())))
     for c,s in T.vendus().items():
         if c in rcp or s['code_ema'] not in fr: continue
         l=[f for d in(T.R/'data/brut/ema/rcp',T.D/'ema') for f in(d/s['code_ema'].replace('/','-')).glob('*.pdf')]

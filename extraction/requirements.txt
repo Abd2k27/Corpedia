@@ -1,6 +1,8 @@
-duckdb
-dagster
-dagster-webserver
-requests
-pypdfium2
-pdfplumber
+# versions fixées : une autre version pourrait lire un PDF autrement
+duckdb==2.0.1
+dagster==1.13.35
+dagster-webserver==1.13.35
+requests==2.34.2
+pypdfium2==5.16.0
+pdfplumber==0.11.11
+pdfminer.six==20260107

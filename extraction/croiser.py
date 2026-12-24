@@ -5,6 +5,7 @@ from multiprocessing import Pool
 from collections import defaultdict
 code={l['code']:l['libelle_abr'] for l in L.lire('atc')};at=defaultdict(list)
 for l in L.lire('specialite_atc'): at[code.get(l['code_atc'])].append(l['cis'])
+SUBSTANCES='N05AH03 N05AX12 N06AX21 N03AX14 G04BE08 G04BE03 B01AC04 N02BF02 B01AF01 C09CA04 A10BH01 C01EB17 B01AE07 B01AF02 R06AX27 N05AH04 C09CA07 N06DA02 N06DX01 M05BA06 L01EA01'.split()
 def eff(c):
     k,_=X.lire(c,L.docs);d=defaultdict(set)
     for e in k.e: d[mots.N(mots.propre(e['effet']))]|={e['frequence'],*(e.get('selon') or [])}
@@ -21,10 +22,9 @@ def un(a):
     # un document beaucoup plus court que les autres de la même substance : une colonne a pu être perdue
     return a,best and (*best,'TROP COURT : '+str(tailles) if best[2]<.75*max(tailles) else '')
 if __name__=='__main__':
-    T='N05AH03 N05AX12 N06AX21 N03AX14 G04BE08 G04BE03 B01AC04 N02BF02 B01AF01 C09CA04 A10BH01 C01EB17 B01AE07 B01AF02 R06AX27 N05AH04 C09CA07 N06DA02 N06DX01 M05BA06 L01EA01'.split()
     n=m=0
     with Pool() as p:
-        for a,b in p.imap(un,T):
+        for a,b in p.imap(un,SUBSTANCES):
             if not b or b[0]!=b[1] or b[-1]: print(a,b)
             if b: n+=b[0];m+=b[1]
     print('communs',n,'même fréquence',m)

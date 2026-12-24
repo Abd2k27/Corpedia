@@ -66,6 +66,19 @@ npm run pipeline:voir      # le tableau de bord, sur http://127.0.0.1:3000
 - Trois contrôles arrêtent tout s'ils échouent : `corrections_appliquees`, `listes_a_la_main`, `pdf_contre_html`. Deux avertissent : `second_lecteur` (désaccords absents de `extraction/ecarts-connus.json`) et `aucune_fiche_perdue`.
 - Tests : `.venv/bin/python -m unittest discover tests`.
 
+### Passage automatique (GitHub Actions)
+
+Le mardi et le vendredi, `.github/workflows/fiches.yml` lance `python -m pipeline.passage` :
+
+1. `extraction/jeu.py` prend le dernier jeu de l'ANSM, `extraction/utiles.py` les documents des substances suivies dont la version a changé (ANSM et EMA). La liste des excipients vient de la dernière publication d'Excipedia.
+2. Rien de nouveau : il s'arrête. Sinon, il lance la pipeline et ses contrôles.
+3. Des fiches changent : elles vont dans la branche `proposition-fiches`, et un ticket « fiches » donne le compte rendu et le lien pour accepter. `main` n'est jamais touché : rien n'est mis en ligne sans accord.
+
+- Un contrôle bloquant échoue, ou plus de 1 % des documents manquent : la tâche s'arrête, GitHub prévient par e-mail et rien n'est proposé.
+- Les documents (≈ 450 Mo) restent dans le cache de GitHub Actions. S'il est perdu, ils sont redemandés lentement (≈ 50 min).
+- Le code d'Excipedia utilisé est figé dans `fiches.yml` (`ref`) : le changer après une modification de ses lecteurs.
+- GitHub suspend les tâches planifiées d'un dépôt public resté 60 jours sans activité : les réactiver dans l'onglet Actions.
+
 ### Fiches automatiques, étape par étape
 
 ```sh

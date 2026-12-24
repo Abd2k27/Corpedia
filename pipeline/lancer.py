@@ -7,7 +7,7 @@ import importlib.util
 import os
 import sys
 
-from pipeline.chemins import PROPOSITION, RACINE
+from pipeline.chemins import PROPOSITION, RACINE, TRAVAIL, ecrire
 
 if __name__ == "__main__":
     maison = RACINE / "donnees" / "dagster"
@@ -27,7 +27,12 @@ if __name__ == "__main__":
 
     r = defs.resolve_job_def("tout").execute_in_process(instance=dg.DagsterInstance.get(), raise_on_error=False)
     print("\nContrôles")
-    for e in r.get_asset_check_evaluations():
+    controles = r.get_asset_check_evaluations()
+    if TRAVAIL.exists():  # pour le compte rendu du passage automatique
+        ecrire(TRAVAIL / "controles.json", [
+            {"nom": e.check_name, "ok": e.passed, "bloquant": e.severity == dg.AssetCheckSeverity.ERROR,
+             "detail": {k: v.value for k, v in e.metadata.items()}} for e in controles], indent=1, default=str)
+    for e in controles:
         print(" ", "ok      " if e.passed else "ERREUR  " if e.severity == dg.AssetCheckSeverity.ERROR else "À VOIR  ", e.check_name)
     if not r.success:
         sys.exit("\nLa pipeline s'est arrêtée : aucune proposition n'a été préparée.")

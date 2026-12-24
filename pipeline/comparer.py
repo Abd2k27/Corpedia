@@ -29,6 +29,8 @@ def differences(avant: dict, apres: dict) -> dict:
          "frequence": [(a[k], b[k]) for k in a if k in b and frequences(a[k]) != frequences(b[k])],
          "mots": [(a[k], b[k]) for k in a if k in b and a[k][2] != b[k][2]],
          "champs": sorted(k for k in (set(avant) | set(apres)) - {"effets"} if avant.get(k) != apres.get(k))}
+    x, y = ([nom for _, noms in f.get("ex") or [] for nom in noms] for f in (avant, apres))
+    r["excipients"] = [("retiré", n) for n in x if n not in y] + [("ajouté", n) for n in y if n not in x]
     return {k: v for k, v in r.items() if v}
 
 
@@ -63,5 +65,6 @@ def rapport(jeu: str, avant: dict, apres: dict, ecart: dict, gardees: dict, a_re
         l += [f"- retiré : {effet(e)}, {freq(e)}, zone {e[0]}" for e in d.get("retires", [])]
         l += [f"- fréquence : {effet(b)}, {freq(a)} → {freq(b)}" for a, b in d.get("frequence", [])]
         l += [f"- mots simples : {b[3]}, « {a[2]} » → « {b[2]} »" for a, b in d.get("mots", [])]
-        l += [f"- modifié : {CHAMPS.get(k, k)}" for k in d.get("champs", [])] + [""]
+        l += [f"- modifié : {CHAMPS.get(k, k)}" for k in d.get("champs", [])]
+        l += [f"  - {quoi} : {nom}" for quoi, nom in d.get("excipients", [])] + [""]
     return "\n".join(l)
