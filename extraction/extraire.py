@@ -105,6 +105,11 @@ def lignes(c):
         if o and re.match('[a-zéèàœ(]',l): o[-1]+=' '+l
         else: o.append(l)
     return o
+# une consigne n'est pas un effet : « Leur survenue impose l'arrêt immédiat… »
+CONSIGNE=re.compile(r"\bimpos\w+ l'arret|(?:doit|doivent|devra|pourra|peut) etre (?:definitivement )?(?:reintroduit|arrete)")
+PROSE=re.compile(VERBE.pattern.replace('chez les patients|',''))
+# phrase rédigée malgré les apparences : elle commence par un article ou parle de fréquence
+REDIGE=re.compile(r"^\W*(?:l[ea]s?|l'|ce|ceci|cela|ces|il|elle|lors|dans|une?|exceptionnellement|chez)\b|frequence|justifie|susceptible|devront|inclut\b|semble")
 class M:
     def __init__(s): s.o=None;s.f=None;s.hors=False;s.desc=False;s.fin=False;s.titres=[];s.e=[];s.cote=[];s.vu=0;s.src=''
     def effets(s,t,f=None):
@@ -117,7 +122,16 @@ class M:
             sans=re.sub(r'\([^()]*(?:\([^()]*\)[^()]*)*\)','',ph)
             m=re.match(r'(.*?)\s*[:–-]\s*([^:]*)$',ph)
             if m and freq(m.group(2).strip(' .')): ff=freq(m.group(2).strip(' .'))[0]; ph=m.group(1); sans=ph
-            if VERBE.search(norm(sans)) or len(max(couper(ph) or [''],key=len))>170: s.cote.append((s.o,entier)); continue
+            if CONSIGNE.search(norm(ph)):
+                m=re.match(r"(.{4,}?[a-zé)])\s+(?=(?:Leur|La|Cette) survenue impos)",ph) # point oublié entre l'effet et la consigne
+                s.cote.append((s.o,ph[m.end():] if m else entier))
+                if not m: continue
+                ph=sans=m[1]
+            # « bronchospasme (des cas ont été identifiés…) » : l'effet est gardé, la longue parenthèse va de côté
+            tenu=ff and not REDIGE.search(norm(sans))
+            if tenu and len(max(couper(ph) or [''],key=len))>170 and 70>=len(max(couper(sans) or [''],key=len)) and not VERBE.search(norm(sans)): s.cote.append((s.o,entier));ph=sans
+            # « acidose chez les patients présentant… » derrière une fréquence écrite : c'est un effet, avec sa condition
+            if (PROSE if tenu and (re.match(r'\W*[a-zéèàœ]',ph) or len(ph)<120) else VERBE).search(norm(sans)) or len(max(couper(ph) or [''],key=len))>170: s.cote.append((s.o,entier)); continue
             for x in couper(ph): s.e.append({'organe':s.o,'frequence':ff,'effet':x})
     def ligne(s,l):
         if s.fin: return
@@ -206,7 +220,7 @@ class M:
                     continue
                 for j,c in enumerate(r):
                     sous={fs[x] for x in range(j,j+c[0]['c']) if x in fs} # fréquence(s) au-dessus de cette case
-                    if len(sous)>1 and c[1] and c[0]['l'] and not organe(tx(c)): s.cote.append((s.o,'[fréquences ambiguës] '+tx(c)));continue
+                    if len(sous)>1 and c[1] and c[0]['l'] and not organe(tx(c)): s.cote.append((s.o,('' if CONSIGNE.search(norm(tx(c))) else '[fréquences ambiguës] ')+tx(c)));continue
                     if len(sous)==1 and (j in fs or c[1]):
                         if c[1] and c[0]['l'] and s.o:
                             s.f=min(sous)
@@ -307,7 +321,10 @@ def fichier(cis,docs):
 TOUTES=re.compile(r"frequences? (?:des effets indesirables |de ces effets |de survenue )?(?:ne peut|ne peuvent|n'est pas|est inconnue|sont inconnues|est indeterminee|sont referencees comme indeterminees)")
 def lire_blocs(o):
     k=M()
-    for g,x in o: k.ligne(x) if g=='l' else k.table(x)
+    for i,(g,x) in enumerate(o):
+        # la liste reprend après la description : un organe pas encore vu, suivi d'une fréquence
+        if g=='l' and k.desc and not k.fin and organe(x) and i+1<len(o) and o[i+1][0]=='l' and freq(o[i+1][1]) and organe(x) not in {e['organe'] for e in k.e}: k.desc=k.hors=False
+        k.ligne(x) if g=='l' else k.table(x)
     if k.e and all(e['frequence'] is None for e in k.e) and any(g=='l' and TOUTES.search(norm(x)) for g,x in o[:6]):
         for e in k.e: e['frequence']='indeterminee'
     return k

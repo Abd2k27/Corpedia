@@ -17,5 +17,5 @@ const resume={name:'resume',setup(b){b.onResolve({filter:/^#resume$/},()=>({path
 await build({entryPoints:[path.join(R,'site/src/app.js')],bundle:true,format:'iife',minify:true,plugins:[resume],define:{__MORCEAUX__:JSON.stringify(MORCEAUX),__FINS__:JSON.stringify(JSON.stringify(FINS))},outfile:path.join(D,'app.js'),logLevel:'warning'});
 fs.copyFileSync(path.join(R,'site/index.html'),path.join(D,'index.html'));
 // une fiche par médicament, chargée quand on la choisit
-fs.cpSync(path.join(R,'site/med'),path.join(D,'med'),{recursive:true});
+for(const d of['med','marques'])fs.cpSync(path.join(R,'site',d),path.join(D,d),{recursive:true});
 console.log('site construit dans dist/');

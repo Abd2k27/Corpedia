@@ -1,4 +1,4 @@
-import {creer,souplesse} from './scene.js';import EFF from './effets.json';import {D} from './medicaments.js';import INDEX from '../med/index.json';import R from '#resume';
+import {creer,souplesse} from './scene.js';import EFF from './effets.json';import {D} from './medicaments.js';import INDEX from '../med/index.json';import MARQUES from '../marques/index.json';import R from '#resume';
 import {PRECIS,F,Z,AUTRE,P,ORGANE,OUVRABLE} from './donnees.js';import {ORG,MAL,FAMILLES,AIDE,DIT,SERT} from './textes.js';
 const $=i=>document.getElementById(i),h=(t,p={},...k)=>{const e=document.createElement(t);for(const x in p)x=='on'?e.addEventListener('click',p[x]):x=='style'||!(x in e)?e.setAttribute(x,p[x]):e[x]=p[x];e.append(...k.flat().filter(x=>x!=null&&x!==''));return e};
 const pl=(n,s,p)=>n+' '+(n>1?p:s),BLEU='#1d63c4',calme=matchMedia('(prefers-reduced-motion: reduce)').matches,etroit=()=>innerWidth<900;
@@ -12,7 +12,9 @@ const nomGroupe=q=>P[q.k]||P[q.p]||q.p,nomPiece=q=>q.nom||nomGroupe(q);
 
 // --- fiches : la liste est connue tout de suite, le contenu arrive au choix ---
 for(const x of INDEX)D[x.cis]={...x,auto:1};
-const charger=async k=>{if(EFF[k])return;const r=await fetch('med/'+k+'.json');if(!r.ok)throw Error(r.status);const f=await r.json(),z={};for(const o of f.zones)z[o]=null;Object.assign(D[k],{actif:f.actif,ex:f.ex,note:f.note.flatMap(x=>[x,'']),corps:f.corps,sans:f.sans,usages:f.usages,soin:{z}});EFF[k]=f};
+// une marque, ses boîtes : chacune garde les informations de son propre document
+for(const m of MARQUES)for(const p of m.p)D[p.cis]={n:m.n,d:p.f+' '+p.dose,s:m.s,pour:m.pour,auto:1,marque:m,boite:p};
+const charger=async k=>{if(EFF[k])return;const r=await fetch((D[k].marque?'marques/':'med/')+k+'.json');if(!r.ok)throw Error(r.status);const f=await r.json(),z={};for(const o of f.zones)z[o]=null;Object.assign(D[k],{actif:f.actif,ex:f.ex,note:f.note.flatMap(x=>[x,'']),corps:f.corps,sans:f.sans,usages:f.usages,soin:{z}});EFF[k]=f};
 const ailleurs=e=>AUTRE[sexe].test(e[2]);
 const parZone=(max=niveau)=>{const m={};for(const e of EFF[med].effets)if(e[1]<=max&&!ailleurs(e))(m[e[0]]??=[]).push(e);return m};
 const haut=l=>Math.min(...l.map(e=>e[1]));
@@ -63,15 +65,22 @@ const versMed=(k,q)=>{question=q;zone=null;aller('medicaments/'+k)},lienMed=x=>l
 // --- page Médicaments ---
 function choisirZone(k){const suite=()=>{zone=k;rendre();const c=$('cm');c.scrollTop=0;if(etroit())scrollTo({top:0,behavior:calme?'auto':'smooth'});(c.querySelector('.retour')||c).focus({preventScroll:true})};k=='muscles'&&S&&!S.a('muscles')?avec([lotMuscles()],suite):suite()}
 const officiel=()=>EFF[med].src||`https://base-donnees-publique.medicaments.gouv.fr/medicament/${EFF[med].cis}/extrait`;
-const source=()=>{const m=D[med],f=EFF[med];return h('p',{className:'petit doux source'},(m.auto?(f.main?'Effets relevés à la main dans le document officiel ':'Fiche lue automatiquement dans le document officiel '):'Fiche écrite à la main d’après le document officiel ')+(f.src?'de l’Agence européenne des médicaments (EMA)':'de l’ANSM')+', pas encore relue par un pharmacien. '+(question=='effets'&&m.sans?'Les explications et les tableaux d’études n’y sont pas repris. ':''),h('a',{href:officiel(),target:'_blank',rel:'noopener'},'Lire le document complet'))};
+const source=()=>{const m=D[med],f=EFF[med];return h('p',{className:'petit doux source'},(m.auto?(f.main?'Effets relevés à la main dans le document officiel ':'Fiche lue automatiquement dans le document officiel '):'Fiche écrite à la main d’après le document officiel ')+(f.src?'de l’Agence européenne des médicaments (EMA)':'de l’ANSM')+(f.main?', pas encore relus':', pas encore relue')+' par un pharmacien. '+(question=='effets'&&m.sans?'Les explications et les tableaux d’études n’y sont pas repris. ':''),h('a',{href:officiel(),target:'_blank',rel:'noopener'},'Lire le document complet'))};
 const garde=()=>h('p',{className:'garde'},'Un effet possible n’est pas un effet certain. N’arrêtez jamais un traitement sans l’avis d’un médecin ou d’un pharmacien.');
 const autresPhrases=l=>l.length?h('details',{},h('summary',{},'Autres phrases du document'),l.map(x=>h('p',{className:'petit'},x[1]))):null;
 // regarder l'organe de la zone : l'ouvrir ici, ou aller le voir sur la page « Le corps »
 function regarder(){const o=zn(zone).o;if(!S||!o)return null;const g=Object.keys(ORG).find(k=>[ORG[k].z,...(ORG[k].zs||[])].includes(zone));return h('div',{className:'niv'},o.some(x=>OUVRABLE.includes(x))?curseur('Regarder à l’intérieur',S.ouvrir):null,g?h('button',{type:'button',className:'retour',style:'margin:0',on:()=>aller('corps/'+g)},'Explorer cet organe →'):null)}
-function medicament(){const m=D[med],c=$('cm'),autre=m.corps&&m.corps!=sexe;$('p-medicaments').classList.toggle('pres',!!zone);$('nom').textContent=m.n;$('dose').textContent=m.d+' · '+m.s;
+// le choix de la boîte : la forme, puis la dose. Les organes suivent, car chaque boîte a son document
+function boites(m){const e=$('boite'),s=e.querySelector('select');e.hidden=!m.marque;if(!m.marque)return;const g=new Map();for(const p of m.marque.p)g.set(p.f,[...(g.get(p.f)||[]),p]);
+ s.replaceChildren(...[...g].map(([f,l])=>h('optgroup',{label:f},l.map(p=>h('option',{value:p.cis},f+' · '+p.dose)))));s.value=med;s.onchange=()=>aller('medicaments/'+s.value)}
+const autresMarques=m=>{const l=m.marque&&MARQUES.filter(x=>x.atc==m.marque.atc&&x!=m.marque);return l?.length?h('details',{},h('summary',{},`${l.length} autres marques au ${m.s}`),h('p',{className:'petit doux'},'Chaque laboratoire écrit son propre document. Une liste plus longue ne veut pas dire un médicament plus dangereux.'),h('div',{className:'liste'},l.map(x=>ligne('',x.n,x.labo,()=>{zone=null;aller('medicaments/'+x.p[0].cis)})))):null};
+const sansLecture=()=>[h('h2',{},'Lecture impossible pour l’instant'),h('p',{},'Le document officiel de ce médicament n’a pas pu être lu de façon sûre. Plutôt que d’afficher les effets d’une autre marque, nous vous y renvoyons.'),h('p',{style:'margin-top:16px'},h('a',{className:'btn',href:officiel(),target:'_blank',rel:'noopener'},'Lire le document officiel'))];
+function medicament(){const m=D[med],c=$('cm'),autre=m.corps&&m.corps!=sexe;$('p-medicaments').classList.toggle('pres',!!zone);$('nom').textContent=m.n;$('dose').textContent=m.marque?`${m.s} · laboratoire ${m.marque.labo}`:m.d+' · '+m.s;boites(m);
  groupe('questions',[['soin','À quoi il sert ?','En bleu, les zones du corps visées.'],['effets','Que peut-il provoquer ?','Touchez un point pour voir les effets.'],['compo','Que contient-il ?','La substance qui soigne, et le reste.']],question,k=>{question=k;zone=null;rendre();$('cm').scrollTop=0});
- if(question=='soin')return c.replaceChildren(...quoiSoigne(m,autre),source());
- if(question=='compo')return c.replaceChildren(...composition(m),source());
+ const fin=[source(),autresMarques(m)].filter(Boolean);
+ if(EFF[med].vide&&question!='soin')return c.replaceChildren(...[...sansLecture(),autresMarques(m)].filter(Boolean));
+ if(question=='soin')return c.replaceChildren(...quoiSoigne(m,autre),...fin);
+ if(question=='compo')return c.replaceChildren(...composition(m),...fin);
  const tout=parZone(5),z=parZone(),f=rang('Quels effets afficher',[[2,'Les plus courants'],[5,'Tous']],niveau,k=>{niveau=k;rendre()});
  if(zone){const l=z[zone]||[],reste=(tout[zone]||[]).length-l.length,autres=EFF[med].effets.filter(e=>e[0]==zone&&ailleurs(e)).length;
   c.replaceChildren(retour('Tout le corps',()=>choisirZone(null)),h('h2',{},Z[zone].n),f,...[l.length?null:h('p',{className:'doux'},'Aucun effet courant dans cette zone.'),
@@ -81,7 +90,7 @@ function medicament(){const m=D[med],c=$('cm'),autre=m.corps&&m.corps!=sexe;$('p
    zone=='muscles'?h('p',{className:'petit doux',style:'margin-top:12px'},'Les muscles sont ouverts d’un côté pour laisser voir les os.'+(sexe=='femme'?' Sur le corps de la femme, ils vont du bassin aux chevilles.':'')):null,
    autresPhrases(EFF[med].cote.filter(x=>x[0]==zone)),regarder(),garde(),source()].filter(Boolean));return}
  const ks=Object.keys(z).sort((a,b)=>haut(z[a])-haut(z[b])||z[b].length-z[a].length),n=ks.reduce((s,k)=>s+z[k].length,0),t=Object.values(tout).flat().length,L=l=>h('div',{className:'liste'},l.map(k=>{const b=ligne(F[haut(z[k])].c,Z[k].n,pl(z[k].length,'effet','effets')+' · '+F[haut(z[k])].n.toLowerCase(),()=>choisirZone(k));b.onmouseenter=b.onfocus=()=>vu(k);b.onmouseleave=b.onblur=()=>vu(null);return b}));
- c.replaceChildren(...[h('h2',{},n?pl(n,'effet possible','effets possibles'):'Aucun effet courant'),h('p',{className:'doux'},niveau<5&&t>n?`Et ${pl(t-n,'autre, plus rare ou sans chiffre','autres, plus rares ou sans chiffre')}. Certains peuvent être graves.`:'Du plus courant au plus rare.'),f,L(ks),m.auto?autresPhrases(EFF[med].cote.filter(x=>!x[0]||!tout[x[0]])):null,garde(),source()].filter(Boolean))}
+ c.replaceChildren(...[h('h2',{},n?pl(n,'effet possible','effets possibles'):'Aucun effet courant'),h('p',{className:'doux'},niveau<5&&t>n?`Et ${pl(t-n,'autre, plus rare ou sans chiffre','autres, plus rares ou sans chiffre')}. Certains peuvent être graves.`:'Du plus courant au plus rare.'),f,L(ks),m.auto?autresPhrases(EFF[med].cote.filter(x=>!x[0]||!tout[x[0]])):null,garde(),...fin].filter(Boolean))}
 function quoiSoigne(m,autre){const z=m.soin.z,puces=l=>h('ul',{className:'puces'},l.map(x=>h('li',{},x))),d=zone&&z[zone];
  if(zone)return[retour('Tout le corps',()=>choisirZone(null)),h('h2',{},Z[zone].n),...(d?[h('p',{style:'font-weight:500'},d[0]+'.'),h('p',{},d[1]),niv('Utilisé pour',puces(d[2]))]:[niv('Selon le document officiel',puces(m.usages))]),regarder()].filter(Boolean);
  const ks=Object.keys(soin());
@@ -133,9 +142,12 @@ addEventListener('scroll',()=>{if(page!='accueil')return;const e=$('p-accueil').
 
 // recherche d'un médicament ou d'une maladie : la liste entière s'ouvre au clic, puis se réduit
 // chaque liste : [groupe, nom, précision, texte où chercher, ce que fait le choix]
-const LISTES={med:R.map(x=>['',x.n,x.pour,x.n+' '+x.s+' '+x.pour,()=>versMed(x.k,'effets')]),
+const SYN={'Liquide à boire':'sirop suspension solution buvable','Poudre à dissoudre':'sachet','Comprimé à dissoudre':'effervescent','Comprimé à fondre':'orodispersible lyophilisat','Perfusion':'injectable'},texte=p=>simple(p.f+' '+(SYN[p.f.split(' (')[0]]||'')+' '+p.dose+' '+p.dose.replace(' ','')+' '+(p.dose=='1 g'?'1000 mg 1000mg':''));
+// « doliprane sirop » ouvre la boîte qui ressemble le plus à ce qui a été tapé
+const boiteDe=(m,q)=>m.p.map(p=>{const t=' '+texte(p);return[q.filter(w=>t.includes(' '+w)).length,p]}).reduce((a,b)=>b[0]>a[0]?b:a)[1];
+const LISTES={med:[...R.filter(x=>!D[x.k].marque).map(x=>['',x.n,x.pour,x.n+' '+x.s+' '+x.pour,()=>versMed(x.k,'effets')]),...MARQUES.map(m=>['',m.n,m.s+' · '+m.pour.toLowerCase(),[m.n,m.s,m.pour,m.labo,...m.p.map(texte)].join(' '),q=>versMed(boiteDe(m,q).cis,'effets')])].sort((a,b)=>a[1].localeCompare(b[1],'fr')),
  mal:FAMILLES.flatMap(([f,t])=>Object.keys(MAL).filter(k=>MAL[k].fam==f).sort((a,b)=>MAL[a].c.localeCompare(MAL[b].c,'fr')).map(k=>[t,MAL[k].c,'',[k,MAL[k].n,MAL[k].c,t,...MAL[k].o.map(o=>ORGANE[o])].join(' '),()=>aller('maladies/'+k),k]))};
-for(const c of document.querySelectorAll('[data-champ]')){const i=c.querySelector('input'),l=c.querySelector('ul'),fermerListe=()=>{l.hidden=true},maj=()=>{const q=mots(i.value),r=LISTES[c.dataset.champ].filter(x=>{const m=' '+simple(x[3]);return q.every(w=>m.includes(' '+w))});l.hidden=false;l.scrollTop=0;l.replaceChildren(...(r.length?r.flatMap((x,j)=>[x[0]&&x[0]!=r[j-1]?.[0]?h('li',{className:'theme'},x[0]):null,h('li',{},h('button',{type:'button',...(x[5]&&x[5]==mal?{'aria-current':'true'}:{}),on:()=>{i.value='';fermerListe();x[4]()}},h('span',{},x[1]),x[2]?h('small',{},x[2]):null))]).filter(Boolean):[h('li',{className:'rien',role:'status'},'Rien de ce nom pour l’instant.')]))};
+for(const c of document.querySelectorAll('[data-champ]')){const i=c.querySelector('input'),l=c.querySelector('ul'),fermerListe=()=>{l.hidden=true},maj=()=>{const q=mots(i.value),r=LISTES[c.dataset.champ].filter(x=>{const m=' '+simple(x[3]);return q.every(w=>m.includes(' '+w))});if(q.length&&c.dataset.champ=='med'){const rg=x=>(' '+simple(x[1])).startsWith(' '+q[0])?0:1;r.sort((a,b)=>rg(a)-rg(b))}l.hidden=false;l.scrollTop=0;l.replaceChildren(...(r.length?r.flatMap((x,j)=>[x[0]&&x[0]!=r[j-1]?.[0]?h('li',{className:'theme'},x[0]):null,h('li',{},h('button',{type:'button',...(x[5]&&x[5]==mal?{'aria-current':'true'}:{}),on:()=>{i.value='';fermerListe();x[4](q)}},h('span',{},x[1]),x[2]?h('small',{},x[2]):null))]).filter(Boolean):[h('li',{className:'rien',role:'status'},'Rien de ce nom pour l’instant.')]))};
  // sur téléphone, la liste s'arrête au-dessus du clavier et du bandeau : on peut toujours atteindre la dernière ligne
  const v=visualViewport,tenir=()=>{if(l.hidden)return;l.style.maxHeight=etroit()&&page!='accueil'?Math.max(130,Math.min(300,Math.min(v.offsetTop+v.height,$('essai').getBoundingClientRect().top)-l.getBoundingClientRect().top-10))+'px':''};
  for(const n of['resize','scroll'])v.addEventListener(n,tenir);addEventListener('scroll',tenir,{passive:true});

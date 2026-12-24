@@ -85,7 +85,9 @@ def fiche(m,D,U,ex,act,notoires):
     eff.sort(key=lambda x:x[1]);u=usages(c)
     if len(eff)<5 or len({e[0] for e in eff})<3: err.append('trop peu d’effets lus')
     cote=[x for x in cote if not any(mots.N(x[1]).startswith(mots.N(d)) for d in COR.get(c,{}).get('retire_cote',[]))]
-    if len(cote)>.35*len(eff): err.append(f'{len(cote)} phrases non rangées pour {len(eff)} effets')
+    # une consigne (« Leur survenue impose l'arrêt… ») ou l'explication d'un effet déjà rangé n'est pas un effet perdu
+    perdues=[x for x in cote if not X.CONSIGNE.search(X.norm(x[1])) and not any(x[0]==e[0] and mots.N(x[1]).startswith(mots.N(e[3])+' (') for e in eff)]
+    if len(perdues)>.35*len(eff): err.append(f'{len(perdues)} phrases non rangées pour {len(eff)} effets')
     if not u: err.append('indications introuvables')
     if not act[c]: err.append('substance active introuvable')
     elif not meme(m['substance'],act[c]): err.append('autre substance : '+', '.join(a for a,_ in act[c]))
@@ -101,8 +103,8 @@ def fiche(m,D,U,ex,act,notoires):
     note=sorted({l for v in parts.values() for l in v if mots.N(l) in map(mots.N,notoires[c])})
     return err,{'cis':c,'atc':m['atc'],'n':(d[1] if d else m['nom']).strip(' ,'),'d':d[2] if d else '','s':m['substance'],'pour':pour,'zones':[x for x in z.split(',') if x],**({'corps':corps} if corps else {}),
       'usages':u,**({'main':1} if 'effets' in COR.get(c,{}) else {}),**({} if c in DANS_EXCIPEDIA else {'horsex':1}),**({} if c in L.docs else {'src':ema.index()[c][1]}),'actif':act[c],'ex':[[k,v] for k,v in parts.items()],'note':note,'effets':eff,'cote':cote,'sans':sans,'simples':simples}
-if __name__=='__main__':
-    SORTIE=Path(sys.argv[2]) if len(sys.argv)>2 else None;lot=json.load(open((SORTIE or X.S)/'lot.json'));D=mots.Dico();cis={c for m in lot for c,_ in m['candidats']}
+def preparer(cis):
+    """ce qui ne vient pas des documents : mots simples, usages en bref, excipients, substances actives, excipients à signaler"""
     U={a:(z,p,h) for a,z,p,h in(((l.rstrip('\n')+'|').split('|')[:4] for l in open(X.S/'usages.txt') if l[0]!='#'))}
     ex=defaultdict(list);act=defaultdict(list)
     for c,p,l,t in duckdb.execute(f"select cis,partie,libelle,trace from '{X.R}/data/publication/excipients.parquet' order by cis,ordre").fetchall():
@@ -126,6 +128,10 @@ if __name__=='__main__':
     for (c,*_),d in comp.items():
         a,f=d.get('Substance active'),d.get('Fraction active')
         if a or f: act[c].append((a,f))
+    return mots.Dico(),U,ex,act,notoires
+if __name__=='__main__':
+    SORTIE=Path(sys.argv[2]) if len(sys.argv)>2 else None;lot=json.load(open((SORTIE or X.S)/'lot.json'));cis={c for m in lot for c,_ in m['candidats']}
+    D,U,ex,act,notoires=preparer(cis)
     S=SORTIE/'med' if SORTIE else X.S.parent/'site/med';shutil.rmtree(S,ignore_errors=True);S.mkdir();index=[];ecart=[];refus=[];n=simp=0
     for m in lot:
         for c,nom in m['candidats']:

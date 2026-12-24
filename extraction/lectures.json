@@ -1,0 +1,26 @@
+{
+ "_": "Rubriques 4.8 lues à la main, document sous les yeux. Une lecture sert à tous les produits dont la rubrique a le même texte (empreinte « effets » de empreintes.py). À relire par un pharmacien.",
+ "paracétamol, rédaction ancienne": {
+  "textes": ["0a9eea5235bf", "43e4a7d51347", "8176bea5c2af", "e9f98441dc32"],
+  "phrases": [["sang", "Très exceptionnelles : thrombopénie, leucopénie et neutropénie."]],
+  "effets": [
+   ["immunite", "rare", "réactions d’hypersensibilité à type de choc anaphylactique"], ["immunite", "rare", "œdème de Quincke"],
+   ["peau", "rare", "érythème"], ["peau", "rare", "urticaire"], ["peau", "rare", "rash cutané"], ["peau", "tres rare", "effets indésirables cutanés graves"], ["peau", "indeterminee", "érythème pigmenté fixe"],
+   ["sang", "indeterminee", "thrombopénie"], ["sang", "indeterminee", "leucopénie"], ["sang", "indeterminee", "neutropénie"], ["sang", "indeterminee", "agranulocytose"], ["sang", "indeterminee", "anémie hémolytique chez les patients présentant un déficit en glucose-6-phosphate-déshydrogénase"],
+   ["foie", "indeterminee", "augmentation des transaminases"], ["foie", "indeterminee", "atteinte hépatique cytolytique"], ["foie", "indeterminee", "hépatite aiguë"], ["foie", "indeterminee", "hépatite massive en particulier lors d’une utilisation dans une situation à risque"],
+   ["poumons", "indeterminee", "bronchospasme"], ["metabolisme", "indeterminee", "acidose métabolique à trou anionique élevé"]]
+ },
+ "paracétamol, rédaction ancienne, suppositoire": {
+  "textes": ["95186119ac75", "99c32ea6b1f3", "da749ceb807c"], "comme": "paracétamol, rédaction ancienne",
+  "effets": [["digestif", "indeterminee", "irritation rectale et anale"]]
+ },
+ "paracétamol, rédaction récente": {
+  "textes": ["660f7af779e2", "69c05fdc818c", "c26b903f30b9"],
+  "effets": [
+   ["sang", "tres rare", "thrombopénie"], ["sang", "tres rare", "leucopénie"], ["sang", "tres rare", "neutropénie"],
+   ["immunite", "rare", "réactions d'hypersensibilité"], ["immunite", "indeterminee", "réaction anaphylactique (incluant l’hypotension)"], ["immunite", "indeterminee", "choc anaphylactique"], ["immunite", "indeterminee", "angiœdème (œdème de Quincke)"],
+   ["poumons", "indeterminee", "bronchospasme"], ["metabolisme", "indeterminee", "acidose pyroglutamique chez les patients présentant des facteurs prédisposant à la déplétion du glutathion"], ["metabolisme", "indeterminee", "acidose métabolique à trou anionique élevé"],
+   ["digestif", "indeterminee", "diarrhées"], ["digestif", "indeterminee", "douleurs abdominales"], ["foie", "indeterminee", "enzymes hépatiques augmentées"],
+   ["peau", "rare", "érythème"], ["peau", "rare", "urticaire"], ["peau", "rare", "rash cutané"], ["peau", "rare", "purpura"], ["peau", "tres rare", "réactions cutanées graves"], ["peau", "indeterminee", "érythème pigmenté fixe"]]
+ }
+}

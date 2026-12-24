@@ -805,3 +805,17 @@ oedeme facial|Visage gonflé
 oedeme genital|Organes génitaux gonflés
 oedeme labial|Lèvres gonflées
 oedeme papillaire|Nerf de l’œil gonflé
+acidose metabolique a trou anionique eleve ; acidose metabolique a trou anionique ; acidose metabolique a trou anionique eleve (amtae)|Trop d’acide dans le sang, une urgence
+acidose metabolique a trou anionique eleve due a une acidose pyroglutamique|Trop d’acide dans le sang, une urgence
+acidose pyroglutamique chez les patients presentant des facteurs predisposant a la depletion du glutathion ; acidose pyroglutamique|Trop d’acide dans le sang, chez des personnes fragiles
+effets indesirables cutanes graves|Réactions graves de la peau
+anemie hemolytique chez les patients presentant un deficit en glucose-6-phosphate-deshydrogenase|Globules rouges détruits trop vite, chez les personnes ayant un déficit en G6PD
+atteinte hepatique cytolytique|Cellules du foie abîmées
+hepatite massive en particulier lors d'une utilisation dans une situation a risque|Inflammation massive du foie, surtout en situation à risque
+leucopenie et neutropenie|Baisse des globules blancs
+irritation rectale et anale|Irritation de l’anus et du rectum
+sensation de brulure pharyngee|Gorge qui brûle
+hepatotoxicite|Foie abîmé par le médicament
+elevation des transaminases hepatiques ; augmentation des taux de transaminases hepatiques ; taux accrus des transaminases hepatiques ; elevation des taux de transaminases hepatiques|Signe de souffrance du foie dans le sang
+sudation|Transpiration
+lesions hepatiques|Foie abîmé
