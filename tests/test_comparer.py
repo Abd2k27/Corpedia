@@ -24,6 +24,11 @@ class Protection(unittest.TestCase):
         self.assertEqual(f, self.publiees)
         self.assertEqual(list(g), ["1"])
 
+    def test_pdf_de_l_ema_redate_sans_changement(self):
+        n = {"1": fiche("A", "X1", TOUX)}
+        for maintenant, gardee in (("ema 2026-12-21 aa", False), ("ema 2026-12-21 bb", True)):
+            self.assertEqual("1" in proteger(n, self.publiees, {"1"}, {"1": "ema 2026-03-12 aa"}, {"1": maintenant})[1], gardee)
+
     def test_document_disparu_ou_jamais_note(self):
         for avant, maintenant in (({"1": "a"}, {}), ({}, {"1": "a"})):
             self.assertIn("1", proteger({}, self.publiees, {"1"}, avant, maintenant)[1])

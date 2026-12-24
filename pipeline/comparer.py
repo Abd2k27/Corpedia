@@ -5,6 +5,13 @@ CHAMPS = {"n": "nom", "d": "dose", "s": "substance", "pour": "usage en bref", "z
           "cote": "phrases mises de côté", "src": "adresse du document"}
 
 
+def meme_document(a: str | None, b: str | None) -> bool:
+    """Deux empreintes du même contenu. L'EMA change parfois la date d'un PDF sans rien y changer : seul le contenu compte."""
+    if a and b and a.startswith("ema ") and b.startswith("ema "):
+        return a.split()[-1] == b.split()[-1]
+    return a is not None and a == b
+
+
 def proteger(neuves: dict, publiees: dict, corrigees: set, avant: dict, maintenant: dict) -> tuple[dict, dict]:
     """(fiches, gardées). Une fiche corrigée à la main dont le document a changé garde sa version publiée.
 
@@ -12,7 +19,7 @@ def proteger(neuves: dict, publiees: dict, corrigees: set, avant: dict, maintena
     L'ancienne fiche remplace aussi celle qu'un autre médicament de la même substance aurait prise à sa place.
     """
     gardees = {c: {"nom": publiees[c]["n"], "avant": avant.get(c), "maintenant": maintenant.get(c)}
-               for c in sorted(corrigees & set(publiees)) if maintenant.get(c) is None or maintenant[c] != avant.get(c)}
+               for c in sorted(corrigees & set(publiees)) if not meme_document(avant.get(c), maintenant.get(c))}
     substances = {publiees[c]["atc"] for c in gardees}
     fiches = {c: f for c, f in neuves.items() if f["atc"] not in substances}
     return fiches | {c: publiees[c] for c in gardees}, gardees

@@ -14,7 +14,7 @@ import dagster as dg
 
 from extraction import jeu
 from pipeline import chemins as C
-from pipeline.comparer import comparer, proteger, rapport
+from pipeline.comparer import comparer, meme_document, proteger, rapport
 
 
 def script(contexte, nom: str, *arguments) -> str:
@@ -133,7 +133,7 @@ def proposition(context: dg.AssetExecutionContext) -> dg.MaterializeResult:
     """Ce qui changerait sur le site, avec un compte rendu à lire. Rien n'est publié."""
     avant, apres, gardees = C.fiches(C.PUBLIE), C.fiches(C.TRAVAIL / "med"), C.lire(C.TRAVAIL / "gardees.json")
     vieilles, neuves, main = C.lire(C.EMPREINTES), C.lire(C.TRAVAIL / "empreintes.json"), C.ecrites_main()
-    a_relire = {c: nom for c, nom in main.items() if neuves.get(c) != vieilles.get(c)}
+    a_relire = {c: nom for c, nom in main.items() if not meme_document(vieilles.get(c), neuves.get(c))}
     ecart = comparer(avant, apres)
     texte = rapport(C.lire(C.TRAVAIL / "jeu.json"), avant, apres, ecart, gardees, a_relire)
     shutil.rmtree(C.PROPOSITION, ignore_errors=True)
