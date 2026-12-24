@@ -62,7 +62,7 @@ npm run pipeline:voir      # le tableau de bord, sur http://127.0.0.1:3000
 
 - Elle ne publie rien et ne télécharge rien : elle lit le jeu ANSM le plus récent et les documents déjà présents, dans le dossier Excipedia à côté (ou variable `EXCIPEDIA`) et dans `donnees/`.
 - Pour l'alimenter avant de la lancer : `.venv/bin/python extraction/jeu.py ../Excipedia` (dernier jeu paru sur data.gouv.fr, environ 20 Mo), puis `.venv/bin/python extraction/telecharger.py ../Excipedia modifies` (documents dont la version a changé ; ajouter `compter` pour seulement les compter).
-- **Fiche corrigée à la main dont le document a changé** : l'ancienne fiche reste, et le compte rendu la signale à chaque passage. `extraction/empreintes.json` retient le document sur lequel repose chaque fiche. Une fois la correction refaite, y écrire la nouvelle empreinte, donnée par le compte rendu.
+- **Fiche corrigée à la main dont le document a changé** : l'ancienne fiche reste, et le compte rendu la signale à chaque passage. Seules comptent les rubriques que la fiche utilise : usages (4.1), effets (4.8), composition (6.1). `extraction/empreintes.json` retient le document et les rubriques sur lesquels repose chaque fiche ; le refaire si `extraction/pdf.py` ou `extraction/empreintes.py` change. Une fois la correction refaite, y écrire la nouvelle empreinte, donnée par le compte rendu.
 - Trois contrôles arrêtent tout s'ils échouent : `corrections_appliquees`, `listes_a_la_main`, `pdf_contre_html`. Deux avertissent : `second_lecteur` (désaccords absents de `extraction/ecarts-connus.json`) et `aucune_fiche_perdue`.
 - Tests : `.venv/bin/python -m unittest discover tests`.
 

@@ -5,17 +5,36 @@ CHAMPS = {"n": "nom", "d": "dose", "s": "substance", "pour": "usage en bref", "z
           "cote": "phrases mises de côté", "src": "adresse du document"}
 
 
+def rubriques(empreinte: str | None) -> dict[str, str]:
+    """« ansm 12ab ; usages 34cd ; effets 56ef ; composition 78ab » → {"usages": "34cd", …}. Vide si elles ne sont pas notées."""
+    return dict(x.split(" ", 1) for x in (empreinte or "").split(" ; ")[1:])
+
+
 def meme_document(a: str | None, b: str | None) -> bool:
-    """Deux empreintes du même contenu. L'EMA change parfois la date d'un PDF sans rien y changer : seul le contenu compte."""
-    if a and b and a.startswith("ema ") and b.startswith("ema "):
-        return a.split()[-1] == b.split()[-1]
-    return a is not None and a == b
+    """Rien n'a changé dans ce que la fiche utilise : usages, effets, composition. Le reste du document ne compte pas.
+
+    Si les rubriques ne sont pas notées des deux côtés, c'est le document entier qui compte, sauf la date de l'EMA,
+    qui change parfois sans que le PDF change.
+    """
+    if not a or not b:
+        return False
+    if rubriques(a) and rubriques(b):
+        return rubriques(a) == rubriques(b)
+    a, b = (x.split(" ; ")[0] for x in (a, b))
+    return a.split()[-1] == b.split()[-1] if a.startswith("ema ") and b.startswith("ema ") else a == b
+
+
+def ce_qui_change(a: str | None, b: str | None) -> str:
+    if not b:
+        return "document introuvable"
+    x, y = rubriques(a), rubriques(b)
+    return "a changé : " + ", ".join(k for k in y if x.get(k) != y[k]) if x and y else "a changé, rubrique inconnue"
 
 
 def proteger(neuves: dict, publiees: dict, corrigees: set, avant: dict, maintenant: dict) -> tuple[dict, dict]:
     """(fiches, gardées). Une fiche corrigée à la main dont le document a changé garde sa version publiée.
 
-    La correction a été faite document sous les yeux : sur un autre document, elle peut être fausse.
+    La correction a été faite document sous les yeux : sur un autre texte, elle peut être fausse.
     L'ancienne fiche remplace aussi celle qu'un autre médicament de la même substance aurait prise à sa place.
     """
     gardees = {c: {"nom": publiees[c]["n"], "avant": avant.get(c), "maintenant": maintenant.get(c)}
@@ -55,10 +74,10 @@ def rapport(jeu: str, avant: dict, apres: dict, ecart: dict, gardees: dict, a_re
         return "\n".join(l + ["**Rien ne change** par rapport au site.", ""])
     if gardees:
         l += ["## À revoir : fiches corrigées à la main", "",
-              "Leur document officiel a changé. L'ancienne fiche reste en place tant que la correction n'a pas été refaite.", ""]
-        l += [f"- **{g['nom']}** ({c}) : {g['avant']} → {g['maintenant'] or 'document introuvable'}" for c, g in gardees.items()] + [""]
+              "Leur document officiel a changé dans une rubrique que la fiche utilise. L'ancienne fiche reste en place tant que la correction n'a pas été refaite.", ""]
+        l += [f"- **{g['nom']}** ({c}) : {ce_qui_change(g['avant'], g['maintenant'])}. Nouvelle empreinte : `{g['maintenant']}`" for c, g in gardees.items()] + [""]
     if a_relire:
-        l += ["## À revoir : fiches écrites à la main", "", "Leur document officiel a changé. La pipeline ne touche pas à ces fiches.", ""]
+        l += ["## À revoir : fiches écrites à la main", "", "Leur document officiel a changé dans une rubrique que la fiche utilise. La pipeline ne touche pas à ces fiches.", ""]
         l += [f"- **{nom}** ({c})" for c, nom in a_relire.items()] + [""]
     if ecart["disparues"]:
         l += ["## Fiches qui disparaissent", ""] + [f"- **{avant[c]['n']}** ({c})" for c in ecart["disparues"]] + [""]

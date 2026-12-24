@@ -1,7 +1,7 @@
 """python -m unittest discover tests"""
 import unittest
 
-from pipeline.comparer import comparer, proteger, rapport
+from pipeline.comparer import ce_qui_change, comparer, meme_document, proteger, rapport
 
 
 def fiche(nom, atc, *effets, **autres):
@@ -28,6 +28,19 @@ class Protection(unittest.TestCase):
         n = {"1": fiche("A", "X1", TOUX)}
         for maintenant, gardee in (("ema 2026-12-21 aa", False), ("ema 2026-12-21 bb", True)):
             self.assertEqual("1" in proteger(n, self.publiees, {"1"}, {"1": "ema 2026-03-12 aa"}, {"1": maintenant})[1], gardee)
+
+    def test_seules_les_rubriques_utilisees_comptent(self):
+        avant = "ansm aa ; usages 1 ; effets 2 ; composition 3"
+        self.assertTrue(meme_document(avant, "ansm bb ; usages 1 ; effets 2 ; composition 3"))
+        self.assertFalse(meme_document(avant, "ansm bb ; usages 1 ; effets 9 ; composition 3"))
+        self.assertEqual(ce_qui_change(avant, "ansm bb ; usages 1 ; effets 9 ; composition 3"), "a changé : effets")
+
+    def test_rubriques_introuvables_tout_le_document_compte(self):
+        avant = "ansm aa ; usages 1 ; effets 2 ; composition 3"
+        self.assertFalse(meme_document(avant, "ansm bb"))
+        self.assertTrue(meme_document(avant, "ansm aa"))
+        self.assertFalse(meme_document(avant, "ansm, version annoncée pas encore téléchargée bb"))
+        self.assertFalse(meme_document(None, None))
 
     def test_document_disparu_ou_jamais_note(self):
         for avant, maintenant in (({"1": "a"}, {}), ({}, {"1": "a"})):
