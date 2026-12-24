@@ -1,5 +1,6 @@
 duckdb
 dagster
+dagster-webserver
 requests
 pypdfium2
 pdfplumber

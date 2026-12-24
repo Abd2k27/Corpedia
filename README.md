@@ -25,6 +25,7 @@ Puis ouvrir http://localhost:4192
 | `corps/` | les corps allégés (`homme.bin`, `muscles.bin`, `femme.bin`, `musclesf.bin`) et la liste des modèles d'origine (`modeles-*.txt`) |
 | `outils/` | allègement des modèles, traduction des effets en mots simples, construction du site |
 | `extraction/` | lecture des effets indésirables dans les documents officiels |
+| `pipeline/` | la même lecture enchaînée par Dagster, avec ses contrôles |
 
 Refaire le corps : `npm run modeles` (télécharge environ 400 Mo), puis `npm run corps`. Les jambes de la femme se téléchargent à la main, car le site bloque les scripts : prendre `final-stl.zip` (92 Mo) sur [la page de l'université de Denver](https://digitalcommons.du.edu/visiblehuman/1) et l'extraire dans `corps/denver/stl/`. Le rangement de chaque pièce dans un organe est dans `outils/pieces.mjs`. Les noms français des pièces sont dans `outils/noms.mjs` : ils sont traduits de l'anglais et pas encore relus.
 
@@ -49,7 +50,22 @@ npm run effets
 
 Règle : ce qui n'est pas compris est mis « de côté », jamais deviné.
 
-### Fiches automatiques
+### Pipeline (Dagster)
+
+```sh
+npm run pipeline           # refait toutes les fiches, les contrôle, écrit donnees/proposition/rapport.md (environ 1 min 20)
+npm run pipeline:accepter  # après lecture du compte rendu : remplace les fiches sur l'ordinateur
+npm run pipeline:voir      # le tableau de bord, sur http://127.0.0.1:3000
+```
+
+`jeu_officiel` → `documents_choisis` → `fiches_neuves` → `fiches_protegees` → contrôles → `proposition`
+
+- Elle ne publie rien et ne télécharge rien : elle lit le jeu ANSM le plus récent et les documents déjà présents (dossier Excipedia à côté, ou variable `EXCIPEDIA`).
+- **Fiche corrigée à la main dont le document a changé** : l'ancienne fiche reste, et le compte rendu la signale à chaque passage. `extraction/empreintes.json` retient le document sur lequel repose chaque fiche. Une fois la correction refaite, y écrire la nouvelle empreinte, donnée par le compte rendu.
+- Trois contrôles arrêtent tout s'ils échouent : `corrections_appliquees`, `listes_a_la_main`, `pdf_contre_html`. Deux avertissent : `second_lecteur` (désaccords absents de `extraction/ecarts-connus.json`) et `aucune_fiche_perdue`.
+- Tests : `.venv/bin/python -m unittest discover tests`.
+
+### Fiches automatiques, étape par étape
 
 ```sh
 PY=.venv/bin/python

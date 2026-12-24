@@ -1,7 +1,8 @@
 # Fabrique une fiche par médicament de lot.json : site/med/<cis>.json, et la liste site/med/index.json.
-# Usage : python extraction/fiches.py <dossier Excipedia>
+# Usage : python extraction/fiches.py <dossier Excipedia> [dossier de sortie] : avec un dossier, lit son lot.json et écrit dans son med/
 # Une fiche qui ne passe pas les contrôles n'est pas écrite : on essaie le document suivant de la même substance.
-import json,re,shutil,duckdb
+import json,re,shutil,sys,duckdb
+from pathlib import Path
 from html import unescape
 from collections import Counter,defaultdict
 import ema,lot as L,extraire as X,mots
@@ -101,7 +102,7 @@ def fiche(m,D,U,ex,act,notoires):
     return err,{'cis':c,'atc':m['atc'],'n':(d[1] if d else m['nom']).strip(' ,'),'d':d[2] if d else '','s':m['substance'],'pour':pour,'zones':[x for x in z.split(',') if x],**({'corps':corps} if corps else {}),
       'usages':u,**({'main':1} if 'effets' in COR.get(c,{}) else {}),**({} if c in DANS_EXCIPEDIA else {'horsex':1}),**({} if c in L.docs else {'src':ema.index()[c][1]}),'actif':act[c],'ex':[[k,v] for k,v in parts.items()],'note':note,'effets':eff,'cote':cote,'sans':sans,'simples':simples}
 if __name__=='__main__':
-    lot=json.load(open(X.S/'lot.json'));D=mots.Dico();cis={c for m in lot for c,_ in m['candidats']}
+    SORTIE=Path(sys.argv[2]) if len(sys.argv)>2 else None;lot=json.load(open((SORTIE or X.S)/'lot.json'));D=mots.Dico();cis={c for m in lot for c,_ in m['candidats']}
     U={a:(z,p,h) for a,z,p,h in(((l.rstrip('\n')+'|').split('|')[:4] for l in open(X.S/'usages.txt') if l[0]!='#'))}
     ex=defaultdict(list);act=defaultdict(list)
     for c,p,l,t in duckdb.execute(f"select cis,partie,libelle,trace from '{X.R}/data/publication/excipients.parquet' order by cis,ordre").fetchall():
@@ -125,7 +126,7 @@ if __name__=='__main__':
     for (c,*_),d in comp.items():
         a,f=d.get('Substance active'),d.get('Fraction active')
         if a or f: act[c].append((a,f))
-    S=X.S.parent/'site/med';shutil.rmtree(S,ignore_errors=True);S.mkdir();index=[];ecart=[];refus=[];n=simp=0
+    S=SORTIE/'med' if SORTIE else X.S.parent/'site/med';shutil.rmtree(S,ignore_errors=True);S.mkdir();index=[];ecart=[];refus=[];n=simp=0
     for m in lot:
         for c,nom in m['candidats']:
             err,f=fiche({**m,'cis':c,'nom':nom},D,U,ex,act,notoires)

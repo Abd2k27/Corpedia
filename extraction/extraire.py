@@ -5,7 +5,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 R=Path(sys.argv[1]);S=Path(__file__).parent;sys.path.insert(0,str(R))
 from excipedia.parsing import decoder_rcp
-E=R/'data/brut/ansm/2026-12-02_49790f11/extrait'
+E=max((R/'data/brut/ansm').glob('*/extrait'),key=lambda p:p.parent.name) # le jeu officiel le plus récent
 def norm(t):
     t=unicodedata.normalize('NFD',t.lower().replace('œ','oe').replace('’',"'"));return ' '.join(''.join(c for c in t if not unicodedata.combining(c)).replace('‑','-').split())
 def c1(t): return re.sub('[\x80-\x9f]',lambda m:m.group().encode('latin1').decode('cp1252','ignore'),t)

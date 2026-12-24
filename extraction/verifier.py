@@ -1,5 +1,6 @@
 # Contrôle croisé : relit la rubrique 4.8 avec un second lecteur, écrit à part, et compare la fréquence de chaque effet de site/med/.
-# Usage : python extraction/verifier.py <dossier Excipedia>. Quand une même case donne plusieurs fréquences, ce lecteur peut se tromper : regarder la source.
+# Usage : python extraction/verifier.py <dossier Excipedia> [dossier] : avec un dossier, relit son med/ et y écrit verifier.json (sans les fiches de gardees.json).
+# Quand une même case donne plusieurs fréquences, ce lecteur peut se tromper : regarder la source.
 # lecture indépendante des tableaux : grille avec fusions ; fréquence = colonne (titre) ou ligne ou dernier titre ; sinon texte à plat
 import sys,json,re,glob;
 import fiches as Fi,mots
@@ -63,17 +64,20 @@ def occ(html):
                 if cel[j][1]:out.append((cel[j][0],col.get(j,r if r is not None else lig if lig is not None else cur)))
     return [(Z(a),b) for a,b in out]
 if __name__=='__main__':
-    G=B=E=0
-    for p in sorted(glob.glob('site/med/[0-9]*.json')):
+    G=B=E=0;S=Fi.Path(sys.argv[2]) if len(sys.argv)>2 else None;ecarts=[];absents=[]
+    garde=json.load(open(S/'gardees.json')) if S and (S/'gardees.json').exists() else {}
+    for p in sorted(glob.glob(str(S/'med' if S else 'site/med')+'/[0-9]*.json')):
         f=json.load(open(p));
+        if f['cis'] in garde: continue # ancienne fiche gardée : son document a changé
         if 'src' in f: E+=1;continue # PDF de l'EMA : voir croiser.py
         h=Fi.X.c1(Fi.page(f['cis']));i=h.find('name="RcpEffetsIndesirables"');j=h.find('name="RcpSurdosage"',i);O=occ(h[h.find('</p>',i)+4:h.rfind('<p',i,j)])
         g=b=0;ex=[];nt=[]
         for o,q,s,off,*selon in f["effets"]:
             r={v for t,v in O if Z(off) in t}
-            if not r:nt.append(off[:60]);continue
+            if not r:nt.append(off[:60]);absents.append([f['cis'],off]);continue
             if q in r:g+=1
-            else:b+=1;ex.append((off[:45],q,sorted(map(str,r))))
+            else:b+=1;ex.append((off[:45],q,sorted(map(str,r))));ecarts.append([f['cis'],off,q,sorted(map(str,r))])
         G+=g;B+=b
         if b or nt:print(f['n'],f['cis'],'accord',g,'écart',b,ex[:6],'INTROUVABLE' if nt else '',nt[:6])
     print('TOTAL accord',G,'écart',B,'| fiches EMA non relues ici',E)
+    if S: json.dump({'accord':G,'ecarts':ecarts,'introuvables':absents,'ema':E},open(S/'verifier.json','w'),ensure_ascii=False,indent=1)

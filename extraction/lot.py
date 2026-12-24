@@ -1,6 +1,7 @@
 # Choisit, pour chaque substance de substances.txt, le document officiel qui se lit le mieux.
-# Usage : python extraction/lot.py <dossier Excipedia>   → extraction/lot.json (jusqu'à 15 documents par substance, le meilleur d'abord)
-import csv,json
+# Usage : python extraction/lot.py <dossier Excipedia> [dossier de sortie]   → lot.json, dans extraction/ par défaut (jusqu'à 15 documents par substance, le meilleur d'abord)
+import csv,json,sys
+from pathlib import Path
 from collections import defaultdict
 from multiprocessing import Pool
 import extraire as X
@@ -37,4 +38,4 @@ if __name__=='__main__':
         x=l[0];print('ok ' if bon(x) else '-- ',a,' '.join(nom).ljust(22),f'{sum(map(bon,l))}/{len(l)}'.ljust(8),x[0],sp[x[0]][:56].ljust(57),x[1:])
         b=[x for x in l if bon(x)][:15]
         if b: choix.append({'atc':a,'substance':' '.join(nom),'candidats':[[x[0],sp[x[0]]] for x in b]})
-    json.dump(choix,open(X.S/'lot.json','w'),ensure_ascii=False,indent=1);print(len(choix),'retenus sur',len(vises))
+    json.dump(choix,open((Path(sys.argv[2]) if len(sys.argv)>2 else X.S)/'lot.json','w'),ensure_ascii=False,indent=1);print(len(choix),'retenus sur',len(vises))

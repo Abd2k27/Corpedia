@@ -11,7 +11,10 @@
     "corps": "node outils/alleger.mjs homme & node outils/alleger.mjs muscles & node outils/alleger.mjs femme & node outils/alleger.mjs musclesf & wait",
     "verifier": "for f in homme femme muscles musclesf; do node outils/verifier.mjs corps/$f.bin; done; node outils/verifier-fins.mjs",
     "effets": "node outils/effets.mjs",
-    "relecture": "node outils/relecture.mjs"
+    "relecture": "node outils/relecture.mjs",
+    "pipeline": ".venv/bin/python -m pipeline.lancer",
+    "pipeline:voir": ".venv/bin/python -m pipeline.lancer voir",
+    "pipeline:accepter": ".venv/bin/python -m pipeline.accepter"
   },
   "dependencies": {
     "@gltf-transform/core": "^4.5.1",
