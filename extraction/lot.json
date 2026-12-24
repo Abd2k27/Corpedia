@@ -3340,12 +3340,12 @@
     "ORDIPHA 500 mg, comprimé dispersible sécable"
    ],
    [
-    "63269291",
-    "AZITHROMYCINE EG 250 mg, comprimé pelliculé"
-   ],
-   [
     "64350928",
     "AZITHROMYCINE ARROW LAB 500 mg, comprimé pelliculé sécable"
+   ],
+   [
+    "63269291",
+    "AZITHROMYCINE EG 250 mg, comprimé pelliculé"
    ],
    [
     "60514878",
@@ -4180,8 +4180,16 @@
     "APIXABAN EG 2,5 mg, comprimé pelliculé"
    ],
    [
+    "64543197",
+    "APIXABAN ACCORD 2,5 mg, comprimé pelliculé"
+   ],
+   [
     "62111096",
     "ELIQUIS 0,15 mg, granulés en gélule à ouvrir"
+   ],
+   [
+    "63536890",
+    "APIXABAN VIATRIS 5 mg, comprimé pelliculé"
    ],
    [
     "65619527",
@@ -4208,20 +4216,12 @@
     "APIXABAN EVOLUGEN 5 mg, comprimé pelliculé"
    ],
    [
+    "60150773",
+    "APIXABAN VIATRIS 2,5 mg, comprimé pelliculé"
+   ],
+   [
     "61923397",
     "APIXABAN ZYDUS 5 mg, comprimé pelliculé"
-   ],
-   [
-    "61960157",
-    "APIXABAN ZENTIVA 2,5 mg, comprimé pelliculé"
-   ],
-   [
-    "62290457",
-    "APIXABAN ARROW 5 mg, comprimé pelliculé"
-   ],
-   [
-    "63314847",
-    "APIXABAN BIOGARAN 2,5 mg, comprimé pelliculé"
    ]
   ]
  },
@@ -4562,16 +4562,8 @@
     "BENEPALI 25 mg, solution injectable en seringue préremplie"
    ],
    [
-    "61320748",
-    "ENBREL 25 mg, solution injectable en cartouche distributrice de dose"
-   ],
-   [
     "64504550",
     "BENEPALI 50 mg, solution injectable en seringue préremplie"
-   ],
-   [
-    "67599870",
-    "ENBREL 50 mg, solution injectable en cartouche distributrice de dose"
    ],
    [
     "68667580",
@@ -4810,14 +4802,6 @@
     "DULOXETINE ZENTIVA 30 mg, gélule gastro-résistante"
    ],
    [
-    "61620521",
-    "DULOXETINE ZYDUS 60 mg, gélule gastro-résistante"
-   ],
-   [
-    "69020635",
-    "DULOXETINE ZYDUS 30 mg, gélule gastro-résistante"
-   ],
-   [
     "60299831",
     "DULOXETINE ALMUS 60 mg, gélule gastro-résistante"
    ],
@@ -4860,6 +4844,14 @@
    [
     "69347302",
     "DULOXETINE TEVA 60 mg, gélule gastro-résistante"
+   ],
+   [
+    "60457719",
+    "DULOXETINE ACCORD 30 mg, gélule gastro-résistante"
+   ],
+   [
+    "63954135",
+    "DULOXETINE EVOLUGEN 30 mg, gélule gastro-résistante"
    ]
   ]
  },
@@ -4940,14 +4932,6 @@
    [
     "63501124",
     "PROCORALAN 7,5 mg, comprimé pelliculé"
-   ],
-   [
-    "60549911",
-    "IVABRADINE ACCORD 5 mg, comprimé pelliculé"
-   ],
-   [
-    "62233577",
-    "IVABRADINE ACCORD 7,5 mg, comprimé pelliculé"
    ]
   ]
  },
