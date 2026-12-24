@@ -12,6 +12,7 @@ import sys
 
 import dagster as dg
 
+from extraction import jeu
 from pipeline import chemins as C
 from pipeline.comparer import comparer, proteger, rapport
 
@@ -28,8 +29,8 @@ def script(contexte, nom: str, *arguments) -> str:
 
 @dg.asset(group_name="sources")
 def jeu_officiel() -> dg.MaterializeResult:
-    """Le jeu de l'ANSM le plus récent sur l'ordinateur (téléchargé par Excipedia)."""
-    jeux = sorted(p.parent.name for p in (C.EXCIPEDIA / "data/brut/ansm").glob("*/extrait"))
+    """Le jeu de l'ANSM le plus récent sur l'ordinateur (téléchargé par Excipedia ou par extraction/jeu.py)."""
+    jeux = [p.parent.name for p in jeu.presents(C.EXCIPEDIA)]
     if not jeux:
         raise dg.Failure(f"Aucun jeu de l'ANSM dans {C.EXCIPEDIA}")
     # tout repart de zéro : une ancienne proposition ne doit pas pouvoir être acceptée par erreur

@@ -1,5 +1,6 @@
 # Télécharge les documents officiels qui manquent à Excipedia, dans donnees/ (hors de GitHub). Reprend là où il s'est arrêté.
-# Usage : python extraction/telecharger.py <dossier Excipedia> ansm|ema
+# Usage : python extraction/telecharger.py <dossier Excipedia> ansm|modifies|ema [compter]
+# ansm : médicaments sans aucun document. modifies : ceux dont l'ANSM annonce une autre version que la nôtre (l'ancienne est gardée).
 # ANSM : donnees/rcp/<cis>/<sha256 abrégé>.html, vérifié par l'empreinte annoncée. EMA : donnees/ema/<code>/<date>.pdf.
 import csv,sys,json,hashlib,time
 from pathlib import Path
@@ -8,7 +9,8 @@ R=Path(sys.argv[1]);sys.path.insert(0,str(R))
 from excipedia.ressources import Telechargeur
 from excipedia.assets.ema import rcp_fr_par_code,chemin_pdf
 D=Path(__file__).parent.parent/'donnees'
-E=max((R/'data/brut/ansm').glob('*/extrait'),key=lambda p:p.parent.name)
+import jeu
+E=jeu.dernier(R)
 lire=lambda n:csv.DictReader(open(E/n/'data.csv'))
 PREMIERS=('DOLIPRANE','KARDEGIC')
 def vendus():
@@ -19,6 +21,10 @@ def liste(source):
     sp=vendus();rcp={d['cis']:d for d in lire('document') if d['type']=='rcp'}
     if source=='ansm':
         l=[(sp[c]['denomination'],d['url'],D/'rcp'/c/(d['sha256'][:16]+'.html'),d['sha256']) for c,d in rcp.items() if c in sp and not (R/'data/brut/rcp'/c).is_dir()]
+    elif source=='modifies':
+        a=lambda c:{f.stem for d in(R/'data/brut/rcp'/c,D/'rcp'/c) for f in d.glob('*.html')};l=[]
+        for c,d in rcp.items():
+            if c in sp and (v:=a(c)) and d['sha256'][:16] not in v: l.append((sp[c]['denomination'],d['url'],D/'rcp'/c/(d['sha256'][:16]+'.html'),d['sha256']))
     else:
         fr=rcp_fr_par_code(json.load(open(max((R/'data/brut/ema/documents').glob('*.json')))));l=[]
         for c in {s['code_ema']:s for x,s in sp.items() if x not in rcp and s['code_ema'] in fr}.items():
@@ -26,8 +32,9 @@ def liste(source):
             if not (R/'data/brut/ema/rcp'/p.parent.name).is_dir(): l.append((s['denomination'],fr[k]['url'],p,None))
     return sorted(l,key=lambda x:(not x[0].startswith(PREMIERS),x[0]))
 if __name__=='__main__' and len(sys.argv)>2:
-    source=sys.argv[2];l=liste(source);t=Telechargeur(pause_secondes=1 if source=='ansm' else 3)
+    source=sys.argv[2];l=liste(source);t=Telechargeur(pause_secondes=1 if source!='ema' else 3)
     t._obtenir_session().headers['User-Agent']='rcp-fetcher/0.1';n=o=0;suite=0;echecs=[];t0=time.time();print(len(l),'documents',flush=True)
+    if 'compter' in sys.argv: sys.exit()
     for i,(nom,url,p,sha) in enumerate(l,1):
         if p.exists(): continue
         try:
