@@ -78,7 +78,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git switch -c proposition-fiches
-          git add site/med extraction/lot.json extraction/empreintes.json
+          git add site/med site/marques extraction/lot.json extraction/empreintes.json
           git commit -m "$TITRE"
           git push --force origin proposition-fiches
         env:

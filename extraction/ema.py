@@ -23,4 +23,8 @@ def blocs(cis,r):
     if c.exists(): return [tuple(x) for x in json.load(open(c))]
     o=pdf.rubrique(f,n,*RUBRIQUES[r]);c.parent.mkdir(parents=True,exist_ok=True)
     q=c.with_suffix(f'.{cis}.tmp');json.dump(o,open(q,'w'),ensure_ascii=False);q.rename(c);return o
-def excipients(cis): n,_,f=index()[cis];return pdf.excipients(f,n)
+def excipients(cis):
+    nom,_,f=index()[cis]
+    c=T.D/'blocs'/f'{f.parent.name}-{f.stem}-{cis}-6.1-v{VERSION}.json'
+    if c.exists(): return json.load(open(c))
+    t=pdf.excipients(f,nom);c.parent.mkdir(parents=True,exist_ok=True);q=c.with_suffix('.tmp');json.dump(t,open(q,'w'),ensure_ascii=False);q.rename(c);return t

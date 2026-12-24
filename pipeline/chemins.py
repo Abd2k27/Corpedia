@@ -7,6 +7,7 @@ RACINE = Path(__file__).resolve().parent.parent
 EXCIPEDIA = Path(os.environ.get("EXCIPEDIA", RACINE.parent / "Excipedia")).resolve()
 EXTRACTION = RACINE / "extraction"
 PUBLIE = RACINE / "site" / "med"                   # les fiches du site
+MARQUES = RACINE / "site" / "marques"               # une fiche par boîte vendue, et leur liste par marque
 EMPREINTES = EXTRACTION / "empreintes.json"        # le document officiel sur lequel repose chaque fiche publiée
 ECARTS_CONNUS = EXTRACTION / "ecarts-connus.json"  # désaccords entre les deux lecteurs, déjà acceptés
 TRAVAIL = RACINE / "donnees" / "travail"           # fiches refaites à neuf

@@ -1,6 +1,7 @@
 """La pipeline de Corpedia, vue par Dagster : du jeu officiel de l'ANSM à une proposition de mise à jour du site.
 
     jeu_officiel → documents_choisis → fiches_neuves → fiches_protegees → (contrôles) → proposition
+                                                      fiches_marques  → (contrôles) ↗
 
 Elle ne publie rien et ne touche pas au site : elle écrit dans donnees/proposition/. C'est `python -m pipeline.accepter`
 qui remplace les fiches, quand quelqu'un a lu le compte rendu.
@@ -14,7 +15,7 @@ import dagster as dg
 
 from extraction import jeu
 from pipeline import chemins as C
-from pipeline.comparer import comparer, meme_document, proteger, rapport
+from pipeline.comparer import comparer, meme_document, proteger, rapport, rapport_marques
 
 
 def script(contexte, nom: str, *arguments) -> str:
@@ -79,6 +80,18 @@ def fiches_protegees(context: dg.AssetExecutionContext) -> dg.MaterializeResult:
                                           "lesquelles": ", ".join(g["nom"] for g in gardees.values()) or "aucune"})
 
 
+@dg.asset(deps=[fiches_protegees], group_name="lecture")
+def fiches_marques(context: dg.AssetExecutionContext) -> dg.MaterializeResult:
+    """Une fiche par boîte vendue, rangée par marque, chacune tirée de son propre document."""
+    texte = script(context, "marques.py", C.TRAVAIL / "marques")
+    # une boîte corrigée à la main dont le document a changé garde sa page publiée, comme sa fiche
+    for c in C.lire(C.TRAVAIL / "gardees.json"):
+        if (C.MARQUES / f"{c}.json").exists():
+            shutil.copy(C.MARQUES / f"{c}.json", C.TRAVAIL / "marques")
+    f = C.fiches(C.TRAVAIL / "marques")
+    return dg.MaterializeResult(metadata={"boîtes": len(f), "sans lecture": sum(1 for x in f.values() if x.get("vide")), "bilan": texte.splitlines()[-1]})
+
+
 # --- contrôles : une erreur bloque la proposition, un avertissement est écrit et laisse passer -----------------------
 
 
@@ -128,7 +141,36 @@ def aucune_fiche_perdue() -> dg.AssetCheckResult:
     return dg.AssetCheckResult(passed=not l, severity=dg.AssetCheckSeverity.WARN, metadata={"disparues": ", ".join(l) or "aucune"})
 
 
-@dg.asset(deps=[fiches_protegees], group_name="proposition")
+@dg.asset_check(asset=fiches_marques, blocking=True)
+def marques_completes() -> dg.AssetCheckResult:
+    """Beaucoup de pages perdues ou devenues illisibles d'un coup : c'est la lecture qui a un problème, pas les médicaments."""
+    lues = [{c for c, f in C.fiches(d).items() if not f.get("vide")} for d in (C.MARQUES, C.TRAVAIL / "marques")]
+    perdues = lues[0] - lues[1]
+    return dg.AssetCheckResult(passed=len(perdues) <= 0.05 * len(lues[0]), metadata={"lues avant": len(lues[0]), "lues maintenant": len(lues[1]), "perdues": len(perdues)})
+
+
+@dg.asset_check(asset=fiches_marques)
+def second_lecteur_marques(context: dg.AssetCheckExecutionContext) -> dg.AssetCheckResult:
+    """Le second lecteur relit les seules pages de marques qui changent : deux fréquences différentes sont à regarder."""
+    avant, apres = C.fiches(C.MARQUES), C.fiches(C.TRAVAIL / "marques")
+    a_lire = C.TRAVAIL / "marques-changees" / "med"
+    shutil.rmtree(a_lire.parent, ignore_errors=True)
+    a_lire.mkdir(parents=True)
+    for c, f in apres.items():
+        if not f.get("vide") and f["effets"] != avant.get(c, {}).get("effets"):
+            shutil.copy(C.TRAVAIL / "marques" / f"{c}.json", a_lire)
+    n = len(list(a_lire.iterdir()))
+    if not n:
+        return dg.AssetCheckResult(passed=True, metadata={"pages relues": 0})
+    script(context, "verifier.py", a_lire.parent)
+    r = C.lire(a_lire.parent / "verifier.json")
+    # le second lecteur ne sait pas dire « fréquence inconnue » : seuls deux chiffres différents comptent
+    ecarts = [x for x in r["ecarts"] if x[2] != 5 and any(t != "None" for t in x[3])]
+    return dg.AssetCheckResult(passed=not ecarts, severity=dg.AssetCheckSeverity.WARN, metadata={
+        "pages relues": n, "effets en accord": r["accord"], "désaccords": len(ecarts), "à regarder": dg.MetadataValue.json(ecarts[:40])})
+
+
+@dg.asset(deps=[fiches_protegees, fiches_marques], group_name="proposition")
 def proposition(context: dg.AssetExecutionContext) -> dg.MaterializeResult:
     """Ce qui changerait sur le site, avec un compte rendu à lire. Rien n'est publié."""
     avant, apres, gardees = C.fiches(C.PUBLIE), C.fiches(C.TRAVAIL / "med"), C.lire(C.TRAVAIL / "gardees.json")
@@ -136,8 +178,12 @@ def proposition(context: dg.AssetExecutionContext) -> dg.MaterializeResult:
     a_relire = {c: nom for c, nom in main.items() if not meme_document(vieilles.get(c), neuves.get(c))}
     ecart = comparer(avant, apres)
     texte = rapport(C.lire(C.TRAVAIL / "jeu.json"), avant, apres, ecart, gardees, a_relire)
+    marques = rapport_marques(C.fiches(C.MARQUES), C.fiches(C.TRAVAIL / "marques"), C.lire(C.MARQUES / "index.json"), C.lire(C.TRAVAIL / "marques" / "index.json"))
+    if marques:
+        texte = texte.replace("**Rien ne change** par rapport au site.", "Ces fiches ne changent pas.") + marques
     shutil.rmtree(C.PROPOSITION, ignore_errors=True)
     shutil.copytree(C.TRAVAIL / "med", C.PROPOSITION / "med")
+    shutil.copytree(C.TRAVAIL / "marques", C.PROPOSITION / "marques")
     shutil.copy(C.TRAVAIL / "lot.json", C.PROPOSITION)
     # une fiche non revue garde son ancienne empreinte : elle sera signalée à chaque passage, jusqu'à sa relecture
     C.ecrire(C.PROPOSITION / "empreintes.json",
@@ -150,7 +196,8 @@ def proposition(context: dg.AssetExecutionContext) -> dg.MaterializeResult:
 
 
 defs = dg.Definitions(
-    assets=[jeu_officiel, documents_choisis, fiches_neuves, fiches_protegees, proposition],
-    asset_checks=[corrections_appliquees, listes_a_la_main, pdf_contre_html, second_lecteur, aucune_fiche_perdue],
+    assets=[jeu_officiel, documents_choisis, fiches_neuves, fiches_protegees, fiches_marques, proposition],
+    asset_checks=[corrections_appliquees, listes_a_la_main, pdf_contre_html, second_lecteur, aucune_fiche_perdue,
+                  marques_completes, second_lecteur_marques],
     jobs=[dg.define_asset_job("tout", selection=dg.AssetSelection.all(),
                               description="Refait toutes les fiches, les contrôle et prépare une proposition. Ne publie rien.")])

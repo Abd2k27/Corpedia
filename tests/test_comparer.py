@@ -1,7 +1,7 @@
 """python -m unittest discover tests"""
 import unittest
 
-from pipeline.comparer import ce_qui_change, comparer, meme_document, proteger, rapport
+from pipeline.comparer import ce_qui_change, comparer, meme_document, proteger, rapport, rapport_marques
 
 
 def fiche(nom, atc, *effets, **autres):
@@ -65,6 +65,26 @@ class Comparaison(unittest.TestCase):
     def test_rien_ne_change(self):
         f = {"1": fiche("A", "X1", NAUSEES)}
         self.assertIn("Rien ne change", rapport("jeu", f, f, comparer(f, f), {}, {}))
+
+
+class Marques(unittest.TestCase):
+    A = {"1": {"effets": [["peau", 1, "Boutons", "Rash"]]}, "2": {"effets": [["peau", 1, "Boutons", "Rash"]]}, "3": {"effets": [], "vide": 1}}
+    I = [{"n": "X", "p": [{"cis": c, "f": "Gélule", "dose": "1 g"} for c in "123"]}]
+
+    def test_rien(self):
+        self.assertEqual(rapport_marques(self.A, self.A, self.I, self.I), "")
+
+    def test_les_memes_changements_sont_groupes(self):
+        neuf = {"effets": [["peau", 3, "Boutons", "Rash"]]}
+        t = rapport_marques(self.A, {"1": neuf, "2": neuf, "3": neuf}, self.I, self.I)
+        self.assertEqual(t.count("fréquence : Rash, fréquent → rare"), 1)
+        self.assertIn("(1) et 1 autre boîte", t)
+        self.assertIn("Documents enfin lus (1)", t)
+
+    def test_illisible_et_disparue(self):
+        t = rapport_marques(self.A, {"1": {"effets": [], "vide": 1}, "3": self.A["3"]}, self.I, self.I)
+        self.assertIn("devenus illisibles", t)
+        self.assertIn("plus vendues (1)", t)
 
 
 if __name__ == "__main__":

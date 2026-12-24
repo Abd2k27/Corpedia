@@ -53,17 +53,18 @@ Règle : ce qui n'est pas compris est mis « de côté », jamais deviné.
 ### Pipeline (Dagster)
 
 ```sh
-npm run pipeline           # refait toutes les fiches, les contrôle, écrit donnees/proposition/rapport.md (environ 1 min 20)
+npm run pipeline           # refait toutes les fiches, les contrôle, écrit donnees/proposition/rapport.md (environ 3 min)
 npm run pipeline:accepter  # après lecture du compte rendu : remplace les fiches sur l'ordinateur
 npm run pipeline:voir      # le tableau de bord, sur http://127.0.0.1:3000
 ```
 
-`jeu_officiel` → `documents_choisis` → `fiches_neuves` → `fiches_protegees` → contrôles → `proposition`
+`jeu_officiel` → `documents_choisis` → `fiches_neuves` → `fiches_protegees` → `fiches_marques` → contrôles → `proposition`
 
 - Elle ne publie rien et ne télécharge rien : elle lit le jeu ANSM le plus récent et les documents déjà présents, dans le dossier Excipedia à côté (ou variable `EXCIPEDIA`) et dans `donnees/`.
 - Pour l'alimenter avant de la lancer : `.venv/bin/python extraction/jeu.py ../Excipedia` (dernier jeu paru sur data.gouv.fr, environ 20 Mo), puis `.venv/bin/python extraction/telecharger.py ../Excipedia modifies` (documents dont la version a changé ; ajouter `compter` pour seulement les compter).
 - **Fiche corrigée à la main dont le document a changé** : l'ancienne fiche reste, et le compte rendu la signale à chaque passage. Seules comptent les rubriques que la fiche utilise : usages (4.1), effets (4.8), composition (6.1). `extraction/empreintes.json` retient le document et les rubriques sur lesquels repose chaque fiche ; le refaire si `extraction/pdf.py` ou `extraction/empreintes.py` change. Une fois la correction refaite, y écrire la nouvelle empreinte, donnée par le compte rendu.
-- Trois contrôles arrêtent tout s'ils échouent : `corrections_appliquees`, `listes_a_la_main`, `pdf_contre_html`. Deux avertissent : `second_lecteur` (désaccords absents de `extraction/ecarts-connus.json`) et `aucune_fiche_perdue`.
+- **Pages des marques** (`site/marques/`, écrites par `extraction/marques.py`) : une fiche par boîte vendue, tirée de son propre document, pour toutes les substances du site. Un document mal lu donne une page sans effets, qui renvoie au document officiel ; on n'affiche jamais les effets d'une autre marque. Les raisons sont dans `donnees/marques-refus.json`. Dans le compte rendu, les boîtes qui changent de la même façon sont groupées.
+- Quatre contrôles arrêtent tout s'ils échouent : `corrections_appliquees`, `listes_a_la_main`, `pdf_contre_html`, `marques_completes` (plus de 5 % des pages de marques perdues). Trois avertissent : `second_lecteur` (désaccords absents de `extraction/ecarts-connus.json`), `second_lecteur_marques` (seulement les pages qui changent) et `aucune_fiche_perdue`.
 - Tests : `.venv/bin/python -m unittest discover tests`.
 
 ### Passage automatique (GitHub Actions)
@@ -86,6 +87,7 @@ PY=.venv/bin/python
 $PY extraction/telecharger.py ../Excipedia ansm  # documents manquants de l'ANSM (HTML), puis « ema » (PDF)
 $PY extraction/lot.py ../Excipedia       # choisit les documents, à partir de substances.txt
 $PY extraction/fiches.py ../Excipedia    # écrit site/med/, une fiche par médicament
+$PY extraction/marques.py ../Excipedia   # écrit site/marques/, une fiche par boîte vendue
 $PY extraction/croiser.py ../Excipedia   # compare les PDF de l'EMA aux documents ANSM de même substance
 $PY extraction/verifier.py ../Excipedia  # relit tout avec un second lecteur et compare
 $PY extraction/verifier_main.py ../Excipedia  # contrôle les effets relevés à la main

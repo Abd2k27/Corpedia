@@ -1501,10 +1501,6 @@
  },
  "61892457": {
   "remplace": {
-   "Polyneuropathie Perte de mémoire": [
-    "Polyneuropathie",
-    "Perte de mémoire"
-   ],
    "Tendinopathies": [
     "Tendinopathies, quelques fois compliquées par une rupture du tendon"
    ],
@@ -1699,7 +1695,6 @@
  },
  "61871331": {
   "remplace": {
-   "Fréquent": [],
    "Crises de goutte": [],
    "Modifications des paramètres biologiques": [],
    "bursite": [],

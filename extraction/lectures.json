@@ -1,26 +1,6871 @@
 {
  "_": "Rubriques 4.8 lues à la main, document sous les yeux. Une lecture sert à tous les produits dont la rubrique a le même texte (empreinte « effets » de empreintes.py). À relire par un pharmacien.",
  "paracétamol, rédaction ancienne": {
-  "textes": ["0a9eea5235bf", "43e4a7d51347", "8176bea5c2af", "e9f98441dc32"],
-  "phrases": [["sang", "Très exceptionnelles : thrombopénie, leucopénie et neutropénie."]],
+  "textes": [
+   "0a9eea5235bf",
+   "43e4a7d51347",
+   "8176bea5c2af",
+   "e9f98441dc32"
+  ],
+  "phrases": [
+   [
+    "sang",
+    "Très exceptionnelles : thrombopénie, leucopénie et neutropénie."
+   ]
+  ],
   "effets": [
-   ["immunite", "rare", "réactions d’hypersensibilité à type de choc anaphylactique"], ["immunite", "rare", "œdème de Quincke"],
-   ["peau", "rare", "érythème"], ["peau", "rare", "urticaire"], ["peau", "rare", "rash cutané"], ["peau", "tres rare", "effets indésirables cutanés graves"], ["peau", "indeterminee", "érythème pigmenté fixe"],
-   ["sang", "indeterminee", "thrombopénie"], ["sang", "indeterminee", "leucopénie"], ["sang", "indeterminee", "neutropénie"], ["sang", "indeterminee", "agranulocytose"], ["sang", "indeterminee", "anémie hémolytique chez les patients présentant un déficit en glucose-6-phosphate-déshydrogénase"],
-   ["foie", "indeterminee", "augmentation des transaminases"], ["foie", "indeterminee", "atteinte hépatique cytolytique"], ["foie", "indeterminee", "hépatite aiguë"], ["foie", "indeterminee", "hépatite massive en particulier lors d’une utilisation dans une situation à risque"],
-   ["poumons", "indeterminee", "bronchospasme"], ["metabolisme", "indeterminee", "acidose métabolique à trou anionique élevé"]]
+   [
+    "immunite",
+    "rare",
+    "réactions d’hypersensibilité à type de choc anaphylactique"
+   ],
+   [
+    "immunite",
+    "rare",
+    "œdème de Quincke"
+   ],
+   [
+    "peau",
+    "rare",
+    "érythème"
+   ],
+   [
+    "peau",
+    "rare",
+    "urticaire"
+   ],
+   [
+    "peau",
+    "rare",
+    "rash cutané"
+   ],
+   [
+    "peau",
+    "tres rare",
+    "effets indésirables cutanés graves"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "érythème pigmenté fixe"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "thrombopénie"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "leucopénie"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "neutropénie"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "agranulocytose"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "anémie hémolytique chez les patients présentant un déficit en glucose-6-phosphate-déshydrogénase"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "augmentation des transaminases"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "atteinte hépatique cytolytique"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "hépatite aiguë"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "hépatite massive en particulier lors d’une utilisation dans une situation à risque"
+   ],
+   [
+    "poumons",
+    "indeterminee",
+    "bronchospasme"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "acidose métabolique à trou anionique élevé"
+   ]
+  ]
  },
  "paracétamol, rédaction ancienne, suppositoire": {
-  "textes": ["95186119ac75", "99c32ea6b1f3", "da749ceb807c"], "comme": "paracétamol, rédaction ancienne",
-  "effets": [["digestif", "indeterminee", "irritation rectale et anale"]]
+  "textes": [
+   "95186119ac75",
+   "99c32ea6b1f3",
+   "da749ceb807c"
+  ],
+  "comme": "paracétamol, rédaction ancienne",
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "irritation rectale et anale"
+   ]
+  ]
  },
  "paracétamol, rédaction récente": {
-  "textes": ["660f7af779e2", "69c05fdc818c", "c26b903f30b9"],
+  "textes": [
+   "660f7af779e2",
+   "69c05fdc818c",
+   "c26b903f30b9"
+  ],
   "effets": [
-   ["sang", "tres rare", "thrombopénie"], ["sang", "tres rare", "leucopénie"], ["sang", "tres rare", "neutropénie"],
-   ["immunite", "rare", "réactions d'hypersensibilité"], ["immunite", "indeterminee", "réaction anaphylactique (incluant l’hypotension)"], ["immunite", "indeterminee", "choc anaphylactique"], ["immunite", "indeterminee", "angiœdème (œdème de Quincke)"],
-   ["poumons", "indeterminee", "bronchospasme"], ["metabolisme", "indeterminee", "acidose pyroglutamique chez les patients présentant des facteurs prédisposant à la déplétion du glutathion"], ["metabolisme", "indeterminee", "acidose métabolique à trou anionique élevé"],
-   ["digestif", "indeterminee", "diarrhées"], ["digestif", "indeterminee", "douleurs abdominales"], ["foie", "indeterminee", "enzymes hépatiques augmentées"],
-   ["peau", "rare", "érythème"], ["peau", "rare", "urticaire"], ["peau", "rare", "rash cutané"], ["peau", "rare", "purpura"], ["peau", "tres rare", "réactions cutanées graves"], ["peau", "indeterminee", "érythème pigmenté fixe"]]
+   [
+    "sang",
+    "tres rare",
+    "thrombopénie"
+   ],
+   [
+    "sang",
+    "tres rare",
+    "leucopénie"
+   ],
+   [
+    "sang",
+    "tres rare",
+    "neutropénie"
+   ],
+   [
+    "immunite",
+    "rare",
+    "réactions d'hypersensibilité"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "réaction anaphylactique (incluant l’hypotension)"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "choc anaphylactique"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "angiœdème (œdème de Quincke)"
+   ],
+   [
+    "poumons",
+    "indeterminee",
+    "bronchospasme"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "acidose pyroglutamique chez les patients présentant des facteurs prédisposant à la déplétion du glutathion"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "acidose métabolique à trou anionique élevé"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "douleurs abdominales"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "enzymes hépatiques augmentées"
+   ],
+   [
+    "peau",
+    "rare",
+    "érythème"
+   ],
+   [
+    "peau",
+    "rare",
+    "urticaire"
+   ],
+   [
+    "peau",
+    "rare",
+    "rash cutané"
+   ],
+   [
+    "peau",
+    "rare",
+    "purpura"
+   ],
+   [
+    "peau",
+    "tres rare",
+    "réactions cutanées graves"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "érythème pigmenté fixe"
+   ]
+  ]
+ },
+ "lévothyroxine, texte a1ef98": {
+  "textes": [
+   "a1ef988a758e"
+  ],
+  "phrases": [
+   [
+    null,
+    "Les risques de survenue d’effets indésirables du type hypothyroïdie ou hyperthyroïdie sont très rares lors du traitement par TCAPS si le médicament est correctement utilisé et avec une surveillance des paramètres cliniques et diagnostiques de laboratoire."
+   ],
+   [
+    null,
+    "Dans des cas isolés, il se peut que le patient ne tolère pas le dosage ou qu’il présente un surdosage. Dans ce cas, notamment lorsque la dose est augmentée trop rapidement au début du traitement, des symptômes peuvent survenir, analogues à ceux observés lors d’une hyperthyroïdie, par ex. tachycardie, palpitations, arythmies cardiaques, angor, céphalées, faiblesse musculaire et crampes, rougeur, fièvre, vomissements, troubles menstruels, hypertension intracrânienne bénigne, tremblements, agitation intérieure, insomnie, hyperhidrose, perte de poids rapide et diarrhée."
+   ]
+  ],
+  "effets": [
+   [
+    "coeur",
+    "indeterminee",
+    "tachycardie"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "palpitations"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "arythmies cardiaques"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "angor"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "céphalées"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "tremblements"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "hypertension intracrânienne bénigne"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "agitation intérieure"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "insomnie"
+   ],
+   [
+    "muscles",
+    "indeterminee",
+    "faiblesse musculaire et crampes"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "rougeur"
+   ],
+   [
+    "general",
+    "indeterminee",
+    "fièvre"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhée"
+   ],
+   [
+    "reproduction",
+    "indeterminee",
+    "troubles menstruels"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "hyperhidrose"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "perte de poids rapide"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruption cutanée"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "urticaire"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "prurit"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "érythème"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "angio-œdème"
+   ],
+   [
+    "poumons",
+    "indeterminee",
+    "dyspnée"
+   ]
+  ]
+ },
+ "lévothyroxine, texte e11fbf": {
+  "textes": [
+   "e11fbfcff9e0"
+  ],
+  "phrases": [
+   [
+    null,
+    "· Aggravation de toute cardiopathie (insuffisance cardiaque, angor, troubles du rythme...)."
+   ],
+   [
+    null,
+    "· Des signes d’hyperthyroïdie, tels que tachycardie, tremblements, troubles du rythme cardiaque, insomnie, excitabilité, élévation de la température, sueurs, amaigrissement rapide, diarrhée, doivent faire pratiquer un dosage hormonal, diminuer ou interrompre pendant plusieurs jours le traitement qui sera repris ensuite à doses plus faibles."
+   ],
+   [
+    null,
+    "· Chez l’enfant, possibilité d’hypercalciurie."
+   ]
+  ],
+  "effets": [
+   [
+    "coeur",
+    "indeterminee",
+    "tachycardie"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "troubles du rythme cardiaque"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "angor"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "tremblements"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "excitabilité"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "insomnie"
+   ],
+   [
+    "general",
+    "indeterminee",
+    "élévation de la température"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhée"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "sueurs"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "amaigrissement rapide"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "hypercalciurie"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "insuffisance cardiaque"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruption cutanée"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "urticaire"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "prurit"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "érythème"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "angio-œdème"
+   ],
+   [
+    "poumons",
+    "indeterminee",
+    "dyspnée"
+   ]
+  ]
+ },
+ "lévothyroxine, texte 9f2050": {
+  "textes": [
+   "9f20508da286"
+  ],
+  "phrases": [
+   [
+    null,
+    "Dans le cas où une limite de tolérance individuelle pour la lévothyroxine sodique est dépassée ou après un surdosage, il est possible que surviennent les symptômes types cliniques suivants d’hyperthyroïdie, plus particulièrement si la dose est augmentée trop rapidement au début du traitement : Arythmies cardiaques (par ex. fibrillation auriculaire et extrasystoles), tachycardie, palpitations, crise d’angine de poitrine, céphalée, faiblesse musculaire et crampes, bouffées de chaleur, fièvre, vomissements, troubles menstruels, pseudotumeur cérébrale, tremblement, nervosité, insomnie, hyperhidrose, perte de poids, diarrhées."
+   ]
+  ],
+  "effets": [
+   [
+    "coeur",
+    "indeterminee",
+    "tachycardie"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "palpitations"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "arythmies cardiaques (par ex. fibrillation auriculaire et extrasystoles)"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "crise d’angine de poitrine"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "céphalée"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "tremblement"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "pseudotumeur cérébrale"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "nervosité"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "insomnie"
+   ],
+   [
+    "muscles",
+    "indeterminee",
+    "faiblesse musculaire et crampes"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "bouffées de chaleur"
+   ],
+   [
+    "general",
+    "indeterminee",
+    "fièvre"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhées"
+   ],
+   [
+    "reproduction",
+    "indeterminee",
+    "troubles menstruels"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "hyperhidrose"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "perte de poids"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruption cutanée"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "urticaire"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "angioedèmes"
+   ]
+  ]
+ },
+ "lévothyroxine, texte 601785": {
+  "textes": [
+   "601785209a1d"
+  ],
+  "phrases": [
+   [
+    null,
+    "Dans le cas où une limite de tolérance individuelle pour la lévothyroxine sodique est dépassée ou après un surdosage, il est possible que surviennent les symptômes types cliniques suivants d’hyperthyroïdisme, plus particulièrement si la dose est augmentée trop rapidement au début du traitement : Arythmies cardiaques (par ex. fibrillation auriculaire et extrasystoles), tachycardie, palpitations, condition d’angine, céphalée, faiblesse musculaire et crampes, bouffées de chaleur, fièvre, vomissements, troubles menstruels, pseudotumeur cérébrale, tremblement, nervosité, insomnie, hyperhidrose, perte de poids, diarrhées."
+   ]
+  ],
+  "effets": [
+   [
+    "coeur",
+    "indeterminee",
+    "tachycardie"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "palpitations"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "arythmies cardiaques (par ex. fibrillation auriculaire et extrasystoles)"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "condition d’angine"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "céphalée"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "tremblement"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "pseudotumeur cérébrale"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "nervosité"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "insomnie"
+   ],
+   [
+    "muscles",
+    "indeterminee",
+    "faiblesse musculaire et crampes"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "bouffées de chaleur"
+   ],
+   [
+    "general",
+    "indeterminee",
+    "fièvre"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhées"
+   ],
+   [
+    "reproduction",
+    "indeterminee",
+    "troubles menstruels"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "hyperhidrose"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "perte de poids"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruption cutanée"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "urticaire"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "œdème de Quincke"
+   ]
+  ]
+ },
+ "lévothyroxine, texte 0079d9": {
+  "textes": [
+   "0079d98d409b"
+  ],
+  "phrases": [
+   [
+    null,
+    "Dans le cas où une limite de tolérance individuelle pour la lévothyroxine sodique est dépassée ou après un surdosage, il est possible que surviennent les symptômes types cliniques suivants d’hyperthyroïdie, plus particulièrement si la dose est augmentée trop rapidement au début du traitement : Arythmies cardiaques (par ex. fibrillation auriculaire et extrasystoles), tachycardie, palpitations, crise d’angine de poitrine, céphalée, faiblesse musculaire et crampes, bouffées de chaleur, fièvre, vomissements, troubles menstruels, pseudotumeur cérébrale, tremblement, nervosité, insomnie, hyperhidrose, perte de poids, diarrhées."
+   ]
+  ],
+  "effets": [
+   [
+    "coeur",
+    "indeterminee",
+    "tachycardie"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "palpitations"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "arythmies cardiaques (par ex. fibrillation auriculaire et extrasystoles)"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "crise d’angine de poitrine"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "céphalée"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "tremblement"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "pseudotumeur cérébrale"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "nervosité"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "insomnie"
+   ],
+   [
+    "muscles",
+    "indeterminee",
+    "faiblesse musculaire et crampes"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "bouffées de chaleur"
+   ],
+   [
+    "general",
+    "indeterminee",
+    "fièvre"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhées"
+   ],
+   [
+    "reproduction",
+    "indeterminee",
+    "troubles menstruels"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "hyperhidrose"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "perte de poids"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruption cutanée"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "urticaire"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "angioedèmes"
+   ]
+  ]
+ },
+ "lévothyroxine, texte 7d64de": {
+  "textes": [
+   "7d64de1057fa"
+  ],
+  "phrases": [
+   [
+    null,
+    "Dans le cas où une limite de tolérance individuelle pour la lévothyroxine sodique est dépassée ou après un surdosage, il est possible que surviennent les symptômes types cliniques suivants d’hyperthyroïdisme, plus particulièrement si la dose est augmentée trop rapidement au début du traitement : Arythmies cardiaques (par ex. fibrillation auriculaire et extrasystoles), tachycardie, palpitations, condition d’angine, céphalée, faiblesse musculaire et crampes, bouffées de chaleur, fièvre, vomissements, troubles menstruels, pseudotumeur cérébrale, tremblement, nervosité, insomnie, hyperhidrose, perte de poids, diarrhées."
+   ]
+  ],
+  "effets": [
+   [
+    "coeur",
+    "indeterminee",
+    "tachycardie"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "palpitations"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "arythmies cardiaques (par ex. fibrillation auriculaire et extrasystoles)"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "condition d’angine"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "céphalée"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "tremblement"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "pseudotumeur cérébrale"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "nervosité"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "insomnie"
+   ],
+   [
+    "muscles",
+    "indeterminee",
+    "faiblesse musculaire et crampes"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "bouffées de chaleur"
+   ],
+   [
+    "general",
+    "indeterminee",
+    "fièvre"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhées"
+   ],
+   [
+    "reproduction",
+    "indeterminee",
+    "troubles menstruels"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "hyperhidrose"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "perte de poids"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruption cutanée"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "urticaire"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "œdème de Quincke"
+   ]
+  ]
+ },
+ "lévothyroxine, texte 213ce6": {
+  "textes": [
+   "213ce6740a20"
+  ],
+  "phrases": [
+   [
+    null,
+    "· Aggravation de toute cardiopathie (angor, infarctus du myocarde, troubles du rythme…)."
+   ],
+   [
+    null,
+    "· Des signes d’hyperthyroïdie, tels que tachycardie, insomnie, excitabilité, céphalées, élévation de la température, sueurs, amaigrissement rapide, diarrhée, doivent faire interrompre quelques jours le traitement qui sera repris à doses plus faibles."
+   ],
+   [
+    null,
+    "· Chez l’enfant, possibilité d’hypercalciurie."
+   ]
+  ],
+  "effets": [
+   [
+    "coeur",
+    "indeterminee",
+    "tachycardie"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "angor"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "céphalées"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "excitabilité"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "insomnie"
+   ],
+   [
+    "general",
+    "indeterminee",
+    "élévation de la température"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhée"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "sueurs"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "amaigrissement rapide"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "hypercalciurie"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "infarctus du myocarde"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruption cutanée"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "urticaire"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "angiœdème"
+   ]
+  ]
+ },
+ "loratadine, texte 22c56f": {
+  "textes": [
+   "22c56fe9db36"
+  ],
+  "phrases": [
+   [
+    null,
+    "Lors des études cliniques menées dans la population pédiatrique, chez des enfants âgés de 2 à 12 ans, les effets indésirables fréquents rapportés avec une plus grande fréquence que sous placebo étaient: céphalées (2,7 %), nervosité (2,3 %) et fatigue (1 %)."
+   ],
+   [
+    null,
+    "Lors des études cliniques menées chez les adultes et adolescents dans les indications rhinite allergique et urticaire chronique idiopathique, à la dose recommandée de 10 mg, les effets indésirables avec la loratadine ont été rapportés chez 2 % de patients de plus que ceux traités par placebo. Les effets indésirables les plus fréquemment rapportés avec une plus grande fréquence que sous placebo étaient: somnolence (1,2 %), céphalées (0,6 %), augmentation de l'appétit (0,5 %) et insomnie (0,1 %)."
+   ]
+  ],
+  "effets": [
+   [
+    "nerfs",
+    "frequent",
+    "céphalées"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "somnolence"
+   ],
+   [
+    "psychisme",
+    "frequent",
+    "nervosité"
+   ],
+   [
+    "general",
+    "frequent",
+    "fatigue"
+   ],
+   [
+    "metabolisme",
+    "peu frequent",
+    "augmentation de l'appétit"
+   ],
+   [
+    "psychisme",
+    "peu frequent",
+    "insomnie"
+   ],
+   [
+    "immunite",
+    "tres rare",
+    "Réaction d’hypersensibilité (incluant anaphylaxie et angiœdème)"
+   ],
+   [
+    "nerfs",
+    "tres rare",
+    "vertiges"
+   ],
+   [
+    "nerfs",
+    "tres rare",
+    "convulsion"
+   ],
+   [
+    "coeur",
+    "tres rare",
+    "tachycardie"
+   ],
+   [
+    "coeur",
+    "tres rare",
+    "palpitations"
+   ],
+   [
+    "digestif",
+    "tres rare",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "tres rare",
+    "bouche sèche"
+   ],
+   [
+    "digestif",
+    "tres rare",
+    "gastrite"
+   ],
+   [
+    "foie",
+    "tres rare",
+    "troubles des fonctions hépatiques"
+   ],
+   [
+    "peau",
+    "tres rare",
+    "rash"
+   ],
+   [
+    "peau",
+    "tres rare",
+    "alopécie"
+   ],
+   [
+    "examens",
+    "indeterminee",
+    "augmentation du poids"
+   ]
+  ]
+ },
+ "loratadine, texte 0ace1e": {
+  "textes": [
+   "0ace1e3b14a1"
+  ],
+  "phrases": [
+   [
+    null,
+    "Lors des études cliniques menées dans la population pédiatrique, chez des enfants âgés de 2 à 12 ans, les effets indésirables fréquents rapportés avec une plus grande fréquence que sous placebo étaient : céphalées (2,7%), nervosité (2,3%) et fatigue (1%)."
+   ],
+   [
+    null,
+    "Lors des études cliniques menées chez les adultes et adolescents dans les indications rhinite allergique et urticaire chronique idiopathique, à la dose recommandée de 10 mg, les effets indésirables avec la loratadine ont été rapportés chez 2% de patients de plus que ceux traités par placebo. Les effets indésirables les plus fréquemment rapportés avec une plus grande fréquence que sous placebo étaient : somnolence (1,2%), céphalées (0,6 %), augmentation de l'appétit (0,5%) et insomnie (0,1%)."
+   ]
+  ],
+  "effets": [
+   [
+    "nerfs",
+    "frequent",
+    "céphalées"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "somnolence"
+   ],
+   [
+    "psychisme",
+    "frequent",
+    "nervosité"
+   ],
+   [
+    "general",
+    "frequent",
+    "fatigue"
+   ],
+   [
+    "metabolisme",
+    "peu frequent",
+    "augmentation de l'appétit"
+   ],
+   [
+    "psychisme",
+    "peu frequent",
+    "insomnie"
+   ],
+   [
+    "immunite",
+    "tres rare",
+    "Réactions d’hypersensibilité (incluant anaphylaxie et angiœdème)"
+   ],
+   [
+    "nerfs",
+    "tres rare",
+    "vertiges"
+   ],
+   [
+    "nerfs",
+    "tres rare",
+    "convulsion"
+   ],
+   [
+    "coeur",
+    "tres rare",
+    "tachycardie"
+   ],
+   [
+    "coeur",
+    "tres rare",
+    "palpitations"
+   ],
+   [
+    "digestif",
+    "tres rare",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "tres rare",
+    "bouche sèche"
+   ],
+   [
+    "digestif",
+    "tres rare",
+    "gastrite"
+   ],
+   [
+    "foie",
+    "tres rare",
+    "troubles des fonctions hépatiques"
+   ],
+   [
+    "peau",
+    "tres rare",
+    "rash"
+   ],
+   [
+    "peau",
+    "tres rare",
+    "alopécie"
+   ],
+   [
+    "examens",
+    "indeterminee",
+    "augmentation du poids"
+   ]
+  ]
+ },
+ "loratadine, texte 305b63": {
+  "textes": [
+   "305b63e02b94"
+  ],
+  "phrases": [
+   [
+    null,
+    "Lors des études cliniques menées dans la population pédiatrique, chez des enfants âgés de 2 à 12 ans, les effets indésirables fréquents rapportés avec une plus grande fréquence que sous placebo étaient: céphalées (2,7 %), nervosité (2,3 %) et fatigue (1 %)."
+   ],
+   [
+    null,
+    "Lors des études cliniques menées chez les adultes et adolescents dans les indications rhinite allergique et urticaire chronique idiopathique, à la dose recommandée de 10 mg, les effets indésirables avec la loratadine ont été rapportés chez 2 % de patients de plus que ceux traités par placebo. Les effets indésirables les plus fréquemment rapportés avec une plus grande fréquence que sous placebo étaient : somnolence (1,2 %), céphalées (0,6 %), augmentation de l'appétit (0,5 %) et insomnie (0,1 %)."
+   ]
+  ],
+  "effets": [
+   [
+    "nerfs",
+    "frequent",
+    "céphalées"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "somnolence"
+   ],
+   [
+    "psychisme",
+    "frequent",
+    "nervosité"
+   ],
+   [
+    "general",
+    "frequent",
+    "fatigue"
+   ],
+   [
+    "metabolisme",
+    "peu frequent",
+    "augmentation de l'appétit"
+   ],
+   [
+    "psychisme",
+    "peu frequent",
+    "insomnie"
+   ],
+   [
+    "immunite",
+    "tres rare",
+    "Réaction d’hypersensibilité (incluant anaphylaxie et angiœdème)"
+   ],
+   [
+    "nerfs",
+    "tres rare",
+    "vertiges"
+   ],
+   [
+    "nerfs",
+    "tres rare",
+    "convulsion"
+   ],
+   [
+    "coeur",
+    "tres rare",
+    "tachycardie"
+   ],
+   [
+    "coeur",
+    "tres rare",
+    "palpitations"
+   ],
+   [
+    "digestif",
+    "tres rare",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "tres rare",
+    "bouche sèche"
+   ],
+   [
+    "digestif",
+    "tres rare",
+    "gastrite"
+   ],
+   [
+    "foie",
+    "tres rare",
+    "troubles des fonctions hépatiques"
+   ],
+   [
+    "peau",
+    "tres rare",
+    "rash"
+   ],
+   [
+    "peau",
+    "tres rare",
+    "alopécie"
+   ],
+   [
+    "examens",
+    "indeterminee",
+    "augmentation du poids"
+   ]
+  ]
+ },
+ "loratadine, texte 732831": {
+  "textes": [
+   "7328319f794a"
+  ],
+  "phrases": [
+   [
+    null,
+    "Lors des études cliniques menées dans la population pédiatrique, chez des enfants âgés de 2 à 12 ans, les effets indésirables fréquents rapportés avec une plus grande fréquence que sous placebo étaient : céphalées (2,7 %), nervosité (2,3 %) et fatigue (1 %)."
+   ],
+   [
+    null,
+    "Lors des études cliniques menées chez les adultes et adolescents dans l’indication rhinite allergique, à la dose recommandée de 10 mg, les effets indésirables avec la loratadine ont été rapportés chez 2% de patients de plus que ceux traités par placebo. Les effets indésirables les plus fréquemment rapportés avec une plus grande fréquence que sous placebo étaient : somnolence (1,2 %), céphalées (0,6 %), augmentation de l'appétit (0,5 %) et insomnie (0,1 %)."
+   ]
+  ],
+  "effets": [
+   [
+    "nerfs",
+    "frequent",
+    "céphalées"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "somnolence"
+   ],
+   [
+    "psychisme",
+    "frequent",
+    "nervosité"
+   ],
+   [
+    "general",
+    "frequent",
+    "fatigue"
+   ],
+   [
+    "metabolisme",
+    "peu frequent",
+    "augmentation de l'appétit"
+   ],
+   [
+    "psychisme",
+    "peu frequent",
+    "insomnie"
+   ],
+   [
+    "immunite",
+    "tres rare",
+    "Réactions d’hypersensibilité (incluant anaphylaxie et angiœdème)"
+   ],
+   [
+    "nerfs",
+    "tres rare",
+    "vertiges"
+   ],
+   [
+    "nerfs",
+    "tres rare",
+    "convulsion"
+   ],
+   [
+    "coeur",
+    "tres rare",
+    "tachycardie"
+   ],
+   [
+    "coeur",
+    "tres rare",
+    "palpitations"
+   ],
+   [
+    "digestif",
+    "tres rare",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "tres rare",
+    "bouche sèche"
+   ],
+   [
+    "digestif",
+    "tres rare",
+    "gastrite"
+   ],
+   [
+    "foie",
+    "tres rare",
+    "troubles des fonctions hépatiques"
+   ],
+   [
+    "peau",
+    "tres rare",
+    "rash"
+   ],
+   [
+    "peau",
+    "tres rare",
+    "alopécie"
+   ],
+   [
+    "examens",
+    "indeterminee",
+    "prise de poids"
+   ]
+  ]
+ },
+ "loratadine, texte 103a3e": {
+  "textes": [
+   "103a3e1851b5"
+  ],
+  "phrases": [
+   [
+    null,
+    "Lors des études cliniques menées dans la population pédiatrique, chez des enfants âgés de 2 à 12 ans, les effets indésirables fréquents rapportés avec une plus grande fréquence que sous placebo étaient: céphalées (2,7 %), nervosité (2,3 %) et fatigue (1 %)."
+   ],
+   [
+    null,
+    "Lors des études cliniques menées chez les adultes et adolescents dans les indications rhinite allergique et urticaire chronique idiopathique, à la dose recommandée de 10 mg, les effets indésirables avec la loratadine ont été rapportés chez 2 % de patients de plus que ceux traités par placebo. Les effets indésirables les plus fréquemment rapportés avec une plus grande fréquence que sous placebo étaient: somnolence (1,2 %), céphalées (0,6 %), augmentation de l'appétit (0,5 %) et insomnie (0,1 %)."
+   ]
+  ],
+  "effets": [
+   [
+    "nerfs",
+    "frequent",
+    "céphalées"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "somnolence"
+   ],
+   [
+    "psychisme",
+    "frequent",
+    "nervosité"
+   ],
+   [
+    "general",
+    "frequent",
+    "fatigue"
+   ],
+   [
+    "metabolisme",
+    "peu frequent",
+    "augmentation de l'appétit"
+   ],
+   [
+    "psychisme",
+    "peu frequent",
+    "insomnie"
+   ],
+   [
+    "immunite",
+    "tres rare",
+    "Anaphylaxie"
+   ],
+   [
+    "nerfs",
+    "tres rare",
+    "vertiges"
+   ],
+   [
+    "nerfs",
+    "tres rare",
+    "convulsion"
+   ],
+   [
+    "coeur",
+    "tres rare",
+    "tachycardie"
+   ],
+   [
+    "coeur",
+    "tres rare",
+    "palpitations"
+   ],
+   [
+    "digestif",
+    "tres rare",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "tres rare",
+    "bouche sèche"
+   ],
+   [
+    "digestif",
+    "tres rare",
+    "gastrite"
+   ],
+   [
+    "foie",
+    "tres rare",
+    "troubles des fonctions hépatiques"
+   ],
+   [
+    "peau",
+    "tres rare",
+    "rash"
+   ],
+   [
+    "peau",
+    "tres rare",
+    "alopécie"
+   ],
+   [
+    "examens",
+    "indeterminee",
+    "prise de poids"
+   ]
+  ]
+ },
+ "loratadine, texte 26d3d8": {
+  "textes": [
+   "26d3d88ee7ac"
+  ],
+  "phrases": [
+   [
+    null,
+    "Lors des études cliniques menées dans la population pédiatrique, chez des enfants âgés de 2 à 12 ans, les effets indésirables fréquents rapportés avec une plus grande fréquence que sous placebo étaient: céphalées (2,7%), nervosité (2,3%) et fatigue (1%)."
+   ],
+   [
+    null,
+    "Lors des études cliniques menées chez les adultes et adolescents dans les indications rhinite allergique et urticaire chronique idiopathique, à la dose recommandée de 10 mg, les effets indésirables avec la loratadine ont été rapportés chez 2% de patients de plus que ceux traités par placebo. Les effets indésirables les plus fréquemment rapportés avec une plus grande fréquence que sous placebo étaient: somnolence (1,2%), céphalées (0,6 %), augmentation de l'appétit (0,5%) et insomnie (0,1%)."
+   ]
+  ],
+  "effets": [
+   [
+    "nerfs",
+    "frequent",
+    "céphalées"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "somnolence"
+   ],
+   [
+    "psychisme",
+    "frequent",
+    "nervosité"
+   ],
+   [
+    "general",
+    "frequent",
+    "fatigue"
+   ],
+   [
+    "metabolisme",
+    "peu frequent",
+    "augmentation de l'appétit"
+   ],
+   [
+    "psychisme",
+    "peu frequent",
+    "insomnie"
+   ],
+   [
+    "immunite",
+    "tres rare",
+    "Réaction d’hypersensibilité (incluant anaphylaxie et angiœdème)"
+   ],
+   [
+    "nerfs",
+    "tres rare",
+    "vertiges"
+   ],
+   [
+    "nerfs",
+    "tres rare",
+    "convulsion"
+   ],
+   [
+    "coeur",
+    "tres rare",
+    "tachycardie"
+   ],
+   [
+    "coeur",
+    "tres rare",
+    "palpitations"
+   ],
+   [
+    "digestif",
+    "tres rare",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "tres rare",
+    "bouche sèche"
+   ],
+   [
+    "digestif",
+    "tres rare",
+    "gastrite"
+   ],
+   [
+    "foie",
+    "tres rare",
+    "troubles des fonctions hépatiques"
+   ],
+   [
+    "peau",
+    "tres rare",
+    "rash"
+   ],
+   [
+    "peau",
+    "tres rare",
+    "alopécie"
+   ],
+   [
+    "examens",
+    "indeterminee",
+    "augmentation du poids"
+   ]
+  ]
+ },
+ "loratadine, texte ef1dab": {
+  "textes": [
+   "ef1dabebff2a"
+  ],
+  "phrases": [
+   [
+    null,
+    "Lors des études cliniques menées dans la population pédiatrique, chez des enfants âgés de 2 à 12 ans, les effets indésirables fréquents rapportés avec une plus grande fréquence que sous placebo étaient : céphalées (2,7 %), nervosité (2,3 %) et fatigue (1 %)."
+   ],
+   [
+    null,
+    "Lors des études cliniques menées chez les adultes et adolescents dans les indications rhinite allergique et urticaire chronique idiopathique, à la dose recommandée de 10 mg, les effets indésirables avec la loratadine ont été rapportés chez 2 % de patients de plus que ceux traités par placebo. Les effets indésirables les plus fréquemment rapportés avec une plus grande fréquence que sous placebo étaient : somnolence (1,2 %), céphalées (0,6 %), augmentation de l'appétit (0,5 %) et insomnie (0,1 %)."
+   ]
+  ],
+  "effets": [
+   [
+    "nerfs",
+    "frequent",
+    "céphalées"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "somnolence"
+   ],
+   [
+    "psychisme",
+    "frequent",
+    "nervosité"
+   ],
+   [
+    "general",
+    "frequent",
+    "fatigue"
+   ],
+   [
+    "metabolisme",
+    "peu frequent",
+    "augmentation de l'appétit"
+   ],
+   [
+    "psychisme",
+    "peu frequent",
+    "insomnie"
+   ],
+   [
+    "immunite",
+    "tres rare",
+    "Anaphylaxie"
+   ],
+   [
+    "nerfs",
+    "tres rare",
+    "vertiges"
+   ],
+   [
+    "coeur",
+    "tres rare",
+    "tachycardie"
+   ],
+   [
+    "coeur",
+    "tres rare",
+    "palpitations"
+   ],
+   [
+    "digestif",
+    "tres rare",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "tres rare",
+    "bouche sèche"
+   ],
+   [
+    "digestif",
+    "tres rare",
+    "gastrite"
+   ],
+   [
+    "foie",
+    "tres rare",
+    "troubles des fonctions hépatiques"
+   ],
+   [
+    "peau",
+    "tres rare",
+    "rash"
+   ],
+   [
+    "peau",
+    "tres rare",
+    "alopécie"
+   ],
+   [
+    "examens",
+    "indeterminee",
+    "prise de poids"
+   ]
+  ]
+ },
+ "oxazépam, texte 836d62": {
+  "textes": [
+   "836d628dc28b"
+  ],
+  "phrases": [
+   [
+    null,
+    "Ils sont en rapport avec la dose ingérée et la sensibilité individuelle du patient."
+   ],
+   [
+    null,
+    "· amnésie antérograde, qui peut survenir aux doses thérapeutiques, le risque augmentant proportionnellement à la dose,"
+   ],
+   [
+    null,
+    "· dépendances physique et psychique, même à doses thérapeutiques avec syndrome de sevrage ou de rebond à l’arrêt du traitement,"
+   ],
+   [
+    null,
+    "· somnolence, baisse de la vigilance, confusion voire coma lors de situations à risque (co‑prescriptions de psychotropes, intoxication volontaire ou sujet très âgé), insomnie, cauchemars, tension,"
+   ]
+  ],
+  "effets": [
+   [
+    "nerfs",
+    "indeterminee",
+    "amnésie antérograde"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "sensations ébrieuses"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "céphalées"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "ataxie"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "somnolence"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "baisse de la vigilance"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "troubles du comportement"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "modifications de la conscience"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "irritabilité"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "agressivité"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "agitation"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "dépendances physique et psychique"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "confusion"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "insomnie"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "cauchemars"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "tension"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "modifications de la libido"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "coma lors de situations à risque"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruptions cutanées, prurigineuses ou non"
+   ],
+   [
+    "muscles",
+    "indeterminee",
+    "hypotonie musculaire"
+   ],
+   [
+    "general",
+    "indeterminee",
+    "asthénie"
+   ],
+   [
+    "general",
+    "indeterminee",
+    "malaise"
+   ],
+   [
+    "blessures",
+    "indeterminee",
+    "chute avec risque potentiel de fracture en particulier chez le sujet âgé"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "diplopie"
+   ],
+   [
+    "vaisseaux",
+    "rare",
+    "hypotension"
+   ]
+  ]
+ },
+ "oxazépam, texte 4c5c3b": {
+  "textes": [
+   "4c5c3b382104"
+  ],
+  "phrases": [
+   [
+    null,
+    "Ils sont en rapport avec la dose ingérée et la sensibilité individuelle du patient."
+   ],
+   [
+    null,
+    "· amnésie antérograde, qui peut survenir aux doses thérapeutiques, le risque augmentant proportionnellement à la dose ;"
+   ],
+   [
+    null,
+    "· dépendances physique et psychique, même à doses thérapeutiques avec syndrome de sevrage ou de rebond à l’arrêt du traitement ;"
+   ],
+   [
+    null,
+    "· somnolence, baisse de la vigilance, confusion voire coma lors de situations à risque (co-prescriptions de psychotropes, intoxication volontaire ou sujet très âgé), insomnie, cauchemars, tension ;"
+   ]
+  ],
+  "effets": [
+   [
+    "nerfs",
+    "indeterminee",
+    "amnésie antérograde"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "sensations ébrieuses"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "céphalées"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "ataxie"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "somnolence"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "baisse de la vigilance"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "troubles du comportement"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "modifications de la conscience"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "irritabilité"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "agressivité"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "agitation"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "dépendances physique et psychique"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "confusion"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "insomnie"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "cauchemars"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "tension"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "modifications de la libido"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "coma lors de situations à risque"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruptions cutanées, prurigineuses ou non"
+   ],
+   [
+    "muscles",
+    "indeterminee",
+    "hypotonie musculaire"
+   ],
+   [
+    "general",
+    "indeterminee",
+    "asthénie"
+   ],
+   [
+    "general",
+    "indeterminee",
+    "malaise"
+   ],
+   [
+    "blessures",
+    "indeterminee",
+    "chute avec risque potentiel de fracture en particulier chez le sujet âgé"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "diplopie"
+   ],
+   [
+    "vaisseaux",
+    "rare",
+    "hypotension"
+   ]
+  ]
+ },
+ "oxazépam, texte dd4296": {
+  "textes": [
+   "dd42963aea8a"
+  ],
+  "phrases": [
+   [
+    null,
+    "Ils sont en rapport avec la dose ingérée et la sensibilité individuelle du patient."
+   ],
+   [
+    null,
+    "· amnésie antérograde, qui peut survenir aux doses thérapeutiques, le risque augmentant proportionnellement à la dose,"
+   ],
+   [
+    null,
+    "· dépendances physique et psychique, même à doses thérapeutiques avec syndrome de sevrage ou de rebond à l’arrêt du traitement,"
+   ],
+   [
+    null,
+    "· somnolence, baisse de la vigilance, confusion voire coma lors de situations à risque (co-prescriptions de psychotropes, intoxication volontaire ou sujet très âgé),insomnie, cauchemars, tension,"
+   ]
+  ],
+  "effets": [
+   [
+    "nerfs",
+    "indeterminee",
+    "amnésie antérograde"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "sensations ébrieuses"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "céphalées"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "ataxie"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "somnolence"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "baisse de la vigilance"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "troubles du comportement"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "modifications de la conscience"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "irritabilité"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "agressivité"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "agitation"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "dépendances physique et psychique"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "confusion"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "insomnie"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "cauchemars"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "tension"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "modifications de la libido"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "coma lors de situations à risque"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruptions cutanées, prurigineuses ou non"
+   ],
+   [
+    "muscles",
+    "indeterminee",
+    "hypotonie musculaire"
+   ],
+   [
+    "general",
+    "indeterminee",
+    "asthénie"
+   ],
+   [
+    "general",
+    "indeterminee",
+    "malaise"
+   ],
+   [
+    "blessures",
+    "indeterminee",
+    "chute avec risque potentiel de fracture en particulier chez le sujet âgé"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "diplopie"
+   ],
+   [
+    "vaisseaux",
+    "rare",
+    "hypotension"
+   ]
+  ]
+ },
+ "oxazépam, texte e6588b": {
+  "textes": [
+   "e6588b96daa6"
+  ],
+  "phrases": [
+   [
+    null,
+    "Ils sont en rapport avec la dose ingérée et la sensibilité individuelle du patient."
+   ],
+   [
+    null,
+    "· amnésie antérograde, qui peut survenir aux doses thérapeutiques, le risque augmentant proportionnellement à la dose,"
+   ],
+   [
+    null,
+    "· dépendances physique et psychique, même à doses thérapeutiques avec syndrome de sevrage ou de rebond à l’arrêt du traitement,"
+   ],
+   [
+    null,
+    "· somnolence, baisse de la vigilance, confusion voire coma lors de situations à risque (co-prescriptions de psychotropes, intoxication volontaire ou sujet très âgé),insomnie, cauchemars, tension,"
+   ]
+  ],
+  "effets": [
+   [
+    "nerfs",
+    "indeterminee",
+    "amnésie antérograde"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "sensations ébrieuses"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "céphalées"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "ataxie"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "somnolence"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "baisse de la vigilance"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "troubles du comportement"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "modifications de la conscience"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "irritabilité"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "agressivité"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "agitation"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "dépendances physique et psychique"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "confusion"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "insomnie"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "cauchemars"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "tension"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "modifications de la libido"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "coma lors de situations à risque"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruptions cutanées, prurigineuses ou non"
+   ],
+   [
+    "muscles",
+    "indeterminee",
+    "hypotonie musculaire"
+   ],
+   [
+    "general",
+    "indeterminee",
+    "asthénie"
+   ],
+   [
+    "general",
+    "indeterminee",
+    "malaise"
+   ],
+   [
+    "blessures",
+    "indeterminee",
+    "chute avec risque potentiel de fracture en particulier chez le sujet âgé"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "diplopie"
+   ],
+   [
+    "vaisseaux",
+    "rare",
+    "hypotension"
+   ]
+  ]
+ },
+ "gliclazide, texte 96b721": {
+  "textes": [
+   "96b7218e9fa7"
+  ],
+  "phrases": [
+   [
+    null,
+    "L’effet indésirable le plus fréquent avec le gliclazide est l’hypoglycémie."
+   ],
+   [
+    null,
+    "Comme pour les autres sulfamides hypoglycémiants, le traitement par GLICLAZIDE BIOGARAN peut entraîner une hypoglycémie, en particulier en cas de repas pris à intervalles irréguliers et en cas de saut d'un repas."
+   ],
+   [
+    null,
+    "Les symptômes éventuels sont : céphalées, faim intense, nausées, vomissements, fatigue, troubles du sommeil, agitation, agressivité, diminution de la concentration, de la vigilance et des réactions, dépression, confusion, troubles visuels et troubles de la parole, aphasie, tremblements, parésie, troubles sensoriels, vertiges, sensation d’impuissance, perte de maîtrise de soi, délire, convulsions, respiration superficielle, bradycardie, somnolence, perte de connaissance voire coma et pouvant conduire à une issue fatale."
+   ],
+   [
+    null,
+    "D'autre part, des signes de contre-régulation adrénergiques peuvent être observés : hypersudation, peau moite, anxiété, tachycardie, hypertension, palpitations, angor et arythmie cardiaque."
+   ],
+   [
+    null,
+    "Les symptômes disparaissent en général après la prise d’hydrates de carbone (glucides). Par contre, les édulcorants artificiels n’ont aucun effet. L’expérience avec les autres sulfamides hypoglycémiants montre que malgré des mesures initialement efficaces, une hypoglycémie peut récidiver."
+   ],
+   [
+    null,
+    "En cas d’hypoglycémie sévère ou prolongée, même temporairement contrôlée par une absorption de sucre, un traitement médical immédiat voire une hospitalisation peuvent s’imposer."
+   ],
+   [
+    null,
+    "· éruptions cutanéo-muqueuses : rash, prurit, urticaire, angio-œdème, érythème, éruptions maculopapuleuses, réactions bulleuses (telles que le Syndrome de Stevens-Johnson et la nécrolyse épidermique toxique et des maladies auto-immunes bulleuses) et exceptionnellement, syndrome DRESS (éruption médicamenteuse avec éosinophilie et symptômes systémiques) ;"
+   ],
+   [
+    null,
+    "· troubles hépatobiliaires : élévation des enzymes hépatiques (ASAT, ALAT, phosphatases alcalines), hépatites (cas isolés). Interrompre le traitement en cas d’apparition d’un ictère cholestatique. En règle générale, ces symptômes régressent à l'arrêt du traitement ;"
+   ],
+   [
+    null,
+    "Comme pour les autres sulfamides hypoglycémiants, les effets indésirables suivants ont été observés : érythrocytopénie, agranulocytose, anémie hémolytique, pancytopénie, vasculite allergique, hyponatrémie, augmentation du taux des enzymes hépatiques, insuffisance hépatique (cholestase et ictère) voire hépatite qui ont régressé à l’arrêt du traitement ; seuls quelques cas ont conduit à une insuffisance hépatique mettant en jeu le pronostic vital."
+   ]
+  ],
+  "effets": [
+   [
+    "metabolisme",
+    "indeterminee",
+    "hypoglycémie"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "douleurs abdominales"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "dyspepsie"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "constipation"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "rash"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "prurit"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "urticaire"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "érythème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruptions maculopapuleuses"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "réactions bulleuses"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "syndrome de Stevens-Johnson"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "nécrolyse épidermique toxique"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "angio-œdème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruption médicamenteuse avec éosinophilie et symptômes systémiques"
+   ],
+   [
+    "sang",
+    "rare",
+    "anémie"
+   ],
+   [
+    "sang",
+    "rare",
+    "leucopénie"
+   ],
+   [
+    "sang",
+    "rare",
+    "thrombocytopénie"
+   ],
+   [
+    "sang",
+    "rare",
+    "granulocytopénie"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "élévation des enzymes hépatiques"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "hépatites"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "insuffisance hépatique"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "troubles visuels transitoires"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "érythrocytopénie"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "agranulocytose"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "anémie hémolytique"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "pancytopénie"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "vasculite allergique"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "hyponatrémie"
+   ]
+  ]
+ },
+ "gliclazide, texte be77ea": {
+  "textes": [
+   "be77eaa1f9c1"
+  ],
+  "phrases": [
+   [
+    null,
+    "L’effet indésirable le plus fréquent avec le gliclazide est l’hypoglycémie."
+   ],
+   [
+    null,
+    "Comme avec les autres sulfamides hypoglycémiants, le traitement par GLICLAZIDE ARROW 60 mg, comprimé à libération modifiée peut fréquemment entraîner une hypoglycémie, en particulier en cas de repas pris à intervalles irréguliers et en cas de saut d'un repas. Les symptômes éventuels d’une hypoglycémie sont : céphalées, faim intense, nausées, vomissements, fatigue, troubles du sommeil, agitation, agressivité, diminution de la concentration, de la vigilance et des réactions, dépression, confusion, troubles visuels et troubles de la parole, aphasie, tremblements, parésie, troubles sensoriels, vertiges, sensation d'impuissance, perte de maîtrise de soi, délire, convulsions, respiration superficielle, bradycardie, somnolence et perte de connaissance, pouvant entraîner un coma et une issue fatale."
+   ],
+   [
+    null,
+    "D'autre part, des signes de contre-régulation adrénergique peuvent être observés : hypersudation, peau moite, anxiété, tachycardie, hypertension, palpitations, angor et arythmie cardiaque."
+   ],
+   [
+    null,
+    "Les symptômes disparaissent en général après la prise d'hydrates de carbone (glucides). Toutefois, les édulcorants artificiels n'ont aucun effet. L'expérience avec les autres sulfamides hypoglycémiants montre que malgré des mesures initialement efficaces, une hypoglycémie peut récidiver."
+   ],
+   [
+    null,
+    "En cas d'hypoglycémie sévère ou prolongée, même temporairement contrôlée par une absorption de sucre, un traitement médical immédiat voire une hospitalisation peuvent s'imposer."
+   ],
+   [
+    null,
+    "Rash, prurit, urticaire, angiœdème, érythème, éruptions maculopapuleuses, réactions bulleuses (telles que le syndrome de Stevens-Johnson, la nécrolyse épidermique toxique et les maladies auto-immunes bulleuses) et exceptionnellement, éruption médicamenteuse avec éosinophilie et symptômes systémiques (syndrome DRESS)."
+   ],
+   [
+    null,
+    "Comme pour les autres sulfamides hypoglycémiants, les effets indésirables suivants ont été observés : des cas d’érythrocytopénie, d’agranulocytose, d’anémie hémolytique, de pancytopénie, de vascularite allergique, d’hyponatrémie, d’augmentation du taux des enzymes hépatiques, d’insuffisance hépatique (par exemple, avec cholestase et ictère) et d’hépatite qui ont régressé à l'arrêt du traitement ; seuls quelques cas ont conduit à une insuffisance hépatique mettant en jeu le pronostic vital."
+   ]
+  ],
+  "effets": [
+   [
+    "metabolisme",
+    "frequent",
+    "hypoglycémie"
+   ],
+   [
+    "digestif",
+    "peu frequent",
+    "douleurs abdominales"
+   ],
+   [
+    "digestif",
+    "peu frequent",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "peu frequent",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "peu frequent",
+    "dyspepsie"
+   ],
+   [
+    "digestif",
+    "peu frequent",
+    "diarrhées"
+   ],
+   [
+    "digestif",
+    "peu frequent",
+    "constipation"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "rash"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "prurit"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "urticaire"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "érythème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruptions maculopapuleuses"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "réactions bulleuses"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "syndrome de Stevens-Johnson"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "nécrolyse épidermique toxique"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "angioedème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruption médicamenteuse avec éosinophilie et symptômes systémiques"
+   ],
+   [
+    "sang",
+    "rare",
+    "anémie"
+   ],
+   [
+    "sang",
+    "rare",
+    "leucopénie"
+   ],
+   [
+    "sang",
+    "rare",
+    "thrombocytopénie"
+   ],
+   [
+    "sang",
+    "rare",
+    "granulocytopénie"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "élévation des enzymes hépatiques"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "hépatite"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "insuffisance hépatique"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "troubles visuels transitoires"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "érythrocytopénie"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "agranulocytose"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "anémie hémolytique"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "pancytopénie"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "vascularite allergique"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "hyponatrémie"
+   ]
+  ]
+ },
+ "gliclazide, texte 23cb93": {
+  "textes": [
+   "23cb938031a7"
+  ],
+  "phrases": [
+   [
+    null,
+    "Selon l'expérience clinique avec le gliclazide et d'autres sulfamides hypoglycémiants, les effets indésirables suivants ont été rapportés."
+   ],
+   [
+    null,
+    "L’effet indésirable le plus fréquent avec le gliclazide est l’hypoglycémie."
+   ],
+   [
+    null,
+    "Comme avec les autres sulfamides hypoglycémiants, le traitement par GLICLAZIDE ARROW LAB 30 mg, comprimé à libération modifiée peut fréquemment entraîner une hypoglycémie, en particulier en cas de repas pris à intervalles irréguliers et en cas de saut d'un repas. Les symptômes éventuels d’une hypoglycémie sont : céphalées, faim intense, nausées, vomissements, fatigue, troubles du sommeil, agitation, agressivité, diminution de concentration, de la vigilance et des réactions, dépression, confusion, troubles visuels et troubles de la parole, aphasie, tremblements, parésie, troubles sensoriels, vertiges, sensation d'impuissance, perte de maîtrise de soi, délire, convulsions, respiration superficielle, bradycardie, somnolence et perte de connaissance, pouvant entraîner un coma et une issue fatale."
+   ],
+   [
+    null,
+    "D’autre part, des signes de contre-régulation adrénergique peuvent être observés : hypersudation, peau moite, anxiété, tachycardie, hypertension, palpitations, angor et arythmie cardiaque."
+   ],
+   [
+    null,
+    "Les symptômes disparaissent en général après la prise d'hydrates de carbone (glucides). Toutefois, les édulcorants artificiels n'ont aucun effet. L'expérience avec les autres sulfamides hypoglycémiants montre que malgré des mesures initialement efficaces, une hypoglycémie peut récidiver."
+   ],
+   [
+    null,
+    "En cas d'hypoglycémie sévère ou prolongée, même temporairement contrôlée par une absorption de sucre, un traitement médical immédiat voire une hospitalisation peuvent s'imposer."
+   ],
+   [
+    null,
+    "Affections de la peau et du tissu sous-cutané : rash, prurit, urticaire, angiœdème, érythème, éruptions maculopapuleuses, réactions bulleuses (telles que le syndrome de Stevens-Johnson, la nécrolyse épidermique toxique et les maladies auto-immunes bulleuses) et exceptionnellement, éruption médicamenteuse avec éosinophilie et symptômes systémiques (syndrome DRESS)."
+   ],
+   [
+    null,
+    "Affections hépatobiliaires : élévation des enzymes hépatiques (ASAT, ALAT, phosphatase alcaline), hépatite (cas isolés). Le traitement doit être interrompu en cas d'apparition d'un ictère cholestatique. Ces symptômes disparaissent généralement à l’arrêt du traitement."
+   ],
+   [
+    null,
+    "Comme pour les autres sulfamides hypoglycémiants, les effets indésirables suivants ont été observés : des cas d'érythrocytopénie, d'agranulocytose, d'anémie hémolytique, de pancytopénie, de vascularite allergique, d’hyponatrémie, d’augmentation du taux des enzymes hépatiques, d'insuffisance hépatique (par exemple, avec cholestase et ictère) et d'hépatite qui ont régressé à l’arrêt du traitement ; seuls quelques cas ont conduit à une insuffisance hépatique mettant en jeu le pronostic vital."
+   ]
+  ],
+  "effets": [
+   [
+    "metabolisme",
+    "frequent",
+    "hypoglycémie"
+   ],
+   [
+    "digestif",
+    "peu frequent",
+    "douleurs abdominales"
+   ],
+   [
+    "digestif",
+    "peu frequent",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "peu frequent",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "peu frequent",
+    "dyspepsie"
+   ],
+   [
+    "digestif",
+    "peu frequent",
+    "diarrhées"
+   ],
+   [
+    "digestif",
+    "peu frequent",
+    "constipation"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "rash"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "prurit"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "urticaire"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "érythème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruptions maculopapuleuses"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "réactions bulleuses"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "syndrome de Stevens-Johnson"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "nécrolyse épidermique toxique"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "angioedème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruption médicamenteuse avec éosinophilie et symptômes systémiques"
+   ],
+   [
+    "sang",
+    "rare",
+    "anémie"
+   ],
+   [
+    "sang",
+    "rare",
+    "leucopénie"
+   ],
+   [
+    "sang",
+    "rare",
+    "thrombocytopénie"
+   ],
+   [
+    "sang",
+    "rare",
+    "granulocytopénie"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "élévation des enzymes hépatiques"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "hépatite"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "insuffisance hépatique"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "troubles visuels transitoires"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "érythrocytopénie"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "agranulocytose"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "anémie hémolytique"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "pancytopénie"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "vascularite allergique"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "hyponatrémie"
+   ]
+  ]
+ },
+ "gliclazide, texte 60e030": {
+  "textes": [
+   "60e03083c7e0"
+  ],
+  "phrases": [
+   [
+    null,
+    "L’effet indésirable le plus fréquent avec le gliclazide est l’hypoglycémie."
+   ],
+   [
+    null,
+    "Comme pour les autres sulfamides hypoglycémiants, le traitement par gliclazide peut entraîner une hypoglycémie, en particulier en cas de repas pris à intervalles irréguliers et en cas de saut d'un repas."
+   ],
+   [
+    null,
+    "Les symptômes éventuels sont : céphalées, faim intense, nausées, vomissements, fatigue, troubles du sommeil, agitation, agressivité, diminution de la concentration, de la vigilance et des réactions, dépression, confusion, troubles visuels et troubles de la parole, aphasie, tremblements, parésie, troubles sensoriels, vertiges, sensation d’impuissance, perte de maîtrise de soi, délire, convulsions, respiration superficielle, bradycardie, somnolence, perte de connaissance voire coma et pouvant conduire à une issue fatale."
+   ],
+   [
+    null,
+    "D'autre part, des signes de contre-régulation adrénergiques peuvent être observés : hypersudation, peau moite, anxiété, tachycardie, hypertension, palpitations, angor et arythmie cardiaque."
+   ],
+   [
+    null,
+    "Les symptômes disparaissent en général après la prise d’hydrates de carbone (glucides). Par contre, les édulcorants artificiels n’ont aucun effet. L’expérience avec les autres sulfamides hypoglycémiants montre que malgré des mesures initialement efficaces, une hypoglycémie peut récidiver."
+   ],
+   [
+    null,
+    "En cas d’hypoglycémie sévère ou prolongée, même temporairement contrôlée par une absorption de sucre, un traitement médical immédiat voire une hospitalisation peuvent s’imposer."
+   ],
+   [
+    null,
+    "· Eruptions cutanéo-muqueuses : rash, prurit, urticaire, angio-oedème, érythème, éruptions maculopapuleuses, réactions bulleuses (tels que le syndrome de Stevens-Johnson et la nécrolyse épidermique toxique et maladies auto-immune bulleuses), et exceptionnellement, syndrome DRESS (éruption médicamenteuse avec éosinophilie et symptômes systémiques)."
+   ],
+   [
+    null,
+    "· Troubles hépato-biliaires : élévation des enzymes hépatiques (ASAT, ALAT, phosphatases alcalines), hépatites (cas isolés). Interrompre le traitement en cas d'apparition d'un ictère cholestatique. En règle générale, ces symptômes régressent à l'arrêt du traitement ;"
+   ],
+   [
+    null,
+    "· Comme pour les autres sulfamides hypoglycémiants, les effets indésirables suivants ont été observés : érythrocytopénie, agranulocytose, anémie hémolytique, pancytopénie, vascularite allergique, hyponatrémie, augmentation du taux des enzymes hépatiques, insuffisance hépatique (cholestase et ictère) voire hépatite qui ont régressé à l’arrêt du traitement ; seuls quelques cas ont conduit à une insuffisance hépatique mettant en jeu le pronostic vital."
+   ]
+  ],
+  "effets": [
+   [
+    "metabolisme",
+    "indeterminee",
+    "hypoglycémie"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "douleurs abdominales"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "dyspepsie"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "constipation"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "rash"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "prurit"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "urticaire"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "érythème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruptions maculopapuleuses"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "réactions bulleuses"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "syndrome de Stevens-Johnson"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "nécrolyse épidermique toxique"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "angio-œdème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruption médicamenteuse avec éosinophilie et symptômes systémiques"
+   ],
+   [
+    "sang",
+    "rare",
+    "anémie"
+   ],
+   [
+    "sang",
+    "rare",
+    "leucopénie"
+   ],
+   [
+    "sang",
+    "rare",
+    "thrombocytopénie"
+   ],
+   [
+    "sang",
+    "rare",
+    "granulocytopénie"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "élévation des enzymes hépatiques"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "hépatites"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "insuffisance hépatique"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "troubles visuels transitoires"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "érythrocytopénie"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "agranulocytose"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "anémie hémolytique"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "pancytopénie"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "vascularite allergique"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "hyponatrémie"
+   ]
+  ]
+ },
+ "gliclazide, texte 99c202": {
+  "textes": [
+   "99c202809e39"
+  ],
+  "phrases": [
+   [
+    null,
+    "L’effet indésirable le plus fréquent avec le gliclazide est l’hypoglycémie."
+   ],
+   [
+    null,
+    "Comme pour les autres sulfamides hypoglycémiants, le traitement par GLICLAZIDE KRKA peut entraîner une hypoglycémie, en particulier en cas de repas pris à intervalles irréguliers et en cas de saut d'un repas. Les symptômes éventuels sont : céphalées, faim intense, nausées, vomissements, fatigue, troubles du sommeil, agitation, agressivité, diminution de la concentration, de la vigilance et des réactions, dépression, confusion, troubles visuels et troubles de la parole, aphasie, tremblements, parésie, troubles sensoriels, vertiges, sensation d'impuissance, perte de maîtrise de soi, délire, convulsions, respiration superficielle, bradycardie, somnolence, perte de connaissance voire coma pouvant conduire à une issue fatale."
+   ],
+   [
+    null,
+    "D'autre part, des signes de contre-régulation adrénergiques peuvent être observés : hypersudation, peau moite, anxiété, tachycardie, hypertension, palpitations, angor et arythmie cardiaque."
+   ],
+   [
+    null,
+    "Les symptômes disparaissent en général après la prise d'hydrates de carbone (glucides). Par contre, les édulcorants artificiels n'ont aucun effet. L'expérience avec les autres sulfamides hypoglycémiants montre que malgré des mesures initialement efficaces, une hypoglycémie peut récidiver."
+   ],
+   [
+    null,
+    "En cas d'hypoglycémie sévère ou prolongée, même temporairement contrôlée par une absorption de sucre, un traitement médical immédiat voire une hospitalisation peuvent s'imposer."
+   ],
+   [
+    null,
+    "Affections de la peau et du tissu sous-cutané : rash, prurit, urticaire, érythème, angioedème, éruptions maculopapuleuses, réactions bulleuses (tels que le syndrome de Stevens-Johnson et la nécrolyse épidermique toxique et maladies auto-immune bulleuses) et exceptionnellement, éruption médicamenteuse avec éosinophilie et symptômes systémiques (syndrome DRESS)."
+   ],
+   [
+    null,
+    "En règle générale, ces symptômes régressent à l'arrêt du traitement."
+   ],
+   [
+    null,
+    "Effet de classe : comme pour les autres sulfamides hypoglycémiants, les effets indésirables suivants ont été observés : érythrocytopénie, agranulocytose, anémie hémolytique, pancytopénie, vasculite allergique, hyponatrémie, augmentation du taux des enzymes hépatiques, insuffisance hépatique (cholestase et ictère) voire hépatite qui ont régressé à l'arrêt du traitement ; seuls quelques cas ont conduit à une insuffisance hépatique mettant en jeu le pronostic vital."
+   ]
+  ],
+  "effets": [
+   [
+    "metabolisme",
+    "indeterminee",
+    "hypoglycémie"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "douleurs abdominales"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "dyspepsie"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "constipation"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "rash"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "prurit"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "urticaire"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "érythème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruptions maculopapuleuses"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "réactions bulleuses"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "syndrome de Stevens-Johnson"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "nécrolyse épidermique toxique"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "angioedème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruption médicamenteuse avec éosinophilie et symptômes systémiques"
+   ],
+   [
+    "sang",
+    "rare",
+    "anémie"
+   ],
+   [
+    "sang",
+    "rare",
+    "leucopénie"
+   ],
+   [
+    "sang",
+    "rare",
+    "thrombocytopénie"
+   ],
+   [
+    "sang",
+    "rare",
+    "granulocytopénie"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "élévation des enzymes hépatiques"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "hépatites"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "insuffisance hépatique"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "troubles visuels transitoires"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "érythrocytopénie"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "agranulocytose"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "anémie hémolytique"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "pancytopénie"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "vasculite allergique"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "hyponatrémie"
+   ]
+  ]
+ },
+ "gliclazide, texte 601553": {
+  "textes": [
+   "601553852c54"
+  ],
+  "phrases": [
+   [
+    null,
+    "L’effet indésirable le plus fréquent avec le gliclazide est l’hypoglycémie Comme pour les autres sulfamides hypoglycémiants, le traitement par GLICLAZIDE ZYDUS peut entraîner une hypoglycémie, en particulier en cas de repas pris à intervalles irréguliers et en cas de saut d'un repas."
+   ],
+   [
+    null,
+    "Les symptômes éventuels sont: céphalées, faim intense, nausées, vomissements, fatigue, troubles du sommeil, agitation, agressivité, diminution de la concentration, de la vigilance et des réactions, dépression, confusion, troubles visuels et troubles de la parole, aphasie, tremblements, parésie, troubles sensoriels, vertiges, sensation d'impuissance, perte de maîtrise de soi, délire, convulsions, respiration superficielle, bradycardie, somnolence, perte de connaissance voire coma et pouvant conduire à une issue fatale."
+   ],
+   [
+    null,
+    "D'autre part, des signes de contre-régulation adrénergiques peuvent être observés : hypersudation, peau moite, anxiété, tachycardie, hypertension, palpitations, angor et arythmie cardiaque."
+   ],
+   [
+    null,
+    "Les symptômes disparaissent en général après la prise d'hydrates de carbone (glucides). Par contre, les édulcorants artificiels n'ont aucun effet. L'expérience avec les autres sulfamides hypoglycémiants montre que malgré des mesures initialement efficaces, une hypoglycémie peut récidiver."
+   ],
+   [
+    null,
+    "En cas d'hypoglycémie sévère ou prolongée, même temporairement contrôlée par une absorption de sucre, un traitement médical immédiat, voire une hospitalisation, peuvent s'imposer."
+   ],
+   [
+    null,
+    "· Eruptions cutanéo-muqueuses : rash, prurit, urticaire, angiœdème, érythème, éruptions maculopapuleuses, réactions bulleuses (tels que le syndrome de Stevens-Johnson et la nécrolyse épidermique toxique), et exceptionnellement, syndrome DRESS (éruption médicamenteuse avec éosinophilie et symptômes systémiques)."
+   ],
+   [
+    null,
+    "· Troubles hépato-biliaires : élévation des enzymes hépatiques (ASAT, ALAT, phosphatases alcalines), hépatites (cas isolés). Interrompre le traitement en cas d'apparition d'un ictère cholestatique. En règle générale, ces symptômes régressent à l'arrêt du traitement."
+   ],
+   [
+    null,
+    "· Comme pour les autres sulfamides hypoglycémiants, les effets indésirables suivants ont été observés : érythrocytopénie, agranulocytose, anémie hémolytique, pancytopénie et vasculite allergique, hyponatrémie, augmentation du taux des enzymes hépatiques, insuffisance hépatique (cholestase et ictère) voire hépatite, qui ont régressé à l'arrêt du traitement ; seuls quelques cas ont conduit à une insuffisance hépatique mettant en jeu le pronostic vital."
+   ]
+  ],
+  "effets": [
+   [
+    "metabolisme",
+    "indeterminee",
+    "hypoglycémie"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "douleurs abdominales"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "dyspepsie"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "constipation"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "rash"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "prurit"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "urticaire"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "érythème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruptions maculopapuleuses"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "réactions bulleuses"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "syndrome de Stevens-Johnson"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "nécrolyse épidermique toxique"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "angioedème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruption médicamenteuse avec éosinophilie et symptômes systémiques"
+   ],
+   [
+    "sang",
+    "rare",
+    "anémie"
+   ],
+   [
+    "sang",
+    "rare",
+    "leucopénie"
+   ],
+   [
+    "sang",
+    "rare",
+    "thrombocytopénie"
+   ],
+   [
+    "sang",
+    "rare",
+    "granulocytopénie"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "élévation des enzymes hépatiques"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "hépatites"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "insuffisance hépatique"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "troubles visuels transitoires"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "érythrocytopénie"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "agranulocytose"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "anémie hémolytique"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "pancytopénie"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "vasculite allergique"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "hyponatrémie"
+   ]
+  ]
+ },
+ "gliclazide, texte 2d9a26": {
+  "textes": [
+   "2d9a26f5fa75"
+  ],
+  "phrases": [
+   [
+    null,
+    "L’effet indésirable le plus fréquent sous gliclazide est l’hypoglycémie."
+   ],
+   [
+    null,
+    "Comme pour les autres sulfamides hypoglycémiants, le traitement par GLICLAZIDE TEVA peut entraîner une hypoglycémie, en particulier en cas de repas pris à intervalles irréguliers et en cas de saut d'un repas."
+   ],
+   [
+    null,
+    "Les symptômes éventuels sont : céphalées, faim intense, nausées, vomissements, fatigue, troubles du sommeil, agitation, agressivité, diminution de la concentration, de la vigilance et des réactions, dépression, confusion, troubles visuels et troubles de la parole, aphasie, tremblements, parésie, troubles sensoriels, vertiges, sensation d'impuissance, perte de maîtrise de soi, délire, convulsions, respiration superficielle, bradycardie, somnolence, perte de connaissance voire coma pouvant conduire à une issue fatale."
+   ],
+   [
+    null,
+    "D'autre part, des signes de contre-régulation adrénergique peuvent être observés : hypersudation, peau moite, anxiété, tachycardie, hypertension, palpitations, angor et arythmie cardiaque."
+   ],
+   [
+    null,
+    "Les symptômes disparaissent en général après la prise d'hydrates de carbone (glucides). Par contre, les édulcorants artificiels n'ont aucun effet. L'expérience avec les autres sulfamides hypoglycémiants montre que malgré des mesures initialement efficaces, une hypoglycémie peut récidiver."
+   ],
+   [
+    null,
+    "En cas d'hypoglycémie sévère ou prolongée, même temporairement contrôlée par une absorption de sucre, un traitement médical immédiat voire une hospitalisation peuvent s'imposer."
+   ],
+   [
+    null,
+    "Rash, prurit, urticaire, érythème, éruptions maculopapuleuses, réactions bulleuses (telles que syndrome de Stevens-Johnson et nécrolyse épidermique toxique), des affections bulleuses auto-immunes) et, exceptionnellement, réaction médicamenteuse avec éosinophilie et symptômes systémiques (syndrome DRESS)."
+   ],
+   [
+    null,
+    "Comme pour les autres sulfamides hypoglycémiants, les effets indésirables suivants ont été observés : érythrocytopénie, agranulocytose, anémie hémolytique, pancytopénie, vascularite allergique, hyponatrémie, augmentation du taux des enzymes hépatiques, insuffisance hépatique (cholestase et ictère) voire hépatite qui ont régressé à l'arrêt du traitement ; seuls quelques cas ont conduit à une insuffisance hépatique mettant en jeu le pronostic vital."
+   ]
+  ],
+  "effets": [
+   [
+    "metabolisme",
+    "indeterminee",
+    "hypoglycémie"
+   ],
+   [
+    "digestif",
+    "peu frequent",
+    "douleurs abdominales"
+   ],
+   [
+    "digestif",
+    "peu frequent",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "peu frequent",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "peu frequent",
+    "dyspepsie"
+   ],
+   [
+    "digestif",
+    "peu frequent",
+    "diarrhées"
+   ],
+   [
+    "digestif",
+    "peu frequent",
+    "constipation"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "rash"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "prurit"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "urticaire"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "érythème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruptions maculopapuleuses"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "réactions bulleuses"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "syndrome de Stevens-Johnson"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "nécrolyse épidermique toxique"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "réaction médicamenteuse avec éosinophilie et symptômes systémiques"
+   ],
+   [
+    "sang",
+    "rare",
+    "anémie"
+   ],
+   [
+    "sang",
+    "rare",
+    "leucopénie"
+   ],
+   [
+    "sang",
+    "rare",
+    "thrombocytopénie"
+   ],
+   [
+    "sang",
+    "rare",
+    "granulocytopénie"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "élévation des enzymes hépatiques"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "hépatites"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "insuffisance hépatique"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "troubles visuels transitoires"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "érythrocytopénie"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "agranulocytose"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "anémie hémolytique"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "pancytopénie"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "vascularite allergique"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "hyponatrémie"
+   ]
+  ]
+ },
+ "gliclazide, texte d285a4": {
+  "textes": [
+   "d285a423b3fb"
+  ],
+  "phrases": [
+   [
+    null,
+    "L’effet indésirable le plus fréquent avec le gliclazide est l’hypoglycémie."
+   ],
+   [
+    null,
+    "Comme pour les autres sulfamides hypoglycémiants, le traitement par GLICLAZIDE SERVIER 60 mg, peut entraîner une hypoglycémie, en particulier en cas de repas pris à intervalles irréguliers et en cas de saut d'un repas."
+   ],
+   [
+    null,
+    "Les symptômes éventuels sont : céphalées, faim intense, nausées, vomissements, fatigue, troubles du sommeil, agitation, agressivité, diminution de la concentration, de la vigilance et des réactions, dépression, confusion, troubles visuels et troubles de la parole, aphasie, tremblements, parésie, troubles sensoriels, vertiges, sensation d’impuissance, perte de maîtrise de soi, délire, convulsions, respiration superficielle, bradycardie, somnolence, perte de connaissance voire coma et pouvant conduire à une issue fatale."
+   ],
+   [
+    null,
+    "D'autre part, des signes de contre-régulation adrénergiques peuvent être observés : hypersudation, peau moite, anxiété, tachycardie, hypertension, palpitations, angor et arythmie cardiaque."
+   ],
+   [
+    null,
+    "Les symptômes disparaissent en général après la prise d’hydrates de carbone (glucides). Par contre, les édulcorants artificiels n’ont aucun effet. L’expérience avec les autres sulfamides hypoglycémiants montre que malgré des mesures initialement efficaces, une hypoglycémie peut récidiver."
+   ],
+   [
+    null,
+    "En cas d’hypoglycémie sévère ou prolongée, même temporairement contrôlée par une absorption de sucre, un traitement médical immédiat voire une hospitalisation peuvent s’imposer."
+   ],
+   [
+    null,
+    "· Eruptions cutanéo-muqueuses : rash, prurit, urticaire, angio-œdème, érythème, éruptions maculopapuleuses, réactions bulleuses (tels que le syndrome de Stevens-Johnson et la nécrolyse épidermique toxique et maladies auto-immune bulleuses) et exceptionnellement, syndrome DRESS (éruption médicamenteuse avec éosinophilie et symptômes systémiques)."
+   ],
+   [
+    null,
+    "· Troubles hépato-biliaires : élévation des enzymes hépatiques (ASAT, ALAT, phosphatases alcalines), hépatites (cas isolés). Interrompre le traitement en cas d'apparition d'un ictère cholestatique. En règle générale, ces symptômes régressent à l'arrêt du traitement."
+   ],
+   [
+    null,
+    "Comme pour les autres sulfamides hypoglycémiants, les effets indésirables suivants ont été observés : érythrocytopénie, agranulocytose, anémie hémolytique, pancytopénie, vascularite allergique, hyponatrémie, augmentation du taux des enzymes hépatiques, insuffisance hépatique (cholestase et ictère) voire hépatite qui ont régressé à l’arrêt du traitement ; seuls quelques cas ont conduit à une insuffisance hépatique mettant en jeu le pronostic vital."
+   ]
+  ],
+  "effets": [
+   [
+    "metabolisme",
+    "indeterminee",
+    "hypoglycémie"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "douleurs abdominales"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "dyspepsie"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "constipation"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "rash"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "prurit"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "urticaire"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "érythème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruptions maculopapuleuses"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "réactions bulleuses"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "syndrome de Stevens-Johnson"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "nécrolyse épidermique toxique"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "angio-œdème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruption médicamenteuse avec éosinophilie et symptômes systémiques"
+   ],
+   [
+    "sang",
+    "rare",
+    "anémie"
+   ],
+   [
+    "sang",
+    "rare",
+    "leucopénie"
+   ],
+   [
+    "sang",
+    "rare",
+    "thrombocytopénie"
+   ],
+   [
+    "sang",
+    "rare",
+    "granulocytopénie"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "élévation des enzymes hépatiques"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "hépatites"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "insuffisance hépatique"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "troubles visuels transitoires"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "érythrocytopénie"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "agranulocytose"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "anémie hémolytique"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "pancytopénie"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "vascularite allergique"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "hyponatrémie"
+   ]
+  ]
+ },
+ "gliclazide, texte 7f0648": {
+  "textes": [
+   "7f0648553241"
+  ],
+  "phrases": [
+   [
+    null,
+    "L’effet indésirable le plus fréquent avec le gliclazide est l’hypoglycémie."
+   ],
+   [
+    null,
+    "Comme pour les autres sulfamides hypoglycémiants, le traitement par GLICLAZIDE ZYDUS France 60 mg, comprimé à libération modifiée peut entraîner une hypoglycémie, en particulier en cas de repas pris à intervalles irréguliers et en cas de saut d'un repas."
+   ],
+   [
+    null,
+    "Les symptômes éventuels sont : céphalées, faim intense, nausées, vomissements, fatigue, troubles du sommeil, agitation, agressivité, diminution de la concentration, de la vigilance et des réactions, dépression, confusion, troubles visuels et troubles de la parole, aphasie, tremblements, parésie, troubles sensoriels, vertiges, sensation d’impuissance, perte de maîtrise de soi, délire, convulsions, respiration superficielle, bradycardie, somnolence, perte de connaissance voire coma et pouvant conduire à une issue fatale."
+   ],
+   [
+    null,
+    "D'autre part, des signes de contre-régulation adrénergiques peuvent être observés : hypersudation, peau moite, anxiété, tachycardie, hypertension, palpitations, angor et arythmie cardiaque."
+   ],
+   [
+    null,
+    "Les symptômes disparaissent en général après la prise d’hydrates de carbone (glucides). Par contre, les édulcorants artificiels n’ont aucun effet. L’expérience avec les autres sulfamides hypoglycémiants montre que malgré des mesures initialement efficaces, une hypoglycémie peut récidiver."
+   ],
+   [
+    null,
+    "En cas d’hypoglycémie sévère ou prolongée, même temporairement contrôlée par une absorption de sucre, un traitement médical immédiat voire une hospitalisation peuvent s’imposer."
+   ],
+   [
+    null,
+    "· Eruptions cutanéo-muqueuses : rash, prurit, urticaire, angio-œdème, érythème, éruptions maculopapuleuses, réactions bulleuses (tels que le syndrome de Stevens-Johnson et la nécrolyse épidermique toxique), et exceptionnellement, syndrome DRESS (éruption médicamenteuse avec éosinophilie et symptômes systémiques)."
+   ],
+   [
+    null,
+    "· Troubles hépato-biliaires : élévation des enzymes hépatiques (ASAT, ALAT, phosphatases alcalines), hépatites (cas isolés). Interrompre le traitement en cas d'apparition d'un ictère cholestatique. En règle générale, ces symptômes régressent à l'arrêt du traitement."
+   ],
+   [
+    null,
+    "Comme pour les autres sulfamides hypoglycémiants, les effets indésirables suivants ont été observés : érythrocytopénie, agranulocytose, anémie hémolytique, pancytopénie, vascularite allergique, hyponatrémie, augmentation du taux des enzymes hépatiques, insuffisance hépatique (cholestase et ictère) voire hépatite qui ont régressé à l’arrêt du traitement ; seuls quelques cas ont conduit à une insuffisance hépatique mettant en jeu le pronostic vital."
+   ]
+  ],
+  "effets": [
+   [
+    "metabolisme",
+    "indeterminee",
+    "hypoglycémie"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "douleurs abdominales"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "dyspepsie"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "constipation"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "rash"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "prurit"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "urticaire"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "érythème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruptions maculopapuleuses"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "réactions bulleuses"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "syndrome de Stevens-Johnson"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "nécrolyse épidermique toxique"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "angio-œdème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruption médicamenteuse avec éosinophilie et symptômes systémiques"
+   ],
+   [
+    "sang",
+    "rare",
+    "anémie"
+   ],
+   [
+    "sang",
+    "rare",
+    "leucopénie"
+   ],
+   [
+    "sang",
+    "rare",
+    "thrombocytopénie"
+   ],
+   [
+    "sang",
+    "rare",
+    "granulocytopénie"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "élévation des enzymes hépatiques"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "hépatites"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "insuffisance hépatique"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "troubles visuels transitoires"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "érythrocytopénie"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "agranulocytose"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "anémie hémolytique"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "pancytopénie"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "vascularite allergique"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "hyponatrémie"
+   ]
+  ]
+ },
+ "gliclazide, texte 4bdb2b": {
+  "textes": [
+   "4bdb2b6a96f1"
+  ],
+  "phrases": [
+   [
+    null,
+    "L’effet indésirable le plus fréquent avec le gliclazide est l’hypoglycémie."
+   ],
+   [
+    null,
+    "Comme pour les autres sulfamides hypoglycémiants, le traitement par GLICLAZIDE VIATRIS peut entraîner une hypoglycémie, en particulier en cas de repas pris à intervalles irréguliers et en cas de saut d'un repas."
+   ],
+   [
+    null,
+    "Les symptômes éventuels sont : céphalées, faim intense, nausées, vomissements, fatigue, troubles du sommeil, agitation, agressivité, diminution de la concentration, de la vigilance et des réactions, dépression, confusion, troubles visuels et troubles de la parole, aphasie, tremblements, parésie, troubles sensoriels, vertiges, sensation d’impuissance, perte de maîtrise de soi, délire, convulsions, respiration superficielle, bradycardie, somnolence, perte de connaissance voire coma et pouvant conduire à une issue fatale."
+   ],
+   [
+    null,
+    "D'autre part, des signes de contre-régulation adrénergiques peuvent être observés : hypersudation, peau moite, anxiété, tachycardie, hypertension, palpitations, angor et arythmie cardiaque."
+   ],
+   [
+    null,
+    "Les symptômes disparaissent en général après la prise d’hydrates de carbone (glucides). Par contre, les édulcorants artificiels n’ont aucun effet. L’expérience avec les autres sulfamides hypoglycémiants montre que malgré des mesures initialement efficaces, une hypoglycémie peut récidiver."
+   ],
+   [
+    null,
+    "En cas d’hypoglycémie sévère ou prolongée, même temporairement contrôlée par une absorption de sucre, un traitement médical immédiat voire une hospitalisation peuvent s’imposer."
+   ],
+   [
+    null,
+    "· éruptions cutanéo-muqueuses : rash, prurit, urticaire, angio-œdème, érythème, éruptions maculopapuleuses, réactions bulleuses (telles que le syndrome de Stevens-Johnson et la nécrolyse épidermique toxique et maladies auto-immune bulbeuses) et exceptionnellement, syndrome DRESS (éruption médicamenteuse avec éosinophilie et symptômes systémiques) ;"
+   ],
+   [
+    null,
+    "· troubles hépato-biliaires : élévation des enzymes hépatiques (ASAT, ALAT, phosphatases alcalines), hépatites cas isolés). Interrompre le traitement en cas d’apparition d’un ictère cholestatique. En règle générale, ces symptômes régressent à l'arrêt du traitement ;"
+   ],
+   [
+    null,
+    "Comme pour les autres sulfamides hypoglycémiants, les effets indésirables suivants ont été observés : érythrocytopénie, agranulocytose, anémie hémolytique, pancytopénie, vasculite allergique, hyponatrémie, augmentation du taux des enzymes hépatiques, insuffisance hépatique (cholestase et ictère) voire hépatite qui ont régressé à l’arrêt du traitement ; seuls quelques cas ont conduit à une insuffisance hépatique mettant en jeu le pronostic vital."
+   ]
+  ],
+  "effets": [
+   [
+    "metabolisme",
+    "indeterminee",
+    "hypoglycémie"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "douleurs abdominales"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "dyspepsie"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "constipation"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "rash"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "prurit"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "urticaire"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "érythème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruptions maculopapuleuses"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "réactions bulleuses"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "syndrome de Stevens-Johnson"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "nécrolyse épidermique toxique"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "angio-œdème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruption médicamenteuse avec éosinophilie et symptômes systémiques"
+   ],
+   [
+    "sang",
+    "rare",
+    "anémie"
+   ],
+   [
+    "sang",
+    "rare",
+    "leucopénie"
+   ],
+   [
+    "sang",
+    "rare",
+    "thrombocytopénie"
+   ],
+   [
+    "sang",
+    "rare",
+    "granulocytopénie"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "élévation des enzymes hépatiques"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "hépatites"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "insuffisance hépatique"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "troubles visuels transitoires"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "érythrocytopénie"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "agranulocytose"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "anémie hémolytique"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "pancytopénie"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "vasculite allergique"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "hyponatrémie"
+   ]
+  ]
+ },
+ "gliclazide, texte 3a610d": {
+  "textes": [
+   "3a610de7e322"
+  ],
+  "phrases": [
+   [
+    null,
+    "L’effet indésirable le plus fréquent sous gliclazide est l’hypoglycémie."
+   ],
+   [
+    null,
+    "Comme pour les autres sulfamides hypoglycémiants, le traitement par gliclazide 30 mg, comprimé à libération modifiée peut entraîner une hypoglycémie, en particulier en cas de repas pris à intervalles irréguliers et en cas de saut d'un repas. Les symptômes éventuels sont : céphalées, faim intense, nausées, vomissements, fatigue, troubles du sommeil, agitation, agressivité, diminution de la concentration, de la vigilance et des réactions, dépression, confusion, troubles visuels et troubles de la parole, aphasie, tremblements, parésie, troubles sensoriels, vertiges, sensation d'impuissance, perte de maîtrise de soi, délire, convulsions, respiration superficielle, bradycardie, somnolence, perte de connaissance voire coma et pouvant conduire à une issue fatale."
+   ],
+   [
+    null,
+    "D'autre part, des signes de contre-régulation adrénergique peuvent être observés : hypersudation, peau moite, anxiété, tachycardie, hypertension, palpitations, angor et arythmie cardiaque."
+   ],
+   [
+    null,
+    "Les symptômes disparaissent en général après la prise d'hydrates de carbone (glucides). Par contre, les édulcorants artificiels n'ont aucun effet. L'expérience avec les autres sulfamides hypoglycémiants montre que malgré des mesures initialement efficaces, une hypoglycémie peut récidiver."
+   ],
+   [
+    null,
+    "En cas d'hypoglycémie sévère ou prolongée, même temporairement contrôlée par une absorption de sucre, un traitement médical immédiat voire une hospitalisation peut s'imposer."
+   ],
+   [
+    null,
+    "· Affections de la peau et du tissu sous cutané : rash, prurit, urticaire, angio-œdème, érythème, éruptions maculopapuleuses, réactions bulleuses (telles que le syndrome de Stevens-Johnson et la nécrolyse épidermique toxique), et, exceptionnellement, réaction médicamenteuse avec éosinophilie et symptômes systémiques (syndrome DRESS)."
+   ],
+   [
+    null,
+    "En règle générale, ces symptômes régressent à l'arrêt du traitement."
+   ],
+   [
+    null,
+    "· Effet de classe : comme pour les autres sulfamides hypoglycémiants, les événements indésirables suivants ont été observés : cas d'érythrocytopénie, d'agranulocytose, d'anémie hémolytique, de pancytopénie, de vascularite allergique, d'hyponatrémie, d'augmentation du taux des enzymes hépatiques et d'insuffisance hépatique (cholestase et ictère) voire hépatite qui ont régressé à l'arrêt du traitement ; seuls quelques cas ont conduit à une insuffisance hépatique mettant en jeu le pronostic vital."
+   ]
+  ],
+  "effets": [
+   [
+    "metabolisme",
+    "indeterminee",
+    "hypoglycémie"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "douleurs abdominales"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "dyspepsie"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "constipation"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "rash"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "prurit"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "urticaire"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "érythème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruptions maculopapuleuses"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "réactions bulleuses"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "syndrome de Stevens-Johnson"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "nécrolyse épidermique toxique"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "angio-œdème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "réaction médicamenteuse avec éosinophilie et symptômes systémiques"
+   ],
+   [
+    "sang",
+    "rare",
+    "anémie"
+   ],
+   [
+    "sang",
+    "rare",
+    "leucopénie"
+   ],
+   [
+    "sang",
+    "rare",
+    "thrombocytopénie"
+   ],
+   [
+    "sang",
+    "rare",
+    "granulocytopénie"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "élévation des enzymes hépatiques"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "hépatites"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "insuffisance hépatique"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "troubles visuels transitoires"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "érythrocytopénie"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "agranulocytose"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "anémie hémolytique"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "pancytopénie"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "vascularite allergique"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "hyponatrémie"
+   ]
+  ]
+ },
+ "gliclazide, texte ac0f04": {
+  "textes": [
+   "ac0f04974375"
+  ],
+  "phrases": [
+   [
+    null,
+    "L’effet indésirable le plus fréquent avec le gliclazide est l’hypoglycémie."
+   ],
+   [
+    null,
+    "Comme avec les autres sulfamides hypoglycémiants, le traitement par GLICLAZIDE VIATRIS peut entraîner une hypoglycémie en cas d'horaires des repas irréguliers et notamment si un repas est sauté. Les symptômes possibles d’hypoglycémie sont : céphalées, faim intense, nausées, vomissements, fatigue, troubles du sommeil, agitation, agressivité, difficultés de concentration, baisse de la vigilance et diminution des réactions, dépression, confusion, troubles de la vision ou de l'élocution, aphasie, tremblements, parésie, troubles sensoriels, vertiges, sensation d'impuissance, perte de maîtrise de soi, délire, convulsions, respiration superficielle, bradycardie, somnolence et perte de connaissance, pouvant entraîner un coma et une issue fatale."
+   ],
+   [
+    null,
+    "Des signes de contre-régulation adrénergique peuvent également être observés : hypersudation, peau moite, anxiété, tachycardie, hypertension, palpitations, angor et arythmies cardiaques."
+   ],
+   [
+    null,
+    "Les symptômes disparaissent généralement après l'ingestion d'hydrates de carbone (sucres). Par contre, les édulcorants artificiels n'ont aucun effet. L'expérience avec les autres sulfamides hypoglycémiants montre que les épisodes hypoglycémiques peuvent récidiver malgré des mesures initialement efficaces."
+   ],
+   [
+    null,
+    "En cas d'épisode hypoglycémique sévère ou prolongé, même contrôlé temporairement par une absorption de sucre, un traitement médical immédiat, voire une hospitalisation, s'imposent."
+   ],
+   [
+    null,
+    "Ces symptômes disparaissent généralement à l’arrêt du traitement."
+   ],
+   [
+    null,
+    "Effets de classe : Comme pour les autres sulfamides hypoglycémiants, les effets indésirables suivants ont été observés : cas d'érythropénie, d'agranulocytose, d'anémie hémolytique, de pancytopénie, de vascularite allergique, d’hyponatrémie, d’élévation des enzymes hépatiques voire d’insuffisance hépatique (avec cholestase et ictère) et d'hépatite ont également été observés avec d'autres sulfamides hypoglycémiants ; ils ont régressé avec l'arrêt du traitement oudans des cas isolés, ils ont entraîné une insuffisance hépatique engageant le pronostic vital."
+   ]
+  ],
+  "effets": [
+   [
+    "metabolisme",
+    "indeterminee",
+    "hypoglycémie"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "douleurs abdominales"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "dyspepsie"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "constipation"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "rash"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "prurit"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "urticaire"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "érythème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruptions maculopapulaires"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "réactions bulleuses"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "syndrome de Stevens-Johnson"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "nécrolyse épidermique toxique"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "angioedème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "syndrome d’hypersensibilité médicamenteuse"
+   ],
+   [
+    "sang",
+    "rare",
+    "anémie"
+   ],
+   [
+    "sang",
+    "rare",
+    "leucopénie"
+   ],
+   [
+    "sang",
+    "rare",
+    "thrombocytopénie"
+   ],
+   [
+    "sang",
+    "rare",
+    "granulocytopénie"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "élévation des enzymes hépatiques"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "hépatite"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "insuffisance hépatique"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "troubles visuels transitoires"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "érythropénie"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "agranulocytose"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "anémie hémolytique"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "pancytopénie"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "vascularite allergique"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "hyponatrémie"
+   ]
+  ]
+ },
+ "gliclazide, texte 7ca8ed": {
+  "textes": [
+   "7ca8ed438bfe"
+  ],
+  "phrases": [
+   [
+    null,
+    "L’effet indésirable le plus fréquent avec le gliclazide est l’hypoglycémie."
+   ],
+   [
+    null,
+    "Comme pour les autres sulfamides hypoglycémiants, le traitement par GLICLAZIDE KRKA peut entraîner une hypoglycémie, en particulier en cas de repas pris à intervalles irréguliers et en cas de saut d'un repas. Les symptômes éventuels sont : céphalées, faim intense, nausées, vomissements, fatigue, troubles du sommeil, agitation, agressivité, diminution de la concentration, de la vigilance et des réactions, dépression, confusion, troubles visuels et troubles de la parole, aphasie, tremblements, parésie, troubles sensoriels, vertiges, sensation d'impuissance, perte de maîtrise de soi, délire, convulsions, respiration superficielle, bradycardie, somnolence, perte de connaissance voire coma pouvant conduire à une issue fatale."
+   ],
+   [
+    null,
+    "D'autre part, des signes de contre-régulation adrénergiques peuvent être observés : hypersudation, peau moite, anxiété, tachycardie, hypertension, palpitations, angor et arythmie cardiaque."
+   ],
+   [
+    null,
+    "Les symptômes disparaissent en général après la prise d'hydrates de carbone (glucides). Par contre, les édulcorants artificiels n'ont aucun effet. L'expérience avec les autres sulfamides hypoglycémiants montre que malgré des mesures initialement efficaces, une hypoglycémie peut récidiver."
+   ],
+   [
+    null,
+    "En cas d'hypoglycémie sévère ou prolongée, même temporairement contrôlée par une absorption de sucre, un traitement médical immédiat voire une hospitalisation peuvent s'imposer."
+   ],
+   [
+    null,
+    "Affections de la peau et du tissu sous-cutané : rash, prurit, urticaire, érythème, angioedème, éruptions maculopapuleuses, réactions bulleuses (tels que le syndrome de Stevens-Johnson et la nécrolyse épidermique toxique et maladies auto-immune bulleuses) et exceptionnellement, éruption médicamenteuse avec éosinophilie et symptômes systémiques (syndrome DRESS)."
+   ],
+   [
+    null,
+    "En règle générale, ces symptômes régressent à l'arrêt du traitement."
+   ],
+   [
+    null,
+    "Effet de classe : comme pour les autres sulfamides hypoglycémiants, les effets indésirables suivants ont été observés : érythrocytopénie, agranulocytose, anémie hémolytique, pancytopénie, vasculite allergique, hyponatrémie, augmentation du taux des enzymes hépatiques, insuffisance hépatique (cholestase et ictère) voire hépatite qui ont régressé à l'arrêt du traitement ; seuls quelques cas ont conduit à une insuffisance hépatique mettant en jeu le pronostic vital."
+   ]
+  ],
+  "effets": [
+   [
+    "metabolisme",
+    "indeterminee",
+    "hypoglycémie"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "douleurs abdominales"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "dyspepsie"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "constipation"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "rash"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "prurit"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "urticaire"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "érythème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruptions maculopapuleuses"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "réactions bulleuses"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "syndrome de Stevens-Johnson"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "nécrolyse épidermique toxique"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "angioedème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruption médicamenteuse avec éosinophilie et symptômes systémiques"
+   ],
+   [
+    "sang",
+    "rare",
+    "anémie"
+   ],
+   [
+    "sang",
+    "rare",
+    "leucopénie"
+   ],
+   [
+    "sang",
+    "rare",
+    "thrombocytopénie"
+   ],
+   [
+    "sang",
+    "rare",
+    "granulocytopénie"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "élévation des enzymes hépatiques"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "hépatites"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "insuffisance hépatique"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "troubles visuels transitoires"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "érythrocytopénie"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "agranulocytose"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "anémie hémolytique"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "pancytopénie"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "vasculite allergique"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "hyponatrémie"
+   ]
+  ]
+ },
+ "gliclazide, texte 6b53bf": {
+  "textes": [
+   "6b53bfb630f1"
+  ],
+  "phrases": [
+   [
+    null,
+    "L’effet indésirable le plus fréquent sous gliclazide est l’hypoglycémie."
+   ],
+   [
+    null,
+    "Comme avec les autres sulfamides hypoglycémiants, le traitement par GLICLAZIDE VIATRIS 30 mg, comprimé à libération modifiée peut fréquemment entraîner une hypoglycémie en cas d'horaires des repas irréguliers et notamment si un repas est sauté. Les symptômes possibles sont: céphalées, faim intense, nausées, vomissements, fatigue, troubles du sommeil, agitation, agressivité, difficultés de concentration, baisse de la vigilance et diminution des réactions, dépression, confusion, troubles de la vision ou de l'élocution, aphasie, tremblements, parésie, troubles sensoriels, vertiges, sensation d'impuissance, perte de maîtrise de soi, délire, convulsions, respiration superficielle, bradycardie, somnolence et perte de connaissance, pouvant entraîner un coma et une issue fatale."
+   ],
+   [
+    null,
+    "Des signes de contre-régulation adrénergique peuvent également être observés : hypersudation, peau moite et froide, anxiété, tachycardie, hypertension, palpitations, angor et arythmies cardiaques."
+   ],
+   [
+    null,
+    "Les symptômes disparaissent généralement après l'ingestion d'hydrates de carbone (sucres). Mais les édulcorants artificiels n'ont aucun effet. L'expérience avec les autres sulfamides hypoglycémiants montre que les épisodes hypoglycémiques peuvent récidiver malgré des mesures initialement efficaces."
+   ],
+   [
+    null,
+    "En cas d'épisode hypoglycémique sévère ou prolongé, même contrôlé temporairement par une absorption de sucre, un traitement médical immédiat, voire une hospitalisation, s'imposent."
+   ],
+   [
+    null,
+    "· Affections de la peau et du tissu sous-cutané : rash, prurit, urticaire, érythème, angioedème, éruptions maculopapulaires, réactions bulleuses (telles que le syndrome de Stevens-Johnson et la nécrolyse épidermique toxique et affections auto-immune bulleuses) et, exceptionnellement, réaction médicamenteuse avec éosinophilie et symptômes systémiques (syndrome DRESS).."
+   ],
+   [
+    null,
+    "Ces symptômes disparaissent généralement après l’arrêt du traitement."
+   ],
+   [
+    null,
+    "Comme pour les autres sulfamides hypoglycémiants, les effets indésirables suivants ont été observés : cas d'érythropénie, d'agranulocytose, d'anémie hémolytique, de pancytopénie et de vascularite allergique, hyponatrémie, cas d'élévation des enzymes hépatiques, voire d'insuffisance hépatique (avec cholestase et ictère) et d'hépatite qui ont régressé avec l'arrêt du traitement. Dans des cas isolés, ils ont entraîné une insuffisance hépatique engageant le pronostic vital."
+   ]
+  ],
+  "effets": [
+   [
+    "metabolisme",
+    "frequent",
+    "hypoglycémie"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "douleurs abdominales"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "dyspepsie"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "constipation"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "rash"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "prurit"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "urticaire"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "érythème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruptions maculopapulaires"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "réactions bulleuses"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "syndrome de Stevens-Johnson"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "nécrolyse épidermique toxique"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "angioedème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "réaction médicamenteuse avec éosinophilie et symptômes systémiques"
+   ],
+   [
+    "sang",
+    "rare",
+    "anémie"
+   ],
+   [
+    "sang",
+    "rare",
+    "leucopénie"
+   ],
+   [
+    "sang",
+    "rare",
+    "thrombocytopénie"
+   ],
+   [
+    "sang",
+    "rare",
+    "granulocytopénie"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "élévation des enzymes hépatiques"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "hépatite"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "insuffisance hépatique"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "troubles visuels transitoires"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "érythropénie"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "agranulocytose"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "anémie hémolytique"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "pancytopénie"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "vascularite allergique"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "hyponatrémie"
+   ]
+  ]
+ },
+ "gliclazide, texte f6ae28": {
+  "textes": [
+   "f6ae28b90515"
+  ],
+  "phrases": [
+   [
+    null,
+    "Sur la base de l'expérience clinique du gliclazide et d'autres sulfamides hypoglycémiants, les effets indésirables suivants doivent être mentionnés :"
+   ],
+   [
+    null,
+    "Comme avec les autres sulfamides hypoglycémiants, le traitement par GLICLAZIDE SANDOZ peut fréquemment entraîner une hypoglycémie en cas d'horaires des repas irréguliers et notamment en cas de saut d’un repas."
+   ],
+   [
+    null,
+    "Les symptômes possibles sont : céphalées, faim intense, nausées, vomissements, lassitude, troubles du sommeil, agitation, agressivité, difficultés de concentration, baisse de la vigilance et diminution des réactions, dépression, confusion, troubles de la vision ou de l'élocution, aphasie, tremblements, parésie, troubles sensoriels, sensation vertigineuse, sensation d'impuissance, perte de maîtrise de soi, délire, convulsions, respiration superficielle, bradycardie, somnolence et perte de connaissance, pouvant entraîner un coma et une issue fatale."
+   ],
+   [
+    null,
+    "Des signes de contre-régulation adrénergique peuvent également être observés : hypersudation, peau moite et froide, anxiété, tachycardie, hypertension, palpitations, angor et arythmies cardiaques."
+   ],
+   [
+    null,
+    "Les symptômes disparaissent généralement après l'ingestion de glucides (sucres). Par contre, les édulcorants artificiels n'ont aucun effet. L'expérience avec les autres sulfamides hypoglycémiants montre que les épisodes hypoglycémiques peuvent récidiver malgré des mesures initialement efficaces."
+   ],
+   [
+    null,
+    "En cas d'épisode hypoglycémique sévère ou prolongé, même contrôlé temporairement par une absorption de sucre, un traitement médical immédiat, voire une hospitalisation, s'imposent."
+   ],
+   [
+    null,
+    "· Affections de la peau et du tissu sous-cutané : éruption cutanée, prurit, urticaire, érythème, éruptions maculopapuleuses, réactions bulleuses (telles que le syndrome de Stevens-Johnson et la nécrolyse épidermique toxique et les maladies auto-immunes bulleuses), et exceptionnellement une éruption cutanée d'origine médicamenteuse s’accompagnant d’une éosinophilie et de symptômes systémiques (DRESS)."
+   ],
+   [
+    null,
+    "· Affections hépatobiliaires : élévation des enzymes hépatiques (ASAT, ALAT, phosphatase alcaline), hépatite (cas isolés). Le traitement doit être interrompu en cas d'apparition d'un ictère cholestatique, En règle générale, ces symptômes régressent à l'arrêt du traitement."
+   ],
+   [
+    null,
+    "Comme pour d’autres sulfamides hypoglycémiants, les effets indésirables suivants ont été observés :"
+   ],
+   [
+    null,
+    "Des cas d'érythropénie, d'agranulocytose, d'anémie hémolytique, de pancytopénie, de vascularite allergique, d’hyponatrémie, des cas d'élévation des enzymes hépatiques, voire d'insuffisance hépatique (avec cholestase et ictère) et d'hépatite régressant à l’arrêt du traitement par sulfamides hypoglycémiants ou menant à une insuffisance hépatique engageant le pronostic vital dans des cas isolés."
+   ]
+  ],
+  "effets": [
+   [
+    "metabolisme",
+    "frequent",
+    "hypoglycémie"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "douleurs abdominales"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "dyspepsie"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "constipation"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "prurit"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "urticaire"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "érythème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruptions maculopapuleuses"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruption cutanée"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "réactions bulleuses"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "syndrome de Stevens-Johnson"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "nécrolyse épidermique toxique"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruption cutanée d’origine médicamenteuse s’accompagnant d’une éosinophilie et de symptômes systémiques"
+   ],
+   [
+    "sang",
+    "rare",
+    "anémie"
+   ],
+   [
+    "sang",
+    "rare",
+    "leucopénie"
+   ],
+   [
+    "sang",
+    "rare",
+    "thrombopénie"
+   ],
+   [
+    "sang",
+    "rare",
+    "granulocytopénie"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "élévation des enzymes hépatiques"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "hépatite"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "insuffisance hépatique"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "troubles visuels transitoires"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "érythropénie"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "agranulocytose"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "anémie hémolytique"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "pancytopénie"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "vascularite allergique"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "hyponatrémie"
+   ]
+  ]
+ },
+ "gliclazide, texte dc3e0d": {
+  "textes": [
+   "dc3e0da9200d"
+  ],
+  "phrases": [
+   [
+    null,
+    "L’effet indésirable le plus fréquent avec le gliclazide est l’hypoglycémie."
+   ],
+   [
+    null,
+    "Comme pour les autres sulfamides hypoglycémiants, le traitement par gliclazide peut entraîner une hypoglycémie, en particulier en cas de repas pris à intervalles irréguliers et en cas de saut d'un repas."
+   ],
+   [
+    null,
+    "Les symptômes éventuels sont : céphalées, faim intense, nausées, vomissements, fatigue, troubles du sommeil, agitation, agressivité, diminution de la concentration, de la vigilance et des réactions, dépression, confusion, troubles visuels et troubles de la parole, aphasie, tremblements, parésie, troubles sensoriels, vertiges, sensation d’impuissance, perte de maîtrise de soi, délire, convulsions, respiration superficielle, bradycardie, somnolence, perte de connaissance voire coma et pouvant conduire à une issue fatale."
+   ],
+   [
+    null,
+    "D'autre part, des signes de contre-régulation adrénergiques peuvent être observés : hypersudation, peau moite, anxiété, tachycardie, hypertension, palpitations, angor et arythmie cardiaque."
+   ],
+   [
+    null,
+    "Les symptômes disparaissent en général après la prise d’hydrates de carbone (glucides). Par contre, les édulcorants artificiels n’ont aucun effet. L’expérience avec les autres sulfamides hypoglycémiants montre que malgré des mesures initialement efficaces, une hypoglycémie peut récidiver."
+   ],
+   [
+    null,
+    "En cas d’hypoglycémie sévère ou prolongée, même temporairement contrôlée par une absorption de sucre, un traitement médical immédiat voire une hospitalisation peuvent s’imposer."
+   ],
+   [
+    null,
+    "· Eruptions cutanéo-muqueuses : rash, prurit, urticaire, angio-oedème, érythème, éruptions maculopapuleuses, réactions bulleuses (tels que le syndrome de Stevens-Johnson et la nécrolyse épidermique toxique et maladies auto-immunes bulleuses), et exceptionnellement, syndrome DRESS (éruption médicamenteuse avec éosinophilie et symptômes systémiques)."
+   ],
+   [
+    null,
+    "· Troubles hépato-biliaires : élévation des enzymes hépatiques (ASAT, ALAT, phosphatases alcalines), hépatites (cas isolés). Interrompre le traitement en cas d'apparition d'un ictère cholestatique. En règle générale, ces symptômes régressent à l'arrêt du traitement ;"
+   ],
+   [
+    null,
+    "· Comme pour les autres sulfamides hypoglycémiants, les effets indésirables suivants ont été observés : érythrocytopénie, agranulocytose, anémie hémolytique, pancytopénie, vascularite allergique, hyponatrémie, augmentation du taux des enzymes hépatiques, insuffisance hépatique (cholestase et ictère) voire hépatite qui ont régressé à l’arrêt du traitement ; seuls quelques cas ont conduit à une insuffisance hépatique mettant en jeu le pronostic vital."
+   ]
+  ],
+  "effets": [
+   [
+    "metabolisme",
+    "indeterminee",
+    "hypoglycémie"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "douleurs abdominales"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "dyspepsie"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "constipation"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "rash"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "prurit"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "urticaire"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "érythème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruptions maculopapuleuses"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "réactions bulleuses"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "syndrome de Stevens-Johnson"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "nécrolyse épidermique toxique"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "angio-œdème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruption médicamenteuse avec éosinophilie et symptômes systémiques"
+   ],
+   [
+    "sang",
+    "rare",
+    "anémie"
+   ],
+   [
+    "sang",
+    "rare",
+    "leucopénie"
+   ],
+   [
+    "sang",
+    "rare",
+    "thrombocytopénie"
+   ],
+   [
+    "sang",
+    "rare",
+    "granulocytopénie"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "élévation des enzymes hépatiques"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "hépatites"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "insuffisance hépatique"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "troubles visuels transitoires"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "érythrocytopénie"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "agranulocytose"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "anémie hémolytique"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "pancytopénie"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "vascularite allergique"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "hyponatrémie"
+   ]
+  ]
+ },
+ "gliclazide, texte d44ae8": {
+  "textes": [
+   "d44ae833ff30"
+  ],
+  "phrases": [
+   [
+    null,
+    "L’effet indésirable le plus fréquent avec le gliclazide est l’hypoglycémie."
+   ],
+   [
+    null,
+    "Comme pour les autres sulfamides hypoglycémiants, le traitement par GLICLAZIDE ZENTIVA peut entraîner une hypoglycémie, en particulier en cas de repas pris à intervalles irréguliers et en cas de saut d'un repas."
+   ],
+   [
+    null,
+    "Les symptômes éventuels sont : céphalées, faim intense, nausées, vomissements, fatigue, troubles du sommeil, agitation, agressivité, diminution de la concentration, de la vigilance et des réactions, dépression, confusion, troubles visuels et troubles de la parole, aphasie, tremblements, parésie, troubles sensoriels, vertiges, sensation d’impuissance, perte de maîtrise de soi, délire, convulsions, respiration superficielle, bradycardie, somnolence, perte de connaissance voire coma et pouvant conduire à une issue fatale."
+   ],
+   [
+    null,
+    "D'autre part, des signes de contre-régulation adrénergiques peuvent être observés : hypersudation, peau moite, anxiété, tachycardie, hypertension, palpitations, angor et arythmie cardiaque."
+   ],
+   [
+    null,
+    "Les symptômes disparaissent en général après la prise d’hydrates de carbone (glucides). Par contre, les édulcorants artificiels n’ont aucun effet. L’expérience avec les autres sulfamides hypoglycémiants montre que malgré des mesures initialement efficaces, une hypoglycémie peut récidiver."
+   ],
+   [
+    null,
+    "En cas d’hypoglycémie sévère ou prolongée, même temporairement contrôlée par une absorption de sucre, un traitement médical immédiat voire une hospitalisation peut s’imposer."
+   ],
+   [
+    null,
+    "· Eruptions cutanéo-muqueuses : rash, prurit, urticaire, angio-œdème, érythème, éruptions maculopapuleuses, réactions bulleuses (telles que le syndrome de Stevens-Johnson, la nécrolyse épidermique toxique et les maladies auto-immunes bulleuses) et exceptionnellement, syndrome d’hypersensibilité médicamenteuse avec éosinophilie et symptômes systémiques (DRESS)."
+   ],
+   [
+    null,
+    "· Troubles hépato-biliaires : élévation des enzymes hépatiques (ASAT, ALAT, phosphatases alcalines), hépatites (cas isolés). Interrompre le traitement en cas d'apparition d'un ictère cholestatique. En règle générale, ces symptômes régressent à l'arrêt du traitement."
+   ],
+   [
+    null,
+    "· Effets de classe : Comme pour les autres sulfamides hypoglycémiants, les effets indésirables suivants ont été observés : érythrocytopénie, agranulocytose, anémie hémolytique, pancytopénie, vasculite allergique, hyponatrémie, augmentation du taux des enzymes hépatiques, insuffisance hépatique (cholestase et ictère) voire hépatite qui ont régressé à l’arrêt du traitement ; seuls quelques cas ont conduit à une insuffisance hépatique mettant en jeu le pronostic vital."
+   ]
+  ],
+  "effets": [
+   [
+    "metabolisme",
+    "indeterminee",
+    "hypoglycémie"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "douleurs abdominales"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "dyspepsie"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "constipation"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "rash"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "prurit"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "urticaire"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "érythème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruptions maculopapuleuses"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "réactions bulleuses"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "syndrome de Stevens-Johnson"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "nécrolyse épidermique toxique"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "angio-œdème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "syndrome d’hypersensibilité médicamenteuse"
+   ],
+   [
+    "sang",
+    "rare",
+    "anémie"
+   ],
+   [
+    "sang",
+    "rare",
+    "leucopénie"
+   ],
+   [
+    "sang",
+    "rare",
+    "thrombocytopénie"
+   ],
+   [
+    "sang",
+    "rare",
+    "granulocytopénie"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "élévation des enzymes hépatiques"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "hépatites"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "insuffisance hépatique"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "troubles visuels transitoires"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "érythrocytopénie"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "agranulocytose"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "anémie hémolytique"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "pancytopénie"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "vasculite allergique"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "hyponatrémie"
+   ]
+  ]
+ },
+ "gliclazide, texte d1599d": {
+  "textes": [
+   "d1599db5ff89"
+  ],
+  "phrases": [
+   [
+    null,
+    "L’effet indésirable le plus fréquent avec le gliclazide est l’hypoglycémie."
+   ],
+   [
+    null,
+    "Comme pour les autres sulfamides hypoglycémiants, le traitement par DIAMICRON peut entraîner une hypoglycémie, en particulier en cas de repas pris à intervalles irréguliers et en cas de saut d'un repas."
+   ],
+   [
+    null,
+    "Les symptômes éventuels sont : céphalées, faim intense, nausées, vomissements, fatigue, troubles du sommeil, agitation, agressivité, diminution de la concentration, de la vigilance et des réactions, dépression, confusion, troubles visuels et troubles de la parole, aphasie, tremblements, parésie, troubles sensoriels, vertiges, sensation d’impuissance, perte de maîtrise de soi, délire, convulsions, respiration superficielle, bradycardie, somnolence, perte de connaissance voire coma et pouvant conduire à une issue fatale."
+   ],
+   [
+    null,
+    "D'autre part, des signes de contre-régulation adrénergiques peuvent être observés : hypersudation, peau moite, anxiété, tachycardie, hypertension, palpitations, angor et arythmie cardiaque."
+   ],
+   [
+    null,
+    "Les symptômes disparaissent en général après la prise d’hydrates de carbone (glucides). Par contre, les édulcorants artificiels n’ont aucun effet. L’expérience avec les autres sulfamides hypoglycémiants montre que malgré des mesures initialement efficaces, une hypoglycémie peut récidiver."
+   ],
+   [
+    null,
+    "En cas d’hypoglycémie sévère ou prolongée, même temporairement contrôlée par une absorption de sucre, un traitement médical immédiat voire une hospitalisation peuvent s’imposer."
+   ],
+   [
+    null,
+    "· Eruptions cutanéo-muqueuses : rash, prurit, urticaire, angio-œdème, érythème, éruptions maculopapuleuses, réactions bulleuses (tels que le syndrome de Stevens-Johnson et la nécrolyse épidermique toxique et maladies auto-immune bulleuses), et exceptionnellement, syndrome DRESS (éruption médicamenteuse avec éosinophilie et symptômes systémiques)."
+   ],
+   [
+    null,
+    "· Troubles hépato-biliaires : élévation des enzymes hépatiques (ASAT, ALAT, phosphatases alcalines), hépatites (cas isolés). Interrompre le traitement en cas d'apparition d'un ictère cholestatique. En règle générale, ces symptômes régressent à l'arrêt du traitement."
+   ],
+   [
+    null,
+    "Comme pour les autres sulfamides hypoglycémiants, les effets indésirables suivants ont été observés : érythrocytopénie, agranulocytose, anémie hémolytique, pancytopénie, vascularite allergique, hyponatrémie, augmentation du taux des enzymes hépatiques, insuffisance hépatique (cholestase et ictère) voire hépatite qui ont régressé à l’arrêt du traitement ; seuls quelques cas ont conduit à une insuffisance hépatique mettant en jeu le pronostic vital."
+   ]
+  ],
+  "effets": [
+   [
+    "metabolisme",
+    "indeterminee",
+    "hypoglycémie"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "douleurs abdominales"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "dyspepsie"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "constipation"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "rash"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "prurit"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "urticaire"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "érythème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruptions maculopapuleuses"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "réactions bulleuses"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "syndrome de Stevens-Johnson"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "nécrolyse épidermique toxique"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "angio-œdème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruption médicamenteuse avec éosinophilie et symptômes systémiques"
+   ],
+   [
+    "sang",
+    "rare",
+    "anémie"
+   ],
+   [
+    "sang",
+    "rare",
+    "leucopénie"
+   ],
+   [
+    "sang",
+    "rare",
+    "thrombocytopénie"
+   ],
+   [
+    "sang",
+    "rare",
+    "granulocytopénie"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "élévation des enzymes hépatiques"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "hépatites"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "insuffisance hépatique"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "troubles visuels transitoires"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "érythrocytopénie"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "agranulocytose"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "anémie hémolytique"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "pancytopénie"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "vascularite allergique"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "hyponatrémie"
+   ]
+  ]
+ },
+ "gliclazide, texte 82815d": {
+  "textes": [
+   "82815d85f822"
+  ],
+  "phrases": [
+   [
+    null,
+    "L’effet indésirable le plus fréquent avec le gliclazide est l’hypoglycémie."
+   ],
+   [
+    null,
+    "Comme pour les autres sulfamides hypoglycémiants, le traitement par GLICLAZIDE EG peut entraîner une hypoglycémie, en particulier en cas de repas pris à intervalles irréguliers et en cas de saut d'un repas."
+   ],
+   [
+    null,
+    "Les symptômes éventuels sont : céphalées, faim intense, nausées, vomissements, fatigue, troubles du sommeil, agitation, agressivité, diminution de la concentration, de la vigilance et des réactions, dépression, confusion, troubles visuels et troubles de la parole, aphasie, tremblements, parésie, troubles sensoriels, vertiges, sensation d’impuissance, perte de maîtrise de soi, délire, convulsions, respiration superficielle, bradycardie, somnolence, perte de connaissance voire coma et pouvant conduire à une issue fatale."
+   ],
+   [
+    null,
+    "D'autre part, des signes de contre-régulation adrénergiques peuvent être observés : hypersudation, peau moite, anxiété, tachycardie, hypertension, palpitations, angor et arythmie cardiaque."
+   ],
+   [
+    null,
+    "Les symptômes disparaissent en général après la prise d’hydrates de carbone (glucides). Par contre, les édulcorants artificiels n’ont aucun effet. L’expérience avec les autres sulfamides hypoglycémiants montre que malgré des mesures initialement efficaces, une hypoglycémie peut récidiver."
+   ],
+   [
+    null,
+    "En cas d’hypoglycémie sévère ou prolongée, même temporairement contrôlée par une absorption de sucre, un traitement médical immédiat voire une hospitalisation peuvent s’imposer."
+   ],
+   [
+    null,
+    "· éruptions cutanéo-muqueuses : rash, prurit, urticaire, angio-oedème, érythème, éruptions maculopapuleuses, réactions bulleuses (tels que le Syndrome de Stevens-Johnson et la nécrolyse épidermique toxique et maladies auto-immune bulleuses) et exceptionnellement, syndrome DRESS (éruption médicamenteuse avec éosinophilie et symptômes systémiques) ;"
+   ],
+   [
+    null,
+    "· troubles hépato-biliaires : élévation des enzymes hépatiques (ASAT, ALAT, phosphatases alcalines), hépatites (cas isolés). Interrompre le traitement en cas d’apparition d’un ictère cholestatique. En règle générale, ces symptômes régressent à l'arrêt du traitement ;"
+   ],
+   [
+    null,
+    "Comme pour les autres sulfamides hypoglycémiants, les effets indésirables suivants ont été observés: érythrocytopénie, agranulocytose, anémie hémolytique, pancytopénie, vasculite allergique, hyponatrémie, augmentation du taux des enzymes hépatiques, insuffisance hépatique (cholestase et ictère) voire hépatite qui ont régressé à l’arrêt du traitement ; seuls quelques cas ont conduit à une insuffisance hépatique mettant en jeu le pronostic vital."
+   ]
+  ],
+  "effets": [
+   [
+    "metabolisme",
+    "indeterminee",
+    "hypoglycémie"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "douleurs abdominales"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "dyspepsie"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "constipation"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "rash"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "prurit"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "urticaire"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "érythème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruptions maculopapuleuses"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "réactions bulleuses"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "syndrome de Stevens-Johnson"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "nécrolyse épidermique toxique"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "angio-œdème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruption médicamenteuse avec éosinophilie et symptômes systémiques"
+   ],
+   [
+    "sang",
+    "rare",
+    "anémie"
+   ],
+   [
+    "sang",
+    "rare",
+    "leucopénie"
+   ],
+   [
+    "sang",
+    "rare",
+    "thrombocytopénie"
+   ],
+   [
+    "sang",
+    "rare",
+    "granulocytopénie"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "élévation des enzymes hépatiques"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "hépatites"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "insuffisance hépatique"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "troubles visuels transitoires"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "érythrocytopénie"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "agranulocytose"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "anémie hémolytique"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "pancytopénie"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "vasculite allergique"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "hyponatrémie"
+   ]
+  ]
+ },
+ "gliclazide, texte 635946": {
+  "textes": [
+   "6359468e8c54"
+  ],
+  "phrases": [
+   [
+    null,
+    "L’effet indésirable le plus fréquent sous gliclazide est l’hypoglycémie."
+   ],
+   [
+    null,
+    "Comme pour les autres sulfamides hypoglycémiants, le traitement par GLICLAZIDE EG peut entraîner une hypoglycémie, en particulier en cas de repas pris à intervalles irréguliers et en cas de saut d'un repas. Les symptômes éventuels sont : céphalées, faim intense, nausées, vomissements, fatigue, troubles du sommeil, agitation, agressivité, diminution de la concentration, de la vigilance et des réactions, dépression, confusion, troubles visuels et troubles de la parole, aphasie, tremblements, parésie, troubles sensoriels, vertiges, sensation d'impuissance, perte de maîtrise de soi, délire, convulsions, respiration superficielle, bradycardie, somnolence, perte de connaissance voire coma et pouvant conduire à une issue fatale."
+   ],
+   [
+    null,
+    "D'autre part, des signes de contre-régulation adrénergique peuvent être observés : hypersudation, peau moite, anxiété, tachycardie, hypertension, palpitations, angor et arythmie cardiaque."
+   ],
+   [
+    null,
+    "Les symptômes disparaissent en général après la prise d'hydrates de carbone (glucides). Par contre, les édulcorants artificiels n'ont aucun effet. L'expérience avec les autres sulfamides hypoglycémiants montre que malgré des mesures initialement efficaces, une hypoglycémie peut récidiver."
+   ],
+   [
+    null,
+    "En cas d'hypoglycémie sévère ou prolongée, même temporairement contrôlée par une absorption de sucre, un traitement médical immédiat voire une hospitalisation peut s'imposer."
+   ],
+   [
+    null,
+    "· Affections de la peau et du tissu sous cutané : rash, prurit, urticaire, angio-œdème, érythème, éruptions maculopapuleuses, réactions bulleuses (telles que le syndrome de Stevens-Johnson et la nécrolyse épidermique toxique), et, exceptionnellement, réaction médicamenteuse avec éosinophilie et symptômes systémiques (syndrome DRESS)."
+   ],
+   [
+    null,
+    "En règle générale, ces symptômes régressent à l'arrêt du traitement."
+   ],
+   [
+    null,
+    "· Effet de classe : comme pour les autres sulfamides hypoglycémiants, les événements indésirables suivants ont été observés : cas d'érythrocytopénie, d'agranulocytose, d'anémie hémolytique, de pancytopénie, de vascularite allergique, d'hyponatrémie, d'augmentation du taux des enzymes hépatiques et d'insuffisance hépatique (cholestase et ictère) voire hépatite qui ont régressé à l'arrêt du traitement ; seuls quelques cas ont conduit à une insuffisance hépatique mettant en jeu le pronostic vital."
+   ]
+  ],
+  "effets": [
+   [
+    "metabolisme",
+    "indeterminee",
+    "hypoglycémie"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "douleurs abdominales"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "dyspepsie"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "constipation"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "rash"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "prurit"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "urticaire"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "érythème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruptions maculopapuleuses"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "réactions bulleuses"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "syndrome de Stevens-Johnson"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "nécrolyse épidermique toxique"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "angio-œdème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "réaction médicamenteuse avec éosinophilie et symptômes systémiques"
+   ],
+   [
+    "sang",
+    "rare",
+    "anémie"
+   ],
+   [
+    "sang",
+    "rare",
+    "leucopénie"
+   ],
+   [
+    "sang",
+    "rare",
+    "thrombocytopénie"
+   ],
+   [
+    "sang",
+    "rare",
+    "granulocytopénie"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "élévation des enzymes hépatiques"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "hépatites"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "insuffisance hépatique"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "troubles visuels transitoires"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "érythrocytopénie"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "agranulocytose"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "anémie hémolytique"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "pancytopénie"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "vascularite allergique"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "hyponatrémie"
+   ]
+  ]
+ },
+ "gliclazide, texte 7d52bf": {
+  "textes": [
+   "7d52bf0852f1"
+  ],
+  "phrases": [
+   [
+    null,
+    "L’effet indésirable le plus fréquent avec le gliclazide est l’hypoglycémie."
+   ],
+   [
+    null,
+    "Comme pour les autres sulfamides hypoglycémiants, le traitement par le gliclazide peut entraîner une hypoglycémie, en particulier en cas de repas pris à intervalles irréguliers et en cas de saut d'un repas."
+   ],
+   [
+    null,
+    "Les symptômes éventuels sont : céphalées, faim intense, nausées, vomissements, fatigue, troubles du sommeil, agitation, agressivité, diminution de la concentration, de la vigilance et des réactions, dépression, confusion, troubles visuels et troubles de la parole, aphasie, tremblements, parésie, troubles sensoriels, vertiges, sensation d’impuissance, perte de maîtrise de soi, délire, convulsions, respiration superficielle, bradycardie, somnolence, perte de connaissance voire coma et pouvant conduire à une issue fatale."
+   ],
+   [
+    null,
+    "Les symptômes disparaissent en général après la prise d’hydrates de carbone (glucides). Par contre, les édulcorants artificiels n’ont aucun effet. L’expérience avec les autres sulfamides hypoglycémiants montre que malgré des mesures initialement efficaces, une hypoglycémie peut récidiver."
+   ],
+   [
+    null,
+    "En cas d’hypoglycémie sévère ou prolongée, même temporairement contrôlée par une absorption de sucre, un traitement médical immédiat voire une hospitalisation peuvent s’imposer."
+   ],
+   [
+    null,
+    "· éruptions cutanéo‑muqueuses : rash, prurit, urticaire, angio‑œdème, érythème, éruptions maculopapuleuses, réactions bulleuses (telles que le syndrome de Stevens‑Johnson et la nécrolyse épidermique toxique et des maladies auto-immunes bulleuses), et exceptionnellement, syndrome DRESS (éruption médicamenteuse avec éosinophilie et symptômes systémiques) ;"
+   ],
+   [
+    null,
+    "· troubles hépato‑biliaires : élévation des enzymes hépatiques (ASAT, ALAT, phosphatases alcalines), hépatites (cas isolés). Interrompre le traitement en cas d'apparition d'un ictère cholestatique. En règle générale, ces symptômes régressent à l'arrêt du traitement ;"
+   ],
+   [
+    null,
+    "Comme pour les autres sulfamides hypoglycémiants, les effets indésirables suivants ont été observés : érythrocytopénie, agranulocytose, anémie hémolytique, pancytopénie, vascularite allergique, hyponatrémie, augmentation du taux des enzymes hépatiques, insuffisance hépatique (cholestase et ictère) voire hépatite qui ont régressé à l’arrêt du traitement ; seuls quelques cas ont conduit à une insuffisance hépatique mettant en jeu le pronostic vital."
+   ]
+  ],
+  "effets": [
+   [
+    "metabolisme",
+    "indeterminee",
+    "hypoglycémie"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "douleurs abdominales"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "dyspepsie"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "constipation"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "rash"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "prurit"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "urticaire"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "érythème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruptions maculopapuleuses"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "réactions bulleuses"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "syndrome de Stevens-Johnson"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "nécrolyse épidermique toxique"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "angio-œdème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruption médicamenteuse avec éosinophilie et symptômes systémiques"
+   ],
+   [
+    "sang",
+    "rare",
+    "anémie"
+   ],
+   [
+    "sang",
+    "rare",
+    "leucopénie"
+   ],
+   [
+    "sang",
+    "rare",
+    "thrombocytopénie"
+   ],
+   [
+    "sang",
+    "rare",
+    "granulocytopénie"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "élévation des enzymes hépatiques"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "hépatites"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "insuffisance hépatique"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "troubles visuels transitoires"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "érythrocytopénie"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "agranulocytose"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "anémie hémolytique"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "pancytopénie"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "vascularite allergique"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "hyponatrémie"
+   ]
+  ]
+ },
+ "gliclazide, texte f3e335": {
+  "textes": [
+   "f3e3357dd21f"
+  ],
+  "phrases": [
+   [
+    null,
+    "Comme pour les autres sulfamides hypoglycémiants, le traitement par GLICLAZIDE ZENTIVA 30 mg peut entraîner une hypoglycémie, en particulier en cas de repas pris à intervalles irréguliers et en cas de saut d'un repas."
+   ],
+   [
+    null,
+    "Les symptômes éventuels sont: céphalées, faim intense, nausées, vomissements, fatigue, troubles du sommeil, agitation, agressivité, diminution de la concentration, de la vigilance et des réactions, dépression, confusion, troubles visuels et troubles de la parole, aphasie, tremblements, parésie, troubles sensoriels, vertiges, sensation d'impuissance, perte de maîtrise de soi, délire, convulsions, respiration superficielle, bradycardie, somnolence, perte de connaissance voire coma et pouvant conduire à une issue fatale."
+   ],
+   [
+    null,
+    "D'autre part, des signes de contre-régulation adrénergiques peuvent être observés: hypersudation, peau moite, anxiété, tachycardie, hypertension, palpitations, angor et arythmie cardiaque."
+   ],
+   [
+    null,
+    "Les symptômes disparaissent en général après la prise d'hydrates de carbone (glucides). Par contre, les édulcorants artificiels n'ont aucun effet. L'expérience avec les autres sulfamides hypoglycémiants montre que malgré des mesures initialement efficaces, une hypoglycémie peut récidiver."
+   ],
+   [
+    null,
+    "En cas d'hypoglycémie sévère ou prolongée, même temporairement contrôlée par une absorption de sucre, un traitement médical immédiat voire une hospitalisation peuvent s'imposer."
+   ],
+   [
+    null,
+    "En règle générale, ces symptômes régressent à l'arrêt du traitement."
+   ],
+   [
+    null,
+    "· De rares cas d'érythrocytopénie, d'agranulocytose, d'anémie hémolytique, de pancytopénie et de vasculite allergique ont été décrits avec d'autres sulfamides hypoglycémiants."
+   ],
+   [
+    null,
+    "· De rares cas d'augmentation du taux des enzymes hépatiques, d'insuffisance hépatique (cholestase et ictère) voire d'hépatite ont été observés avec d'autres sulfamides hypoglycémiants et qui ont régressé à l'arrêt du traitement; seuls quelques cas ont conduit à une insuffisance hépatique mettant en jeu le pronostic vital."
+   ]
+  ],
+  "effets": [
+   [
+    "metabolisme",
+    "indeterminee",
+    "hypoglycémie"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "douleurs abdominales"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "dyspepsie"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "constipation"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "rash"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "prurit"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "urticaire"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "érythème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruptions maculo-papuleuses"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "réactions bulleuses"
+   ],
+   [
+    "sang",
+    "rare",
+    "anémie"
+   ],
+   [
+    "sang",
+    "rare",
+    "leucopénie"
+   ],
+   [
+    "sang",
+    "rare",
+    "thrombocytopénie"
+   ],
+   [
+    "sang",
+    "rare",
+    "granulocytopénie"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "élévation des enzymes hépatiques"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "hépatites"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "insuffisance hépatique"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "troubles visuels transitoires"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "érythrocytopénie"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "agranulocytose"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "anémie hémolytique"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "pancytopénie"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "vasculite allergique"
+   ]
+  ]
+ },
+ "gliclazide, texte e04044": {
+  "textes": [
+   "e040442502f6"
+  ],
+  "phrases": [
+   [
+    null,
+    "L’effet indésirable le plus fréquent avec le gliclazide est l’hypoglycémie. Comme pour les autres sulfamides hypoglycémiants, le traitement par GLICLAZIDE BGR 30 mg peut entraîner une hypoglycémie, en particulier en cas de repas pris à intervalles irréguliers et en cas de saut d'un repas."
+   ],
+   [
+    null,
+    "Les symptômes éventuels sont : céphalées, faim intense, nausées, vomissements, fatigue, troubles du sommeil, agitation, agressivité, diminution de la concentration, de la vigilance et des réactions, dépression, confusion, troubles visuels et troubles de la parole, aphasie, tremblements, parésie, troubles sensoriels, vertiges, sensation d’impuissance, perte de maîtrise de soi, délire, convulsions, respiration superficielle, bradycardie, somnolence, perte de connaissance voire coma et pouvant conduire à une issue fatale."
+   ],
+   [
+    null,
+    "D'autre part, des signes de contre-régulation adrénergiques peuvent être observés : hypersudation, peau moite, anxiété, tachycardie, hypertension, palpitations, angor et arythmie cardiaque."
+   ],
+   [
+    null,
+    "Les symptômes disparaissent en général après la prise d’hydrates de carbone (glucides). Par contre, les édulcorants artificiels n’ont aucun effet. L’expérience avec les autres sulfamides hypoglycémiants montre que malgré des mesures initialement efficaces, une hypoglycémie peut récidiver."
+   ],
+   [
+    null,
+    "En cas d’hypoglycémie sévère ou prolongée, même temporairement contrôlée par une absorption de sucre, un traitement médical immédiat voire une hospitalisation peuvent s’imposer."
+   ],
+   [
+    null,
+    "· Eruptions cutanéo-muqueuses : rash, prurit, urticaire, angio-œdème, érythème, éruptions maculopapuleuses, réactions bulleuses (telles que le syndrome de Stevens-Johnson et la nécrolyse épidermique toxique et des affections bulleuses auto-immunes), et exceptionnellement, syndrome DRESS (éruption médicamenteuse avec éosinophilie et symptômes systémiques)."
+   ],
+   [
+    null,
+    "· Troubles hépato-biliaires : élévation des enzymes hépatiques (ASAT, ALAT, phosphatases alcalines), hépatites (cas isolés). Interrompre le traitement en cas d'apparition d'un ictère cholestatique. En règle générale, ces symptômes régressent à l'arrêt du traitement."
+   ],
+   [
+    null,
+    "Comme pour les autres sulfamides hypoglycémiants, les effets indésirables suivants ont été observés: érythrocytopénie, agranulocytose, anémie hémolytique, pancytopénie, vasculite allergique, hyponatrémie, augmentation du taux des enzymes hépatiques, insuffisance hépatique (cholestase et ictère) voire hépatite qui ont régressé à l’arrêt du traitement ; seuls quelques cas ont conduit à une insuffisance hépatique mettant en jeu le pronostic vital."
+   ]
+  ],
+  "effets": [
+   [
+    "metabolisme",
+    "indeterminee",
+    "hypoglycémie"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "douleurs abdominales"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "dyspepsie"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "constipation"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "rash"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "prurit"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "urticaire"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "érythème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruptions maculopapuleuses"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "réactions bulleuses"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "syndrome de Stevens-Johnson"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "nécrolyse épidermique toxique"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "angio-œdème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruption médicamenteuse avec éosinophilie et symptômes systémiques"
+   ],
+   [
+    "sang",
+    "rare",
+    "anémie"
+   ],
+   [
+    "sang",
+    "rare",
+    "leucopénie"
+   ],
+   [
+    "sang",
+    "rare",
+    "thrombocytopénie"
+   ],
+   [
+    "sang",
+    "rare",
+    "granulocytopénie"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "élévation des enzymes hépatiques"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "hépatites"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "insuffisance hépatique"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "troubles visuels transitoires"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "érythrocytopénie"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "agranulocytose"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "anémie hémolytique"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "pancytopénie"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "vasculite allergique"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "hyponatrémie"
+   ]
+  ]
  }
 }

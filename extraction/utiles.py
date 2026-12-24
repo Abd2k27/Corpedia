@@ -8,8 +8,8 @@ from pathlib import Path
 from excipedia.assets.ema import URL_DOCUMENTS_EMA,nom_version_ema,problemes_documents
 S=Path(__file__).parent;I=T.D/'index-ema'
 def medicaments():
-    """les médicaments vendus des substances suivies, et tous ceux qui ont déjà une fiche"""
-    suivies={l.split('#')[0].split()[0] for l in open(S/'substances.txt') if l.split('#')[0].strip()}|set(croiser.SUBSTANCES);sp=T.vendus()
+    """les médicaments vendus des substances suivies, tous ceux qui ont déjà une fiche, et toutes les marques du site"""
+    suivies={l.split('#')[0].split()[0] for l in open(S/'substances.txt') if l.split('#')[0].strip()}|set(croiser.SUBSTANCES)|{m['atc'] for m in json.load(open(S.parent/'site/marques/index.json'))};sp=T.vendus()
     return {l['cis'] for l in T.lire('specialite_atc') if l['cis'] in sp and croiser.code.get(l['code_atc']) in suivies}|set(json.load(open(S/'empreintes.json')))
 def listes():
     """(ANSM, EMA) : [(nom, url, chemin, sha256 ou None)] de la version annoncée, déjà là ou pas"""

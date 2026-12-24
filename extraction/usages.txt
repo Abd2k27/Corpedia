@@ -42,6 +42,7 @@ L01FF||Certains cancers
 H03A|thyroide|Thyroïde qui ne produit pas assez d’hormones
 G03XC|muscles|Os fragilisés|femme
 H05AA|muscles|Os fragilisés
+R03AC|poumons|Asthme et BPCO
 R03AK|poumons|Asthme et BPCO
 R03AL|poumons|BPCO
 R03BB|poumons|BPCO

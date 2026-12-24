@@ -98,9 +98,9 @@ def passage() -> None:
     fichiers = False
     if sur_github and proposer:
         lancer("-m", "pipeline.accepter")
-        modifies = subprocess.run(["git", "status", "--porcelain", "--", "site/med", "extraction"], cwd=C.RACINE,
+        modifies = subprocess.run(["git", "status", "--porcelain", "--", "site/med", "site/marques", "extraction"], cwd=C.RACINE,
                                   capture_output=True, text=True, check=True).stdout
-        fichiers = "site/med" in modifies
+        fichiers = "site/" in modifies
     TICKET.write_text(ticket(rapport, controles, u["echecs"], os.environ.get("GITHUB_REPOSITORY", "Abd2k27/Corpedia"), fichiers), encoding="utf-8")
     dire(nouveau="true", proposer=str(proposer).lower(), fichiers=str(fichiers).lower(),
          titre=f"Fiches à mettre à jour (jeu ANSM du {date_du_jeu(jeu)})")

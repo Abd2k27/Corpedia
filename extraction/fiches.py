@@ -19,7 +19,8 @@ def usages(c):
     r=[]
     for l in section(page(c),'RcpIndicTherap','RcpPosoAdmin') if c in L.docs else [x for g,x in ema.blocs(c,'4.1') if g=='l']:
         if re.search(r'(?:&lt;|<)|^Sans objet',l) or re.match(r'(?:elles? (?:procede|tien)|il convient de tenir compte|une attention particuliere)',X.norm(l)): continue
-        l=re.sub(r'^\s*[·•oº\-–*]\s+','',l);r.append(l[0].upper()+l[1:])
+        l=re.sub(r'^\s*[·•oº\-–*]\s+','',l)
+        if re.search('[A-Za-zÀ-ÿ]{4}',l): r.append(l[0].upper()+l[1:])
     return r
 def meme(substance,act):
     """la substance annoncée par le code ATC est bien celle, et la seule, de la composition officielle"""
@@ -54,7 +55,7 @@ def corriger(c,k):
     return l+[{'organe':o,'frequence':f,'effet':x,'sur':1} for o,f,x in q.get('ajoute',[])]
 def usage_atc(a,t):
     k=max((k for k in t if a.startswith(k)),key=len);return t[k]
-def fiche(m,D,U,ex,act,notoires):
+def fiche(m,D,U,ex,act,notoires,part=.35):
     act={m['cis']:dose(act[m['cis']],m['nom'])};c=m['cis'];k,src=X.lire(c,L.docs);err=[]
     vus={};eff=[];sans=sum(o is None for o,_ in k.cote);simples=0
     if c in L.docs: p=X.c1(page(c));a=p.find('name="RcpEffetsIndesirables"');brut=unescape(re.sub(r'<[^>]+>','',p[a:p.find('name="RcpSurdosage"',a)]))
@@ -71,6 +72,7 @@ def fiche(m,D,U,ex,act,notoires):
         lus+=[{**e,'effet':x} for x in l]
     for e in lus:
         t=mots.propre(e['effet'])
+        if not t: continue
         if mots.rejeter(t) and not e.get('sur'):
             if t: cote.append([e['organe'],t])
             continue
@@ -87,7 +89,7 @@ def fiche(m,D,U,ex,act,notoires):
     cote=[x for x in cote if not any(mots.N(x[1]).startswith(mots.N(d)) for d in COR.get(c,{}).get('retire_cote',[]))]
     # une consigne (« Leur survenue impose l'arrêt… ») ou l'explication d'un effet déjà rangé n'est pas un effet perdu
     perdues=[x for x in cote if not X.CONSIGNE.search(X.norm(x[1])) and not any(x[0]==e[0] and mots.N(x[1]).startswith(mots.N(e[3])+' (') for e in eff)]
-    if len(perdues)>.35*len(eff): err.append(f'{len(perdues)} phrases non rangées pour {len(eff)} effets')
+    if len(perdues)>part*len(eff): err.append(f'{len(perdues)} phrases non rangées pour {len(eff)} effets')
     if not u: err.append('indications introuvables')
     if not act[c]: err.append('substance active introuvable')
     elif not meme(m['substance'],act[c]): err.append('autre substance : '+', '.join(a for a,_ in act[c]))
@@ -113,7 +115,7 @@ def preparer(cis):
     # documents qu'Excipedia n'a pas lus : même découpage, sur le texte de la rubrique 6.1
     for c in cis-set(ex):
         try: t=extraire_61(X.page(c,L.docs))[1] if c in L.docs else ema.excipients(c)
-        except ValueError: continue
+        except Exception: continue # rubrique introuvable ou PDF illisible
         for l in decouper_61(t):
             if not l['aucun_excipient'] and not re.match(r'(?:flacon|cartouche|stylo|seringue|ampoule|poche)s?\b',l['libelle'],re.I): ex[c].append((l['partie'],l['libelle'],l['trace']))
     notoires=defaultdict(list);lib={l['code']:l['libelle'] for l in L.lire('excipient_effet_notoire')}
@@ -123,7 +125,7 @@ def preparer(cis):
         if c in cis and l: notoires[c]+=re.split(r'\s*[;|]\s*',l) if isinstance(l,str) else l
     comp=defaultdict(dict)
     for l in L.lire('composant'):
-        if l['cis'] in cis: comp[l['cis'],l['numero_element'],l['ordre']].setdefault(l['nature'],[l['substance'][0].upper()+l['substance'][1:],l['dosage']])
+        if l['cis'] in cis: comp[l['cis'],l['numero_element'],l['ordre']].setdefault(l['nature'],[l['substance'][0].upper()+l['substance'][1:],(l['dosage'] or '').replace('\x1a','’') or l['dosage']])
     # la dose du nom (75 mg) est celle de la substance ou celle de sa fraction active : voir dose()
     for (c,*_),d in comp.items():
         a,f=d.get('Substance active'),d.get('Fraction active')

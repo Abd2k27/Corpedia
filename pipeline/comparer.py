@@ -94,3 +94,37 @@ def rapport(jeu: str, avant: dict, apres: dict, ecart: dict, gardees: dict, a_re
         l += [f"- modifié : {CHAMPS.get(k, k)}" for k in d.get("champs", [])]
         l += [f"  - {quoi} : {nom}" for quoi, nom in d.get("excipients", [])] + [""]
     return "\n".join(l)
+
+
+def resume(d: dict) -> list[str]:
+    """Les changements d'une boîte, en peu de lignes."""
+    freq = lambda e: " ou ".join(FREQUENCES[i] for i in frequences(e))
+    return ([f"ajouté : {e[3]}, {freq(e)}" for e in d.get("ajoutes", [])] + [f"retiré : {e[3]}, {freq(e)}" for e in d.get("retires", [])]
+            + [f"fréquence : {b[3]}, {freq(a)} → {freq(b)}" for a, b in d.get("frequence", [])]
+            + [f"mots simples : {b[3]}, « {a[2]} » → « {b[2]} »" for a, b in d.get("mots", [])]
+            + [f"modifié : {CHAMPS.get(k, k)}" for k in d.get("champs", []) if k not in ("vide", "sans")])
+
+
+def rapport_marques(avant: dict, apres: dict, index_avant: list, index_apres: list, detail: int = 12) -> str:
+    """Ce qui change dans les pages des marques. Les boîtes qui changent de la même façon ne font qu'une ligne. Vide si rien ne change."""
+    noms = {p["cis"]: f"{m['n']}, {p['f']} {p['dose']}".strip() for i in (index_avant, index_apres) for m in i for p in m["p"]}
+    ecart, l = comparer(avant, apres), []
+    muettes = [c for c in ecart["changees"] if apres[c].get("vide") and not avant[c].get("vide")]
+    lisibles = [c for c in ecart["changees"] if avant[c].get("vide") and not apres[c].get("vide")]
+    for titre, liste in (("Nouvelles boîtes", ecart["nouvelles"]), ("Boîtes qui ne sont plus vendues", ecart["disparues"]),
+                         ("Documents devenus illisibles : la page renvoie au document officiel", muettes), ("Documents enfin lus", lisibles)):
+        if liste:
+            l += [f"### {titre} ({len(liste)})", ""] + [f"- {noms.get(c, c)} ({c})" for c in liste[:40]]
+            l += [f"- et {len(liste) - 40} autres"] * (len(liste) > 40) + [""]
+    groupes = {}
+    for c, d in ecart["changees"].items():
+        if c not in muettes and c not in lisibles:
+            groupes.setdefault(tuple(resume(d)) or ("modifié : classement",), []).append(c)
+    if groupes:
+        l += [f"### Boîtes dont la page change ({sum(map(len, groupes.values()))})", ""]
+    for lignes, boites in sorted(groupes.items(), key=lambda x: -len(x[1])):
+        l += [f"- **{noms.get(boites[0], boites[0])}** ({boites[0]})" + ({1: "", 2: " et 1 autre boîte"}.get(len(boites), f" et {len(boites) - 1} autres boîtes"))]
+        l += [f"  - {x}" for x in lignes[:detail]] + [f"  - et {len(lignes) - detail} autres changements"] * (len(lignes) > detail)
+    if not l and index_avant != index_apres:
+        l = ["- La liste des marques change : un nom, une dose ou un laboratoire.", ""]
+    return "\n".join(["", "## Pages des marques", "", *l, ""]) if l else ""
