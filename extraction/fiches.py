@@ -104,8 +104,8 @@ def fiche(m,D,U,ex,act,notoires,part=.35):
     eff.sort(key=lambda x:x[1]);u=usages(c)
     if len(eff)<5 or len({e[0] for e in eff})<3: err.append('trop peu d’effets lus')
     cote=[x for x in cote if not any(mots.N(x[1]).startswith(mots.N(d)) for d in COR.get(c,{}).get('retire_cote',[]))]
-    # une consigne (« Leur survenue impose l'arrêt… ») ou l'explication d'un effet déjà rangé n'est pas un effet perdu
-    perdues=[x for x in cote if not X.CONSIGNE.search(X.norm(x[1])) and not any(x[0]==e[0] and mots.N(x[1]).startswith(mots.N(e[3])+' (') for e in eff)]
+    # une consigne (« Leur survenue impose l'arrêt… ») une note de tableau (« Le terme X inclut… ») ou l'explication d'un effet déjà rangé n'est pas un effet perdu
+    perdues=[x for x in cote if not X.CONSIGNE.search(X.norm(x[1])) and not X.NOTE.search(X.norm(x[1])) and not any(x[0]==e[0] and mots.N(x[1]).startswith(mots.N(e[3])+' (') for e in eff)]
     if len(perdues)>part*len(eff): err.append(f'{len(perdues)} phrases non rangées pour {len(eff)} effets')
     if not u: err.append('indications introuvables')
     if not act[c]: err.append('substance active introuvable')

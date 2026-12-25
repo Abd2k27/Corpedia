@@ -2128,5 +2128,23 @@
     "troubles de la coordination"
    ]
   }
- }
+ },
+ "64247885": {"effets": [["metabolisme", "frequent", "Hypokaliémie"], ["digestif", "frequent", "Constipation"], ["general", "frequent", "Événements liés à des œdèmes"], ["coeur", "tres frequent", "Aggravation d’une insuffisance cardiaque préexistante"]]},
+ "64737437": {"effets": [["metabolisme", "frequent", "Hypokaliémie"], ["digestif", "frequent", "Constipation"], ["general", "frequent", "Événements liés à des œdèmes"], ["coeur", "tres frequent", "Aggravation d’une insuffisance cardiaque préexistante"]]},
+ "60261656": {"remplace": {"Peu fréquent dyspepsie": [], "Fatigue pyrexie": ["Fatigue", "Pyrexie"], "Vomissements diarrhée": ["Vomissements", "Diarrhée"]}},
+ "60980609": {"remplace": {"Peu fréquent dyspepsie": [], "Fatigue pyrexie": ["Fatigue", "Pyrexie"], "Vomissements diarrhée": ["Vomissements", "Diarrhée"]}},
+ "69586252": {"remplace": {"Peu fréquent dyspepsie": [], "Fatigue pyrexie": ["Fatigue", "Pyrexie"], "Vomissements diarrhée": ["Vomissements", "Diarrhée"]}},
+ "63401330": {"effets": [["immunite", "frequent", "Réactions d’hypersensibilité incluant anaphylaxie, angioedème, rash, gonflement/œdème et urticaire"], ["digestif", "frequent", "Constipation"], ["digestif", "indeterminee", "Lésions buccales"], ["peau", "frequent", "Prurit"], ["peau", "indeterminee", "Alopécie"], ["peau", "indeterminee", "Rash"], ["muscles", "frequent", "Spasmes musculaires"], ["general", "frequent", "Réactions au site d’injection"]]},
+ "64453981": {"effets": [["immunite", "frequent", "Réactions d’hypersensibilité incluant anaphylaxie, angioedème, rash, gonflement/œdème et urticaire"], ["digestif", "frequent", "Constipation"], ["digestif", "indeterminee", "Lésions buccales"], ["peau", "frequent", "Prurit"], ["peau", "indeterminee", "Alopécie"], ["peau", "indeterminee", "Rash"], ["muscles", "frequent", "Spasmes musculaires"], ["general", "frequent", "Réactions au site d’injection"]]},
+ "61145149": {"remplace": {"Réactions d’hypersensibilité systémique et respiratoire": []}},
+ "62125605": {"remplace": {"Réactions d’hypersensibilité systémique et respiratoire": []}},
+ "64972766": {"remplace": {"Réactions d’hypersensibilité systémique et respiratoire": []}},
+ "66346483": {"remplace": {"Réactions d’hypersensibilité systémique et respiratoire": []}},
+ "66896769": {"remplace": {"Réactions d’hypersensibilité systémique et respiratoire": []}},
+ "64339586": {"remplace": {"Cependant": []}},
+ "64637807": {"remplace": {"Pyrexie douleur": ["Pyrexie", "Douleur"]}},
+ "64036190": {"remplace": {"Réactions d’hypersensibilité": ["Réactions d’hypersensibilité, à la fois locales et généralisées, dont rash"], "À la fois locales et généralisées, dont rash": []}, "ajoute": [["digestif", "frequent", "Vomissement"], ["vaisseaux", "frequent", "Bouffées de chaleur"], ["general", "frequent", "Douleur au site d’injection"]]},
+ "66844562": {"remplace": {"Réactions d’hypersensibilité": ["Réactions d’hypersensibilité, à la fois locales et généralisées, dont rash"], "À la fois locales et généralisées, dont rash": []}, "ajoute": [["digestif", "frequent", "Vomissement"], ["vaisseaux", "frequent", "Bouffées de chaleur"], ["general", "frequent", "Douleur au site d’injection"]]},
+ "64781800": {"remplace": {"L’examen histologique a conclu à une glomérulonéphrite membraneuse de l’allogreffe rénale ou à une néphrite interstitielle d’origine immunoallergique": []}},
+ "68718427": {"remplace": {"L’examen histologique a conclu à une glomérulonéphrite membraneuse de l’allogreffe rénale ou à une néphrite interstitielle d’origine immunoallergique": []}}
 }

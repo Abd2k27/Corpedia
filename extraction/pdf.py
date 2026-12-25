@@ -157,6 +157,76 @@ def ouvrir(f,pages):
     except Exception as e:
         if 'No /Root' not in str(e): raise
         b=io.BytesIO();d=pypdfium2.PdfDocument(str(f));d.save(b);d.close();b.seek(0);return pdfplumber.open(b,pages=pages)
+# Tableaux sans traits, ou aux traits illisibles : deux rangées s'y collaient, et la seconde fréquence se perdait (« Fréquent … Peu fréquent … »).
+# On les lit d'après la position des mots : organe | fréquence | effets. Comme pour FONDS, un document n'entre ici qu'après comparaison.
+COLONNES={'EMEA-H-C-'+x for x in '000125 000169 000305 000390 000435 000701 000715 001106 004271 004904 006132 006444 006544 006794'.split()}
+def en_colonnes(pg,etat):
+    """[(haut, bas, lignes)] du tableau d'une page : le titre de l'organe, puis « fréquence : effets ». etat : l'organe et la fréquence en cours, d'une page à l'autre"""
+    ch=[c['size'] for c in pg.chars if c['text'].strip()]
+    if not ch: return None
+    g=statistics.mode(round(x,1) for x in ch);L=[]
+    for w in sorted(pg.filter(lambda o:o['object_type']!='char' or o['size']>.8*g).extract_words(x_tolerance=2),key=lambda w:(w['top'],w['x0'])):
+        if L and abs(w['top']-L[-1][0]['top'])<3: L[-1].append(w)
+        else: L.append([w])
+    L=[sorted(l,key=lambda w:w['x0']) for l in L if not(len(l)==1 and l[0]['text'].isdigit() and l[0]['top']>pg.height*.88)]
+    # une étiquette : un mot de fréquence avec sa majuscule, en début de ligne ou après un blanc
+    def etiquette(l,xf=None):
+        for i,w in enumerate(l):
+            if xf and abs(w['x0']-xf)>4 or not xf and i and w['x0']-l[i-1]['x1']<6: continue
+            for n in (2,1):
+                s=' '.join(x['text'] for x in l[i:i+n])
+                if len(l)>=i+n and s[0].isupper() and re.fullmatch(FREQ+r'\s*:?',s,re.I):
+                    j=i+n
+                    if j<len(l) and l[j]['text']==':': j+=1;s+=' :'
+                    if j==len(l) or ':' in s or l[j]['x0']-l[j-1]['x1']>6: return i,j,s
+            if re.fullmatch('Très|Peu|Fréquence',w['text']) and not re.search('Effets ind|Classe|Système',' '.join(x['text'] for x in l)) and (i+1==len(l) or l[i+1]['x0']-w['x1']>6): return i,i+1,w['text'] # la suite est à la ligne d'après
+    E=[(k,*e) for k,l in enumerate(L) if (e:=etiquette(l))]
+    if len(E)<2: return None
+    xf=statistics.mode(round(L[k][i]['x0']) for k,i,_,_ in E);E=[e for e in E if abs(L[e[0]][e[1]]['x0']-xf)<5];vus={e[0] for e in E}
+    E=sorted(E+[(k,*e) for k,l in enumerate(L) if k not in vus and (e:=etiquette(l,xf)) and ':' in e[2]],key=lambda e:e[0]) # « … et Fréquent : dorsalgie », sans blanc entre les deux colonnes
+    d=[round(L[k][j]['x0']) for k,_,j,s in E if j<len(L[k]) and ':' not in s];xe=statistics.mode(d) if d else xf
+    if len(E)<2: return None
+    from extraire import organe
+    T=lambda l:' '.join(w['text'] for w in l);E={k:(i,j,s) for k,i,j,s in E};k0=min(E);kn=max(E);o=[]
+    # le titre de l'organe est à gauche de la fréquence, ou sur sa propre ligne
+    titre=lambda l:organe(T(l)) or re.match(r'(?:Affections?|Troubles|Infections|Tumeurs|Lésions|Investigations|Examens|Actes|Néoplasmes)\b',T(l))
+    deb=k0
+    while deb and (L[deb-1][0]['x0']>=xe-3 and xe>xf+5 or xe>xf+5 and titre(L[deb-1]) and L[deb-1][-1]['x1']<xe+120 and not re.search('fréquen',T(L[deb-1]))): deb-=1
+    fin=kn+1
+    while fin<len(L) and L[fin][0]['top']-L[fin-1][0]['top']<2.2*g:
+        l=L[fin];gauche=[w for w in l if w['x0']<xf-3];r=[w for w in l if w['x0']>=(xe if xe>xf+5 else xf)-3]
+        if xe>xf+5 and not gauche and not r and re.match('fréquent|indéterminée?|inconnue?|rare',T(l)): fin+=1;continue
+        if gauche and gauche[-1]['x1']>xf-2 or not gauche and l[0]['x0']<(xe if xe>xf+5 else xf)-3 or not gauche and not r: break
+        if gauche and r and r[0]['x0']-gauche[-1]['x1']<6: break
+        if re.match(r'[*†‡§]|Description|Déclaration|Population',T(l)): break
+        fin+=1
+    # rangées : une par étiquette ; l'organe vaut pour les fréquences écrites à partir de sa première ligne
+    R=[];org=etat.get('o','')
+    if L[deb][0]['x0']>=xe-3 and xe>xf+5 and etat.get('f'): R.append([None,etat['f'],[]])
+    for k in range(deb,fin):
+        l=L[k];e=E.get(k)
+        if e: i,j,s=e;g1,r=l[:i],l[j:]
+        else:
+            lim=(xe if xe>xf+5 else xf)-3;g1=[w for w in l if w['x0']<(xf-3 if xe>xf+5 and L[k0][E[k0][0]]['x0']>min(w['x0'] for q in L[deb:fin] for w in q)+20 else lim)];r=[w for w in l if w['x0']>=lim]
+            if g1 and len(g1)<len(l) and l[len(g1)]['x0']-g1[-1]['x1']<6: g1,r=l,[] # le titre de l'organe déborde sur la colonne voisine
+            m=[w for w in l if w not in g1 and w not in r]
+            if m and R and re.match('fréquent|indéterminée?|inconnue?|rare',T(m)): R[-1][1]+=' '+T(m)
+        if g1:
+            if titre(g1) and not re.match('[a-zé]',T(g1)): R.append(['o',T(g1),[]]) if not e else R.append(['o',T(g1),[]])
+            elif (q:=next((x for x in reversed(R) if x[0]=='o'),None)): q[1]+=' '+T(g1)
+        if e: R.append([None,s,[T(r)] if r else []])
+        elif r:
+            q=next((x for x in reversed(R) if x[0] is None),None)
+            if q: q[2].append(T(r))
+    out=[]
+    for x in R:
+        if x[0]=='o': out.append(re.sub('(?<=[a-z])- (?=[a-zé])','-',x[1]))
+        else:
+            etat['f']=x[1];b=' '.join(x[1].split()).rstrip(' :');b='Fréquence indéterminée' if re.match('(?i)fréquence|inconnu|indéterm',b) else b
+            v=cesure(x[2]);s=''
+            for q in v: s+=(', ' if s and q[0].isupper() and s[-1] not in ',;(' and s.split()[-1].lower() not in COURTS+['syndrome'] else ' ' if s else '')+q
+            if s: out+=re.split(r'\s+(?=(?:Très fréquent|Peu fréquent|Fréquent|Très rare|Rare)s?\s*:)',f'{b} : {s}') # « Fréquent : céphalée Peu fréquent : paralysie faciale » sur une même ligne
+    return L[deb][0]['top']-1,L[fin-1][-1]['bottom']+1,out
 # Documents relus sans leurs fonds blancs. Un document n'entre ici qu'après comparaison : Reblozyl y perdrait ses effets, Sifrol en aurait de collés.
 FONDS={'EMEA-H-C-'+x for x in('000539 000739 000795 002213 002434 003791 003960 003984 003985 004050 004163 004215 004232 004463 004782 004919 004929 005061 005336 005368 005481 005520 005703 005763 005934 005973 006138 006198').split()}
 def fond_blanc(o):
@@ -182,14 +252,17 @@ def rubrique(f,n,debut,fin):
     if len(deb)<=n: return []
     i0=deb[n][0];i1=next((i for i in range(i0,len(P)) for m in re.finditer(r'(?m)^\s*'+fin,P[i]) if i>i0 or m.start()>deb[n][1]),None)
     if i1 is None or i1-i0>25: return []
-    out=[];avant=sum(x[0]==i0 for x in deb[:n])
+    out=[];avant=sum(x[0]==i0 for x in deb[:n]);code=pathlib.Path(f).parent.name;etat={}
     with ouvrir(f,list(range(i0+1,i1+2))) as pdf:
         for k,pg in enumerate(pdf.pages):
-            tbs=tables(pg,pathlib.Path(f).parent.name in FONDS);tb=[t.bbox for t in tbs]
+            tbs=tables(pg,code in FONDS);tb=[t.bbox for t in tbs];col=en_colonnes(pg,etat) if code in COLONNES and '4\\.8' in debut else None
+            if col: # le tableau est lu par la position des mots : ni ses traits, ni ses lignes ne comptent plus
+                tbs=[t for t in tbs if not(t.bbox[1]<col[1] and t.bbox[3]>col[0])];tb=[t.bbox for t in tbs]+[(0,col[0],pg.width,col[1])]
             reste=pg.filter(lambda o:o['object_type']!='char' or not any(b[0]-1<=(o['x0']+o['x1'])/2<=b[2]+1 and b[1]-1<=(o['top']+o['bottom'])/2<=b[3]+1 for b in tb))
-            ev=[(l['top'],'l',l) for l in mots_de(reste) if not(re.fullmatch(r'\d{1,3}',l['text']) and l['top']>pg.height*.88)]+[(b[1],'t',t) for b,t in zip(tb,tbs)]
+            ev=[(l['top'],'l',l) for l in mots_de(reste) if not(re.fullmatch(r'\d{1,3}',l['text']) and l['top']>pg.height*.88)]+[(b[1],'t',t) for b,t in zip(tb,tbs)]+([(col[0],'c',col[2])] if col else [])
             bas=None;droite=0
             for y,g,x in sorted(ev,key=lambda e:e[0]):
+                if g=='c': out+=[('l',t,k) for t in x];bas=None;continue
                 if g=='t': out.append(('t',tableau(pg,x),k));bas=None;continue
                 t=' '.join(x['text'].split());h=x['bottom']-x['top']
                 if re.match(debut,t):

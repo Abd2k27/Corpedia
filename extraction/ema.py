@@ -41,8 +41,8 @@ def douteux(o):
             suite=[(r-1,c) for r,c in suite if r>1]+[(q['r']-1,q['c']) for q in w if q['r']>1]
     return False
 def version(f):
-    """les documents relus sans leurs fonds blancs (pdf.FONDS) ont leur propre copie"""
-    return f'{VERSION}f' if f.parent.name in pdf.FONDS else str(VERSION)
+    """les documents relus sans leurs fonds blancs (pdf.FONDS), ou par colonnes (pdf.COLONNES), ont leur propre copie"""
+    return f'{VERSION}f' if f.parent.name in pdf.FONDS else f'{VERSION}c' if f.parent.name in pdf.COLONNES else str(VERSION)
 def du_rcp(f,n,r):
     c=T.D/'blocs'/f'{f.parent.name}-{f.stem}-{n}-{r}-v{version(f)}.json'
     if c.exists():

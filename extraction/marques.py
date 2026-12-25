@@ -12,6 +12,10 @@ LU=json.load(open(X.S/'lectures.json'));S=X.S.parent/'site/marques'
 # Une liste courte est acceptée si pas un mot du document ne manque : tout ce qui n'est pas rangé est montré tel quel.
 # Le document officiel se contredit : on renvoie vers lui sans rien ranger. Latanoprost EG : deux colonnes « Très fréquents » de suite.
 ERREUR_DOCUMENT={'64431910'}
+# Lorviqua et Kapruvia : le lecteur automatique ne garde que les notes sous le tableau. On prend la lecture à la main (lectures.json), ou le lien si le document a changé.
+ERREUR_DOCUMENT|={'63776483','66586838','60144119'}
+# Loqtorzi : noms d'effets coupés en deux par le tableau (« Trouble | acidobasique ») ; le lien en attendant une lecture propre.
+ERREUR_DOCUMENT|={'63262400'}
 court=lambda x:0<x[1] and x[3]>=.85 and x[4]==0
 assez=lambda x:x[0] in L.MAIN or x[1]>=5 and x[2]>=3 and x[3]>=.85 and x[4]<=3 or court(x)
 def lecture(h):

@@ -127,6 +127,7 @@ def lignes(c):
     o=[]
     for l in c[0]['l']:
         if o and coupee(o[-1],l): o[-1]+=' '+l # « Peu / Fréquent » : sans cela, l'effet passait pour fréquent
+        elif o and re.match('[a-zéèàœ]',l) and seule(o[-1]) and len(l)>3: o.append(l) # « Fréquent / faiblesse musculaire » : la fréquence est seule sur sa ligne
         elif o and re.match('[a-zéèàœ(]',l) and not (freq(l) and freq(l)[1]): o[-1]+=' '+l # « peu fréquent : syncope » n'est pas la suite de la ligne d'avant
         else: o.append(l)
     return o
@@ -135,6 +136,7 @@ CONSIGNE=re.compile(r"\bimpos\w+ l'arret|(?:doit|doivent|devra|pourra|peut) etre
 PROSE=re.compile(VERBE.pattern.replace('chez les patients|',''))
 # phrase rédigée malgré les apparences : elle commence par un article ou parle de fréquence
 REDIGE=re.compile(r"^\W*(?:l[ea]s?|l'|ce|ceci|cela|ces|il|elle|lors|dans|une?|exceptionnellement|chez)\b|frequence|justifie|susceptible|devront|inclut\b|semble")
+NOTE=re.compile(r"^\W*(?:[a-z] )?(?:(?:le|les) termes? )?inclut\b|\btermes?\b.*\binclu(?:t|ent)\b|^\W*(?:l['’ ]|la |le |les |« ?).{3,120}\binclu(?:t|ent)\b")
 class M:
     def __init__(s): s.o=None;s.f=None;s.hors=False;s.desc=False;s.fin=False;s.titres=[];s.e=[];s.cote=[];s.fg=None;s.ent=None;s.large=False
     def effets(s,t,f=None):
@@ -151,6 +153,7 @@ class M:
             sans=re.sub(r'\([^()]*(?:\([^()]*\)[^()]*)*\)','',ph)
             m=re.match(r'(.*?)\s*[:–-]\s*([^:]*)$',ph)
             if m and freq(m.group(2).strip(' .')): ff=freq(m.group(2).strip(' .'))[0]; ph=m.group(1); sans=ph
+            if NOTE.search(norm(sans)): s.cote.append((s.o,entier));continue # « Le terme inclut… » : note sous le tableau
             if CONSIGNE.search(norm(ph)):
                 m=re.match(r"(.{4,}?[a-zé)])\s+(?=(?:Leur|La|Cette) survenue impos)",ph) # point oublié entre l'effet et la consigne
                 s.cote.append((s.o,ph[m.end():] if m else entier))
@@ -162,7 +165,7 @@ class M:
             # « acidose chez les patients présentant… » derrière une fréquence écrite : c'est un effet, avec sa condition
             if (PROSE if tenu and (re.match(r'\W*[a-zéèàœ]',ph) or len(ph)<120) else VERBE).search(norm(sans)) or len(max(couper(ph) or [''],key=len))>170: s.cote.append((s.o,entier)); continue
             for x in couper(ph):
-                if re.match(r'(?:effets indesirables|categories? de frequence)\b',norm(x)): s.cote.append((s.o,x))
+                if re.match(r'(?:effets indesirables|categories? de frequence)\b|(?:tres |peu )?frequente?s? (?:dans|chez)\b',norm(x)): s.cote.append((s.o,x))
                 else: s.e.append({'organe':s.o,'frequence':ff,'effet':x,**({'large':1} if s.large and not ff else {})})
     def ligne(s,l):
         if s.fin: return

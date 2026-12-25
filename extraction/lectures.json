@@ -10425,5 +10425,204 @@
     "diminution de la numération des globules blancs"
    ]
   ]
+ },
+ "Lorviqua": {
+  "textes": [
+   "603cf691fa62"
+  ],
+  "effets": [
+   [
+    "sang",
+    "tres frequent",
+    "Anémie"
+   ],
+   [
+    "metabolisme",
+    "tres frequent",
+    "Hypercholestérolémie"
+   ],
+   [
+    "metabolisme",
+    "tres frequent",
+    "Hypertriglycéridémie"
+   ],
+   [
+    "metabolisme",
+    "frequent",
+    "Hyperglycémie"
+   ],
+   [
+    "psychisme",
+    "tres frequent",
+    "Effets sur l'humeur"
+   ],
+   [
+    "psychisme",
+    "frequent",
+    "Effets psychotiques"
+   ],
+   [
+    "psychisme",
+    "frequent",
+    "Changements de l’état mental"
+   ],
+   [
+    "nerfs",
+    "tres frequent",
+    "Effets cognitifs"
+   ],
+   [
+    "nerfs",
+    "tres frequent",
+    "Neuropathie périphérique"
+   ],
+   [
+    "nerfs",
+    "tres frequent",
+    "Céphalées"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "Troubles de la parole"
+   ],
+   [
+    "yeux",
+    "tres frequent",
+    "Troubles visuels"
+   ],
+   [
+    "vaisseaux",
+    "tres frequent",
+    "Hypertension"
+   ],
+   [
+    "poumons",
+    "frequent",
+    "Pneumopathie inflammatoire"
+   ],
+   [
+    "digestif",
+    "tres frequent",
+    "Diarrhée"
+   ],
+   [
+    "digestif",
+    "tres frequent",
+    "Nausées"
+   ],
+   [
+    "digestif",
+    "tres frequent",
+    "Constipation"
+   ],
+   [
+    "foie",
+    "tres frequent",
+    "Alanine aminotransférase augmentée"
+   ],
+   [
+    "foie",
+    "tres frequent",
+    "Aspartate aminotransférase augmentée"
+   ],
+   [
+    "peau",
+    "tres frequent",
+    "Eruption cutanée"
+   ],
+   [
+    "reins",
+    "frequent",
+    "Protéinurie"
+   ],
+   [
+    "muscles",
+    "tres frequent",
+    "Arthralgie"
+   ],
+   [
+    "muscles",
+    "tres frequent",
+    "Myalgie"
+   ],
+   [
+    "general",
+    "tres frequent",
+    "Œdème"
+   ],
+   [
+    "general",
+    "tres frequent",
+    "Fatigue"
+   ],
+   [
+    "examens",
+    "tres frequent",
+    "Prise de poids"
+   ],
+   [
+    "examens",
+    "tres frequent",
+    "Lipase augmentée"
+   ],
+   [
+    "examens",
+    "tres frequent",
+    "Amylase augmentée"
+   ],
+   [
+    "examens",
+    "peu frequent",
+    "Allongement de l’intervalle PR sur l’électrocardiogramme"
+   ]
+  ]
+ },
+ "Kapruvia": {
+  "textes": [
+   "87b53782c9f5"
+  ],
+  "effets": [
+   [
+    "psychisme",
+    "peu frequent",
+    "Modifications de l’état mental"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "Somnolence"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "Paresthésie"
+   ],
+   [
+    "nerfs",
+    "peu frequent",
+    "Sensations de vertige"
+   ],
+   [
+    "nerfs",
+    "peu frequent",
+    "Céphalées"
+   ],
+   [
+    "digestif",
+    "peu frequent",
+    "Vomissements"
+   ],
+   [
+    "digestif",
+    "peu frequent",
+    "Nausées"
+   ],
+   [
+    "digestif",
+    "peu frequent",
+    "Diarrhée"
+   ]
+  ]
  }
 }

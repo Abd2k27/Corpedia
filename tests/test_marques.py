@@ -120,6 +120,35 @@ class Marques(unittest.TestCase):
         self.assertFalse(pdf.fond_blanc({**o, "stroke": True, "non_stroking_color": (1.0,)}))
         self.assertFalse(pdf.fond_blanc({"object_type": "char", "non_stroking_color": (1.0,)}))
 
+    def test_notes_sous_le_tableau(self):
+        import extraire
+        note = lambda t: bool(extraire.NOTE.search(extraire.norm(t)))
+        for t in ("Inclut les termes éruption cutanée maculopapuleuse", "« Anémie » inclut : anémie", "«Hypothyroïdie » inclut : hypothyroïdie", "L’ataxie inclut l’ataxie et la dysmétrie"):
+            self.assertTrue(note(t), t)
+        for t in ("Réactions d’hypersensibilité (incluant rash, urticaire)", "Infections urinaires", "Céphalée"):
+            self.assertFalse(note(t), t)
+
+    def test_effet_en_minuscule_sous_sa_frequence(self):
+        import extraire
+        case = lambda *l: ({"l": list(l)}, True)
+        self.assertEqual(extraire.lignes(case("Fréquent", "faiblesse musculaire")), ["Fréquent", "faiblesse musculaire"])
+
+    def test_tableau_en_colonnes(self):
+        """deux fréquences d'un tableau sans traits ne se collent plus"""
+        import pdf
+        class Page:
+            height = 800
+            def __init__(s, mots):
+                s.chars = [{"text": "x", "size": 11}]; s.mots = mots
+            def filter(s, f): return s
+            def extract_words(s, **k):
+                return [{"text": t, "x0": x, "x1": x + 5 * len(t), "top": y, "bottom": y + 11} for x, y, t in s.mots]
+        mots = [(70, 100, "Affections"), (123, 100, "cardiaques"), (240, 100, "Fréquent"), (330, 100, "palpitations"),
+                (240, 114, "Peu"), (258, 114, "fréquent"), (330, 114, "bradycardie,"), (330, 128, "arythmie"),
+                (70, 142, "Affections"), (123, 142, "vasculaires"), (240, 142, "Rare"), (330, 142, "hypotension")]
+        haut, bas, lignes = pdf.en_colonnes(Page(mots), {})
+        self.assertEqual(lignes, ["Affections cardiaques", "Fréquent : palpitations", "Peu fréquent : bradycardie, arythmie", "Affections vasculaires", "Rare : hypotension"])
+
     def test_nombre(self):
         self.assertEqual([marques.nombre(x) for x in ("1.000.000", "2,5", "80", "")], [1000000, 2.5, 80, 0])
 
