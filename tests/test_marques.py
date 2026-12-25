@@ -184,6 +184,59 @@ class Marques(unittest.TestCase):
         for t in ("Dose-dépendante", "En général réversibles à l'arrêt du traitement", "A faibles doses", "Rash inclut rash"): self.assertTrue(reste(t), t)
         for t in ("Hypothermie dose-dépendante", "Parmi lesquelles bronchospasme", "À fortes doses : thrombopénie", "Augmentation de la fréquence cardiaque"): self.assertFalse(reste(t), t)
 
+    def test_titres_de_frequence(self):
+        """deux fréquences dans un même titre : la plus haute ; si l'une est indéterminée, on ne rassure pas"""
+        import extraire
+        for t, f in (("Peu fréquent/rare", "peu frequent"), ("Rare / Très rare (expérience post-commercialisation)", "rare"), ("Très rares, y compris cas isolés < 1/10.000", "tres rare"),
+                     ("Très fréquent Tous grades", "tres frequent"), ("Effets indésirables peu fréquents (> 1/1000, < 1/100)", "peu frequent"), ("Diarrhée fréquente", None)):
+            self.assertEqual(extraire.seule(t), f, t)
+
+    def test_organe_de_la_premiere_colonne(self):
+        import extraire
+        self.assertEqual(extraire.colonne1("Psychiatrie"), "psychisme")
+        self.assertIsNone(extraire.colonne1("Psychose"))
+        self.assertIsNone(extraire.organe("Blessures"))
+
+    def test_nombres_a_cote_des_frequences(self):
+        """« Tous grades n (%) » à côté d'une colonne de fréquence : la fréquence écrite compte, pas les nombres"""
+        import extraire
+        c = lambda *t: [{"l": [x] if x else [], "r": 1, "c": 1} for x in t]
+        k = extraire.M(); k.table([c("Classe de systèmes d'organes", "Fréquence", "Effets indésirables", "Tous grades n (%)"), c("Affections cardiaques", "Fréquent", "Palpitations", "12 (3)"),
+                                   c("Affections vasculaires", "Rare", "Hypotension", "1 (< 1)"), c("Affections gastro-intestinales", "Peu fréquent", "Nausées", "4 (1)")])
+        self.assertEqual([(e["organe"], e["effet"], e["frequence"]) for e in k.e], [("coeur", "Palpitations", "frequent"), ("vaisseaux", "Hypotension", "rare"), ("digestif", "Nausées", "peu frequent")])
+
+    def test_contradiction_dans_la_rangee(self):
+        """« Très rare | … | fréquence indéterminée » : indéterminée"""
+        import extraire
+        c = lambda *t: [{"l": [x] if x else [], "r": 1, "c": 1} for x in t]
+        k = extraire.M(); k.table([c("Classe de systèmes d'organes", "Fréquence", "Effets indésirables", "Tous grades n (%)"), c("Affections cardiaques", "Fréquent", "Palpitations", "12 (3)"),
+                                   c("Affections vasculaires", "Rare", "Anévrisme", "Fréquence indéterminée"), c("Affections gastro-intestinales", "Peu fréquent", "Nausées", "4 (1)"), c("Affections hépatobiliaires", "Fréquent", "Hépatite", "9 (2)")])
+        self.assertEqual([e["frequence"] for e in k.e], ["frequent", "indeterminee", "peu frequent", "frequent"])
+
+    def test_noms_propres(self):
+        import extraire
+        def nom(t, f="frequent"):
+            k = extraire.M(); k.e = [{"organe": "sang", "effet": t, "frequence": f}]; extraire.propres(k)
+            return (k.e[0]["effet"], k.e[0]["frequence"]) if k.e else None
+        for t, a in (("Neutropénie (53,6 %) (G3/4 : 46,0 %)", "Neutropénie"), ("O thrombocytopénie", "O thrombocytopénie"), ("o thrombocytopénie", "thrombocytopénie"), ("+anémie", "anémie"), ("obésité", "obésité"), ("oedème", "oedème"),
+                     ("Anémie 918 (61,2) 617 (41,1) 26 (1,7)", "Anémie"), ("Douleur au site d’administration", "Douleur au site d’administration"), ("Fièvre (> 39 °C)", "Fièvre (> 39 °C)")):
+            self.assertEqual(nom(t)[0], a)
+        self.assertEqual(nom("Vasospasme (très rare)", "rare"), ("Vasospasme", "tres rare"))
+        self.assertIsNone(nom("Terme préférentiel"))
+
+    def test_frequences_sur_une_ligne(self):
+        import extraire
+        self.assertEqual(extraire.etages([("l", "Très fréquent Hypophosphatémie Fréquent Augmentation de la créatinémie, hypocalcémie Peu fréquent Hypokaliémie")]),
+                         [("l", "Très fréquent Hypophosphatémie"), ("l", "Fréquent Augmentation de la créatinémie, hypocalcémie"), ("l", "Peu fréquent Hypokaliémie")])
+        phrase = [("l", "Les effets les plus fréquents sont les nausées. Rare Cas isolé")]
+        self.assertEqual(extraire.etages(phrase), phrase)
+
+    def test_dose_dans_le_nom(self):
+        """le document de la bonne dose, pas celui de la dose voisine"""
+        import ema
+        self.assertEqual(ema.nombres("STELARA 45 mg, solution"), ema.nombres("stelara 45 mg"))
+        self.assertNotEqual(ema.nombres("STELARA 45 mg, solution"), ema.nombres("stelara 90 mg"))
+
     def test_nombre(self):
         self.assertEqual([marques.nombre(x) for x in ("1.000.000", "2,5", "80", "")], [1000000, 2.5, 80, 0])
 

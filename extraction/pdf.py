@@ -6,7 +6,10 @@ import pdfplumber,pypdfium2
 from excipedia.parsing_ema import pdf_en_texte,rcps_du_pdf,choisir_rcp,texte_pour,DEBUT_RCP
 from pdfminer import pdffont,cmapdb
 from pdfminer.pdftypes import PDFStream,resolve1
-texte=lru_cache(maxsize=8)(pdf_en_texte)
+def _texte(f):
+    """certains PDF détachent la lettre accentuée : « RÉ SUMÉ », « DÉ NOMINATION » ; aucun titre n'y était reconnu"""
+    t=pdf_en_texte(f);return re.sub(r'(?<=[ÉÈÊ]) (?=[A-ZÉÈÊ])','',t) if 'DÉ NOMINATION' in t else t
+texte=lru_cache(maxsize=8)(_texte)
 def table_interne(b):
     """certains PDF (Humira) portent leur propre table « code → caractère », que pdfminer ignore : tout le texte était perdu"""
     o=cmapdb.CMap();t=b.decode('latin1')
@@ -159,7 +162,7 @@ def ouvrir(f,pages):
         b=io.BytesIO();d=pypdfium2.PdfDocument(str(f));d.save(b);d.close();b.seek(0);return pdfplumber.open(b,pages=pages)
 # Tableaux sans traits, ou aux traits illisibles : deux rangées s'y collaient, et la seconde fréquence se perdait (« Fréquent … Peu fréquent … »).
 # On les lit d'après la position des mots : organe | fréquence | effets. Comme pour FONDS, un document n'entre ici qu'après comparaison.
-COLONNES={'EMEA-H-C-'+x for x in '000125 000169 000305 000390 000435 000701 000715 001106 004271 004904 006132 006444 006544 006794'.split()}
+COLONNES={'EMEA-H-C-'+x for x in '000125 000169 000305 000390 000435 000701 000715 001106 004271 004904 006132 006444 006544 006794 000171 000595 006221 006183 002576 002846 002661 000958 004674 005918'.split()}
 def en_colonnes(pg,etat):
     """[(haut, bas, lignes)] du tableau d'une page : le titre de l'organe, puis « fréquence : effets ». etat : l'organe et la fréquence en cours, d'une page à l'autre"""
     ch=[c['size'] for c in pg.chars if c['text'].strip()]

@@ -16,6 +16,8 @@ ERREUR_DOCUMENT={'64431910'}
 ERREUR_DOCUMENT|={'63776483','66586838','60144119'}
 # Loqtorzi : noms d'effets coupés en deux par le tableau (« Trouble | acidobasique ») ; le lien en attendant une lecture propre.
 ERREUR_DOCUMENT|={'63262400'}
+# Clopidogrel Krka : tableau coupé au milieu des mots (« hémophilie | A acquise »), des effets immunitaires se perdent.
+ERREUR_DOCUMENT|={'61767507'}
 court=lambda x:0<x[1] and x[3]>=.85 and x[4]==0
 assez=lambda x:x[0] in L.MAIN or x[1]>=5 and x[2]>=3 and x[3]>=.85 and x[4]<=3 or court(x)
 def lecture(h):
@@ -146,7 +148,7 @@ def debut(prep,produits,excipedia):
 def une(c):
     """(cis, fiche, état, raison d'une page sans effets)"""
     nom,atc,substance=PRODUITS[c];doc=c in L.docs or c in ema.index();note=L.note(c) if doc else None;bon=doc and assez(note) and c not in ERREUR_DOCUMENT;main=None;err=[]
-    if doc and not bon: # mal lu : l'empreinte de sa rubrique 4.8 dit s'il a été lu à la main
+    if doc: # l'empreinte de sa rubrique 4.8 dit s'il a été lu à la main ; cette lecture passe avant l'automatique
         try: h=re.search(r'effets (\w+)',E.rubriques(c))
         except Exception: h=None
         main=lecture(h[1]) if h else None

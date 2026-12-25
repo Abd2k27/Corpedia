@@ -14,11 +14,20 @@ def index():
         l=[f for d in(T.R/'data/brut/ema/rcp',T.D/'ema') for f in(d/s['code_ema'].replace('/','-')).glob('*.pdf')]
         if l: r[c]=(s['denomination'],fr[s['code_ema']]['url'],max(l,key=lambda f:f.name))
     return r
+FORMES=('stylo','seringue','flacon','cartouche','unidose','comprime','granul','poudre','gelule','buvable')
+sans_accents=lambda t:''.join(c for c in unicodedata.normalize('NFD',t.lower()) if not unicodedata.combining(c))
+def nombres(t):
+    """les doses écrites dans un nom : « 2 000 UI (20 mg) dans 0,2 mL » et « 2000 ui 20 mg /0.2 ml » donnent les mêmes"""
+    return frozenset(re.findall(r'\d+(?:\.\d+)?',re.sub(r'(?<=\d)[\s\u202f\xa0](?=\d{3}\b)','',t.replace(',','.'))))
 @lru_cache(maxsize=64)
 def numero(cis):
     """le RCP de cette boîte dans le PDF. Si son nom y est écrit autrement, n'importe lequel convient quand tous ceux de la marque donnent les mêmes effets."""
     nom,_,f=index()[cis];n=pdf.quel_rcp(f,nom)
     if n is not None: return n
+    R=pdf.rcps_du_pdf(pdf.texte(f));a=nombres(nom);q=[i for i,x in enumerate(R) if x['texte_61'] and a and any(a<=nombres(y) for y in x['noms'])]
+    if len(q)>1: # mêmes doses : la forme les départage
+        m=[sum(any(w in y for y in R[i]['noms']) for w in FORMES if w in sans_accents(nom)) for i in q];q=[i for i,x in zip(q,m) if x==max(m)]
+    if len(q)==1: return q[0]
     marque=re.sub(r'\W.*','',nom.lower())[:5];q=[i for i,x in enumerate(pdf.rcps_du_pdf(pdf.texte(f))) if x['texte_61'] and any(marque in y for y in x['noms'])]
     if not q: return None
     # à trois lettres près (fautes de frappe, nom du produit), et les mêmes mots de fréquence dans le même ordre
