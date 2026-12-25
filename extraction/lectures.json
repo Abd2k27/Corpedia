@@ -6867,5 +6867,765 @@
     "hyponatrémie"
    ]
   ]
+ },
+ "doxylamine": {
+  "textes": [
+   "2249a0e5f949",
+   "e80d327c3832",
+   "2a64eb686b15",
+   "67892d732261",
+   "d93391c029b6"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "constipation"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "sécheresse buccale"
+   ],
+   [
+    "reins",
+    "indeterminee",
+    "rétention urinaire"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "troubles de l’accommodation"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "vision floue"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "déficience visuelle"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "hallucinations"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "confusion"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "abus et dépendance"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "palpitations cardiaques"
+   ],
+   [
+    "muscles",
+    "indeterminee",
+    "rhabdomyolyse"
+   ],
+   [
+    "muscles",
+    "indeterminee",
+    "augmentation de la créatine phosphokinase (CPK) sanguine"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "somnolence diurne"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "sédation"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "troubles cognitifs"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "troubles de la performance psychomotrice"
+   ]
+  ]
+ },
+ "hydroxyzine (Atarax)": {
+  "textes": [
+   "46768a8664fd",
+   "256fc894b4f5"
+  ],
+  "phrases": [
+   [
+    null,
+    "« Plus rarement », sans chiffre : bronchospasme, œdème de Quincke, réaction anaphylactoïde, excitation, hallucinations, désorientation."
+   ]
+  ],
+  "effets": [
+   [
+    "nerfs",
+    "tres frequent",
+    "somnolence"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "céphalées"
+   ],
+   [
+    "general",
+    "frequent",
+    "fatigue"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "sécheresse buccale"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "érythème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "prurit"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruption maculo-papulaire"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "eczéma"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "urticaire"
+   ],
+   [
+    "poumons",
+    "indeterminee",
+    "bronchospasme"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "œdème de Quincke"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "réaction anaphylactoïde"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "confusion"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "excitation"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "hallucinations"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "désorientation"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "troubles de l’accommodation"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "tachycardie"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "arythmies ventriculaires (par ex. torsade de pointes)"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "allongement de l’intervalle QT"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "hypotension"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "hépatite"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "augmentation des enzymes hépatiques"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "augmentation de la bilirubine"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "constipation"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "vomissements"
+   ],
+   [
+    "reins",
+    "indeterminee",
+    "rétention urinaire"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "prise de poids"
+   ],
+   [
+    "peau",
+    "tres rare",
+    "érythème pigmenté fixe"
+   ],
+   [
+    "peau",
+    "tres rare",
+    "pustulose exanthématique aiguë généralisée"
+   ],
+   [
+    "peau",
+    "tres rare",
+    "dermatoses bulleuses incluant syndromes de Stevens Johnson/ nécrolyse épidermique toxique et/ou syndrome de Lyell"
+   ],
+   [
+    "peau",
+    "tres rare",
+    "érythème polymorphe"
+   ],
+   [
+    "nerfs",
+    "rare",
+    "convulsions"
+   ],
+   [
+    "nerfs",
+    "rare",
+    "dyskinésies"
+   ],
+   [
+    "nerfs",
+    "rare",
+    "perte de connaissance (syncope)"
+   ],
+   [
+    "nerfs",
+    "rare",
+    "tremblements"
+   ],
+   [
+    "nerfs",
+    "rare",
+    "vertiges"
+   ],
+   [
+    "nerfs",
+    "rare",
+    "insomnie"
+   ],
+   [
+    "general",
+    "indeterminee",
+    "malaise"
+   ],
+   [
+    "general",
+    "indeterminee",
+    "pyrexie"
+   ]
+  ]
+ },
+ "Lamaline": {
+  "textes": [
+   "6004f98f6f65",
+   "ee45beb6ac80"
+  ],
+  "phrases": [
+   [
+    "sang",
+    "De « très exceptionnels » cas de thrombopénie, leucopénie et neutropénie ont été signalés."
+   ]
+  ],
+  "effets": [
+   [
+    "immunite",
+    "rare",
+    "choc anaphylactique"
+   ],
+   [
+    "immunite",
+    "rare",
+    "œdème de Quincke"
+   ],
+   [
+    "peau",
+    "rare",
+    "érythème"
+   ],
+   [
+    "peau",
+    "rare",
+    "urticaire"
+   ],
+   [
+    "peau",
+    "rare",
+    "rashs cutanés"
+   ],
+   [
+    "peau",
+    "tres rare",
+    "toxidermies bulleuses de type syndrome de Stevens Johnson et Lyell"
+   ],
+   [
+    "peau",
+    "tres rare",
+    "pustulose exanthématique aiguë"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "thrombopénie"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "leucopénie"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "neutropénie"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "acidose métabolique à trou anionique élevé"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "somnolence"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "sédation"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "augmentation de la pression intracrânienne"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "états vertigineux"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "hyperalgésie"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "confusion"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "excitation"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "euphorie"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "dysphorie"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "cauchemars"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "hallucinations"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "syndrome de sevrage"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "dépendance"
+   ],
+   [
+    "poumons",
+    "indeterminee",
+    "dépression respiratoire"
+   ],
+   [
+    "poumons",
+    "indeterminee",
+    "bronchospasme"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "constipation"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "syndrome douloureux abdominal aigu de type biliaire ou pancréatique"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "pancréatite aiguë"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "myosis"
+   ],
+   [
+    "reins",
+    "indeterminee",
+    "dysurie"
+   ],
+   [
+    "reins",
+    "indeterminee",
+    "rétention urinaire"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "prurit"
+   ],
+   [
+    "nerfs",
+    "peu frequent",
+    "convulsions"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "insomnies"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "palpitations"
+   ]
+  ]
+ },
+ "Izalgi": {
+  "textes": [
+   "fecc16f4e467"
+  ],
+  "phrases": [
+   [
+    "sang",
+    "De « très exceptionnels » cas de thrombopénie, leucopénie et neutropénie ont été signalés."
+   ],
+   [
+    "digestif",
+    "Le tableau du document classe constipation, nausées et vomissements parmi les effets rares ; plus loin, il les cite sans fréquence, comme effets de l’opium."
+   ]
+  ],
+  "effets": [
+   [
+    "nerfs",
+    "peu frequent",
+    "insomnie"
+   ],
+   [
+    "nerfs",
+    "peu frequent",
+    "somnolence"
+   ],
+   [
+    "immunite",
+    "rare",
+    "réactions d’hypersensibilité à type de malaise et d’œdème"
+   ],
+   [
+    "digestif",
+    "rare",
+    "constipation"
+   ],
+   [
+    "digestif",
+    "rare",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "rare",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "rare",
+    "douleurs abdominales"
+   ],
+   [
+    "peau",
+    "rare",
+    "érythème"
+   ],
+   [
+    "peau",
+    "rare",
+    "urticaire"
+   ],
+   [
+    "peau",
+    "rare",
+    "prurit"
+   ],
+   [
+    "digestif",
+    "tres rare",
+    "hémorragie gastro-intestinale"
+   ],
+   [
+    "immunite",
+    "rare",
+    "choc anaphylactique"
+   ],
+   [
+    "immunite",
+    "rare",
+    "œdème de Quincke"
+   ],
+   [
+    "peau",
+    "rare",
+    "rashs cutanés"
+   ],
+   [
+    "peau",
+    "tres rare",
+    "toxidermies bulleuses de type syndrome de Stevens Johnson et Lyell"
+   ],
+   [
+    "peau",
+    "tres rare",
+    "pustulose exanthématique aiguë"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "thrombopénie"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "leucopénie"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "neutropénie"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "acidose métabolique à trou anionique élevé"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "sédation"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "augmentation de la pression intracrânienne"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "états vertigineux"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "hyperalgésie"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "confusion"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "excitation"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "euphorie"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "dysphorie"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "cauchemars"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "hallucinations"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "syndrome de sevrage"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "dépendance"
+   ],
+   [
+    "poumons",
+    "indeterminee",
+    "dépression respiratoire"
+   ],
+   [
+    "poumons",
+    "indeterminee",
+    "bronchospasme"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "syndrome douloureux abdominal aigu de type biliaire ou pancréatique"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "pancréatite aiguë"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "myosis"
+   ],
+   [
+    "reins",
+    "indeterminee",
+    "dysurie"
+   ],
+   [
+    "reins",
+    "indeterminee",
+    "rétention urinaire"
+   ],
+   [
+    "nerfs",
+    "peu frequent",
+    "convulsions"
+   ]
+  ]
+ },
+ "vitamine D3, Uvedose ampoule": {
+  "textes": [
+   "857bd0359e6d"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "immunite",
+    "tres rare",
+    "réaction d’hypersensibilité au cholécalciférol"
+   ],
+   [
+    "metabolisme",
+    "tres rare",
+    "hypercalcémie"
+   ],
+   [
+    "reins",
+    "tres rare",
+    "hypercalciurie"
+   ],
+   [
+    "reins",
+    "tres rare",
+    "lithiase calcique"
+   ]
+  ]
  }
 }

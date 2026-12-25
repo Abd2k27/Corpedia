@@ -49,3 +49,462 @@ R03BB|poumons|BPCO
 G04CX|reproduction|Prostate|homme
 L01EF||Cancer du sein
 L01FD||Cancer du sein et de l’estomac
+# --- Toutes les autres familles vendues en France. Une ligne vide de zone : l'usage ne vise pas un seul organe. ---
+A|digestif|Digestion
+A01|digestif|Bouche et dents
+A02A|digestif|Brûlures d’estomac
+A03A|digestif|Maux de ventre, spasmes
+A03AB02|digestif,nerfs|Anesthésie, excès de salive
+A03B|digestif|Spasmes, ralentissement du cœur
+A03C|digestif|Maux de ventre avec anxiété
+A04|digestif|Nausées, vomissements
+A05A|foie|Maladies du foie et de la bile
+A05B|foie|Maladies du foie
+A05C|digestif,foie|Troubles de la digestion
+A06|digestif|Constipation
+A07A|digestif,infections|Infections de l’intestin
+A07B|digestif|Diarrhée, maux de ventre
+A07E|digestif|Maladie de Crohn, rectocolite
+A07F|digestif|Diarrhée
+A07X|digestif|Diarrhée
+A08|metabolisme|Obésité
+A09|digestif|Pancréas qui ne fabrique pas assez d’enzymes
+A11||Manque de vitamines
+A11CA|yeux|Manque de vitamine A
+A11CC|muscles|Manque de vitamine D
+A11D|nerfs|Manque de vitamine B1
+A11G||Manque de vitamine C, fatigue
+A11HA01|peau|Manque de vitamine B3
+A11HA05|peau|Chute de cheveux, manque de biotine
+A11HA30|peau|Chute de cheveux
+A12A|muscles|Manque de calcium
+A12B|metabolisme|Manque de potassium
+A12C|metabolisme|Manque de minéraux
+A12CC|nerfs,metabolisme|Manque de magnésium
+A13||Fatigue passagère
+A16|metabolisme|Maladies rares du métabolisme
+A16AX$|digestif|Bouche sèche
+A16AX02|digestif|Bouche sèche
+A16AX08|digestif|Intestin trop court
+A16AX05|foie|Maladie de Wilson
+A16AX12|foie|Maladie de Wilson
+A16AA07|metabolisme|Manque de graisse sous la peau
+A16AB13|muscles|Maladie rare des os
+A16AX18|reins|Maladie rare des reins
+A16AX16|foie|Porphyrie du foie
+A16AA04|reins,yeux|Cystinose
+B01AC09|poumons,vaisseaux|Tension dans les artères des poumons
+B01AC11|poumons,vaisseaux|Circulation : poumons, mains et jambes
+B01AC21|poumons,vaisseaux|Tension dans les artères des poumons
+B01AC27|poumons,vaisseaux|Tension dans les artères des poumons
+B02|sang|Saignements
+B02AB02|poumons|Emphysème par manque d’une protéine
+B02BX04|sang|Manque de plaquettes
+B02BX05|sang|Manque de plaquettes
+B02BX09|sang|Manque de plaquettes
+B02BD|sang|Troubles de la coagulation, hémophilie
+B02BX06|sang|Hémophilie
+B02BX10|sang|Hémophilie
+B03A|sang|Manque de fer
+B03B|sang|Manque de vitamine B9 ou B12
+B03X|sang|Anémie
+B05A|sang,vaisseaux|Remplacer le liquide du sang
+B05B|metabolisme|Perfusion : eau, sels ou nutrition
+B05D|reins|Dialyse par le ventre
+B05X|metabolisme|Perfusion : sels et minéraux
+B05Z|reins|Dialyse
+B06AB|foie|Porphyrie
+B06AC|vaisseaux|Angiœdème héréditaire
+B06AX|sang|Drépanocytose
+C01A|coeur|Insuffisance cardiaque, rythme du cœur
+C01BB01|coeur,nerfs|Rythme du cœur, anesthésie
+C01C|coeur,vaisseaux|Urgence : cœur et tension
+C01CA17|vaisseaux|Tension trop basse
+C01CA24|coeur,immunite|Urgence : allergie grave, arrêt du cœur
+C01D|coeur|Angine de poitrine
+C01DX08|vaisseaux|Vertiges en se levant, tension basse
+C01E|coeur|Cœur
+C01EA01|coeur|Malformation du cœur du nouveau-né
+C01EB10|coeur|Rythme du cœur, examens du cœur
+C01EB15|coeur|Angine de poitrine
+C01EB16|coeur|Malformation du cœur du nouveau-né
+C01EB18|coeur|Angine de poitrine
+C01EB21|coeur|Examen du cœur
+C01EB24|coeur|Maladie du muscle du cœur
+C01EB25|coeur|Maladie du muscle du cœur
+C02|vaisseaux|Tension
+C02KX|poumons,vaisseaux|Tension dans les artères des poumons
+C03X|metabolisme|Manque de sel dans le sang, maladie des reins
+C03DA04|coeur|Insuffisance cardiaque
+C04|vaisseaux|Circulation du sang
+C04AX$|vaisseaux|Circulation, mémoire
+C05A|digestif,vaisseaux|Hémorroïdes
+C05B|vaisseaux|Varices
+C05C|vaisseaux|Jambes lourdes
+C09DX04|coeur|Insuffisance cardiaque
+D|peau|Peau
+D01|peau,infections|Champignons de la peau et des ongles
+D02|peau|Peau sèche ou irritée
+D03|peau|Plaies, peau abîmée
+D04|peau|Démangeaisons
+D05|peau|Psoriasis
+D06A|peau,infections|Infections de la peau
+D06BB03|peau,infections|Herpès, bouton de fièvre
+D06BB11|peau,infections|Bouton de fièvre
+D06BB04|peau,infections|Verrues génitales
+D06BB10|peau|Verrues génitales, lésions de la peau
+D06BX|peau|Rosacée
+D07|peau|Eczéma, psoriasis
+D08|peau|Désinfecter la peau
+D09|peau|Plaies, brûlures
+D10|peau|Acné
+D11AF|peau|Verrues, cors
+D11AH|peau,immunite|Eczéma
+D11AX01|peau|Chute de cheveux
+D11AX10|peau|Chute de cheveux|homme
+D11AX06|peau|Taches brunes de la peau
+D11AX16|peau|Pilosité du visage|femme
+D11AX18|peau|Lésions de la peau dues au soleil
+D11AX21|peau|Rougeurs du visage
+D11AX22|peau|Rosacée
+D11AX26|peau|Bourrelets de graisse
+G01|reproduction,infections|Infections vaginales|femme
+G02A|reproduction|Accouchement|femme
+G02B|reproduction|Contraception|femme
+G02CB|reproduction|Trop de prolactine, arrêt de l’allaitement
+G02CX01|reproduction|Accouchement trop tôt|femme
+G02CX$|reproduction|Bouffées de chaleur de la ménopause|femme
+G02CX03|reproduction|Troubles avant les règles|femme
+G02CX04|reproduction|Bouffées de chaleur de la ménopause|femme
+G02CX06|reproduction|Bouffées de chaleur de la ménopause|femme
+G03A|reproduction|Contraception|femme
+G03AD|reproduction|Contraception d’urgence|femme
+G03B|reproduction|Manque de testostérone|homme
+G03C|reproduction|Ménopause|femme
+G03D|reproduction|Règles, grossesse, ménopause|femme
+G03DB08|reproduction|Endométriose|femme
+G03F|reproduction|Ménopause|femme
+G03G|reproduction|Aide à la grossesse
+G03HA|reproduction|Effets des hormones mâles
+G03HB|peau,reproduction|Acné, pilosité|femme
+G03XA|reproduction|Endométriose
+G03XB|reproduction|Interruption de grossesse|femme
+G03XX|reproduction|Sécheresse vaginale|femme
+G04B|reins|Vessie
+G04BC|reins|Calculs des reins
+G04BD|reins|Envies d’uriner pressantes
+G04BX14|reproduction|Éjaculation précoce|homme
+G04BX15|reins|Douleurs de la vessie
+H01AA|nerfs,metabolisme|Épilepsie du bébé, examen hormonal
+H01AC|muscles|Retard de croissance
+H01AX|metabolisme|Trop d’hormone de croissance
+H01BA|reins,metabolisme|Urines trop abondantes
+H01BA01|vaisseaux|Tension trop basse en réanimation
+H01BA04|vaisseaux|Saignements graves de l’œsophage
+H01BB|reproduction|Accouchement|femme
+H01CA|reproduction|Endométriose, aide à la grossesse|femme
+H01CB|metabolisme|Trop d’hormones, tumeurs du tube digestif
+H01CB01|digestif|Saignements graves de l’estomac
+H01CC|reproduction|Aide à la grossesse|femme
+H01CC54|reproduction|Fibromes, endométriose|femme
+H02AA|metabolisme|Manque d’hormones des surrénales
+H02C|metabolisme|Trop de cortisol
+H03B|thyroide|Thyroïde qui produit trop d’hormones
+H04|metabolisme|Manque de sucre dans le sang, urgence
+H05AA05|metabolisme|Manque d’hormone parathyroïde
+H05B|metabolisme|Trop d’hormone parathyroïde
+H05BA|muscles,metabolisme|Trop de calcium, os fragilisés
+J04A|infections,poumons|Tuberculose
+J04B|infections,peau|Lèpre
+J05A|infections|Infections par des virus
+J05AE|infections|VIH
+J05AE30|infections,poumons|Covid-19
+J05AB16|infections,poumons|Covid-19
+J05AB06|infections|Infection à cytomégalovirus
+J05AB12|infections,yeux|Infection à cytomégalovirus
+J05AB14|infections|Infection à cytomégalovirus
+J05AD|infections|Infection à cytomégalovirus
+J05AF|infections|VIH
+J05AF05|infections|VIH, hépatite B
+J05AF07|infections|VIH, hépatite B
+J05AF10|infections,foie|Hépatite B
+J05AG|infections|VIH
+J05AH|infections|Grippe
+J05AJ|infections|VIH
+J05AP|infections,foie|Hépatite C
+J05AR|infections|VIH
+J05AX09|infections|VIH
+J05AX29|infections|VIH
+J05AX31|infections|VIH
+J05AX10|infections|Infection à cytomégalovirus
+J05AX18|infections|Infection à cytomégalovirus
+J05AX28|infections,foie|Hépatite D
+J06A|immunite|Morsure de serpent
+J06BA|immunite|Défenses affaiblies
+J06BB|immunite|Protection par des anticorps
+J06BB01|immunite,reproduction|Incompatibilité de rhésus pendant la grossesse|femme
+J06BB02|immunite,infections|Prévention du tétanos
+J06BB04|immunite,infections|Prévention de l’hépatite B
+J06BD|infections,poumons|Prévention de la bronchiolite
+J07|infections,immunite|Vaccin
+J07AE|infections,immunite|Vaccin contre le choléra
+J07AG|infections,immunite|Vaccin contre une bactérie (Hib)
+J07AH|infections,immunite|Vaccin contre le méningocoque
+J07AL|infections,immunite|Vaccin contre le pneumocoque
+J07AN|infections,immunite|Vaccin contre la tuberculose
+J07AP|infections,immunite|Vaccin contre la typhoïde
+J07AX01|infections,immunite|Vaccin contre la leptospirose
+J07BA|infections,immunite|Vaccin contre une encéphalite
+J07BB|infections,immunite|Vaccin contre la grippe
+J07BC|infections,immunite|Vaccin contre une hépatite
+J07BD|infections,immunite|Vaccin rougeole, oreillons, rubéole
+J07BG|infections,immunite|Vaccin contre la rage
+J07BH|infections,immunite|Vaccin contre une gastro-entérite
+J07BK01|infections,immunite|Vaccin contre la varicelle
+J07BK03|infections,immunite|Vaccin contre le zona
+J07BL|infections,immunite|Vaccin contre la fièvre jaune
+J07BM|infections,immunite|Vaccin contre les papillomavirus
+J07BN|infections,immunite|Vaccin contre le Covid-19
+J07BP|infections,immunite|Vaccin contre le chikungunya
+J07BX04|infections,immunite|Vaccin contre la dengue
+J07BX05|infections,immunite|Vaccin contre la bronchiolite (VRS)
+J07C|infections,immunite|Vaccin contre plusieurs maladies
+L01||Certains cancers
+L01BA01||Certains cancers, maladies inflammatoires
+L01EJ|sang|Maladies de la moelle osseuse
+L01EX09|poumons|Fibrose des poumons, cancer du poumon
+L01EE04||Tumeurs des nerfs, certains cancers
+L01EE05||Tumeurs des nerfs, certains cancers
+L01XD|peau|Lésions de la peau dues au soleil
+L01XX05|sang|Maladies du sang
+L01XX35|sang|Trop de plaquettes dans le sang
+L02A||Cancers sensibles aux hormones
+L02AE||Cancers de la prostate et du sein, hormones
+L02BB|reproduction|Cancer de la prostate|homme
+L02BX02|reproduction|Cancer de la prostate|homme
+L02BX03|reproduction|Cancer de la prostate|homme
+L03AA|sang,immunite|Manque de globules blancs
+L03AB|immunite|Maladies des défenses, selon le produit
+L03AB07|nerfs|Sclérose en plaques
+L03AB08|nerfs|Sclérose en plaques
+L03AB13|nerfs|Sclérose en plaques
+L03AB11|foie,infections|Hépatites B et C
+L03AB03|immunite|Maladies rares des défenses
+L03AC||Certains cancers
+L03AX|immunite|Défenses du corps, selon le produit
+L03AX$|immunite,sang|Traitement du sang hors du corps
+L03AX03|reins|Cancer de la vessie
+L03AX11||Certains cancers
+L03AX13|nerfs|Sclérose en plaques
+L03AX16|sang|Prélèvement de cellules du sang
+L04AA03|immunite|Greffe, moelle osseuse
+L04AA04|immunite|Greffe d’organe
+L04AA06|immunite|Greffe d’organe
+L04AA28|immunite,reins|Greffe de rein
+L04AA41|immunite,reins|Greffe de rein
+L04AA32|immunite,peau|Psoriasis, rhumatismes
+L04AA40|nerfs|Sclérose en plaques
+L04AA61|poumons|Fibrose des poumons
+L04AC02|immunite,reins|Greffe de rein
+L04AC08|immunite|Fièvres à répétition, maladies rares
+L04AC10|immunite,peau|Psoriasis, rhumatismes
+L04AC12|immunite,peau|Psoriasis
+L04AC13|immunite,peau|Psoriasis, rhumatismes
+L04AC05|immunite,peau,digestif|Psoriasis, maladie de Crohn
+L04AC16|immunite,peau|Psoriasis
+L04AC17|immunite,peau|Psoriasis
+L04AC18|immunite,peau|Psoriasis, maladie de Crohn
+L04AC21|immunite,peau|Psoriasis, rhumatismes
+L04AC22|immunite,peau|Psoriasis rare et grave
+L04AC11|immunite,sang|Maladie de Castleman
+L04AC19|nerfs|Maladie des nerfs des yeux et de la moelle
+L04AD01|immunite|Greffe d’organe, maladies des défenses
+L04AD02|immunite|Greffe d’organe
+L04AE|nerfs|Sclérose en plaques
+L04AE05|digestif|Rectocolite hémorragique
+L04AF07|immunite,peau|Psoriasis
+L04AF08|peau|Pelade
+L04AG03|nerfs|Sclérose en plaques
+L04AG08|nerfs|Sclérose en plaques
+L04AG12|nerfs|Sclérose en plaques
+L04AG04|immunite|Lupus
+L04AG11|immunite|Lupus
+L04AG05|digestif|Maladie de Crohn, rectocolite
+L04AG10|nerfs|Maladie des nerfs des yeux et de la moelle
+L04AG13|yeux,thyroide|Maladie des yeux liée à la thyroïde
+L04AH|immunite|Greffe d’organe
+L04AJ|sang,immunite|Maladies rares du sang et des défenses
+L04AJ06|nerfs,muscles|Myasthénie
+L04AK01|immunite,muscles|Polyarthrite
+L04AK02|nerfs|Sclérose en plaques
+L04AL|nerfs,muscles|Myasthénie
+L04AX01|immunite|Greffe d’organe, maladies des défenses
+L04AX02|sang|Myélome
+L04AX04|sang|Myélome
+L04AX06|sang|Myélome
+L04AX05|poumons|Fibrose des poumons
+L04AX07|nerfs|Sclérose en plaques, psoriasis
+L04AX09|nerfs|Sclérose en plaques
+L04AX10|nerfs|Sclérose en plaques
+M01C|muscles|Polyarthrite
+M02|muscles|Douleurs des muscles et des articulations
+M03A|muscles|Relâcher les muscles, anesthésie
+M03AX01|muscles|Muscles trop contractés
+M03B|muscles|Contractures
+M03BX01|muscles,nerfs|Muscles raides (spasticité)
+M03C|muscles|Muscles raides, urgence d’anesthésie
+M05BA02|muscles|Os fragilisés, trop de calcium
+M05BA03|muscles|Os fragilisés, trop de calcium
+M05BC|muscles|Fractures, réparation de l’os
+M05BX05|muscles|Rachitisme rare
+M05BX07|muscles|Petite taille par maladie des os
+M09AA|muscles|Crampes
+M09AX01|muscles|Arthrose du genou
+M09AX07|nerfs,muscles|Amyotrophie spinale
+M09AX09|nerfs,muscles|Amyotrophie spinale
+M09AX10|nerfs,muscles|Amyotrophie spinale
+N|nerfs|Cerveau et nerfs
+N01A|nerfs|Anesthésie générale
+N01B|nerfs|Anesthésie locale
+N01BX04|nerfs|Douleurs des nerfs
+N02BA|nerfs|Douleur, fièvre
+N02BG|nerfs|Douleur
+N02C|nerfs|Migraine
+N04|nerfs|Maladie de Parkinson
+N04BC04|nerfs|Parkinson, jambes sans repos
+N04BC05|nerfs|Parkinson, jambes sans repos
+N04BC01|nerfs|Parkinson, trop de prolactine
+N05CD08|nerfs|Endormir, calmer avant un acte médical
+N05CD14|nerfs|Endormir pour un acte médical
+N05CM18|nerfs|Calmer en réanimation
+N05AN|psychisme|Troubles bipolaires
+N05AD08|digestif|Vomissements après une opération
+N06B|nerfs|Attention, éveil
+N06BA|psychisme|Trouble de l’attention
+N06BA07|nerfs|Narcolepsie
+N06BA14|nerfs|Narcolepsie, apnées du sommeil
+N06BC|poumons|Respiration du bébé prématuré
+N06BX$||Fatigue passagère
+N06BX03|nerfs|Mémoire, vertiges
+N06D|nerfs|Maladie d’Alzheimer
+N07A|nerfs,muscles|Myasthénie
+N07B|psychisme|Dépendances
+N07BA|psychisme|Arrêt du tabac
+N07BB|psychisme|Dépendance à l’alcool
+N07BC|psychisme|Dépendance aux opiacés
+N07C|oreilles,nerfs|Vertiges
+N07XX02|nerfs|Maladie de Charcot (SLA)
+N07XX04|nerfs|Narcolepsie
+N07XX05|nerfs,muscles|Syndrome de Lambert-Eaton
+N07XX06|nerfs|Mouvements involontaires
+N07XX07|nerfs|Sclérose en plaques : marche
+N07XX08|coeur,nerfs|Amylose
+N07XX11|nerfs|Narcolepsie
+N07XX12|nerfs|Amylose
+N07XX15|nerfs|Amylose
+N07XX18|nerfs|Amylose
+N07XX21|nerfs|Amylose
+N07XX25|nerfs|Ataxie de Friedreich
+P|infections|Parasites
+P01A|infections|Parasites, infections
+P01B|infections,sang|Paludisme
+P01BA02|immunite|Lupus, polyarthrite
+P01BD|infections|Toxoplasmose
+P02|infections,digestif|Vers
+P02CF|infections,peau|Gale, parasites
+P03|infections,peau|Gale, poux
+R01|poumons|Nez bouché, rhume
+R01AC|poumons,immunite|Rhinite allergique
+R01AD|poumons,immunite|Rhinite allergique
+R02|poumons|Mal de gorge
+R03BA|poumons|Asthme
+R03C|poumons|Asthme
+R05C|poumons|Toux grasse
+R05CB13|poumons|Mucoviscidose
+R05D|poumons|Toux sèche
+R05F|poumons|Toux
+R05X|poumons|Rhume, état grippal
+R06AA09|psychisme|Insomnie
+R06AD01|immunite,psychisme|Allergies, toux, insomnie
+R06AD08|poumons|Toux sèche
+R07AA|poumons|Respiration du bébé prématuré
+R07AB|poumons|Stimuler la respiration
+R07AX01|poumons|Tension dans les artères des poumons
+R07AX02|poumons|Mucoviscidose
+R07AX3|poumons|Mucoviscidose
+S01|yeux|Yeux
+S01A|yeux,infections|Infections des yeux
+S01B|yeux|Inflammation des yeux
+S01C|yeux,infections|Inflammation et infection des yeux
+S01E|yeux|Glaucome
+S01EC01|yeux|Glaucome, mal des montagnes
+S01EB09|yeux|Opération de l’œil
+S01F|yeux|Dilater la pupille
+S01G|yeux,immunite|Allergie des yeux
+S01H|yeux|Anesthésie de l’œil
+S01J|yeux|Examen des yeux
+S01L|yeux|Maladies de la rétine
+S01XA18|yeux|Œil sec
+S01XA20|yeux|Œil sec
+S01XA21|yeux|Cystinose de l’œil
+S01XA27|yeux|Maladie héréditaire de la rétine
+S02A|oreilles,infections|Infections de l’oreille
+S02C|oreilles,infections|Infections de l’oreille
+S02D|oreilles|Douleur ou bouchon de l’oreille
+V01|immunite|Désensibilisation, allergies
+V03AB||Antidote
+V03AB15|nerfs|Surdose d’opiacés
+V03AB21|thyroide|Protéger la thyroïde d’un accident nucléaire
+V03AB23|foie|Surdose de paracétamol
+V03AB35|muscles|Réveil après une anesthésie
+V03AC|sang|Trop de fer
+V03AE|metabolisme,reins|Maladie des reins : trop de phosphore
+V03AE01|metabolisme|Trop de potassium
+V03AE09|metabolisme|Trop de potassium
+V03AE10|metabolisme|Trop de potassium
+V03AF||Protection pendant un traitement du cancer
+V03AH|metabolisme|Manque de sucre dans le sang
+V03AN|poumons|Gaz pour respirer
+V04||Examen médical
+V04CF|poumons|Test de la tuberculose
+V04CL|immunite|Test d’allergie
+V04CX05|digestif|Test d’une bactérie de l’estomac
+V07||Solution pour préparer un médicament
+V08||Imagerie médicale
+V09||Imagerie médicale
+V10||Traitement par radioactivité
+V10A|muscles|Inflammation d’une articulation
+V10XA|thyroide|Maladies de la thyroïde
+V10BX|muscles|Douleurs des os liées à un cancer
+A02AA04|digestif|Constipation
+A02AH|digestif,metabolisme|Excès d’acide
+A05BA$|digestif,foie|Troubles de la digestion
+A07AA11|foie,digestif|Complication d’une maladie du foie
+A11DB||Fatigue passagère
+A16AA$|metabolisme|Nutrition, maladies rares
+B05XA16|coeur|Opération du cœur
+C02CA04|vaisseaux,reproduction|Tension, prostate
+C05AD$|digestif|Fissure anale
+C05AE|digestif|Fissure anale
+C05BA|peau,vaisseaux|Bleus, coups
+D06AX$|peau,infections|Infections de la peau, brûlures
+D07AA02|peau|Démangeaisons, piqûres d’insectes
+D11AX$|peau|Cheveux et ongles fragiles
+G02AB|reproduction|Saignements après un accouchement|femme
+G02AD05|reproduction|Interruption de grossesse|femme
+G03CA01|reproduction|Examens du col de l’utérus|femme
+G04BE$|reproduction|Érection trop longue et douloureuse|homme
+G04BX$|reproduction|Érection trop longue et douloureuse|homme
+H02AB09|metabolisme|Manque d’hormones des surrénales
+M01CA|muscles,immunite|Polyarthrite, lupus
+M03C$|muscles|Douleurs du dos
+N05BA09|nerfs,psychisme|Épilepsie, anxiété
+N07XX$|nerfs|Maladies des nerfs et du cerveau
+P01AX06|infections,poumons|Infection rare des poumons
+P01CX|infections,poumons|Infection rare des poumons
+R06AA59|digestif,reproduction|Nausées de la grossesse|femme
+R06AE05|oreilles,digestif|Vertiges, mal des transports
+R07AX$|poumons|Gêne pour respirer
+S01BA15|yeux|Maladies de la rétine
+S01EB02|yeux|Opération de l’œil
+||Usage à lire dans le document

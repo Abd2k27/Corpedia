@@ -1,6 +1,6 @@
 # Lit une rubrique d'un RCP de l'EMA (PDF) et la rend sous la même forme que le HTML de l'ANSM :
 # [('l', paragraphe) | ('t', lignes de cases {'l':[textes],'r':fusion verticale,'c':fusion horizontale})]
-import re,statistics,json,pathlib
+import io,re,statistics,json,pathlib
 from functools import lru_cache
 import pdfplumber,pypdfium2
 from excipedia.parsing_ema import pdf_en_texte,rcps_du_pdf,choisir_rcp,texte_pour,DEBUT_RCP
@@ -119,6 +119,12 @@ def debut_de_ligne(t,seul=False):
     """une ligne qui ouvre forcément un paragraphe : un titre d'organe, ou une fréquence suivie de « : » ou seule"""
     from extraire import organe
     return bool(re.fullmatch(FREQ+r'\s*(?:\([^)]*\))?\s*:?',t,re.I) or organe(t) or not seul and re.match(FREQ+r'\s*(?:\([^)]*\))?\s*:',t,re.I))
+def ouvrir(f,pages):
+    """certains PDF (Pfizer) ont une table des matières interne abîmée : pdfium les lit et les réécrit proprement, en mémoire"""
+    try: return pdfplumber.open(f,pages=pages)
+    except Exception as e:
+        if 'No /Root' not in str(e): raise
+        b=io.BytesIO();d=pypdfium2.PdfDocument(str(f));d.save(b);d.close();b.seek(0);return pdfplumber.open(b,pages=pages)
 def rubrique(f,n,debut,fin):
     """la rubrique du n-ième RCP, entre deux titres (motifs)"""
     d=pypdfium2.PdfDocument(str(f));P=[d[i].get_textpage().get_text_range() for i in range(len(d))];d.close()
@@ -127,7 +133,7 @@ def rubrique(f,n,debut,fin):
     i0=deb[n][0];i1=next((i for i in range(i0,len(P)) for m in re.finditer(r'(?m)^\s*'+fin,P[i]) if i>i0 or m.start()>deb[n][1]),None)
     if i1 is None or i1-i0>25: return []
     out=[];avant=sum(x[0]==i0 for x in deb[:n])
-    with pdfplumber.open(f,pages=list(range(i0+1,i1+2))) as pdf:
+    with ouvrir(f,list(range(i0+1,i1+2))) as pdf:
         for k,pg in enumerate(pdf.pages):
             tbs=[t for t in pg.find_tables() if len(t.cells)>1];tb=[t.bbox for t in tbs]
             reste=pg.filter(lambda o:o['object_type']!='char' or not any(b[0]-1<=(o['x0']+o['x1'])/2<=b[2]+1 and b[1]-1<=(o['top']+o['bottom'])/2<=b[3]+1 for b in tb))

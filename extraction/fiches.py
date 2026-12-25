@@ -54,6 +54,7 @@ def corriger(c,k):
     k.cote=[x for x in k.cote if not any(x[1].startswith(d) for d in q.get('retire_cote',[]))]
     return l+[{'organe':o,'frequence':f,'effet':x,'sur':1} for o,f,x in q.get('ajoute',[])]
 def usage_atc(a,t):
+    if a+'$' in t: return t[a+'$'] # « N06BX$ » : ce code exactement, pas ses sous-familles
     k=max((k for k in t if a.startswith(k)),key=len);return t[k]
 def fiche(m,D,U,ex,act,notoires,part=.35):
     act={m['cis']:dose(act[m['cis']],m['nom'])};c=m['cis'];k,src=X.lire(c,L.docs);err=[]

@@ -33,7 +33,7 @@ def freq(l,debut=True):
     """(fréquence, reste) si la ligne commence par une fréquence suivie de « : » ou seule."""
     n=norm(l)
     for k,r in FQ:
-        m=re.match(r'[·\-–*\s]*'+r+r"(?:\s*[*†‡]+(?=\s*:))?"+PAR+r"\s*(?:[:–]|-\s|$)",n)
+        m=re.match(r'[·\-–*\s]*'+r+r"(?:\s*[*†‡]+(?=\s*(?::|$)))?"+PAR+r"\s*(?:[:–]|-\s|$)",n)
         if m:
             i=l.find(':'); 
             reste='' if m.end()>=len(n) else re.split(r'[:–]|\s-\s',l,maxsplit=1)[-1] if '(' not in n[:m.end()] else l[len(l)-len(n)+m.end():] if len(l)==len(n) else l[m.end():]
@@ -122,7 +122,7 @@ VERBE=re.compile(r"\b(?:ont ete|a ete|peut|peuvent|sont|est|etaient|etait|doit|d
 def lignes(c):
     o=[]
     for l in c[0]['l']:
-        if o and re.match('[a-zéèàœ(]',l): o[-1]+=' '+l
+        if o and re.match('[a-zéèàœ(]',l) and not (freq(l) and freq(l)[1]): o[-1]+=' '+l # « peu fréquent : syncope » n'est pas la suite de la ligne d'avant
         else: o.append(l)
     return o
 # une consigne n'est pas un effet : « Leur survenue impose l'arrêt immédiat… »

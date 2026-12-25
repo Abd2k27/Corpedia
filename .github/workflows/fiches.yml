@@ -5,8 +5,9 @@
 # « proposition-fiches » et ouvre un ticket avec le compte rendu. Il ne touche jamais à main : rien n'est mis en ligne
 # tant que quelqu'un n'a pas accepté.
 #
-# Les documents officiels (≈ 450 Mo) sont gardés dans le cache de GitHub Actions, pas dans le dépôt. Deux passages par
-# semaine, car GitHub efface un cache non lu pendant 7 jours. S'il est perdu, tout est redemandé lentement (≈ 50 min).
+# Les documents officiels (≈ 1,5 Go) sont gardés dans le cache de GitHub Actions, pas dans le dépôt. Deux passages par
+# semaine, car GitHub efface un cache non lu pendant 7 jours. S'il est perdu, tout est redemandé
+# lentement (plus de 4 heures) ; si cela ne suffit pas, le passage suivant reprend où celui-ci s'est arrêté.
 #
 # Si la tâche échoue, GitHub prévient par e-mail ; rien n'est proposé.
 name: Fiches
@@ -28,7 +29,7 @@ jobs:
   fiches:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 355
     defaults:
       run:
         working-directory: Corpedia
@@ -70,6 +71,7 @@ jobs:
 
       - name: Passage
         id: passage
+        timeout-minutes: 325 # laisse le temps de garder ce qui est déjà téléchargé
         run: python -m pipeline.passage
 
       - name: Ranger les fiches proposées dans une branche à part

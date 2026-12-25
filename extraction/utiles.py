@@ -1,16 +1,15 @@
-# Tient à jour les seuls documents dont la pipeline a besoin : ceux des substances suivies, dans leur version annoncée.
+# Tient à jour les documents dont la pipeline a besoin : ceux de tous les médicaments vendus, dans leur version annoncée.
 # Usage : python extraction/utiles.py <dossier Excipedia> [compter] [menage]   → donnees/utiles.json ; lancer jeu.py avant
 # Demande d'abord à l'EMA son index (30 Mo), seul moyen de savoir si un de ses PDF a changé.
 # menage : efface de donnees/ ce qui ne sert plus. Réservé au passage sur GitHub, dont la réserve est limitée.
 import sys,os,json,shutil,hashlib
-import telecharger as T,croiser
+import telecharger as T
 from pathlib import Path
 from excipedia.assets.ema import URL_DOCUMENTS_EMA,nom_version_ema,problemes_documents
 S=Path(__file__).parent;I=T.D/'index-ema'
 def medicaments():
-    """les médicaments vendus des substances suivies, tous ceux qui ont déjà une fiche, et toutes les marques du site"""
-    suivies={l.split('#')[0].split()[0] for l in open(S/'substances.txt') if l.split('#')[0].strip()}|set(croiser.SUBSTANCES)|{m['atc'] for m in json.load(open(S.parent/'site/marques/index.json'))};sp=T.vendus()
-    return {l['cis'] for l in T.lire('specialite_atc') if l['cis'] in sp and croiser.code.get(l['code_atc']) in suivies}|set(json.load(open(S/'empreintes.json')))
+    """tous les médicaments vendus, et ceux qui ont déjà une fiche"""
+    return set(T.vendus())|set(json.load(open(S/'empreintes.json')))
 def listes():
     """(ANSM, EMA) : [(nom, url, chemin, sha256 ou None)] de la version annoncée, déjà là ou pas"""
     c=medicaments();rcp={d['cis']:d for d in T.lire('document') if d['type']=='rcp'};noms={s['cis']:s for s in T.lire('specialite')};a=[];e={}
