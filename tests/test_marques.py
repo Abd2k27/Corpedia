@@ -149,6 +149,41 @@ class Marques(unittest.TestCase):
         haut, bas, lignes = pdf.en_colonnes(Page(mots), {})
         self.assertEqual(lignes, ["Affections cardiaques", "Fréquent : palpitations", "Peu fréquent : bradycardie, arythmie", "Affections vasculaires", "Rare : hypotension"])
 
+    def test_plusieurs_tableaux(self):
+        """un second tableau d'effets, après « Description… », est lu avec ses fréquences ; les explications qui suivent ne le sont pas"""
+        import extraire
+        c = lambda *t: [{"l": [x], "r": 1, "c": 1} for x in t]
+        titre = lambda x: [{"l": [x], "r": 1, "c": 2}]
+        tab = lambda a, b, d: ("t", [titre("Affections cardiaques"), c("Fréquent", a), titre("Affections vasculaires"), c("Rare", b), titre("Affections gastro-intestinales"), c("Peu fréquent", d)])
+        o = [tab("Palpitations", "Hypotension", "Nausées"), ("l", "Description des effets indésirables sélectionnés"), ("l", "Association avec l'insuline"),
+             tab("Tachycardie", "Vascularite", "Diarrhée"), ("l", "Affections cardiaques"), ("l", "Rare : explication")]
+        k = extraire.lire_tout(o)
+        self.assertEqual([(e["effet"], e["frequence"]) for e in k.e], [("Palpitations", "frequent"), ("Hypotension", "rare"), ("Nausées", "peu frequent"),
+                         ("Tachycardie", "frequent"), ("Vascularite", "rare"), ("Diarrhée", "peu frequent")])
+
+    def test_placebo_dans_le_titre(self):
+        """« essais contre placebo » dans le titre du tableau n'en fait pas une comparaison au placebo"""
+        import extraire
+        c = lambda *t: [{"l": [x] if x else [], "r": 1, "c": 1} for x in t]
+        rangs = [c("Affections cardiaques", "Fréquent", "syncope"), c("Affections vasculaires", "Rare", "hypotension")]
+        k = extraire.M(); k.table([[{"l": ["Tableau 1 : effets observés dans les essais contre placebo"], "r": 1, "c": 3}]] + rangs)
+        self.assertEqual([(e["effet"], e["frequence"]) for e in k.e], [("syncope", "frequent"), ("hypotension", "rare")])
+        k = extraire.M(); k.table([c("Classe", "Fréquence", "Placebo")] + rangs)
+        self.assertEqual(k.e, [])
+
+    def test_deuxieme_frequence(self):
+        """une autre fréquence au milieu d'une ligne ouvre un autre groupe, sans couper « Très fréquent »"""
+        import extraire
+        self.assertEqual(extraire.recoller(["Fréquent : diarrhée Rare : amylasémie"]), ["Fréquent : diarrhée", "Rare : amylasémie"])
+        self.assertEqual(extraire.recoller(["Rare : apathieFréquence indéterminée : malaise"]), ["Rare : apathie", "Fréquence indéterminée : malaise"])
+        self.assertEqual(extraire.recoller(["Très fréquent : toux"]), ["Très fréquent : toux"])
+
+    def test_restes_de_phrase(self):
+        import extraire, fiches
+        reste = lambda t: bool(fiches.RESTE.search(extraire.norm(t)))
+        for t in ("Dose-dépendante", "En général réversibles à l'arrêt du traitement", "A faibles doses", "Rash inclut rash"): self.assertTrue(reste(t), t)
+        for t in ("Hypothermie dose-dépendante", "Parmi lesquelles bronchospasme", "À fortes doses : thrombopénie", "Augmentation de la fréquence cardiaque"): self.assertFalse(reste(t), t)
+
     def test_nombre(self):
         self.assertEqual([marques.nombre(x) for x in ("1.000.000", "2,5", "80", "")], [1000000, 2.5, 80, 0])
 

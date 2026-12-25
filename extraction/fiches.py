@@ -72,9 +72,11 @@ def raccorder(f,brut,D=None):
         if e: l.append(e)
         else: f['sans']=f.get('sans',0)+1
     f['effets']=l
+# morceau de phrase resté seul (« Dose-dépendante », « En général réversibles… ») : une précision sur l'effet d'avant, pas un effet
+RESTE=re.compile(r"^\W*(?:dose-dependante?s?$|informations? concernant|quel que soit le protocole|aucun|son risque d'apparition|parmi les\b|ont souvent ete retrouves|conseiller au|par extrapolation|(?:plus rarement )?(?:mixtes?|cholestatiques) ou|en general\b(?!.*:)|a (?:faibles doses|doses (?:plus elevees|superieures a [^:]*))$|habituellement (?:reversibles?|associee)|survenant|du[se]? a l'accumulation|avec risque (?:suicidaire|de compression)|lors des? (?:biopsies|traitements?|tests)|elle permet|tres frequent dans|plus frequents? (?:chez|durant|pendant)|de frequence|tres frequence$|tres frequent n\b|rarement severes?$|notamment chez|confondus/|tableau \d|evenements indesirables issus|potentiellement imputable|pouvoir vesicant)|\binclut\b|^aux doses suprath")
 def fiche(m,D,U,ex,act,notoires,part=.35):
     act={m['cis']:dose(act[m['cis']],m['nom'])};c=m['cis'];k,src=X.lire(c,L.docs);err=[]
-    vus={};eff=[];sans=sum(o is None for o,_ in k.cote);simples=0
+    vus={};nus={};eff=[];restes=0;sans=sum(o is None for o,_ in k.cote);simples=0
     if c in L.docs: p=X.c1(page(c));a=p.find('name="RcpEffetsIndesirables"');brut=unescape(re.sub(r'<[^>]+>','',p[a:p.find('name="RcpSurdosage"',a)]))
     else: brut=' '.join(x if g=='l' else ' '.join(l for r in x for q in r for l in q['l']) for g,x in src)
     brut=re.sub(r'[^a-z0-9]','',mots.N(brut));k.e=corriger(c,k)
@@ -90,23 +92,34 @@ def fiche(m,D,U,ex,act,notoires,part=.35):
     for e in lus:
         t=mots.propre(e['effet'])
         if not t: continue
+        if not e.get('sur') and RESTE.search(X.norm(t)): cote.append([e['organe'],t]);restes+=1;continue
+        t=re.sub(r"(?<=[a-zéè)]{4}) [a-c]$",'',t) # lettre d'un renvoi : « Thrombocytopénie a »
+        t=re.sub(r"^Pour l['’]administration IM\s*:\s*(.+)$",r'\1 (injection dans un muscle)',t)
         if mots.rejeter(t) and not e.get('sur'):
             if t: cote.append([e['organe'],t])
             continue
         if e['frequence'] is None: cote.append([e['organe'],t]);continue
+        # « Arythmie (G3/4 : 2,0 %) » dans un tableau, « (G3/4 : 0,2 %) » dans un autre : un seul effet, sans ce pourcentage
+        nu=re.sub(r'\s*\([^()]*(?:G\s?\d|grade|sévère)[^()]*(?:%|non déterminé)[^()]*\)','',t,flags=re.I).strip()
+        if nu!=t and len(nu)>3:
+            y=nus.setdefault((e['organe'],mots.N(nu)),None)
+            if y is not None:
+                q=F.index(e['frequence']);y[3]=nu[0].upper()+nu[1:];y[2]=D.simple(nu) or y[3]
+                if q!=y[1] or len(y)>4: l=sorted({q,y[1],*(y[4] if len(y)>4 else [])});y[1]=l[0];y[4:]=[l] if len(l)>1 else []
+                continue
         cle=(e['organe'],mots.N(t))
         if cle in vus: # deux tableaux (adultes, enfants, autre usage) : la fréquence la plus haute, en le disant
             x=vus[cle];q=F.index(e['frequence'])
             if q!=x[1]: l=sorted({q,x[1],*(x[4] if len(x)>4 else [])});x[1]=l[0];x[4:]=[l]
             continue
         s=D.simple(t);simples+=bool(s);T=t[0].upper()+t[1:]
-        eff.append([e['organe'],F.index(e['frequence']),s or T,T]+([[F.index(q) for q in e['selon']]] if e.get('selon') else []));vus[cle]=eff[-1]
+        eff.append([e['organe'],F.index(e['frequence']),s or T,T]+([[F.index(q) for q in e['selon']]] if e.get('selon') else []));vus[cle]=nus[e['organe'],mots.N(nu)]=eff[-1]
     eff.sort(key=lambda x:x[1]);u=usages(c)
     if len(eff)<5 or len({e[0] for e in eff})<3: err.append('trop peu d’effets lus')
     cote=[x for x in cote if not any(mots.N(x[1]).startswith(mots.N(d)) for d in COR.get(c,{}).get('retire_cote',[]))]
     # une consigne (« Leur survenue impose l'arrêt… ») une note de tableau (« Le terme X inclut… ») ou l'explication d'un effet déjà rangé n'est pas un effet perdu
-    perdues=[x for x in cote if not X.CONSIGNE.search(X.norm(x[1])) and not X.NOTE.search(X.norm(x[1])) and not any(x[0]==e[0] and mots.N(x[1]).startswith(mots.N(e[3])+' (') for e in eff)]
-    if len(perdues)>part*len(eff): err.append(f'{len(perdues)} phrases non rangées pour {len(eff)} effets')
+    perdues=[x for x in cote if not X.CONSIGNE.search(X.norm(x[1])) and not X.NOTE.search(X.norm(x[1])) and not RESTE.search(X.norm(x[1])) and not any(x[0]==e[0] and mots.N(x[1]).startswith(mots.N(e[3])+' (') for e in eff)]
+    if len(perdues)>part*(len(eff)+restes): err.append(f'{len(perdues)} phrases non rangées pour {len(eff)} effets')
     if not u: err.append('indications introuvables')
     if not act[c]: err.append('substance active introuvable')
     elif not meme(m['substance'],act[c]): err.append('autre substance : '+', '.join(a for a,_ in act[c]))
