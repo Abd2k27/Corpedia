@@ -8,7 +8,7 @@ sys.path.insert(0, str(RACINE / "extraction"))
 sys.argv = [sys.argv[0], str(RACINE.parent / "Excipedia")]
 try:
     import marques
-except Exception as e:  # sur GitHub, les données arrivent après les tests
+except (Exception, SystemExit) as e:  # sur GitHub, les données arrivent après les tests : extraire.py s’arrête faute de jeu officiel
     marques = None
     raison = f"{type(e).__name__} : {e}"
 
