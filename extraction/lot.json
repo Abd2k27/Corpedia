@@ -1108,8 +1108,16 @@
     "SPIRONOLACTONE BIOGARAN 25 mg, comprimé sécable"
    ],
    [
+    "61938189",
+    "SPIRONOLACTONE ARROW 50 mg, comprimé pelliculé sécable"
+   ],
+   [
     "62465928",
     "SPIRONOLACTONE BIOGARAN 50 mg, comprimé sécable"
+   ],
+   [
+    "63145849",
+    "SPIRONOLACTONE ARROW 25 mg, comprimé pelliculé sécable"
    ],
    [
     "63603104",
@@ -1130,14 +1138,6 @@
    [
     "64640867",
     "SPIRONOLACTONE BIOGARAN 75 mg, comprimé sécable"
-   ],
-   [
-    "64802027",
-    "SPIRONOLACTONE TEVA 25 mg, comprimé pelliculé sécable"
-   ],
-   [
-    "65696662",
-    "SPIRONOLACTONE CRISTERS 50 mg, comprimé pelliculé sécable"
    ]
   ]
  },
@@ -4720,12 +4720,20 @@
   "substance": "adalimumab",
   "candidats": [
    [
+    "62975984",
+    "HUMIRA 20 mg, solution injectable en seringue préremplie"
+   ],
+   [
     "63098253",
     "LIBMYRIS 40 mg, solution injectable en stylo prérempli"
    ],
    [
     "65973337",
     "LIBMYRIS 40 mg, solution injectable en seringue préremplie"
+   ],
+   [
+    "65075488",
+    "YUFLYMA 20 mg, solution injectable en seringue préremplie"
    ],
    [
     "64158422",
@@ -4752,6 +4760,14 @@
     "HULIO 40 mg, solution injectable en seringue préremplie"
    ],
    [
+    "64783769",
+    "HUMIRA 40 mg, solution injectable en stylo prérempli"
+   ],
+   [
+    "65325739",
+    "HUMIRA 80 mg, solution injectable en stylo prérempli"
+   ],
+   [
     "65597237",
     "YUFLYMA 40 mg, solution injectable en seringue préremplie"
    ],
@@ -4762,22 +4778,6 @@
    [
     "68311292",
     "HULIO 40 mg, solution injectable en stylo prérempli"
-   ],
-   [
-    "61010977",
-    "HUKYNDRA 80 mg, solution injectable en stylo prérempli"
-   ],
-   [
-    "63440372",
-    "HUKYNDRA 80 mg, solution injectable en seringue préremplie"
-   ],
-   [
-    "60129099",
-    "HYRIMOZ 80 mg, solution injectable en seringue préremplie"
-   ],
-   [
-    "62720332",
-    "AMSPARITY 40 mg, solution injectable en seringue préremplie"
    ]
   ]
  },
@@ -6074,6 +6074,14 @@
    [
     "69892199",
     "ZERCEPAC 420 mg, poudre pour solution à diluer pour perfusion"
+   ],
+   [
+    "64461946",
+    "TRAZIMERA 150 mg, poudre pour solution à diluer pour perfusion"
+   ],
+   [
+    "65913265",
+    "TRAZIMERA 420 mg, poudre pour solution à diluer pour perfusion"
    ],
    [
     "60990496",
