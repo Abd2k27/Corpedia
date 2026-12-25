@@ -29,18 +29,24 @@ def decouper(nom):
         x=re.match(r'(.*?\d.*?)[ ,]+((?:solution|poudre|comprimé|suspension|gélule|capsule|crème|collyre|sirop)\b.*)$',dose,re.I)
         if x: dose,forme=x[1].strip(' ,'),x[2]
     p=PUBLIC.search(marque);return ' '.join(PUBLIC.sub('',marque).split()),dose.replace('POUR CENT','%'),forme,'enfants' if p and 'PED' in p[0] else p[0].strip().lower() if p else ''
-PIQ=r'(?!.*(?:injectable|perfusion))' # une piqûre reste une piqûre
-COURTES=[(r'intra-?uterin','Stérilet'),(r'implant','Implant'),(r'radiopharm|generateur','Produit radioactif'),(r'dialys|hemofiltr|hemodiafiltr','Dialyse'),
- (PIQ+r'.*(?:ophtalmique|oculaire)',lambda f:'Pommade pour les yeux' if 'pommade' in f else 'Gel pour les yeux' if 'gel' in f else 'Liquide pour les yeux'),(r'collyre','Collyre'),
+PIQ=r'^(?!.*(?:injectable|perfusion|injection|parenteral))' # une piqûre reste une piqûre
+ORAL=r'buvable|\boral|sirop|enteral' # on n'écrit « à boire » ou « à dissoudre » que si le nom officiel le dit
+COURTES=[(r'radiopharm|marquage','Produit radioactif'),(r'prick','Test sur la peau'),(r'\bcolle\b','Colle chirurgicale'),(r'cardioplegie|conservation d.?.?organe|fraction sanguine','Usage à l’hôpital'),(r'endotrach','À verser dans la trachée'),(r'sublinguale.*pulveris','Spray sous la langue'),
+ (r'(?:injectable|perfusion|parenteral).*(?:inhal|aerosol)|aerosol.*parenteral','Injection ou à inhaler'),(r'(?:injectable|perfusion).*intra-?vesical|intra-?vesical.*(?:injectable|perfusion)','Injection ou voie vésicale'),(r'injectable ou rectale','Injection ou voie rectale'),
+ (r'(?:buvable|orale?) ?(?:ou|et|/) ?rectale','À boire ou en lavement'),(r'buvable ou.*nasal','À boire ou pour le nez'),(r'capsule.*orale ou vaginale|capsule molle ou capsule molle vaginale','Capsule à avaler ou vaginale'),
+ (r'^gel.*intestinal','Gel par sonde'),(r'^gel.*uretral','Gel pour l’urètre'),(r'moussante|suspension et gel pour gel',lambda f:'Gel' if 'gel' in f else 'Liquide pour la peau'),(r'lyophilisat.*parenteral','Injection'),
+ (r'intra-?uterin','Stérilet'),(r'implant','Implant'),(r'radiopharm|generateur','Produit radioactif'),(r'dialys|hemofiltr|hemodiafiltr','Dialyse'),
+ (PIQ+r'.*(?:ophtalmique|opthalmique|oculaire)',lambda f:'Pommade pour les yeux' if 'pommade' in f else 'Gel pour les yeux' if 'gel' in f else 'Liquide pour les yeux'),(r'collyre','Collyre'),
  (PIQ+r'.*(?:auriculaire)','Gouttes pour les oreilles'),(PIQ+r'.*(?:nasal|par voie nasale)',lambda f:'Pommade pour le nez' if re.search('pommade|gel',f) else 'Spray pour le nez' if 'pulveris' in f else 'Liquide pour le nez'),
  (PIQ+r'.*\bovule','Ovule'),(PIQ+r'.*vagina',lambda f:next((n for k,n in(('comprime','Comprimé vaginal'),('capsule','Capsule vaginale'),('creme','Crème vaginale'),('gel','Gel vaginal')) if k in f),'Voie vaginale')),
  (PIQ+r'.*(?:rectal|lavement)',lambda f:next((n for k,n in(('suppositoire','Suppositoire'),('creme','Crème rectale'),('pommade','Pommade rectale'),('gel','Gel rectal'),('mousse','Mousse rectale')) if k in f),'Lavement')),
  (r'transdermique|\bpatch|emplatre',lambda f:'Gel' if 'gel ' in f else 'Patch'),(r'vernis','Vernis à ongles'),(r'shamp','Shampooing'),(r'dentifrice','Dentifrice'),(r'gomme','Gomme à mâcher'),(r'^pastille','Pastille'),(r'tisane|plantes? en vrac','Tisane'),
- (r'bain de bouche','Bain de bouche'),(r'collutoire|pulverisation bucc','Spray pour la bouche'),(r'^(?:gel|creme|pate|solution).*(?:buccal|gingival|dentaire|dental)','Pour la bouche'),
- (r'pansement|compresse','Pansement'),(r'^gaz|gaz medicinal','Gaz à respirer'),(r'irrigation|lavage','Solution de lavage'),(r'intravesical','Voie vésicale'),
+ (r'bain de bouche','Bain de bouche'),(r'collutoire|pulverisation bucc','Spray pour la bouche'),(PIQ+r'(?:gel|creme|pate|solution|suspension).*(?:buccal|gingival|dentaire|dental|periodontal)','Pour la bouche'),
+ (r'pansement|compresse','Pansement'),(r'^gaz|gaz medicinal','Gaz à respirer'),(r'irrigation|lavage','Solution de lavage'),(r'intra-?vesical','Voie vésicale'),
  (PIQ+r'.*(?:cutane|application|usage externe|dermique|topique|\blotion|pour bain)',lambda f:next((n for k,n in(('creme','Crème'),('pommade','Pommade'),('gel','Gel'),('mousse','Mousse pour la peau'),('emulsion','Émulsion pour la peau'),('pate','Pâte pour la peau'),('poudre','Poudre pour la peau')) if k in f),'Liquide pour la peau')),
  (r'^creme','Crème'),(r'^pommade','Pommade'),(r'^gel(?!ule)\b(?!.*(?:oral|buvable|sachet))','Gel'),(r'^gele?e? ?.*(?:oral|buvable|sachet)','Gel à avaler'),
- (r'inhal','À inhaler'),(r'suppositoire','Suppositoire'),(r'film','Film à fondre'),(r'dispersible (?:ou|/) a croquer','Comprimé à dissoudre ou à croquer'),(r'orodispersible',lambda f:'Granulés à fondre' if 'granul' in f else 'Comprimé à fondre'),(r'lyophilisat','Comprimé à fondre'),(r'a croquer','Comprimé à croquer'),(r'a sucer','Comprimé à sucer'),(r'comprimes? (?:effervescent|dispersible)','Comprimé à dissoudre'),(r'comprime','Comprimé'),(r'gelule','Gélule'),(r'capsule','Capsule'),(r'stylo','Stylo à injecter'),(r'seringue','Seringue à injecter'),(r'injectable|preparation injectable|cartouche','Injection'),(r'perfusion','Perfusion'),(r'goutte','Gouttes à boire'),(r'granules','Granulés'),(r'poudre','Poudre à dissoudre'),(r'(?:suspension|solution|sirop)','Liquide à boire')]
+ (r'inhal','À inhaler'),(r'suppositoire','Suppositoire'),(r'film','Film à fondre'),(r'dispersible (?:ou|/) a croquer','Comprimé à dissoudre ou à croquer'),(r'orodispersible',lambda f:'Granulés à fondre' if 'granul' in f else 'Comprimé à fondre'),(r'lyophilisat','Comprimé à fondre'),(r'a croquer','Comprimé à croquer'),(r'a sucer','Comprimé à sucer'),(r'comprimes? (?:effervescent|dispersible)','Comprimé à dissoudre'),(r'comprime','Comprimé'),(r'gelule','Gélule'),(r'capsule','Capsule'),(r'stylo','Stylo à injecter'),(r'seringue','Seringue à injecter'),(r'injectable|cartouche|injection|parenteral','Injection'),(r'perfusion','Perfusion'),(r'goutte.*buvable|buvable.*goutte','Gouttes à boire'),(r'granules','Granulés'),
+ (r'poudre',lambda f:'Poudre à dissoudre' if re.search(ORAL,f) else 'Poudre'),(r'suspension|solution|sirop',lambda f:'Liquide à boire' if re.search(ORAL,f) else 'Suspension' if 'suspension' in f else 'Solution')]
 def courte(f):
     n=X.norm(f)
     for r,c in COURTES:
@@ -84,13 +90,22 @@ X.lire=lire_une_fois
 # un titre d'organe, « sans objet » ou une fréquence à la place d'un effet : les colonnes du tableau ont été mal suivies, on ne montre rien de cette lecture
 DECALE=re.compile(r"\W*(?:affections? du )?s[iy]s?[ty]\w*eme (?:nerveux|hemato|lymph|immun|cardio|digestif|respir|repro|de classe|peu|$)|\W*affections du systeme\b|(?:sans objet|non applicable|non rapporte)\W*$|\W*(?:tres |peu )?(?:frequent|rare)e?s?\s*(?::|\)|/|$|\(\s*[≥≤<>/])|\W*frequence (?:indet|incon)|\((?:adultes?|enfants?)(?: et enfants?)?\)$|\W*[<>≥≤˃] ?\d")
 PHRASE=re.compile(r"\W*(?:descriptions? d|la plupart des|certains (?:patients|cas)|(?:la|le|les|ces|cette|il|elle|l')\b.*\b(?:avaient|regressent|dependent|apparait|semblent?|est|sont|ont|peuvent|peut)\b)")
+NEGATION=re.compile(r"\bn\W?(?:a|ont) pas ete\b|\bimpose(?:nt)? (?:un|une|l|le|la)\b") # « le temps de prothrombine n'a pas été modifié » : ce n'est pas un effet
+TITRE=re.compile(r"\W*autres? (?:troubles|effets(?: (?:indesirables|secondaires))?)\W*$|\W*(?:la )?perfusion\W*(?:incluant\W*)?$") # un titre, ou la fin de « réaction liée à la perfusion »
+SUITE=re.compile(r"[\s,(:]*\b(?:incluant|tel(?:le)?s? que)\W*$",re.I) # l'énumération qui suivait est déjà dans la liste
 def nettoyer(f):
     """les phrases prises pour des effets rejoignent les phrases à part ; rend la raison de ne pas croire cette lecture, ou rien"""
     legende=[e for e in f['effets'] if e[1]==5 and re.fullmatch(r'(?:tres |peu )?(?:frequent|rare)s? ?\( ?[≥≤<>][^a-z]*(?:a|et)?[^a-z]*\)',X.norm(e[3]))]
     if len(legende)>=3: f['effets']=[e for e in f['effets'] if e not in legende] # la légende des fréquences, écrite en dernière ligne du tableau
     if any(DECALE.match(X.norm(e[3])) for e in f['effets']): return 'tableau mal suivi : '+next(e[3] for e in f['effets'] if DECALE.match(X.norm(e[3])))[:60]
-    p=[e for e in f['effets'] if PHRASE.match(X.norm(e[3]))]
+    p=[e for e in f['effets'] if PHRASE.match(X.norm(e[3])) or NEGATION.search(re.sub(r"\([^()]*\)",'',X.norm(e[3])))]
     f['effets']=[e for e in f['effets'] if e not in p];f['cote']+=[[e[0],e[3]] for e in p if not re.match('descriptions? d',X.norm(e[3]))]
+    l=[]
+    for e in f['effets']:
+        if TITRE.match(X.norm(e[3])): continue
+        court=[*e[:2],*(SUITE.sub('',x) for x in e[2:4]),*e[4:]]
+        if court==e or not any(x[:2]+x[3:4]==court[:2]+court[3:4] for x in f['effets']+l): l.append(court)
+    f['effets']=l
 VAGUE=re.compile(r'associ|divers|autres|\bdérivé|médicaments?|\bet (?:diur|épargn|inhib|estro|thiaz|psycho|anti|autres)|sauf|préparation|sels')
 def nommer(s,c):
     """le nom de la famille ATC s'il désigne bien la substance de la boîte, sinon ce que dit la composition officielle"""

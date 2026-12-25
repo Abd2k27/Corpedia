@@ -2085,5 +2085,37 @@
    ]
   ]
  },
- "_ex": "« ex » : composition réécrite quand le découpage automatique se trompe. « deplace » : effet rangé sous le mauvais titre du tableau."
+ "_ex": "« ex » : composition réécrite quand le découpage automatique se trompe. « deplace » : effet rangé sous le mauvais titre du tableau.",
+ "62930010": {
+  "remplace": {
+   "Troubles de la": [],
+   "coordination": [
+    "troubles de la coordination"
+   ]
+  }
+ },
+ "64535001": {
+  "remplace": {
+   "Troubles de la": [],
+   "coordination": [
+    "troubles de la coordination"
+   ]
+  }
+ },
+ "65807550": {
+  "remplace": {
+   "Troubles de la": [],
+   "coordination": [
+    "troubles de la coordination"
+   ]
+  }
+ },
+ "69010801": {
+  "remplace": {
+   "Troubles de la": [],
+   "coordination": [
+    "troubles de la coordination"
+   ]
+  }
+ }
 }

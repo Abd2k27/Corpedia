@@ -30,6 +30,25 @@ class Marques(unittest.TestCase):
                              "solution pour application cutanée": "Liquide pour la peau", "solution pour perfusion": "Perfusion"}.items():
             self.assertEqual(marques.courte(forme), court, forme)
 
+    def test_a_boire_seulement_si_c_est_ecrit(self):
+        for forme, court in {"solution moussante": "Liquide pour la peau", "solution pour injection": "Injection",
+                             "poudre pour usage parentéral": "Injection", "lyophilisat pour usage parentéral": "Injection",
+                             "lyophilisat oral": "Comprimé à fondre", "solutions pour colle": "Colle chirurgicale",
+                             "suspension pour instillation endotrachéobronchique": "À verser dans la trachée",
+                             "solution injectable en seringue préremplie (sous cutanée)": "Seringue à injecter",
+                             "solution injectable à usage dentaire": "Injection", "suspension buvable ou rectale": "À boire ou en lavement",
+                             "solution": "Solution", "poudre": "Poudre", "poudre orale en sachet": "Poudre à dissoudre",
+                             "sirop": "Liquide à boire", "solution buvable en gouttes": "Gouttes à boire"}.items():
+            self.assertEqual(marques.courte(forme), court, forme)
+
+    def test_bouts_de_phrase(self):
+        f = {"effets": [["sang", 5, "", "Le temps de prothrombine n’a pas été modifié"], ["general", 3, "", "Autres troubles"],
+                        ["digestif", 1, "", "Autres troubles gastro-intestinaux"], ["digestif", 4, "", "Iléus (si les conseils n’ont pas été suivis)"],
+                        ["immunite", 1, "", "Perfusion (incluant)"], ["general", 2, "Réactions au site", "Réactions au site"], ["general", 2, "Réactions au site, telles que", "Réactions au site, telles que"]], "cote": []}
+        self.assertIsNone(marques.nettoyer(f))
+        self.assertEqual([e[3] for e in f["effets"]], ["Autres troubles gastro-intestinaux", "Iléus (si les conseils n’ont pas été suivis)", "Réactions au site"])
+        self.assertEqual(f["cote"], [["sang", "Le temps de prothrombine n’a pas été modifié"]])
+
     def test_tableau_mal_suivi(self):
         f = {"effets": [["yeux", 1, "", "Système digestif"]], "cote": []}
         self.assertIn("mal suivi", marques.nettoyer(f))
@@ -55,6 +74,32 @@ class Marques(unittest.TestCase):
         f = {"effets": [["coeur", 1, "", "Fréquence cardiaque augmentée"], ["nerfs", 1, "", "Affection du nerf optique"]], "cote": []}
         self.assertIsNone(marques.nettoyer(f))
         self.assertEqual(len(f["effets"]), 2)
+
+    def test_raccorder(self):
+        f = {"effets": [["peau", 5, "", "Syndrome de"], ["peau", 5, "", "Stevens-Johnson"], ["psychisme", 2, "", "Idées"],
+                        ["psychisme", 2, "", "Comportements suicidaires"], ["foie", 1, "", "Augmentation de"], ["sang", 1, "", "Anémie"],
+                        ["seins", 1, "", "Gynécomastie et"],
+                        ["os", 0, "", "Déficit en vitamine D"], ["foie", 2, "", "Élévation des"], ["foie", 2, "", "Douleurs abdominales"],
+                        ["examens", 1, "", "Perte de"], ["examens", 1, "", "Poids"]], "cote": [], "sans": 0}
+        marques.F.raccorder(f, "syndrome de  Stevens-Johnson, idées/comportements suicidaires, augmentation de l’amylase, élévation des ¦ douleurs abdominales § perte de ¦ § ¦ poids")
+        self.assertEqual([e[3] for e in f["effets"]], ["Syndrome de Stevens-Johnson", "Idées/comportements suicidaires", "Anémie", "Gynécomastie",
+                                                          "Déficit en vitamine D", "Douleurs abdominales", "Perte de poids"])
+        self.assertEqual(f["sans"], 2)
+
+    def test_case_coupee_par_la_page(self):
+        import pdf
+        q = lambda *l, r=1: {"l": list(l), "r": r, "c": 1}
+        p = [[q("Psychiatrie", r=1), q("Colère, idées"), q("Peu fréquent")]]
+        x = [[q(r=2), q("suicidaires, pleurs"), q()], [q("Manie"), q("Rare")]]
+        pdf.suite(p, x)
+        self.assertEqual(p[0][1]["l"], ["Colère, idées", "suicidaires, pleurs"])
+        self.assertEqual(x, [[q(), q("Manie"), q("Rare")]])
+        p, x = [[q("Psychiatrie", r=2), q("Nervosité"), q("Fréquent")], [q("Colère, idées"), q("Peu fréquent")]], [[q(r=2), q("suicidaires"), q()], [q("Manie"), q("Rare")]]
+        pdf.suite(p, x)
+        self.assertEqual(p[1][0]["l"], ["Colère, idées", "suicidaires"])
+        entier = [[q(), q("Pleurs"), q()]]
+        pdf.suite(p, entier)
+        self.assertEqual(len(entier), 1)
 
     def test_nombre(self):
         self.assertEqual([marques.nombre(x) for x in ("1.000.000", "2,5", "80", "")], [1000000, 2.5, 80, 0])

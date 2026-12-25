@@ -183,6 +183,23 @@ def rubrique(f,n,debut,fin):
                 else: out[-1]=('l',(out[-1][1][:-1] if re.search('[a-zé]-$',out[-1][1]) else out[-1][1]+' ')+t,k)
                 bas=x['bottom'];droite=x['x1']
     return joindre(out)
+def suite(p,x):
+    """une case continue sur la page suivante (« idées | suicidaires, pleurs ») : la première rangée de x complète la dernière de p au lieu d'en ouvrir une autre"""
+    a,b=p[-1],x[0]
+    if len(b)==len(a)+1 and not b[0]['l']: a=[{**b[0]}]+a # le nom de l'organe, fusionné sur plusieurs rangées, n'est écrit qu'à la première
+    if len(a)!=len(b) or [c['c'] for c in a]!=[c['c'] for c in b]: return
+    k=[i for i,c in enumerate(b) if c['l']]
+    if len(k)!=1 or len(b)<2 or not a[k[0]]['l'] or not re.match("[a-zà-ÿœ]",b[k[0]]['l'][0]) or ',' not in ' '.join(a[k[0]]['l']+b[k[0]]['l']) or debut_de_ligne(b[k[0]]['l'][0]): return
+    if b[k[0]]['r']>1 or any(c['r']>1 for c in b) and len(x)<2: return
+    a[k[0]]['l']+=b[k[0]]['l'];col=0;bas=[]
+    for c in b: # une case fusionnée sur plusieurs rangées reste pour les suivantes
+        if c['r']>1: bas.append((col,{**c,'r':c['r']-1}))
+        col+=c['c']
+    if bas:
+        pris={i for d,c in bas for i in range(d,d+c['c'])};l=[];libre=iter([i for i in range(col) if i not in pris])
+        for c in x[1]: l.append((next(libre,col),c));[next(libre,None) for _ in range(c['c']-1)]
+        x[1]=[c for _,c in sorted(l+bas,key=lambda q:q[0])]
+    del x[0]
 def joindre(out):
     """recolle un tableau coupé par un changement de page : même largeur, et rien entre les deux"""
     r=[];larg=lambda t:max(sum(c['c'] for c in l) for l in t) if t else 0
@@ -196,6 +213,7 @@ def joindre(out):
                     if a['l'] and b['l']:
                         m=re.search('('+MOT+')$',a['l'][-1]);c=coller(a['l'][-1],b['l'][0])
                         if c and (a['l'][-1][-1]=='-' or m and m[1].lower() not in lexique()): a['l'][-1]=c;b['l']=b['l'][1:]
+            if x: suite(p,x)
             r[-1]=('t',p+x)
         else: r.append((g,x))
     return r

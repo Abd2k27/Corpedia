@@ -5,7 +5,7 @@ import json,re,shutil,sys,duckdb
 from pathlib import Path
 from html import unescape
 from collections import Counter,defaultdict
-import ema,lot as L,extraire as X,mots
+import ema,lot as L,extraire as X,mots,pdf
 from excipedia.parsing import html_en_lignes,extraire_61,decouper_61
 F=['tres frequent','frequent','peu frequent','rare','tres rare','indeterminee']
 FORMULE=re.compile(r"^(?:ce medicament est indique|.{0,60}indique[es]* (?:dans|chez|pour|en)\b.{0,40}|indications?)\s*:?$")
@@ -56,6 +56,22 @@ def corriger(c,k):
 def usage_atc(a,t):
     if a+'$' in t: return t[a+'$'] # « N06BX$ » : ce code exactement, pas ses sous-familles
     k=max((k for k in t if a.startswith(k)),key=len);return t[k]
+PENDANT=re.compile(r"(?:idées|syndrome|.*\s(?:de|du|des|la|le|les|à|et|ou|par|au|aux)|.*\s[dl][’'])$",re.I) # la suite est à la ligne d'après
+def raccorder(f,brut,D=None):
+    """« Syndrome de » puis « Stevens-Johnson » : un seul effet, si le document l'écrit ainsi d'un trait, dans la même case (¦ sépare les cases) ou d'une rangée à la suivante (§), en minuscule. Sinon le morceau est compté parmi les phrases non rangées."""
+    motif=lambda t:r'[^\w¦§]*'.join(map(re.escape,re.findall(r'[^\W_]',t)));l=[];reste=list(f['effets'])
+    while reste:
+        e=reste.pop(0)
+        while PENDANT.match(e[3].strip()):
+            if re.search(r'\s(?:et|ou)\s*$',e[3]): e=[*e[:2],*(re.sub(r'\s+(?:et|ou)\s*$','',x) for x in e[2:4]),*e[4:]];continue
+            b=reste[0] if reste else None
+            m=b and b[:2]==e[:2] and b[4:]==e[4:] and re.search('('+motif(e[3])+r')([^\w¦§]*|[^\w§]*§[^\w]*)('+motif(b[3])+r')(?!\w)',brut,re.I)
+            # une majuscule ouvre un autre effet, sauf un nom propre ou un sigle ; « à type de : – urticaire » est un titre et sa liste
+            if not m or ':' in m[2] or '§' in m[2] and not m[3][0].islower() or 'src' in f and m[3][0].isupper() and re.match(r'\w+',m[3])[0].lower() in pdf.lexique(): e=None;break
+            t=e[3].strip()+(m[2].strip(' ¦§')+' ' if '/' not in m[2] else '/').replace('- ',' ')+(m[3][0]+b[3][1:]);t=re.sub(r"(?<=[ ’'][dl][’']) ",'',' '.join(t.split()));reste.pop(0);e=[*e[:2],D and D.simple(t) or t,t,*e[4:]]
+        if e: l.append(e)
+        else: f['sans']=f.get('sans',0)+1
+    f['effets']=l
 def fiche(m,D,U,ex,act,notoires,part=.35):
     act={m['cis']:dose(act[m['cis']],m['nom'])};c=m['cis'];k,src=X.lire(c,L.docs);err=[]
     vus={};eff=[];sans=sum(o is None for o,_ in k.cote);simples=0
@@ -104,8 +120,10 @@ def fiche(m,D,U,ex,act,notoires,part=.35):
     if 'ex' in COR.get(c,{}): parts=dict(COR[c]['ex'])
     # excipients à effet notoire déclarés par l'ANSM
     note=sorted({l for v in parts.values() for l in v if mots.N(l) in map(mots.N,notoires[c])})
-    return err,{'cis':c,'atc':m['atc'],'n':(d[1] if d else m['nom']).strip(' ,'),'d':d[2] if d else '','s':m['substance'],'pour':pour,'zones':[x for x in z.split(',') if x],**({'corps':corps} if corps else {}),
+    f={'cis':c,'atc':m['atc'],'n':(d[1] if d else m['nom']).strip(' ,'),'d':d[2] if d else '','s':m['substance'],'pour':pour,'zones':[x for x in z.split(',') if x],**({'corps':corps} if corps else {}),
       'usages':u,**({'main':1} if 'effets' in COR.get(c,{}) else {}),**({} if c in DANS_EXCIPEDIA else {'horsex':1}),**({} if c in L.docs else {'src':ema.index()[c][1]}),'actif':act[c],'ex':[[k,v] for k,v in parts.items()],'note':note,'effets':eff,'cote':cote,'sans':sans,'simples':simples}
+    raccorder(f,' '.join(x if g=='l' else ' § '.join(' ¦ '.join(' '.join(q['l']) for q in w) for w in x)+' §' for g,x in src),D)
+    return err,f
 def preparer(cis):
     """ce qui ne vient pas des documents : mots simples, usages en bref, excipients, substances actives, excipients à signaler"""
     U={a:(z,p,h) for a,z,p,h in(((l.rstrip('\n')+'|').split('|')[:4] for l in open(X.S/'usages.txt') if l[0]!='#'))}
