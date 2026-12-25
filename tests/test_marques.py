@@ -101,6 +101,15 @@ class Marques(unittest.TestCase):
         pdf.suite(p, entier)
         self.assertEqual(len(entier), 1)
 
+    def test_fond_blanc(self):
+        import pdf
+        o = {"object_type": "rect", "fill": True, "stroke": False}
+        self.assertTrue(pdf.fond_blanc({**o, "non_stroking_color": (1.0,)}))
+        self.assertTrue(pdf.fond_blanc({**o, "non_stroking_color": [1, 1, 1]}))
+        self.assertFalse(pdf.fond_blanc({**o, "non_stroking_color": (0.0,)}))
+        self.assertFalse(pdf.fond_blanc({**o, "stroke": True, "non_stroking_color": (1.0,)}))
+        self.assertFalse(pdf.fond_blanc({"object_type": "char", "non_stroking_color": (1.0,)}))
+
     def test_nombre(self):
         self.assertEqual([marques.nombre(x) for x in ("1.000.000", "2,5", "80", "")], [1000000, 2.5, 80, 0])
 

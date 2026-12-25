@@ -157,6 +157,17 @@ def ouvrir(f,pages):
     except Exception as e:
         if 'No /Root' not in str(e): raise
         b=io.BytesIO();d=pypdfium2.PdfDocument(str(f));d.save(b);d.close();b.seek(0);return pdfplumber.open(b,pages=pages)
+FONDS={'EMEA-H-C-003985','EMEA-H-C-002213'} # Opdivo, Yervoy. Un document n'entre ici qu'après comparaison : Reblozyl y perdrait ses effets
+def fond_blanc(o):
+    """un rectangle blanc posé sous une ligne de texte (Opdivo, Yervoy) n'est pas le bord d'une case"""
+    if o['object_type']!='rect' or not o.get('fill') or o.get('stroke'): return False
+    c=o.get('non_stroking_color');c=tuple(c) if isinstance(c,(list,tuple)) else (c,)
+    return c in((1,),(1,1,1),(0,0,0,0))
+def tables(pg,fonds=False):
+    """les tableaux d'une page ; fonds : sans compter les fonds blancs comme des bords de case"""
+    l=[t for t in pg.find_tables() if len(t.cells)>1]
+    if not fonds or not l or not any(fond_blanc(o) for o in pg.rects): return l
+    return [t for t in pg.filter(lambda o:not fond_blanc(o)).find_tables() if len(t.cells)>1] or l
 def rubrique(f,n,debut,fin):
     """la rubrique du n-ième RCP, entre deux titres (motifs)"""
     d=pypdfium2.PdfDocument(str(f));P=[d[i].get_textpage().get_text_range() for i in range(len(d))];d.close()
@@ -167,7 +178,7 @@ def rubrique(f,n,debut,fin):
     out=[];avant=sum(x[0]==i0 for x in deb[:n])
     with ouvrir(f,list(range(i0+1,i1+2))) as pdf:
         for k,pg in enumerate(pdf.pages):
-            tbs=[t for t in pg.find_tables() if len(t.cells)>1];tb=[t.bbox for t in tbs]
+            tbs=tables(pg,pathlib.Path(f).parent.name in FONDS);tb=[t.bbox for t in tbs]
             reste=pg.filter(lambda o:o['object_type']!='char' or not any(b[0]-1<=(o['x0']+o['x1'])/2<=b[2]+1 and b[1]-1<=(o['top']+o['bottom'])/2<=b[3]+1 for b in tb))
             ev=[(l['top'],'l',l) for l in mots_de(reste) if not(re.fullmatch(r'\d{1,3}',l['text']) and l['top']>pg.height*.88)]+[(b[1],'t',t) for b,t in zip(tb,tbs)]
             bas=None;droite=0

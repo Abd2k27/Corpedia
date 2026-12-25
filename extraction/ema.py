@@ -40,18 +40,21 @@ def douteux(o):
             if sum(q['c'] for q in w)+sum(c for _,c in suite)<large: return True
             suite=[(r-1,c) for r,c in suite if r>1]+[(q['r']-1,q['c']) for q in w if q['r']>1]
     return False
+def version(f):
+    """les documents relus sans leurs fonds blancs (pdf.FONDS) ont leur propre copie"""
+    return f'{VERSION}f' if f.parent.name in pdf.FONDS else str(VERSION)
 def du_rcp(f,n,r):
-    c=T.D/'blocs'/f'{f.parent.name}-{f.stem}-{n}-{r}-v{VERSION}.json'
+    c=T.D/'blocs'/f'{f.parent.name}-{f.stem}-{n}-{r}-v{version(f)}.json'
     if c.exists():
         o=[tuple(x) for x in json.load(open(c))]
         if not douteux(o): return o
         # lu par une ancienne version de pdf.py, avec du texte perdu : on relit, une seule fois
-        c=c.with_name(c.name.replace(f'-v{VERSION}.',f'-v{VERSION}b.'))
+        c=c.with_name(c.name.replace(f'-v{version(f)}.',f'-v{version(f)}b.'))
         if c.exists(): return [tuple(x) for x in json.load(open(c))]
     o=pdf.rubrique(f,n,*RUBRIQUES[r]);c.parent.mkdir(parents=True,exist_ok=True)
     q=c.with_suffix(f'.{os.getpid()}.tmp');json.dump(o,open(q,'w'),ensure_ascii=False);q.rename(c);return o
 def excipients(cis):
     nom,_,f=index()[cis]
-    c=T.D/'blocs'/f'{f.parent.name}-{f.stem}-{cis}-6.1-v{VERSION}.json'
+    c=T.D/'blocs'/f'{f.parent.name}-{f.stem}-{cis}-6.1-v{version(f)}.json'
     if c.exists(): return json.load(open(c))
     t=pdf.excipients(f,nom);c.parent.mkdir(parents=True,exist_ok=True);q=c.with_suffix('.tmp');json.dump(t,open(q,'w'),ensure_ascii=False);q.rename(c);return t
