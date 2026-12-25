@@ -82,10 +82,12 @@ def lire_une_fois(c,docs):
     return copy.deepcopy(_vu[1])
 X.lire=lire_une_fois
 # un titre d'organe, « sans objet » ou une fréquence à la place d'un effet : les colonnes du tableau ont été mal suivies, on ne montre rien de cette lecture
-DECALE=re.compile(r"\W*(?:affections? du )?s[iy]s?[ty]\w*eme (?:nerveux|hemato|lymph|immun|cardio|digestif|respir|repro|de classe|peu|$)|\W*affections du systeme\b|(?:sans objet|non applicable|non rapporte)\W*$|\W*(?:tres |peu )?(?:frequent|rare)e?s?\s*(?::|\)|/|$)|\W*frequence (?:indet|incon)|\((?:adultes?|enfants?)(?: et enfants?)?\)$|\W*[<>≥≤˃] ?\d")
+DECALE=re.compile(r"\W*(?:affections? du )?s[iy]s?[ty]\w*eme (?:nerveux|hemato|lymph|immun|cardio|digestif|respir|repro|de classe|peu|$)|\W*affections du systeme\b|(?:sans objet|non applicable|non rapporte)\W*$|\W*(?:tres |peu )?(?:frequent|rare)e?s?\s*(?::|\)|/|$|\(\s*[≥≤<>/])|\W*frequence (?:indet|incon)|\((?:adultes?|enfants?)(?: et enfants?)?\)$|\W*[<>≥≤˃] ?\d")
 PHRASE=re.compile(r"\W*(?:descriptions? d|la plupart des|certains (?:patients|cas)|(?:la|le|les|ces|cette|il|elle|l')\b.*\b(?:avaient|regressent|dependent|apparait|semblent?|est|sont|ont|peuvent|peut)\b)")
 def nettoyer(f):
     """les phrases prises pour des effets rejoignent les phrases à part ; rend la raison de ne pas croire cette lecture, ou rien"""
+    legende=[e for e in f['effets'] if e[1]==5 and re.fullmatch(r'(?:tres |peu )?(?:frequent|rare)s? ?\( ?[≥≤<>][^a-z]*(?:a|et)?[^a-z]*\)',X.norm(e[3]))]
+    if len(legende)>=3: f['effets']=[e for e in f['effets'] if e not in legende] # la légende des fréquences, écrite en dernière ligne du tableau
     if any(DECALE.match(X.norm(e[3])) for e in f['effets']): return 'tableau mal suivi : '+next(e[3] for e in f['effets'] if DECALE.match(X.norm(e[3])))[:60]
     p=[e for e in f['effets'] if PHRASE.match(X.norm(e[3]))]
     f['effets']=[e for e in f['effets'] if e not in p];f['cote']+=[[e[0],e[3]] for e in p if not re.match('descriptions? d',X.norm(e[3]))]

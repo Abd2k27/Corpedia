@@ -34,6 +34,23 @@ class Marques(unittest.TestCase):
         f = {"effets": [["yeux", 1, "", "Système digestif"]], "cote": []}
         self.assertIn("mal suivi", marques.nettoyer(f))
 
+    def test_frequence_prise_pour_un_effet(self):
+        f = {"effets": [["examens", 5, "", "Fréquent (≥ 1/100 à < 1/10)"]], "cote": []}
+        self.assertIn("mal suivi", marques.nettoyer(f))
+
+    def test_signe_superieur(self):
+        import extraire
+        self.assertEqual(extraire.ge([("t", [[{"l": ["Fréquent", "³ 1/100 à < 1/10"]}]])]),
+                         [("t", [[{"l": ["Fréquent", "≥ 1/100 à < 1/10"]}]])])
+        self.assertEqual(extraire.ge("10 cellules/mm³"), "10 cellules/mm³")
+
+    def test_rangee_incomplete(self):
+        import ema
+        case = lambda *l, r=1: {"l": list(l), "r": r, "c": 1}
+        entier = [[case("Affections cardiaques", r=2), case("Fréquent"), case("Toux")], [case("Rare"), case("Rhume")]]
+        self.assertFalse(ema.douteux([("t", entier)]))
+        self.assertTrue(ema.douteux([("t", entier + [[case("Fréquent"), case("Nausées")]])]))
+
     def test_vrais_effets_gardes(self):
         f = {"effets": [["coeur", 1, "", "Fréquence cardiaque augmentée"], ["nerfs", 1, "", "Affection du nerf optique"]], "cote": []}
         self.assertIsNone(marques.nettoyer(f))

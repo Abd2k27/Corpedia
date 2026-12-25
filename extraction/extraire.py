@@ -26,7 +26,7 @@ def organe(l):
         if re.search(r,n): return k
 FQ=[('tres frequent',r'tres (?:frequent(?:e|s|es)?|frequemment)'),('peu frequent',r'peu (?:frequent(?:e|s|es)?|frequemment)'),('frequent',r'(?:frequent(?:e|s|es)?|frequemment)'),('tres rare',r'tres rare(?:s|ment)?'),('rare',r'rare(?:s|ment)?'),
 ('indeterminee',r'(?:de )?(?:frequence )?(?:indeterminee?s?|inconnue?|non determinee?s?|non connue)(?: frequence)?')]
-PAR=r"\s*(?:\((?:[^()]|\([^()]*\))*\)|[≥<>][^:a-z]*(?:a|et)?[^:a-z]*)?"
+PAR=r"\s*(?:\((?:[^()]|\([^()]*\))*\)|\(\s*[≥≤<>][^()a-z]*(?:a|et)?[^()a-z]*$|[≥<>][^:a-z]*(?:a|et)?[^:a-z]*)?"
 TITRE2=[(r"general$",'general'),(r"systeme hemato",'sang'),(r"systeme cutane",'peau'),(r"systeme respiratoire",'poumons'),(r"systeme nerveux",'nerfs'),(r"systeme endocrin",'hormones'),(r"vision$",'yeux')]
 def titre2(t): return organe(t) or next((o for r,o in TITRE2 if re.match(r,norm(t).strip(' .:·-'))),None)
 def freq(l,debut=True):
@@ -388,13 +388,17 @@ def sans_frequence(k,o):
         if g=='l' and x.strip().endswith(':') and MOTF.search(norm(x)) and not re.search(r'[≥³<>/]|definie?s|selon|classe|frequences? (?:indeterminee|inconnue)|convention',norm(x)) and not freq(x): return
     for e in k.e:
         if e['frequence'] is None and not MOTF.search(norm(e['effet'])): e['frequence']='indeterminee';e['tu']=1
+def ge(o):
+    """« ³ 1/100 » : le signe ≥ d'une police de symboles"""
+    if isinstance(o,str): return re.sub(r'³(?=\s*1\s*/)','≥',o)
+    return type(o)(map(ge,o)) if isinstance(o,(list,tuple)) else {k:ge(v) for k,v in o.items()} if isinstance(o,dict) else o
 def lire(cis,docs):
     if cis not in docs: # pas de document ANSM : celui de l'EMA
         import ema
         o=ema.blocs(cis,'4.8');return lire_blocs(o),o
     t=page(cis,docs)
     m=re.search(r'name="?RcpEffetsIndesirables"?[^>]*>(.*?)<a[^>]*name="?RcpSurdosage',t,re.S)
-    a=P1();a.feed(re.sub(r'<sup\b[^>]*>\s*(?:<[^>]+>\s*)*[a-z0-9*§†(),\s]{1,4}\s*(?:<[^>]+>\s*)*</sup>','',m.group(1),flags=re.I));a.flush();k=lire_blocs(a.out)
+    a=P1();a.feed(re.sub(r'<sup\b[^>]*>\s*(?:<[^>]+>\s*)*[a-z0-9*§†(),\s]{1,4}\s*(?:<[^>]+>\s*)*</sup>','',m.group(1),flags=re.I));a.flush();a.out=ge(a.out);k=lire_blocs(a.out)
     return k,a.out
 def controle(k,src):
     from collections import Counter

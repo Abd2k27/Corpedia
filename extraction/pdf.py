@@ -4,7 +4,28 @@ import io,re,statistics,json,pathlib
 from functools import lru_cache
 import pdfplumber,pypdfium2
 from excipedia.parsing_ema import pdf_en_texte,rcps_du_pdf,choisir_rcp,texte_pour,DEBUT_RCP
+from pdfminer import pdffont,cmapdb
+from pdfminer.pdftypes import PDFStream,resolve1
 texte=lru_cache(maxsize=8)(pdf_en_texte)
+def table_interne(b):
+    """certains PDF (Humira) portent leur propre table « code → caractère », que pdfminer ignore : tout le texte était perdu"""
+    o=cmapdb.CMap();t=b.decode('latin1')
+    def poser(code,n,cid):
+        d=o.code2cid;k=code.to_bytes(n,'big')
+        for x in k[:-1]: d=d.setdefault(x,{})
+        d[k[-1]]=cid
+    for bloc in re.findall(r'begincidrange(.*?)endcidrange',t,re.S):
+        for a,z,c in re.findall(r'<([0-9a-fA-F]+)>\s*<([0-9a-fA-F]+)>\s*(\d+)',bloc):
+            for i in range(int(z,16)-int(a,16)+1): poser(int(a,16)+i,len(a)//2,int(c)+i)
+    for bloc in re.findall(r'begincidchar(.*?)endcidchar',t,re.S):
+        for a,c in re.findall(r'<([0-9a-fA-F]+)>\s*(\d+)',bloc): poser(int(a,16),len(a)//2,int(c))
+    return o
+_table=pdffont.PDFCIDFont.get_cmap_from_spec
+def _avec_table_interne(self,spec,strict):
+    o=_table(self,spec,strict);e=resolve1(spec.get('Encoding'))
+    if isinstance(e,PDFStream) and type(o) is cmapdb.CMap and not o.code2cid: return table_interne(e.get_data())
+    return o
+pdffont.PDFCIDFont.get_cmap_from_spec=_avec_table_interne
 def quel_rcp(f,nom):
     """numéro du RCP de ce médicament dans l'annexe I, ou None en cas de doute"""
     r=rcps_du_pdf(texte(f));return choisir_rcp(nom,r)[1] if r else None
@@ -53,12 +74,23 @@ def tableau(page,tb):
         for v in l:
             if not r or v-r[-1]>3: r.append(v)
         return r
-    xs,ys=serre(xs),serre(ys);pr=lambda l,v:min(range(len(l)),key=lambda i:abs(l[i]-v));R=[[] for _ in ys[:-1]]
+    xs,ys=serre(xs),serre(ys);pr=lambda l,v:min(range(len(l)),key=lambda i:abs(l[i]-v));R=[[] for _ in ys[:-1]];pris=set()
     for c in sorted(tb.cells,key=lambda c:(c[1],c[0])):
         a,b,i,j=pr(xs,c[0]),pr(xs,c[2]),pr(ys,c[1]),pr(ys,c[3])
         if b<=a or j<=i: continue
         L=[(l['top'],' '.join(l['text'].split())) for l in mots_de(page.filter(lambda o:o['object_type']=='char' and xs[a]<=(o['x0']+o['x1'])/2<xs[b] and ys[i]<=(o['top']+o['bottom'])/2<ys[j]))]
-        R[i].append({'y':L,'r':j-i,'c':b-a})
+        R[i].append({'y':L,'r':j-i,'c':b-a,'x':a});pris|={(k,l) for k in range(i,j) for l in range(a,b)}
+    # une bordure manque (souvent à un changement de page) : le texte de ces endroits sans case était perdu, titre d'organe compris
+    for a in range(len(xs)-1):
+        i=0
+        while i<len(ys)-1:
+            if (i,a) in pris: i+=1;continue
+            j=i+1
+            while j<len(ys)-1 and (j,a) not in pris: j+=1
+            L=[(l['top'],' '.join(l['text'].split())) for l in mots_de(page.filter(lambda o:o['object_type']=='char' and xs[a]<=(o['x0']+o['x1'])/2<xs[a+1] and ys[i]<=(o['top']+o['bottom'])/2<ys[j]))]
+            if L: R[i].append({'y':L,'r':j-i,'c':1,'x':a})
+            i=j
+    for l in R: l.sort(key=lambda q:q['x'])
     o=[]
     for r in R:
         if len(r)==1 and len(r[0]['y'])>1:

@@ -7627,5 +7627,2803 @@
     "lithiase calcique"
    ]
   ]
+ },
+ "lamotrigine (Lamictal)": {
+  "textes": [
+   "e5f1724ec6dc",
+   "eec5a2b2d55a",
+   "08d9dfaf9123"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "sang",
+    "tres rare",
+    "neutropénies"
+   ],
+   [
+    "sang",
+    "tres rare",
+    "leucopénies"
+   ],
+   [
+    "sang",
+    "tres rare",
+    "anémies"
+   ],
+   [
+    "sang",
+    "tres rare",
+    "thrombopénies"
+   ],
+   [
+    "sang",
+    "tres rare",
+    "pancytopénies"
+   ],
+   [
+    "sang",
+    "tres rare",
+    "anémies aplasiques"
+   ],
+   [
+    "sang",
+    "tres rare",
+    "agranulocytoses"
+   ],
+   [
+    "sang",
+    "tres rare",
+    "lymphohistiocytose hémophagocytaire"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "adénopathie"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "pseudolymphome"
+   ],
+   [
+    "immunite",
+    "tres rare",
+    "syndrome d'hypersensibilité"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "hypogammaglobulinémie"
+   ],
+   [
+    "psychisme",
+    "frequent",
+    "agressivité"
+   ],
+   [
+    "psychisme",
+    "frequent",
+    "irritabilité"
+   ],
+   [
+    "psychisme",
+    "tres rare",
+    "confusion"
+   ],
+   [
+    "psychisme",
+    "tres rare",
+    "hallucinations"
+   ],
+   [
+    "psychisme",
+    "tres rare",
+    "tics (moteurs et/ou vocaux)"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "cauchemars"
+   ],
+   [
+    "nerfs",
+    "tres frequent",
+    "céphalées"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "somnolence"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "sensations vertigineuses"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "tremblements"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "insomnie"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "agitation"
+   ],
+   [
+    "nerfs",
+    "peu frequent",
+    "ataxie"
+   ],
+   [
+    "nerfs",
+    "rare",
+    "nystagmus"
+   ],
+   [
+    "nerfs",
+    "rare",
+    "méningite aseptique"
+   ],
+   [
+    "nerfs",
+    "tres rare",
+    "instabilité"
+   ],
+   [
+    "nerfs",
+    "tres rare",
+    "mouvements anormaux"
+   ],
+   [
+    "nerfs",
+    "tres rare",
+    "aggravation de la maladie de Parkinson"
+   ],
+   [
+    "nerfs",
+    "tres rare",
+    "syndrome extrapyramidal"
+   ],
+   [
+    "nerfs",
+    "tres rare",
+    "choréoathétose"
+   ],
+   [
+    "nerfs",
+    "tres rare",
+    "augmentation de la fréquence des crises d’épilepsie"
+   ],
+   [
+    "yeux",
+    "peu frequent",
+    "diplopie"
+   ],
+   [
+    "yeux",
+    "peu frequent",
+    "vision floue"
+   ],
+   [
+    "yeux",
+    "rare",
+    "conjonctivite"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "diarrhée"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "sécheresse buccale"
+   ],
+   [
+    "foie",
+    "tres rare",
+    "insuffisance hépatique"
+   ],
+   [
+    "foie",
+    "tres rare",
+    "dysfonctionnement hépatique"
+   ],
+   [
+    "foie",
+    "tres rare",
+    "augmentation des valeurs des tests hépatiques"
+   ],
+   [
+    "peau",
+    "tres frequent",
+    "éruptions cutanées"
+   ],
+   [
+    "peau",
+    "peu frequent",
+    "alopécie"
+   ],
+   [
+    "peau",
+    "peu frequent",
+    "réaction de photosensibilité"
+   ],
+   [
+    "peau",
+    "rare",
+    "érythème polymorphe"
+   ],
+   [
+    "peau",
+    "rare",
+    "syndrome de Stevens-Johnson"
+   ],
+   [
+    "peau",
+    "tres rare",
+    "nécrolyse épidermique toxique"
+   ],
+   [
+    "peau",
+    "tres rare",
+    "syndrome d’hypersensibilité médicamenteuse avec éosinophilie et symptômes systémiques"
+   ],
+   [
+    "muscles",
+    "frequent",
+    "arthralgie"
+   ],
+   [
+    "muscles",
+    "tres rare",
+    "réactions type lupus"
+   ],
+   [
+    "muscles",
+    "indeterminee",
+    "diminution de la densité minérale osseuse"
+   ],
+   [
+    "muscles",
+    "indeterminee",
+    "ostéopénie"
+   ],
+   [
+    "muscles",
+    "indeterminee",
+    "ostéoporose"
+   ],
+   [
+    "muscles",
+    "indeterminee",
+    "fractures"
+   ],
+   [
+    "reins",
+    "indeterminee",
+    "néphrite tubulo-interstitielle"
+   ],
+   [
+    "reins",
+    "indeterminee",
+    "néphrite tubulo-interstitielle et uvéite"
+   ],
+   [
+    "general",
+    "frequent",
+    "fatigue"
+   ],
+   [
+    "general",
+    "frequent",
+    "douleur"
+   ],
+   [
+    "general",
+    "frequent",
+    "douleur du dos"
+   ]
+  ]
+ },
+ "cyamémazine (Tercian)": {
+  "textes": [
+   "55e60b77ae39",
+   "df6afb7d62f8"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "sang",
+    "tres rare",
+    "agranulocytose"
+   ],
+   [
+    "sang",
+    "tres rare",
+    "leucopénie"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "éosinophilie"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "thrombocytopénie (incluant le purpura thrombocytopénique)"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "angioedème"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "hypotension orthostatique"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "thromboembolies veineuses"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "embolies pulmonaires"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "thromboses veineuses profondes"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "sédation ou somnolence plus marquée en début de traitement"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "dyskinésies précoces (torticolis spasmodiques, crises oculogyres, trismus...)"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "syndrome extrapyramidal akinétique avec ou sans hypertonie"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "syndrome extrapyramidal hyperkinéto-hypertonique, excito-moteur"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "akathisie"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "dyskinésies tardives"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "syndrome malin des neuroleptiques"
+   ],
+   [
+    "nerfs",
+    "tres rare",
+    "crises convulsives"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "sécheresse de la bouche"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "constipation"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "iléus paralytique"
+   ],
+   [
+    "digestif",
+    "tres rare",
+    "entérocolite nécrosante potentiellement fatale"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "troubles de l’accommodation"
+   ],
+   [
+    "yeux",
+    "tres rare",
+    "dépôts brunâtres dans le segment antérieur de l’œil"
+   ],
+   [
+    "reins",
+    "indeterminee",
+    "rétention urinaire"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "confusion"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "indifférence"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "réactions anxieuses"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "variation de l’état thymique"
+   ],
+   [
+    "hormones",
+    "indeterminee",
+    "hyperprolactinémie"
+   ],
+   [
+    "reproduction",
+    "indeterminee",
+    "aménorrhée"
+   ],
+   [
+    "reproduction",
+    "indeterminee",
+    "galactorrhée"
+   ],
+   [
+    "reproduction",
+    "indeterminee",
+    "impuissance"
+   ],
+   [
+    "reproduction",
+    "indeterminee",
+    "frigidité"
+   ],
+   [
+    "reproduction",
+    "indeterminee",
+    "gynécomastie"
+   ],
+   [
+    "reproduction",
+    "tres rare",
+    "priapisme"
+   ],
+   [
+    "general",
+    "indeterminee",
+    "dysrégulation thermique"
+   ],
+   [
+    "general",
+    "peu frequent",
+    "œdème périphérique"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "prise de poids"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "hyperglycémie"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "diabète"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "altération de la tolérance au glucose"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "hyponatrémie"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "syndrome de sécrétion inappropriée de l’hormone anti-diurétique"
+   ],
+   [
+    "coeur",
+    "rare",
+    "allongement de l’intervalle QT"
+   ],
+   [
+    "coeur",
+    "tres rare",
+    "torsades de pointes"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "tachycardie"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "tachycardie ventriculaire"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "mort subite d'origine cardiaque"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "mort subite inexpliquée"
+   ],
+   [
+    "peau",
+    "tres rare",
+    "réactions cutanées allergiques"
+   ],
+   [
+    "peau",
+    "tres rare",
+    "photosensibilisation"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "urticaire"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "réactions d’hypersensibilité"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "syndrome d’hypersensibilité médicamenteuse avec éosinophilie et symptômes systémiques"
+   ],
+   [
+    "examens",
+    "indeterminee",
+    "positivité des anticorps antinucléaires sans lupus érythémateux clinique"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "ictère cholestatique"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "atteinte hépatique, principalement de type cholestatique, cytolytique ou mixte"
+   ],
+   [
+    "grossesse",
+    "indeterminee",
+    "syndrome de sevrage néonatal"
+   ]
+  ]
+ },
+ "cyamémazine, « angiœdème »": {
+  "textes": [
+   "a8b9f89bdaf4"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "sang",
+    "tres rare",
+    "agranulocytose"
+   ],
+   [
+    "sang",
+    "tres rare",
+    "leucopénie"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "éosinophilie"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "thrombocytopénie (incluant le purpura thrombocytopénique)"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "angiœdème"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "hypotension orthostatique"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "thromboembolies veineuses"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "embolies pulmonaires"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "thromboses veineuses profondes"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "sédation ou somnolence plus marquée en début de traitement"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "dyskinésies précoces (torticolis spasmodiques, crises oculogyres, trismus...)"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "syndrome extrapyramidal akinétique avec ou sans hypertonie"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "syndrome extrapyramidal hyperkinéto-hypertonique, excito-moteur"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "akathisie"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "dyskinésies tardives"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "syndrome malin des neuroleptiques"
+   ],
+   [
+    "nerfs",
+    "tres rare",
+    "crises convulsives"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "sécheresse de la bouche"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "constipation"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "iléus paralytique"
+   ],
+   [
+    "digestif",
+    "tres rare",
+    "entérocolite nécrosante potentiellement fatale"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "troubles de l’accommodation"
+   ],
+   [
+    "yeux",
+    "tres rare",
+    "dépôts brunâtres dans le segment antérieur de l’œil"
+   ],
+   [
+    "reins",
+    "indeterminee",
+    "rétention urinaire"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "confusion"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "indifférence"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "réactions anxieuses"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "variation de l’état thymique"
+   ],
+   [
+    "hormones",
+    "indeterminee",
+    "hyperprolactinémie"
+   ],
+   [
+    "reproduction",
+    "indeterminee",
+    "aménorrhée"
+   ],
+   [
+    "reproduction",
+    "indeterminee",
+    "galactorrhée"
+   ],
+   [
+    "reproduction",
+    "indeterminee",
+    "impuissance"
+   ],
+   [
+    "reproduction",
+    "indeterminee",
+    "frigidité"
+   ],
+   [
+    "reproduction",
+    "indeterminee",
+    "gynécomastie"
+   ],
+   [
+    "reproduction",
+    "tres rare",
+    "priapisme"
+   ],
+   [
+    "general",
+    "indeterminee",
+    "dysrégulation thermique"
+   ],
+   [
+    "general",
+    "peu frequent",
+    "œdème périphérique"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "prise de poids"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "hyperglycémie"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "diabète"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "altération de la tolérance au glucose"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "hyponatrémie"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "syndrome de sécrétion inappropriée de l’hormone anti-diurétique"
+   ],
+   [
+    "coeur",
+    "rare",
+    "allongement de l’intervalle QT"
+   ],
+   [
+    "coeur",
+    "tres rare",
+    "torsades de pointes"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "tachycardie"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "tachycardie ventriculaire"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "mort subite d'origine cardiaque"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "mort subite inexpliquée"
+   ],
+   [
+    "peau",
+    "tres rare",
+    "réactions cutanées allergiques"
+   ],
+   [
+    "peau",
+    "tres rare",
+    "photosensibilisation"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "urticaire"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "réactions d’hypersensibilité"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "syndrome d’hypersensibilité médicamenteuse avec éosinophilie et symptômes systémiques"
+   ],
+   [
+    "examens",
+    "indeterminee",
+    "positivité des anticorps antinucléaires sans lupus érythémateux clinique"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "ictère cholestatique"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "atteinte hépatique, principalement de type cholestatique, cytolytique ou mixte"
+   ],
+   [
+    "grossesse",
+    "indeterminee",
+    "syndrome de sevrage néonatal"
+   ]
+  ]
+ },
+ "prégabaline (Lyrica)": {
+  "textes": [
+   "e578054459bf"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "infections",
+    "frequent",
+    "rhinopharyngite"
+   ],
+   [
+    "sang",
+    "peu frequent",
+    "neutropénie"
+   ],
+   [
+    "immunite",
+    "peu frequent",
+    "hypersensibilité"
+   ],
+   [
+    "immunite",
+    "rare",
+    "œdème de Quincke"
+   ],
+   [
+    "immunite",
+    "rare",
+    "réaction allergique"
+   ],
+   [
+    "metabolisme",
+    "frequent",
+    "augmentation de l’appétit"
+   ],
+   [
+    "metabolisme",
+    "peu frequent",
+    "anorexie"
+   ],
+   [
+    "metabolisme",
+    "peu frequent",
+    "hypoglycémie"
+   ],
+   [
+    "psychisme",
+    "frequent",
+    "humeur euphorique"
+   ],
+   [
+    "psychisme",
+    "frequent",
+    "confusion"
+   ],
+   [
+    "psychisme",
+    "frequent",
+    "irritabilité"
+   ],
+   [
+    "psychisme",
+    "frequent",
+    "désorientation"
+   ],
+   [
+    "psychisme",
+    "frequent",
+    "insomnie"
+   ],
+   [
+    "psychisme",
+    "frequent",
+    "diminution de la libido"
+   ],
+   [
+    "psychisme",
+    "peu frequent",
+    "hallucinations"
+   ],
+   [
+    "psychisme",
+    "peu frequent",
+    "crises de panique"
+   ],
+   [
+    "psychisme",
+    "peu frequent",
+    "nervosité"
+   ],
+   [
+    "psychisme",
+    "peu frequent",
+    "agitation"
+   ],
+   [
+    "psychisme",
+    "peu frequent",
+    "dépression"
+   ],
+   [
+    "psychisme",
+    "peu frequent",
+    "humeur dépressive"
+   ],
+   [
+    "psychisme",
+    "peu frequent",
+    "exaltation"
+   ],
+   [
+    "psychisme",
+    "peu frequent",
+    "agression"
+   ],
+   [
+    "psychisme",
+    "peu frequent",
+    "humeur changeante"
+   ],
+   [
+    "psychisme",
+    "peu frequent",
+    "dépersonnalisation"
+   ],
+   [
+    "psychisme",
+    "peu frequent",
+    "manque du mot"
+   ],
+   [
+    "psychisme",
+    "peu frequent",
+    "rêves anormaux"
+   ],
+   [
+    "psychisme",
+    "peu frequent",
+    "augmentation de la libido"
+   ],
+   [
+    "psychisme",
+    "peu frequent",
+    "anorgasmie"
+   ],
+   [
+    "psychisme",
+    "peu frequent",
+    "apathie"
+   ],
+   [
+    "psychisme",
+    "rare",
+    "désinhibition"
+   ],
+   [
+    "psychisme",
+    "rare",
+    "comportement suicidaire"
+   ],
+   [
+    "psychisme",
+    "rare",
+    "idées suicidaires"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "dépendance au médicament"
+   ],
+   [
+    "nerfs",
+    "tres frequent",
+    "étourdissements"
+   ],
+   [
+    "nerfs",
+    "tres frequent",
+    "somnolence"
+   ],
+   [
+    "nerfs",
+    "tres frequent",
+    "céphalées"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "ataxie"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "troubles de la coordination"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "tremblements"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "dysarthrie"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "amnésie"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "troubles de la mémoire"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "troubles de l'attention"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "paresthésies"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "hypoesthésie"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "sédation"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "troubles de l’équilibre"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "léthargie"
+   ],
+   [
+    "nerfs",
+    "peu frequent",
+    "syncope"
+   ],
+   [
+    "nerfs",
+    "peu frequent",
+    "stupeur"
+   ],
+   [
+    "nerfs",
+    "peu frequent",
+    "myoclonie"
+   ],
+   [
+    "nerfs",
+    "peu frequent",
+    "perte de connaissance"
+   ],
+   [
+    "nerfs",
+    "peu frequent",
+    "hyperactivité psychomotrice"
+   ],
+   [
+    "nerfs",
+    "peu frequent",
+    "dyskinésie"
+   ],
+   [
+    "nerfs",
+    "peu frequent",
+    "vertiges de position"
+   ],
+   [
+    "nerfs",
+    "peu frequent",
+    "tremblement intentionnel"
+   ],
+   [
+    "nerfs",
+    "peu frequent",
+    "nystagmus"
+   ],
+   [
+    "nerfs",
+    "peu frequent",
+    "trouble cognitif"
+   ],
+   [
+    "nerfs",
+    "peu frequent",
+    "altération de la fonction mentale"
+   ],
+   [
+    "nerfs",
+    "peu frequent",
+    "trouble du langage"
+   ],
+   [
+    "nerfs",
+    "peu frequent",
+    "hyporéflexie"
+   ],
+   [
+    "nerfs",
+    "peu frequent",
+    "hyperesthésie"
+   ],
+   [
+    "nerfs",
+    "peu frequent",
+    "sensation de brûlure"
+   ],
+   [
+    "nerfs",
+    "peu frequent",
+    "agueusie"
+   ],
+   [
+    "nerfs",
+    "peu frequent",
+    "malaise"
+   ],
+   [
+    "nerfs",
+    "rare",
+    "convulsions"
+   ],
+   [
+    "nerfs",
+    "rare",
+    "parosmie"
+   ],
+   [
+    "nerfs",
+    "rare",
+    "hypokinésie"
+   ],
+   [
+    "nerfs",
+    "rare",
+    "dysgraphie"
+   ],
+   [
+    "nerfs",
+    "rare",
+    "syndrome parkinsonien"
+   ],
+   [
+    "yeux",
+    "frequent",
+    "vision trouble"
+   ],
+   [
+    "yeux",
+    "frequent",
+    "diplopie"
+   ],
+   [
+    "yeux",
+    "peu frequent",
+    "perte de la vision périphérique"
+   ],
+   [
+    "yeux",
+    "peu frequent",
+    "troubles visuels"
+   ],
+   [
+    "yeux",
+    "peu frequent",
+    "gonflement des yeux"
+   ],
+   [
+    "yeux",
+    "peu frequent",
+    "anomalies du champ visuel"
+   ],
+   [
+    "yeux",
+    "peu frequent",
+    "diminution de l’acuité visuelle"
+   ],
+   [
+    "yeux",
+    "peu frequent",
+    "douleur oculaire"
+   ],
+   [
+    "yeux",
+    "peu frequent",
+    "fatigue visuelle"
+   ],
+   [
+    "yeux",
+    "peu frequent",
+    "photopsie"
+   ],
+   [
+    "yeux",
+    "peu frequent",
+    "sécheresse oculaire"
+   ],
+   [
+    "yeux",
+    "peu frequent",
+    "larmoiement"
+   ],
+   [
+    "yeux",
+    "peu frequent",
+    "irritation des yeux"
+   ],
+   [
+    "yeux",
+    "rare",
+    "perte de la vue"
+   ],
+   [
+    "yeux",
+    "rare",
+    "kératite"
+   ],
+   [
+    "yeux",
+    "rare",
+    "oscillopsie"
+   ],
+   [
+    "yeux",
+    "rare",
+    "altération de la vision stéréoscopique"
+   ],
+   [
+    "yeux",
+    "rare",
+    "mydriase"
+   ],
+   [
+    "yeux",
+    "rare",
+    "strabisme"
+   ],
+   [
+    "yeux",
+    "rare",
+    "halo visuel"
+   ],
+   [
+    "oreilles",
+    "frequent",
+    "vertiges"
+   ],
+   [
+    "oreilles",
+    "peu frequent",
+    "hyperacousie"
+   ],
+   [
+    "coeur",
+    "peu frequent",
+    "tachycardie"
+   ],
+   [
+    "coeur",
+    "peu frequent",
+    "bloc auriculo-ventriculaire du premier degré"
+   ],
+   [
+    "coeur",
+    "peu frequent",
+    "bradycardie sinusale"
+   ],
+   [
+    "coeur",
+    "peu frequent",
+    "insuffisance cardiaque congestive"
+   ],
+   [
+    "coeur",
+    "rare",
+    "allongement de l’intervalle QT"
+   ],
+   [
+    "coeur",
+    "rare",
+    "tachycardie sinusale"
+   ],
+   [
+    "coeur",
+    "rare",
+    "arythmie sinusale"
+   ],
+   [
+    "vaisseaux",
+    "peu frequent",
+    "hypotension"
+   ],
+   [
+    "vaisseaux",
+    "peu frequent",
+    "hypertension"
+   ],
+   [
+    "vaisseaux",
+    "peu frequent",
+    "bouffées de chaleur"
+   ],
+   [
+    "vaisseaux",
+    "peu frequent",
+    "bouffées vasomotrices"
+   ],
+   [
+    "vaisseaux",
+    "peu frequent",
+    "sensation de froid aux extrémités"
+   ],
+   [
+    "poumons",
+    "peu frequent",
+    "dyspnée"
+   ],
+   [
+    "poumons",
+    "peu frequent",
+    "épistaxis"
+   ],
+   [
+    "poumons",
+    "peu frequent",
+    "toux"
+   ],
+   [
+    "poumons",
+    "peu frequent",
+    "congestion nasale"
+   ],
+   [
+    "poumons",
+    "peu frequent",
+    "rhinite"
+   ],
+   [
+    "poumons",
+    "peu frequent",
+    "ronflement"
+   ],
+   [
+    "poumons",
+    "peu frequent",
+    "sécheresse nasale"
+   ],
+   [
+    "poumons",
+    "rare",
+    "œdème pulmonaire"
+   ],
+   [
+    "poumons",
+    "rare",
+    "sensation de constriction du pharynx"
+   ],
+   [
+    "poumons",
+    "indeterminee",
+    "dépression respiratoire"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "constipation"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "diarrhée"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "flatulences"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "distension abdominale"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "bouche sèche"
+   ],
+   [
+    "digestif",
+    "peu frequent",
+    "reflux gastro-œsophagien"
+   ],
+   [
+    "digestif",
+    "peu frequent",
+    "sialorrhée"
+   ],
+   [
+    "digestif",
+    "peu frequent",
+    "hypoesthésie orale"
+   ],
+   [
+    "digestif",
+    "rare",
+    "ascite"
+   ],
+   [
+    "digestif",
+    "rare",
+    "pancréatite"
+   ],
+   [
+    "digestif",
+    "rare",
+    "gonflement de la langue"
+   ],
+   [
+    "digestif",
+    "rare",
+    "dysphagie"
+   ],
+   [
+    "foie",
+    "peu frequent",
+    "augmentation des enzymes hépatiques"
+   ],
+   [
+    "foie",
+    "rare",
+    "ictère"
+   ],
+   [
+    "foie",
+    "tres rare",
+    "insuffisance hépatique"
+   ],
+   [
+    "foie",
+    "tres rare",
+    "hépatite"
+   ],
+   [
+    "peau",
+    "peu frequent",
+    "éruption papuleuse"
+   ],
+   [
+    "peau",
+    "peu frequent",
+    "urticaire"
+   ],
+   [
+    "peau",
+    "peu frequent",
+    "hyperhidrose"
+   ],
+   [
+    "peau",
+    "peu frequent",
+    "prurit"
+   ],
+   [
+    "peau",
+    "rare",
+    "nécrolyse épidermique toxique"
+   ],
+   [
+    "peau",
+    "rare",
+    "syndrome de Stevens-Johnson"
+   ],
+   [
+    "peau",
+    "rare",
+    "sueurs froides"
+   ],
+   [
+    "muscles",
+    "frequent",
+    "crampes musculaires"
+   ],
+   [
+    "muscles",
+    "frequent",
+    "arthralgie"
+   ],
+   [
+    "muscles",
+    "frequent",
+    "dorsalgie"
+   ],
+   [
+    "muscles",
+    "frequent",
+    "douleur des membres"
+   ],
+   [
+    "muscles",
+    "frequent",
+    "spasmes cervicaux"
+   ],
+   [
+    "muscles",
+    "peu frequent",
+    "gonflements articulaires"
+   ],
+   [
+    "muscles",
+    "peu frequent",
+    "myalgie"
+   ],
+   [
+    "muscles",
+    "peu frequent",
+    "contractions musculaires"
+   ],
+   [
+    "muscles",
+    "peu frequent",
+    "douleurs cervicales"
+   ],
+   [
+    "muscles",
+    "peu frequent",
+    "rigidité musculaire"
+   ],
+   [
+    "muscles",
+    "rare",
+    "rhabdomyolyse"
+   ],
+   [
+    "reins",
+    "peu frequent",
+    "incontinence urinaire"
+   ],
+   [
+    "reins",
+    "peu frequent",
+    "dysurie"
+   ],
+   [
+    "reins",
+    "rare",
+    "insuffisance rénale"
+   ],
+   [
+    "reins",
+    "rare",
+    "oligurie"
+   ],
+   [
+    "reins",
+    "rare",
+    "rétention urinaire"
+   ],
+   [
+    "reproduction",
+    "frequent",
+    "troubles de l’érection"
+   ],
+   [
+    "reproduction",
+    "peu frequent",
+    "dysfonction sexuelle"
+   ],
+   [
+    "reproduction",
+    "peu frequent",
+    "retard de l’éjaculation"
+   ],
+   [
+    "reproduction",
+    "peu frequent",
+    "dysménorrhée"
+   ],
+   [
+    "reproduction",
+    "peu frequent",
+    "douleur mammaire"
+   ],
+   [
+    "reproduction",
+    "rare",
+    "aménorrhée"
+   ],
+   [
+    "reproduction",
+    "rare",
+    "écoulement mammaire"
+   ],
+   [
+    "reproduction",
+    "rare",
+    "hypertrophie mammaire"
+   ],
+   [
+    "reproduction",
+    "rare",
+    "gynécomastie"
+   ],
+   [
+    "general",
+    "frequent",
+    "œdème périphérique"
+   ],
+   [
+    "general",
+    "frequent",
+    "œdème"
+   ],
+   [
+    "general",
+    "frequent",
+    "troubles de la marche"
+   ],
+   [
+    "general",
+    "frequent",
+    "chutes"
+   ],
+   [
+    "general",
+    "frequent",
+    "sensation d'ébriété"
+   ],
+   [
+    "general",
+    "frequent",
+    "sensations anormales"
+   ],
+   [
+    "general",
+    "frequent",
+    "fatigue"
+   ],
+   [
+    "general",
+    "peu frequent",
+    "œdème généralisé"
+   ],
+   [
+    "general",
+    "peu frequent",
+    "œdème de la face"
+   ],
+   [
+    "general",
+    "peu frequent",
+    "oppression thoracique"
+   ],
+   [
+    "general",
+    "peu frequent",
+    "douleur"
+   ],
+   [
+    "general",
+    "peu frequent",
+    "fièvre"
+   ],
+   [
+    "general",
+    "peu frequent",
+    "soif"
+   ],
+   [
+    "general",
+    "peu frequent",
+    "frissons"
+   ],
+   [
+    "general",
+    "peu frequent",
+    "asthénie"
+   ],
+   [
+    "examens",
+    "frequent",
+    "prise de poids"
+   ],
+   [
+    "examens",
+    "peu frequent",
+    "augmentation de la créatine phosphokinase sanguine"
+   ],
+   [
+    "examens",
+    "peu frequent",
+    "augmentation de la glycémie"
+   ],
+   [
+    "examens",
+    "peu frequent",
+    "diminution de la numération des plaquettes"
+   ],
+   [
+    "examens",
+    "peu frequent",
+    "augmentation de la créatininémie"
+   ],
+   [
+    "examens",
+    "peu frequent",
+    "diminution de la kaliémie"
+   ],
+   [
+    "examens",
+    "peu frequent",
+    "perte de poids"
+   ],
+   [
+    "examens",
+    "rare",
+    "diminution de la numération des globules blancs"
+   ]
+  ]
+ },
+ "prégabaline (Lyrica, solution buvable)": {
+  "textes": [
+   "9e801c240d91"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "infections",
+    "frequent",
+    "rhinopharyngite"
+   ],
+   [
+    "sang",
+    "peu frequent",
+    "neutropénie"
+   ],
+   [
+    "immunite",
+    "peu frequent",
+    "hypersensibilité"
+   ],
+   [
+    "immunite",
+    "rare",
+    "œdème de Quincke"
+   ],
+   [
+    "immunite",
+    "rare",
+    "réaction allergique"
+   ],
+   [
+    "metabolisme",
+    "frequent",
+    "augmentation de l’appétit"
+   ],
+   [
+    "metabolisme",
+    "peu frequent",
+    "anorexie"
+   ],
+   [
+    "metabolisme",
+    "peu frequent",
+    "hypoglycémie"
+   ],
+   [
+    "psychisme",
+    "frequent",
+    "humeur euphorique"
+   ],
+   [
+    "psychisme",
+    "frequent",
+    "confusion"
+   ],
+   [
+    "psychisme",
+    "frequent",
+    "irritabilité"
+   ],
+   [
+    "psychisme",
+    "frequent",
+    "désorientation"
+   ],
+   [
+    "psychisme",
+    "frequent",
+    "insomnie"
+   ],
+   [
+    "psychisme",
+    "frequent",
+    "diminution de la libido"
+   ],
+   [
+    "psychisme",
+    "peu frequent",
+    "hallucinations"
+   ],
+   [
+    "psychisme",
+    "peu frequent",
+    "crises de panique"
+   ],
+   [
+    "psychisme",
+    "peu frequent",
+    "nervosité"
+   ],
+   [
+    "psychisme",
+    "peu frequent",
+    "agitation"
+   ],
+   [
+    "psychisme",
+    "peu frequent",
+    "dépression"
+   ],
+   [
+    "psychisme",
+    "peu frequent",
+    "humeur dépressive"
+   ],
+   [
+    "psychisme",
+    "peu frequent",
+    "exaltation"
+   ],
+   [
+    "psychisme",
+    "peu frequent",
+    "agression"
+   ],
+   [
+    "psychisme",
+    "peu frequent",
+    "humeur changeante"
+   ],
+   [
+    "psychisme",
+    "peu frequent",
+    "dépersonnalisation"
+   ],
+   [
+    "psychisme",
+    "peu frequent",
+    "manque du mot"
+   ],
+   [
+    "psychisme",
+    "peu frequent",
+    "rêves anormaux"
+   ],
+   [
+    "psychisme",
+    "peu frequent",
+    "augmentation de la libido"
+   ],
+   [
+    "psychisme",
+    "peu frequent",
+    "anorgasmie"
+   ],
+   [
+    "psychisme",
+    "peu frequent",
+    "apathie"
+   ],
+   [
+    "psychisme",
+    "rare",
+    "désinhibition"
+   ],
+   [
+    "psychisme",
+    "rare",
+    "comportement suicidaire"
+   ],
+   [
+    "psychisme",
+    "rare",
+    "idées suicidaires"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "dépendance au médicament"
+   ],
+   [
+    "nerfs",
+    "tres frequent",
+    "étourdissements"
+   ],
+   [
+    "nerfs",
+    "tres frequent",
+    "somnolence"
+   ],
+   [
+    "nerfs",
+    "tres frequent",
+    "céphalées"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "ataxie"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "troubles de la coordination"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "tremblements"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "dysarthrie"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "amnésie"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "troubles de la mémoire"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "troubles de l'attention"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "paresthésies"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "hypoesthésie"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "sédation"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "troubles de l’équilibre"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "léthargie"
+   ],
+   [
+    "nerfs",
+    "peu frequent",
+    "syncope"
+   ],
+   [
+    "nerfs",
+    "peu frequent",
+    "stupeur"
+   ],
+   [
+    "nerfs",
+    "peu frequent",
+    "myoclonie"
+   ],
+   [
+    "nerfs",
+    "peu frequent",
+    "perte de connaissance"
+   ],
+   [
+    "nerfs",
+    "peu frequent",
+    "hyperactivité psychomotrice"
+   ],
+   [
+    "nerfs",
+    "peu frequent",
+    "dyskinésie"
+   ],
+   [
+    "nerfs",
+    "peu frequent",
+    "vertiges de position"
+   ],
+   [
+    "nerfs",
+    "peu frequent",
+    "tremblement intentionnel"
+   ],
+   [
+    "nerfs",
+    "peu frequent",
+    "nystagmus"
+   ],
+   [
+    "nerfs",
+    "peu frequent",
+    "trouble cognitif"
+   ],
+   [
+    "nerfs",
+    "peu frequent",
+    "altération de la fonction mentale"
+   ],
+   [
+    "nerfs",
+    "peu frequent",
+    "trouble du langage"
+   ],
+   [
+    "nerfs",
+    "peu frequent",
+    "hyporéflexie"
+   ],
+   [
+    "nerfs",
+    "peu frequent",
+    "hyperesthésie"
+   ],
+   [
+    "nerfs",
+    "peu frequent",
+    "sensation de brûlure"
+   ],
+   [
+    "nerfs",
+    "peu frequent",
+    "agueusie"
+   ],
+   [
+    "nerfs",
+    "peu frequent",
+    "malaise"
+   ],
+   [
+    "nerfs",
+    "rare",
+    "convulsions"
+   ],
+   [
+    "nerfs",
+    "rare",
+    "parosmie"
+   ],
+   [
+    "nerfs",
+    "rare",
+    "hypokinésie"
+   ],
+   [
+    "nerfs",
+    "rare",
+    "dysgraphie"
+   ],
+   [
+    "nerfs",
+    "rare",
+    "syndrome parkinsonien"
+   ],
+   [
+    "yeux",
+    "frequent",
+    "vision trouble"
+   ],
+   [
+    "yeux",
+    "frequent",
+    "diplopie"
+   ],
+   [
+    "yeux",
+    "peu frequent",
+    "perte de la vision périphérique"
+   ],
+   [
+    "yeux",
+    "peu frequent",
+    "troubles visuels"
+   ],
+   [
+    "yeux",
+    "peu frequent",
+    "gonflement des yeux"
+   ],
+   [
+    "yeux",
+    "peu frequent",
+    "anomalies du champ visuel"
+   ],
+   [
+    "yeux",
+    "peu frequent",
+    "diminution de l’acuité visuelle"
+   ],
+   [
+    "yeux",
+    "peu frequent",
+    "douleur oculaire"
+   ],
+   [
+    "yeux",
+    "peu frequent",
+    "fatigue visuelle"
+   ],
+   [
+    "yeux",
+    "peu frequent",
+    "photopsie"
+   ],
+   [
+    "yeux",
+    "peu frequent",
+    "sécheresse oculaire"
+   ],
+   [
+    "yeux",
+    "peu frequent",
+    "larmoiement"
+   ],
+   [
+    "yeux",
+    "peu frequent",
+    "irritation des yeux"
+   ],
+   [
+    "yeux",
+    "rare",
+    "perte de la vue"
+   ],
+   [
+    "yeux",
+    "rare",
+    "kératite"
+   ],
+   [
+    "yeux",
+    "rare",
+    "oscillopsie"
+   ],
+   [
+    "yeux",
+    "rare",
+    "altération de la vision stéréoscopique"
+   ],
+   [
+    "yeux",
+    "rare",
+    "mydriase"
+   ],
+   [
+    "yeux",
+    "rare",
+    "strabisme"
+   ],
+   [
+    "yeux",
+    "rare",
+    "halo visuel"
+   ],
+   [
+    "oreilles",
+    "frequent",
+    "vertiges"
+   ],
+   [
+    "oreilles",
+    "peu frequent",
+    "hyperacousie"
+   ],
+   [
+    "coeur",
+    "peu frequent",
+    "tachycardie"
+   ],
+   [
+    "coeur",
+    "peu frequent",
+    "bloc auriculo-ventriculaire du premier degré"
+   ],
+   [
+    "coeur",
+    "peu frequent",
+    "bradycardie sinusale"
+   ],
+   [
+    "coeur",
+    "peu frequent",
+    "insuffisance cardiaque congestive"
+   ],
+   [
+    "coeur",
+    "rare",
+    "allongement de l’intervalle QT"
+   ],
+   [
+    "coeur",
+    "rare",
+    "tachycardie sinusale"
+   ],
+   [
+    "coeur",
+    "rare",
+    "arythmie sinusale"
+   ],
+   [
+    "vaisseaux",
+    "peu frequent",
+    "hypotension"
+   ],
+   [
+    "vaisseaux",
+    "peu frequent",
+    "hypertension"
+   ],
+   [
+    "vaisseaux",
+    "peu frequent",
+    "bouffées de chaleur"
+   ],
+   [
+    "vaisseaux",
+    "peu frequent",
+    "bouffées vasomotrices"
+   ],
+   [
+    "vaisseaux",
+    "peu frequent",
+    "sensation de froid aux extrémités"
+   ],
+   [
+    "poumons",
+    "peu frequent",
+    "dyspnée"
+   ],
+   [
+    "poumons",
+    "peu frequent",
+    "épistaxis"
+   ],
+   [
+    "poumons",
+    "peu frequent",
+    "toux"
+   ],
+   [
+    "poumons",
+    "peu frequent",
+    "congestion nasale"
+   ],
+   [
+    "poumons",
+    "peu frequent",
+    "rhinite"
+   ],
+   [
+    "poumons",
+    "peu frequent",
+    "ronflements"
+   ],
+   [
+    "poumons",
+    "peu frequent",
+    "sécheresse nasale"
+   ],
+   [
+    "poumons",
+    "rare",
+    "œdème pulmonaire"
+   ],
+   [
+    "poumons",
+    "rare",
+    "sensation de constriction du pharynx"
+   ],
+   [
+    "poumons",
+    "indeterminee",
+    "dépression respiratoire"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "constipation"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "diarrhée"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "flatulences"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "distension abdominale"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "bouche sèche"
+   ],
+   [
+    "digestif",
+    "peu frequent",
+    "reflux gastro-œsophagien"
+   ],
+   [
+    "digestif",
+    "peu frequent",
+    "sialorrhée"
+   ],
+   [
+    "digestif",
+    "peu frequent",
+    "hypoesthésie orale"
+   ],
+   [
+    "digestif",
+    "rare",
+    "ascite"
+   ],
+   [
+    "digestif",
+    "rare",
+    "pancréatite"
+   ],
+   [
+    "digestif",
+    "rare",
+    "gonflement de la langue"
+   ],
+   [
+    "digestif",
+    "rare",
+    "dysphagie"
+   ],
+   [
+    "foie",
+    "peu frequent",
+    "augmentation des enzymes hépatiques"
+   ],
+   [
+    "foie",
+    "rare",
+    "ictère"
+   ],
+   [
+    "foie",
+    "tres rare",
+    "insuffisance hépatique"
+   ],
+   [
+    "foie",
+    "tres rare",
+    "hépatite"
+   ],
+   [
+    "peau",
+    "peu frequent",
+    "éruption papuleuse"
+   ],
+   [
+    "peau",
+    "peu frequent",
+    "urticaire"
+   ],
+   [
+    "peau",
+    "peu frequent",
+    "hyperhidrose"
+   ],
+   [
+    "peau",
+    "peu frequent",
+    "prurit"
+   ],
+   [
+    "peau",
+    "rare",
+    "nécrolyse épidermique toxique"
+   ],
+   [
+    "peau",
+    "rare",
+    "syndrome de Stevens-Johnson"
+   ],
+   [
+    "peau",
+    "rare",
+    "sueurs froides"
+   ],
+   [
+    "muscles",
+    "frequent",
+    "crampes musculaires"
+   ],
+   [
+    "muscles",
+    "frequent",
+    "arthralgie"
+   ],
+   [
+    "muscles",
+    "frequent",
+    "dorsalgie"
+   ],
+   [
+    "muscles",
+    "frequent",
+    "douleur des membres"
+   ],
+   [
+    "muscles",
+    "frequent",
+    "spasmes cervicaux"
+   ],
+   [
+    "muscles",
+    "peu frequent",
+    "gonflements articulaires"
+   ],
+   [
+    "muscles",
+    "peu frequent",
+    "myalgie"
+   ],
+   [
+    "muscles",
+    "peu frequent",
+    "contractions musculaires"
+   ],
+   [
+    "muscles",
+    "peu frequent",
+    "douleurs cervicales"
+   ],
+   [
+    "muscles",
+    "peu frequent",
+    "rigidité musculaire"
+   ],
+   [
+    "muscles",
+    "rare",
+    "rhabdomyolyse"
+   ],
+   [
+    "reins",
+    "peu frequent",
+    "incontinence urinaire"
+   ],
+   [
+    "reins",
+    "peu frequent",
+    "dysurie"
+   ],
+   [
+    "reins",
+    "rare",
+    "insuffisance rénale"
+   ],
+   [
+    "reins",
+    "rare",
+    "oligurie"
+   ],
+   [
+    "reins",
+    "rare",
+    "rétention urinaire"
+   ],
+   [
+    "reproduction",
+    "frequent",
+    "troubles de l’érection"
+   ],
+   [
+    "reproduction",
+    "peu frequent",
+    "dysfonction sexuelle"
+   ],
+   [
+    "reproduction",
+    "peu frequent",
+    "retard de l’éjaculation"
+   ],
+   [
+    "reproduction",
+    "peu frequent",
+    "dysménorrhée"
+   ],
+   [
+    "reproduction",
+    "peu frequent",
+    "douleur mammaire"
+   ],
+   [
+    "reproduction",
+    "rare",
+    "aménorrhée"
+   ],
+   [
+    "reproduction",
+    "rare",
+    "écoulement mammaire"
+   ],
+   [
+    "reproduction",
+    "rare",
+    "hypertrophie mammaire"
+   ],
+   [
+    "reproduction",
+    "rare",
+    "gynécomastie"
+   ],
+   [
+    "general",
+    "frequent",
+    "œdème périphérique"
+   ],
+   [
+    "general",
+    "frequent",
+    "œdème"
+   ],
+   [
+    "general",
+    "frequent",
+    "troubles de la marche"
+   ],
+   [
+    "general",
+    "frequent",
+    "chutes"
+   ],
+   [
+    "general",
+    "frequent",
+    "sensation d'ébriété"
+   ],
+   [
+    "general",
+    "frequent",
+    "sensations anormales"
+   ],
+   [
+    "general",
+    "frequent",
+    "fatigue"
+   ],
+   [
+    "general",
+    "peu frequent",
+    "œdème généralisé"
+   ],
+   [
+    "general",
+    "peu frequent",
+    "œdème de la face"
+   ],
+   [
+    "general",
+    "peu frequent",
+    "oppression thoracique"
+   ],
+   [
+    "general",
+    "peu frequent",
+    "douleur"
+   ],
+   [
+    "general",
+    "peu frequent",
+    "fièvre"
+   ],
+   [
+    "general",
+    "peu frequent",
+    "soif"
+   ],
+   [
+    "general",
+    "peu frequent",
+    "frissons"
+   ],
+   [
+    "general",
+    "peu frequent",
+    "asthénie"
+   ],
+   [
+    "examens",
+    "frequent",
+    "prise de poids"
+   ],
+   [
+    "examens",
+    "peu frequent",
+    "augmentation de la créatine phosphokinase sanguine"
+   ],
+   [
+    "examens",
+    "peu frequent",
+    "augmentation de la glycémie"
+   ],
+   [
+    "examens",
+    "peu frequent",
+    "diminution de la numération des plaquettes"
+   ],
+   [
+    "examens",
+    "peu frequent",
+    "augmentation de la créatininémie"
+   ],
+   [
+    "examens",
+    "peu frequent",
+    "diminution de la kaliémie"
+   ],
+   [
+    "examens",
+    "peu frequent",
+    "perte de poids"
+   ],
+   [
+    "examens",
+    "rare",
+    "diminution de la numération des globules blancs"
+   ]
+  ]
  }
 }

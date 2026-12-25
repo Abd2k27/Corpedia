@@ -29,9 +29,25 @@ def blocs(cis,r):
     f=index()[cis][2];n=numero(cis)
     if n is None: raise ValueError('RCP non rattaché')
     return du_rcp(f,n,r)
+def douteux(o):
+    """il ne reste que les apostrophes d'une police mal lue, ou une rangée d'un tableau n'a pas toutes ses cases"""
+    for g,t in o:
+        if g=='l':
+            if '’ ’ ’' in t: return True
+            continue
+        large=max((sum(q['c'] for q in w) for w in t),default=0);suite=[]
+        for w in t:
+            if sum(q['c'] for q in w)+sum(c for _,c in suite)<large: return True
+            suite=[(r-1,c) for r,c in suite if r>1]+[(q['r']-1,q['c']) for q in w if q['r']>1]
+    return False
 def du_rcp(f,n,r):
     c=T.D/'blocs'/f'{f.parent.name}-{f.stem}-{n}-{r}-v{VERSION}.json'
-    if c.exists(): return [tuple(x) for x in json.load(open(c))]
+    if c.exists():
+        o=[tuple(x) for x in json.load(open(c))]
+        if not douteux(o): return o
+        # lu par une ancienne version de pdf.py, avec du texte perdu : on relit, une seule fois
+        c=c.with_name(c.name.replace(f'-v{VERSION}.',f'-v{VERSION}b.'))
+        if c.exists(): return [tuple(x) for x in json.load(open(c))]
     o=pdf.rubrique(f,n,*RUBRIQUES[r]);c.parent.mkdir(parents=True,exist_ok=True)
     q=c.with_suffix(f'.{os.getpid()}.tmp');json.dump(o,open(q,'w'),ensure_ascii=False);q.rename(c);return o
 def excipients(cis):
