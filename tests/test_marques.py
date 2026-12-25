@@ -231,6 +231,21 @@ class Marques(unittest.TestCase):
         phrase = [("l", "Les effets les plus fréquents sont les nausées. Rare Cas isolé")]
         self.assertEqual(extraire.etages(phrase), phrase)
 
+    def test_sous_titres(self):
+        """« Manifestations cutanées : » change d'organe ; « USAGE LOCAL » ferme l'organe d'avant ; aucun des deux n'est un effet"""
+        import extraire
+        k = extraire.M()
+        for l in ("Troubles digestifs :", "Nausées", "Manifestations cutanées :", "Prurit", "Affections oculaires", "Cataracte", "USAGE LOCAL", "calcifications locales"): k.ligne(l)
+        self.assertEqual([(e["organe"], e["effet"]) for e in k.e], [("digestif", "Nausées"), ("peau", "Prurit"), ("yeux", "Cataracte")])
+        self.assertIsNone(extraire.sous_titre("Réaction anaphylactique"))
+        self.assertIsNone(extraire.sous_titre("Troubles du sommeil :"))
+
+    def test_puce_o_avant_une_frequence(self):
+        import extraire
+        k = extraire.M()
+        for l in ("Affections psychiatriques", "o fréquemment : euphorie, insomnie", "o rarement : convulsions"): k.ligne(l)
+        self.assertEqual([(e["effet"], e["frequence"]) for e in k.e], [("euphorie", "frequent"), ("insomnie", "frequent"), ("convulsions", "rare")])
+
     def test_dose_dans_le_nom(self):
         """le document de la bonne dose, pas celui de la dose voisine"""
         import ema

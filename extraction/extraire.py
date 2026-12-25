@@ -205,6 +205,20 @@ def paires(fl,el,s):
         if m and not re.search('estim|determin|donnee',norm(m[1])):
             for e in s.e[d:]: e['effet']+=f' ({m[1].strip()})'
 RENVOI=re.compile(r"\W*(?:[a-z\d] )?(?:voir (?:egalement |aussi )?(?:la |les )?rubriques?|abreviations?\b|base(?:e?s)? sur|pour l.{3,40} voir ci|classes? de systemes?(?: d'organes?)?\W*$|frequence et effets? ind|frequence\W*$|termes? prefer\w*\W*$)")
+SOUS=[(r"cutanee?s?|de la peau",'peau'),(r"renales?",'reins'),(r"hepatiques?",'foie'),(r"hematologiques?|sanguine?s?(?: et (?:du systeme )?lymphatiques?)?",'sang'),
+ (r"(?:de l'|du )?(?:appareil locomoteur|muscles? squelettiques?)|musculaires?|musculo-?squelettiques?",'muscles'),(r"allergiques?|immuno-?allergiques?|immunologiques?|d'hypersensibilite|de sensibilisation|du systeme immunitaire",'immunite'),
+ (r"digesti(?:f|ve)s?|gastro-?intestinale?s?",'digestif'),(r"oculaires?|de l'oeil|de la vision",'yeux'),(r"cardio-?vasculaires?|cardiaques?",'coeur'),(r"neurologiques?",'nerfs'),(r"psych(?:iatr)?iques?",'psychisme'),
+ (r"thyroidiennes?|endocriniennes?",'hormones'),(r"metaboliques?",'metabolisme'),(r"sexuel(?:le)?s?",'reproduction'),(r"respiratoires?",'poumons')]
+FERME=re.compile(r"usages? (?:locale?|systemique)|administration locale|effets (?:systemiques|neurovegetatifs)|autres effets (?:systemiques.*|secondaires|indesirables?)|troubles sensoriels|manifestations genito-urinaires|liee?s? (?:au|a la|a l'|aux) ?[a-z' -]{3,40}|effets indesirables lies (?:au|a la|a l'|aux) ?[a-z' -]{3,40}")
+def sous_titre(l):
+    """« Manifestations cutanées : », « USAGE LOCAL » : (organe, vrai) ; un sous-titre sans organe ferme le précédent, on ne range plus la suite dedans"""
+    y=l.strip(' ·-•–\t*');n=re.sub(r'[\s*]+$','',norm(y));deux=n.endswith(':');n=n.rstrip(' :*')
+    if len(n)>75 or not(deux or y.isupper()): return None
+    if m:=re.fullmatch(r"(?:troubles?|manifestations?|atteintes?|effets?(?: indesirables)?|reactions?|affections?|muscles? squelettiques?)(?: (.+))?",n):
+        q=m[1] or n
+        for r,o in SOUS:
+            if re.fullmatch(r,q): return o,True
+    return (None,True) if FERME.fullmatch(n) else None
 class M:
     def __init__(s): s.o=None;s.f=None;s.hors=False;s.desc=False;s.fin=False;s.titres=[];s.e=[];s.cote=[];s.fg=None;s.ent=None;s.large=False;s.suite=None;s.plusieurs=True;s.extra=0;s.muet=False;s.tab=0;s.pdf=False
     def effets(s,t,f=None):
@@ -241,7 +255,7 @@ class M:
     def ligne(s,l):
         if s.fin: return
         s.suite=None
-        l=re.sub(r'^o\s+(?=[A-ZÉŒ])','',l.strip()); n=norm(l)
+        l=re.sub(r'^o\s+(?=[^\W\d])','',l.strip()); n=norm(l) # « o » est une puce : aucun mot français ne s'écrit ainsi
         if not re.search('[a-z]{3}',n): return
         if STOP.search(n) and len(n)<90: s.fin=True;return
         if re.match(r'>?\s*4\.8',n): s.titres.append(l);return
@@ -259,6 +273,8 @@ class M:
             if not n.startswith('donnees'): s.o=s.f=None
             return
         if s.hors: s.cote.append((None,l)); return
+        if not s.tab and (m:=sous_titre(l)): s.titres.append(l);s.o=m[0];s.f=s.fg;return
+        if re.match(r"[·\-\s]*etat depressif a l'arret du traitement",n): s.f=s.fg # corticoïdes : ce tiret vient après « rarement : … », sans fréquence à lui
         f=freq(l)
         if not f and s.o and (m:=COLLE.match(l)) and not VERBE.search(norm(l)): f=freq(m[1])[0],l[m.end():]
         if f:
