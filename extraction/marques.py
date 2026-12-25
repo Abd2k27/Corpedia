@@ -10,6 +10,8 @@ from excipedia.parsing import extraire_61 # après extraire.py, qui indique où 
 LU=json.load(open(X.S/'lectures.json'));S=X.S.parent/'site/marques'
 # Un peu moins strict que lot.py, qui choisit le meilleur document parmi plusieurs : ici il n'y en a qu'un. Ce qui n'a pas de fréquence sûre reste affiché à part, en toutes lettres.
 # Une liste courte est acceptée si pas un mot du document ne manque : tout ce qui n'est pas rangé est montré tel quel.
+# Le document officiel se contredit : on renvoie vers lui sans rien ranger. Latanoprost EG : deux colonnes « Très fréquents » de suite.
+ERREUR_DOCUMENT={'64431910'}
 court=lambda x:0<x[1] and x[3]>=.85 and x[4]==0
 assez=lambda x:x[0] in L.MAIN or x[1]>=5 and x[2]>=3 and x[3]>=.85 and x[4]<=3 or court(x)
 def lecture(h):
@@ -139,7 +141,7 @@ def debut(prep,produits,excipedia):
     global PREP,PRODUITS;PREP,PRODUITS,F.DANS_EXCIPEDIA=prep,produits,excipedia
 def une(c):
     """(cis, fiche, état, raison d'une page sans effets)"""
-    nom,atc,substance=PRODUITS[c];doc=c in L.docs or c in ema.index();note=L.note(c) if doc else None;bon=doc and assez(note);main=None;err=[]
+    nom,atc,substance=PRODUITS[c];doc=c in L.docs or c in ema.index();note=L.note(c) if doc else None;bon=doc and assez(note) and c not in ERREUR_DOCUMENT;main=None;err=[]
     if doc and not bon: # mal lu : l'empreinte de sa rubrique 4.8 dit s'il a été lu à la main
         try: h=re.search(r'effets (\w+)',E.rubriques(c))
         except Exception: h=None

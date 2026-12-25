@@ -157,7 +157,8 @@ def ouvrir(f,pages):
     except Exception as e:
         if 'No /Root' not in str(e): raise
         b=io.BytesIO();d=pypdfium2.PdfDocument(str(f));d.save(b);d.close();b.seek(0);return pdfplumber.open(b,pages=pages)
-FONDS={'EMEA-H-C-003985','EMEA-H-C-002213'} # Opdivo, Yervoy. Un document n'entre ici qu'après comparaison : Reblozyl y perdrait ses effets
+# Documents relus sans leurs fonds blancs. Un document n'entre ici qu'après comparaison : Reblozyl y perdrait ses effets, Sifrol en aurait de collés.
+FONDS={'EMEA-H-C-'+x for x in('000539 000739 000795 002213 002434 003791 003960 003984 003985 004050 004163 004215 004232 004463 004782 004919 004929 005061 005336 005368 005481 005520 005703 005763 005934 005973 006138 006198').split()}
 def fond_blanc(o):
     """un rectangle blanc posé sous une ligne de texte (Opdivo, Yervoy) n'est pas le bord d'une case"""
     if o['object_type']!='rect' or not o.get('fill') or o.get('stroke'): return False
@@ -167,7 +168,13 @@ def tables(pg,fonds=False):
     """les tableaux d'une page ; fonds : sans compter les fonds blancs comme des bords de case"""
     l=[t for t in pg.find_tables() if len(t.cells)>1]
     if not fonds or not l or not any(fond_blanc(o) for o in pg.rects): return l
-    return [t for t in pg.filter(lambda o:not fond_blanc(o)).find_tables() if len(t.cells)>1] or l
+    h=pg.filter(lambda o:not fond_blanc(o));q=[t for t in h.find_tables() if len(t.cells)>1];v=[e for e in h.edges if e['orientation']=='v'];Y=set()
+    # en bas de page, la dernière rangée n'a pas toujours de trait dessous : elle était perdue (Trazimera). On ferme là où s'arrêtent les traits verticaux.
+    for t in q:
+        fin=[e['bottom'] for e in v if t.bbox[0]-3<e['x0']<t.bbox[2]+3 and e['top']<=t.bbox[3]+3<e['bottom']-4]
+        if len(fin)>2 and max(fin)-min(fin)<3: Y.add(max(fin))
+    if Y: q=[t for t in h.find_tables({'explicit_horizontal_lines':sorted(Y)}) if len(t.cells)>1]
+    return q or l
 def rubrique(f,n,debut,fin):
     """la rubrique du n-ième RCP, entre deux titres (motifs)"""
     d=pypdfium2.PdfDocument(str(f));P=[d[i].get_textpage().get_text_range() for i in range(len(d))];d.close()

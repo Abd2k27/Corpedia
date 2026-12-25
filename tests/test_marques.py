@@ -101,6 +101,16 @@ class Marques(unittest.TestCase):
         pdf.suite(p, entier)
         self.assertEqual(len(entier), 1)
 
+    def test_frequence_sur_deux_lignes(self):
+        import extraire
+        case = lambda *l: ({"l": list(l)}, True)
+        self.assertEqual(extraire.lignes(case("Peu", "Fréquent")), ["Peu Fréquent"])
+        self.assertEqual(extraire.lignes(case("Très", "rare")), ["Très rare"])
+        self.assertEqual(extraire.lignes(case("Fréquent", "Peu")), ["Fréquent", "Peu"])
+        self.assertEqual(extraire.lignes(case("Fréquence", "Fréquent")), ["Fréquence", "Fréquent"])
+        self.assertEqual(extraire.lignes(case("Fréquence", "indéterminée")), ["Fréquence indéterminée"])
+        self.assertEqual(extraire.organe("Infections and infestations"), "infections")
+
     def test_fond_blanc(self):
         import pdf
         o = {"object_type": "rect", "fill": True, "stroke": False}

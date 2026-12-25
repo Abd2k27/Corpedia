@@ -2,7 +2,7 @@
 
 Un corps humain en 3D qui montre ce qu'un médicament soigne, les organes qu'il peut toucher et à quelle fréquence, puis ce qu'il contient.
 
-**État : maquette.** 7 032 marques, 12 305 boîtes : tous les médicaments vendus en France, chacun avec son propre document. 9 713 boîtes ont leurs effets rangés par organe ; pour les autres, la page cite le document ou y renvoie. Dont 126 médicaments suivis de plus près : 113 fiches lues automatiquement, 5 dont les effets ont été relevés à la main dans un document rédigé en phrases (NAPROSYNE, CORDARONE, VALIUM, COLCHICINE OPOCALCIUM, CYNOMEL) et 8 entièrement écrites à la main (AMLOR, AMOXICILLINE VIATRIS, BISOPROLOL CRISTERS, LASILIX, METFORMINE EG, MOPRAL, TAHOR et VENTOLINE, solution pour nébuliseur). Ce n'est pas un avis médical, et aucun pharmacien n'a encore relu les textes.
+**État : maquette.** 7 032 marques, 12 305 boîtes : tous les médicaments vendus en France, chacun avec son propre document. 9 750 boîtes ont leurs effets rangés par organe ; pour les autres, la page cite le document ou y renvoie. Dont 126 médicaments suivis de plus près : 113 fiches lues automatiquement, 5 dont les effets ont été relevés à la main dans un document rédigé en phrases (NAPROSYNE, CORDARONE, VALIUM, COLCHICINE OPOCALCIUM, CYNOMEL) et 8 entièrement écrites à la main (AMLOR, AMOXICILLINE VIATRIS, BISOPROLOL CRISTERS, LASILIX, METFORMINE EG, MOPRAL, TAHOR et VENTOLINE, solution pour nébuliseur). Ce n'est pas un avis médical, et aucun pharmacien n'a encore relu les textes.
 
 ## Lancer le site
 

@@ -18,9 +18,9 @@ ORG=[('grossesse',r'gravid|puerper|perinatal'),('congenital',r'congenital'),('in
 ('digestif',r'gastro|digesti'),('foie',r'hepat'),('peau',r'peau|cutane|dermatolog'),('muscles',r'muscul|squelett'),('reins',r'\brein|renal|renaux|urinaire'),
 ('reproduction',r'reproduct|\bsein'),('general',r'generaux|generales?\b|site d\'admin'),('examens',r'^investigations?|^explorations?|^examens?|biologiques'),('blessures',r'^lesions?,? |^actes medicaux')]
 def organe(l):
-    n=norm(l).strip(' :.*·-–')
+    n=re.sub('^a ffections','affections',norm(l).strip(' :.*·-–')) # « A ffections » (Trazimera)
     if len(n)>125 or ':' in n or l.strip().endswith(';'): return None
-    if not re.match(r"(?:affections?|troubles?|problemes?|effets?|infections?( et infestations?)?$|infections? et|tumeurs?|investigations?|explorations?|examens?|lesions?|actes medicaux|hypersensibilite$|anomalies? (?:du|des)|grossesse|(?:dermatologiques?|respiratoires?|generales?|hepatiques?|hematologiques?)$)",n): return None
+    if not re.match(r"(?:affections?|troubles?|problemes?|effets?|infections?( et infestations?)?$|infections? (?:et|and)|tumeurs?|investigations?|explorations?|examens?|lesions?|actes medicaux|hypersensibilite$|anomalies? (?:du|des)|grossesse|(?:dermatologiques?|respiratoires?|generales?|hepatiques?|hematologiques?)$)",n): return None
     if re.search(r'effets indesirables|fréquen',n): return None
     for k,r in ORG:
         if re.search(r,n): return k
@@ -48,11 +48,15 @@ def seule(t):
     f=freq(re.sub(r'\s*[*†‡§#¹²³]+\s*$|(?<=[a-zé])\d{1,2}$','',t.strip()));return f[0] if f and not f[1] else None
 STOP=re.compile(r'declaration des effets indesirables')
 HORS=re.compile(r"^(population pediatrique|description (?:de|d'|des)|autres? populations?|populations? particuli|chez l'enfant|enfants?\b.{0,40}$|informations? (?:compl|suppl)|sujets? ages|effets? de classe)")
+COUPEE=re.compile(r'(?:frequence|tres|peu)$');FIN_FREQ=re.compile(r'(?:indeterminee?|frequente?s?|rares?)\W*$')
+def coupee(a,b):
+    """« Peu / fréquent », « Fréquence / indéterminée » ; mais « Fréquence / Fréquent » est un titre de colonne suivi de sa première case"""
+    a,b=norm(a),norm(b);return bool(COUPEE.match(a) and FIN_FREQ.match(b)) and (a=='frequence')==b.startswith('indeterminee')
 def recoller(l):
     """case de tableau : « Fréquence / indéterminée » écrit sur deux lignes ne fait qu'un ; « …appétit. Fréquent : … » en fait deux"""
     o=[]
     for x in l:
-        if o and re.match(r'(?:frequence|tres|peu)$',norm(o[-1]).strip()) and re.match(r'(?:indeterminee?|frequente?s?|rares?)\W*$',norm(x)): o[-1]+=' '+x
+        if o and COUPEE.match(norm(o[-1])) and FIN_FREQ.match(norm(x)): o[-1]+=' '+x
         else: o+=re.split(r'(?<=[a-zé)]\.)\s+(?=(?:(?:Très |Peu )?(?:[Ff]réquent|[Rr]are)s?|Fréquence indéterminée|Indéterminée)\s*:)',x)
     return o
 class P1(HTMLParser):
@@ -122,7 +126,8 @@ VERBE=re.compile(r"\b(?:ont ete|a ete|peut|peuvent|sont|est|etaient|etait|doit|d
 def lignes(c):
     o=[]
     for l in c[0]['l']:
-        if o and re.match('[a-zéèàœ(]',l) and not (freq(l) and freq(l)[1]): o[-1]+=' '+l # « peu fréquent : syncope » n'est pas la suite de la ligne d'avant
+        if o and coupee(o[-1],l): o[-1]+=' '+l # « Peu / Fréquent » : sans cela, l'effet passait pour fréquent
+        elif o and re.match('[a-zéèàœ(]',l) and not (freq(l) and freq(l)[1]): o[-1]+=' '+l # « peu fréquent : syncope » n'est pas la suite de la ligne d'avant
         else: o.append(l)
     return o
 # une consigne n'est pas un effet : « Leur survenue impose l'arrêt immédiat… »
@@ -362,6 +367,7 @@ def fichier(cis,docs):
     l=[f for p in(R/'data/brut/rcp'/cis,N/cis) for f in sorted(p.glob('*.html'))]
     return next((f for f in l if cis in docs and f.stem==docs[cis]['sha256'][:16]),l[-1])
 TOUTES=re.compile(r"frequences? (?:des effets indesirables |de ces effets |de survenue )?(?:ne peut|ne peuvent|n'est pas|est inconnue|sont inconnues|est indeterminee|sont referencees comme indeterminees)")
+COLONNE=re.compile(r"(?:classe de systemes? d'organes ?/ ?terme prefer\w+|ei de (?:tous grades|grades? \d ?- ?\d))$")
 def lire_blocs(o):
     k=M();o=[(g,y) for g,x in o for y in (re.split(r' o (?=(?:Très |Peu )?(?:[Ff]réquent|[Rr]are)|Fréquence)',x) if g=='l' else [x])]
     # « Fréquents : » puis « Affections cardiaques : … » : la fréquence vaut pour tous les organes qui suivent
@@ -373,6 +379,9 @@ def lire_blocs(o):
         # la liste reprend après la description : un organe pas encore vu, suivi d'une fréquence
         if g=='l' and k.desc and not k.fin and organe(x) and i+1<len(o) and o[i+1][0]=='l' and freq(o[i+1][1]) and organe(x) not in {e['organe'] for e in k.e}: k.desc=k.hors=False
         k.large=g=='t' and max((sum(c['c'] for c in r) for r in x),default=0)>2;k.ligne(x) if g=='l' else k.table(x)
+    # titres de colonnes répétés à chaque page (Imnovid) : ni des effets, ni des phrases à montrer
+    k.titres+=[e['effet'] for e in k.e if COLONNE.match(norm(e['effet']))]+[c for _,c in k.cote if COLONNE.match(norm(c))]
+    k.e=[e for e in k.e if not COLONNE.match(norm(e['effet']))];k.cote=[c for c in k.cote if not COLONNE.match(norm(c[1]))]
     if k.e and all(e['frequence'] is None for e in k.e) and any(g=='l' and TOUTES.search(norm(x)) for g,x in o[:6]):
         for e in k.e: e['frequence']='indeterminee'
     sans_frequence(k,o)

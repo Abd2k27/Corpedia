@@ -1,5 +1,15 @@
 {
  "_lire": "Corrections faites à la main, document officiel sous les yeux. « remplace » : phrase mal coupée → termes séparés. « ajoute » : effet cité en toutes lettres dans la rubrique 4.8 mais resté de côté ; indeterminee = le document ne donne pas de fréquence. « retire_cote » : début des phrases de côté devenues inutiles.",
+ "69756861": {"remplace": {"Trouble": ["Trouble métabolique"], "Métabolique": []}, "ajoute": [["digestif", "peu frequent", "Langue chargée"]], "retire_cote": ["Langue chargée"]},
+ "62438913": {"remplace": {"Trouble": ["Trouble métabolique"], "Métabolique": []}, "ajoute": [["digestif", "peu frequent", "Langue chargée"]], "retire_cote": ["Langue chargée"]},
+ "61684207": {"ajoute": [["digestif", "peu frequent", "Langue chargée"], ["peau", "frequent", "Dermatite"], ["peau", "frequent", "Rash"]], "retire_cote": ["Langue chargée"]},
+ "61180933": {"ajoute": [["digestif", "peu frequent", "Langue chargée"]], "retire_cote": ["Langue chargée"]},
+ "64461946": {"ajoute": [["peau", "tres frequent", "Trouble unguéal"]], "retire_cote": ["Trouble unguéal"]},
+ "60689468": {"remplace": {"Trouble de la motilité": ["Trouble de la motilité gastro-intestinale"], "gastro-intestinale": []}, "ajoute": [["reproduction", "rare", "Trouble endométrial"]], "retire_cote": ["Trouble endométrial"]},
+ "65609052": {"remplace": {"allongement de l’intervalle": ["allongement de l’intervalle QT à l’électrocardiogramme"], "QT à l’électrocardiogramme": []}},
+ "61300756": {"ajoute": [["immunite", "frequent", "Hypersensibilité"]], "retire_cote": ["Hypersensibilité"]},
+ "65646855": {"remplace": {"Emtricitabine": [], "Ténofovir disoproxil": [], "lipases sériques": ["élévation des lipases sériques"]}, "retire_cote": ["Fréquence"]},
+ "65913265": {"ajoute": [["peau", "tres frequent", "Trouble unguéal"]], "retire_cote": ["Trouble unguéal"]},
  "66532840": {"remplace": {"insuffisance corticosurrénalienne secondaire hyperthyroïdie": ["insuffisance corticosurrénalienne secondaire", "hyperthyroïdie"]}},
  "63424425": {
   "remplace": {
