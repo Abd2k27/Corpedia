@@ -137,14 +137,15 @@ export async function creer(toile,{progres,calme,petit}){
  function viserSolo(ctx,ms){if(!solo)return;const s=solo.b.getSize(V(0,0,0)),p=corps[nom].peau.boundingBox,zc=(p.min.z+p.max.z)/2,h=Math.max(s.y,s.x*.6,s.z*.6)*(1+ecB*1.4),az=Math.atan2(solo.c.x*.2,solo.c.z-zc+.05);vers(solo.c.clone(),ctx?Math.max(cadre(Math.max(h*3,.4),0),.5):cadre(h*1.45,Math.max(s.x,s.z)*(1+ecB*1.4)*1.25)+solo.r*.5,az+.25,Math.PI/2-.12,ms)}
  const catalogue=()=>toutes().flatMap(m=>m.userData.noms.map((n,pid)=>({k:m.userData.k,o:m.userData.o,p:m.userData.p,pid,nom:n[0],en:n[1]})));
  let dernier=null;
- function etat(e){dernier=e;couche=e.couche||'organes';// e : {organes:{id:{c,f,flux}}, reperes:{id:c}, peau:{c,f}, foyer, fond}
+ // une pièce hors de « p » (les autres pièces d'un organe dont une seule partie est allumée) s'efface jusqu'à HORS
+ const HORS=.8;function etat(e){dernier=e;couche=e.couche||'organes';// e : {organes:{id:{c,f,flux}}, reperes:{id:c}, peau:{c,f}, foyer, fond}
   for(const o in organes){const a=e.organes[o];let fade=e.foyer?(e.foyer.includes(o)?0:(/vaiss|coron/.test(o)?.985:.978)):a?0:e.fond;const O=organes[o];O.cache=!!e.cache?.includes(o);
    if(o=='muscles'){if(!e.foyer||!e.foyer.includes(o)){fade=couche=='muscles'&&!e.foyer?0:1;O.cache=O.cache||fade==1}}
    else if(o=='seins'&&!a&&!e.foyer?.includes(o)){fade=1;O.cache=true}
    else if(o=='thorax'||o=='crane'){if(!(e.foyer?.includes(o)))fade=!e.foyer&&/^(os|muscles)$/.test(couche)?0:1;O.cache=O.cache||fade==1}
    else if(!e.foyer){if(couche=='os')fade=o=='os'?0:Math.max(fade,.965);else if(couche=='muscles')fade=OSSEUX.test(o)?0:fade;else if(couche=='peau'){fade=1;O.cache=true}}
    if(e.solo){fade=e.solo=='ctx'?.985:1;O.cache=e.solo!='ctx'||o=='muscles'}
-   bute(o,{force:!e.solo&&a&&(couche=='organes'||e.foyer||couche==o)?a.f??1:0,flux:a?.flux||0,fade});if(a)for(const m of organes[o].m)m.material.userData.u.uTeinte.value.set(a.c)}
+   bute(o,{force:!e.solo&&a&&(couche=='organes'||e.foyer||couche==o)?a.f??1:0,flux:a?.flux||0,fade});for(const m of organes[o].m){m.userData.horsBut=a?.p&&!a.p.test(m.userData.k)?1:0;if(a)m.material.userData.u.uTeinte.value.set(a.c)}}
   for(const r in reperes)for(const s of reperes[r]){s.userData.but=e.reperes?.[r]&&!e.solo?(e.foyer&&e.foyerId!=r?0:.95):0;if(e.reperes?.[r])s.material.color.set(e.reperes[r])}
   pu.uF.but=e.peau?e.peau.f:0;if(e.peau)pu.uT.value.set(e.peau.c);pu.uE.but=e.peauSeule||(couche=='peau'&&!e.foyer)?1:e.peauE||0;pu.uA.but=e.solo?(e.solo=='ctx'?.55:0):e.foyer&&!e.peauSeule?.5:couche=='muscles'?.12:couche=='os'?.7:1;
   const ch=JSON.stringify(foyer)!=JSON.stringify(e.foyer||null);foyer=e.foyer||null;if(ch){ouvB=0;ouvre=0;coupe()}sale=true}
@@ -179,7 +180,7 @@ export async function creer(toile,{progres,calme,petit}){
   else if(!touche&&!calme){const a=Math.cos((t-(h.t0||0))*.35)*.05*d;const p=cam.position.sub(ctl.target);p.applyAxisAngle(V(0,1,0),a);cam.position.add(ctl.target)}
   ctl.update();{const n=Math.max(.0004,Math.min(.02,cam.position.distanceTo(ctl.target)*.08));if(Math.abs(n-cam.near)>n*.05)cam.near=n}raffiner(t);dec=calme?decB:lisse(dec,decB,d,8);cam.setViewOffset(W,H,dec,decY,W,H);
   if(Math.abs(ouvre-ouvB)>.001){ouvre=calme?ouvB:lisse(ouvre,ouvB,d,9);if(Math.abs(ouvre-ouvB)<.004)ouvre=ouvB;coupe()}
-  for(const o in organes){const O=organes[o];O.g.visible=!(O.cache&&O.fade>.9);const v=calme?1e3:5.5;for(const k of['fade','force','flux'])O[k]=lisse(O[k],O.but[k],d,v);for(const m of O.m){const u=m.material.userData.u;u.uFade.value=O.fade;u.uForce.value=O.force;u.uFlux.value=O.flux;u.uSurvol.value=lisse(u.uSurvol.value,u.uSurvol.but||0,d,12);const tr=O.fade>.02||m.userData.p=='cornee';if(m.material.transparent!=tr){m.material.transparent=tr;m.material.needsUpdate=true}m.material.depthWrite=O.fade<.6&&m.userData.p!='cornee';const om=!/vaiss|coron/.test(m.userData.o)&&!m.userData.dedans&&O.fade<.5;if(m.castShadow!=om){m.castShadow=om}}}
+  for(const o in organes){const O=organes[o];O.g.visible=!(O.cache&&O.fade>.9);const v=calme?1e3:5.5;for(const k of['fade','force','flux'])O[k]=lisse(O[k],O.but[k],d,v);for(const m of O.m){const u=m.material.userData.u,r=m.userData.hors=lisse(m.userData.hors||0,m.userData.horsBut||0,d,v),fa=O.fade+Math.max(0,HORS-O.fade)*r;u.uFade.value=fa;u.uForce.value=O.force*(1-r);u.uFlux.value=O.flux;u.uSurvol.value=lisse(u.uSurvol.value,u.uSurvol.but||0,d,12);const tr=fa>.02||m.userData.p=='cornee';if(m.material.transparent!=tr){m.material.transparent=tr;m.material.needsUpdate=true}m.material.depthWrite=fa<.6&&m.userData.p!='cornee';const om=!/vaiss|coron/.test(m.userData.o)&&!m.userData.dedans&&fa<.5;if(m.castShadow!=om){m.castShadow=om}}}
   rebondir(d);
   if(solo){if(Math.abs(ecart-ecB)>.0005)ecart=calme?ecB:lisse(ecart,ecB,d,7);for(const m of solo.m){m.position.copy(m.userData.d).multiplyScalar(ecart*1.5);const u=m.material.userData.u;u.uSurvol.value=lisse(u.uSurvol.value,u.uSurvol.but||0,d,12)}}
   corps[nom].mPeau.visible=pu.uA.value>.01;corps[nom].mFond.visible=corps[nom].mPeau.visible&&pu.uE.but==.24;mp.depthWrite=pu.uE.value>.5;

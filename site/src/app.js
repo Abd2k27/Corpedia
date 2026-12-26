@@ -42,13 +42,13 @@ function scene(){pts=[];$('points').replaceChildren();if(!S)return;
  if(page=='medicaments'){if(question=='effets')effets(parZone());else if(question=='soin')for(const k in soin()){const z=zn(k);for(const o of z.o||[])e.organes[o]={c:BLEU,f:.65,flux:vx(o)?1:0};if(z.rep)e.reperes[z.rep]=BLEU;if(z.a)pts.push([k,BLEU])}else e.fond=0;
   if(zone&&Z[zone].a){const z=zn(zone),l=parZone(5)[zone],c=question=='soin'?BLEU:F[haut(parZone()[zone]||l||[[0,5]])].c;pts=[];montre(z,organesDe(zone),c,.2);e.foyerId=z.rep||(zone=='muscles'?'chevilles':null);e.peau=null;if(z.peau){e.peauSeule=1;e.peau={c,f:.5}}}}
  if(page=='corps'){if(organe)montre(null,ORG[organe].o||zn(ORG[organe].z).o);else{e.fond=0;e.couche=couche}}
- if(page=='maladies')for(const o of MAL[mal].o){if(o=='peau'){e.fond=.93;e.peauE=.24;e.peau={c:BLEU,f:.8}}else e.organes[o]={c:BLEU,f:.7,flux:vx(o)?1:0}}
+ if(page=='maladies')for(const o of MAL[mal].o){if(o=='peau'){e.fond=.93;e.peauE=.24;e.peau={c:BLEU,f:.8}}else e.organes[o]={c:BLEU,f:.7,flux:vx(o)?1:0,p:MAL[mal].p}}
  S.etat(e);S.ouvrir(page=='accueil'&&etape==2?.55:0);points()}
 function camera(ms){$('pied').hidden=!entier()||page=='maladies'&&!!MAL[mal].vue||page=='corps'&&/muscles|os/.test(couche);$('loupe').querySelector('[data-z="0"]').className=$('pied').hidden?'':'large';$('pied').textContent=plein?'Voir de près':'Corps entier';if(!S)return;
  const vm=page=='maladies'&&MAL[mal].vue,z=page=='medicaments'?zone&&Z[zone].a&&zn(zone):page=='corps'&&organe?zn(ORG[organe].z):null;
  if(page=='corps'&&piece)S.viserSolo(piece.ctx,ms);else if(page=='accueil'&&etape==2)S.viser(['coeur'],{m:2.3,az:.35});
  else if(z)S.viser(z.v||page=='corps'&&ORG[organe].o||(zone?organesDe(zone):z.o)||[],{boite:z.boite,m:(page=='corps'&&ORG[organe].m||z.m||1.5)*1.13,az:z.az});
- else if(Array.isArray(vm))S.viser([vm[0]],{m:vm[1],az:.2});else S.vue(page!='accueil'&&plein||vm=='pied'||page=='corps'&&/muscles|os/.test(couche)?'pied':'buste',ms??1500)}
+ else if(Array.isArray(vm))S.viser([vm[0]],{boite:vm[0] instanceof RegExp?vm[0]:null,m:vm[1],az:.2});else S.vue(page!='accueil'&&plein||vm=='pied'||page=='corps'&&/muscles|os/.test(couche)?'pied':'buste',ms??1500)}
 function points(){const b=$('points');pts=pts.map(([k,c])=>{const p=S.ancre(zn(k).a);if(!p)return null;const e=h('button',{type:'button',style:'--c:'+c,'data-k':k,on:()=>{if(page=='accueil'){question='effets';zone=k;aller('medicaments')}else choisirZone(k)}},h('i'),h('span',{},Z[k].n));b.append(e);return{p,e}}).filter(Boolean)}
 function placer(){for(const{p,e}of pts){if(!e)continue;const[x,y]=S.ecran(p);e.style.transform=`translate(${x}px,${y}px)`}}
 const vu=k=>{for(const e of $('points').children)e.classList.toggle('vu',e.dataset.k==k)};
