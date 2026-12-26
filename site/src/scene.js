@@ -142,7 +142,7 @@ export async function creer(toile,{progres,calme,petit}){
   for(const o in organes){const a=e.organes[o];let fade=e.foyer?(e.foyer.includes(o)?0:(/vaiss|coron/.test(o)?.985:.978)):a?0:e.fond;const O=organes[o];O.cache=!!e.cache?.includes(o);
    if(o=='muscles'){if(!e.foyer||!e.foyer.includes(o)){fade=couche=='muscles'&&!e.foyer?0:1;O.cache=O.cache||fade==1}}
    else if(o=='seins'&&!a&&!e.foyer?.includes(o)){fade=1;O.cache=true}
-   else if(o=='thorax'||o=='crane'){if(!(e.foyer?.includes(o)))fade=!e.foyer&&/^(os|muscles)$/.test(couche)?0:1;O.cache=O.cache||fade==1}
+   else if(o=='thorax'||o=='crane'){if(!(e.foyer?.includes(o))&&!(a&&!e.foyer))fade=!e.foyer&&/^(os|muscles)$/.test(couche)?0:1;O.cache=O.cache||fade==1}
    else if(!e.foyer){if(couche=='os')fade=o=='os'?0:Math.max(fade,.965);else if(couche=='muscles')fade=OSSEUX.test(o)?0:fade;else if(couche=='peau'){fade=1;O.cache=true}}
    if(e.solo){fade=e.solo=='ctx'?.985:1;O.cache=e.solo!='ctx'||o=='muscles'}
    bute(o,{force:!e.solo&&a&&(couche=='organes'||e.foyer||couche==o)?a.f??1:0,flux:a?.flux||0,fade});for(const m of organes[o].m){m.userData.horsBut=a?.p&&!a.p.test(m.userData.k)?1:0;if(a)m.material.userData.u.uTeinte.value.set(a.c)}}
