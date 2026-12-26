@@ -8,6 +8,10 @@ const moyenne=(P,ok)=>{const s=[0,0,0];let n=0;for(let i=0;i<P.length;i+=3){cons
 const tourne=(u,U)=>{const c=dot(u,U),k=vec(u,U);return v=>{const w=vec(k,v),d=dot(k,v)/(1+c);return[0,1,2].map(j=>c*v[j]+w[j]+k[j]*d)}};
 // os long : le segment a→b devient A→B ; R0 = rotation déjà donnée par l'os d'avant ; gros = épaisseur
 const segment=(a,b,A,B,gros,R0=v=>v)=>{const u=nor(sub(b,a)),U=nor(sub(B,A)),k=dist(A,B)/dist(a,b),r=tourne(R0(u),U);return p=>{const v=sub(p,a),t=dot(v,u),w=r(R0(v.map((x,j)=>(x-t*u[j])*gros)));return[0,1,2].map(j=>A[j]+U[j]*t*k+w[j])}};
+// déplacement de base B, corrigé en douceur pour que chaque repère [homme, femme] tombe juste
+const ecarts=(R,B)=>{const phi=(a,b)=>Math.sqrt(dist(a,b)**2+.02**2),n=R.length,M=R.map(r=>[...R.map(q=>phi(r[0],q[0])),...sub(r[1],B(r[0]))]);
+ for(let i=0;i<n;i++){let p=i;for(let k=i;k<n;k++)if(Math.abs(M[k][i])>Math.abs(M[p][i]))p=k;[M[i],M[p]]=[M[p],M[i]];for(let k=0;k<n;k++)if(k!=i){const q=M[k][i]/M[i][i];for(let j=i;j<n+3;j++)M[k][j]-=q*M[i][j]}}
+ const W=M.map((l,i)=>[0,1,2].map(j=>l[n+j]/l[i]));return p=>{const q=B(p);for(let i=0;i<n;i++){const k=phi(p,R[i][0]);for(let j=0;j<3;j++)q[j]+=k*W[i][j]}return q}};
 const SERRE=.006,X0=-.0065; // milieu du visage de la femme
 
 // — tête : le crâne suit le cerveau, puis le visage est avancé et remonté jusqu'aux yeux, au nez et au menton de la femme —
@@ -21,11 +25,8 @@ export function tete(H,F){
  for(const p of[[0,.9,-.02],[0,.89,-.07],[0,.84,-.117],[0,.765,-.09]])R.push([p,serre(p)]);
  // front : à 6 ou 7 mm sous la peau de la femme, comme chez l'homme
  for(const[p,z]of[[[0,.87,.06],.0095],[[0,.84,.078],.012],[[.045,.86,.055],.007],[[-.045,.86,.055],.007],[[.04,.835,.07],.010],[[-.04,.835,.07],.010]]){const q=B(p);R.push([p,[q[0],q[1],q[2]+z]])}
- // interpolation lisse des écarts
- const phi=(a,b)=>Math.sqrt(dist(a,b)**2+.02**2),n=R.length,M=R.map((r,i)=>[...R.map(q=>phi(r[0],q[0])),...sub(r[1],B(r[0]))]);
- for(let i=0;i<n;i++){let p=i;for(let k=i;k<n;k++)if(Math.abs(M[k][i])>Math.abs(M[p][i]))p=k;[M[i],M[p]]=[M[p],M[i]];for(let k=0;k<n;k++)if(k!=i){const q=M[k][i]/M[i][i];for(let j=i;j<n+3;j++)M[k][j]-=q*M[i][j]}}
- const W=M.map((l,i)=>[0,1,2].map(j=>l[n+j]/l[i])),g=p=>{const q=B(p);for(let i=0;i<n;i++){const k=phi(p,R[i][0]);for(let j=0;j<3;j++)q[j]+=k*W[i][j]}return q};
- return Object.fromEntries(['os/crane','os/machoire','os/dents'].map(k=>[k,morceaux(H[k]).map(m=>({...m,P:change(m.P,g)}))]))}
+ const g=ecarts(R,B);
+ return Object.fromEntries(['os/crane','os/machoire','os/dents','digestif/langue'].map(k=>[k,morceaux(H[k]).map(m=>({...m,P:change(m.P,g)}))]))}
 
 // — bras — repères lus sur la peau de la femme : milieu du coude et du poignet, bas de la paume, travers de la main, bouts des doigts (du pouce au petit doigt)
 const PEAU={left:{coude:[.2465,.175,-.018],poignet:[.349,.004,.010],paume:[.423,-.094,.044],travers:[.69,.64,.32],doigts:[[.457,-.048,.076],[.474,-.129,.060],[.448,-.165,.057],[.417,-.177,.051],[.382,-.157,.047]]},
@@ -56,3 +57,16 @@ export function bras(H,F,cage){
    for(let t=0;t<6;t++)for(let x=1;x<N.length-1;x++){const e=nor(sub(N[x+1],N[x-1])),bb=boite();let n=0;for(let k=0;k<peau.length;k+=3){const v=[peau[k]-N[x][0],peau[k+1]-N[x][1],peau[k+2]-N[x][2]];if(Math.abs(dot(v,e))<.005&&Math.hypot(...v)<(i?.0135:.0165)){grandir(bb,[peau[k],peau[k+1],peau[k+2]]);n++}}if(n>7){const m=[0,1,2].map(j=>(bb.mn[j]+bb.mx[j])/2),v=sub(m,N[x]),l=dot(v,e);N[x]=add(N[x],add(v,e,-l),.6)}}
    ph.forEach((m,x)=>pose(m,segment(J[x],J[x+1],N[x],N[x+1],MAIN*.92,rot)))})}
  return R}
+
+// — petites pièces : chacune suit l'organe auquel elle est attachée —
+const VESICULE={fond:[-.068,.130,.060],col:[-.047,.157,.024],haut:[-.030,.181,.016],bas:[-.044,.141,-.008]};
+export function petites(H,F){
+ const R={'foie/vesicule':[],'reins/surrenales':[],'yeux/muscles':[]},cote=(G,k,s,x=0)=>{const b=boite(),P=G[k].p;for(let i=0;i<P.length;i+=3)if((P[i]-x)*s>0)grandir(b,[P[i],P[i+1],P[i+2]]);return b},mil=b=>b.mn.map((v,j)=>(v+b.mx[j])/2),passe=(a,b)=>p=>p.map((v,j)=>b.mn[j]+(v-a.mn[j])/(a.mx[j]-a.mn[j])*(b.mx[j]-b.mn[j]));
+ // muscles des yeux : ils suivent chaque œil
+ for(const m of morceaux(H['yeux/muscles'])){const s=Math.sign(mil(grandir(boite(),m.P))[0]);R['yeux/muscles'].push({...m,P:change(m.P,passe(cote(H,'yeux/sclere',s),cote(F,'yeux/sclere',s,X0)))})}
+ // surrénales : sur chaque rein, sans les étirer
+ for(const m of morceaux(H['reins/surrenales'])){const c=mil(grandir(boite(),m.P)),s=Math.sign(c[0]),C=passe(cote(H,'reins/capsule',s),cote(F,'reins/capsule',s))(c).map((v,j)=>v+(s>0?[-.005,0,.002]:[.007,-.009,-.006])[j]); // un peu écartées de la rate et du foie
+  R['reins/surrenales'].push({...m,P:change(m.P,p=>p.map((v,j)=>C[j]+(v-c[j])*.92))})}
+ // vésicule : sous le foie ; ses conduits descendent jusqu'au duodénum
+ const V=morceaux(H['foie/vesicule']),un=x=>V.find(m=>x.test(m.nom.en)).P,bout=(P,j,s)=>{const b=grandir(boite(),P);return moyenne(P,p=>s>0?p[j]>b.mx[j]-.007:p[j]<b.mn[j]+.007)},g=un(/gallbladder/i),c=un(/hepatic duct/i),L=[[bout(g,2,1),VESICULE.fond],[bout(g,2,-1),VESICULE.col],[bout(c,1,1),VESICULE.haut],[bout(c,1,-1),VESICULE.bas]],o=L[1],f=ecarts(L,p=>p.map((v,j)=>o[1][j]+(v-o[0][j])*.82));
+ for(const m of V)R['foie/vesicule'].push({...m,P:change(m.P,f)});return R}

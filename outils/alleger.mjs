@@ -1,5 +1,5 @@
 // Assemble et allège les deux corps → corps/homme.bin, corps/muscles.bin, corps/femme.bin
-import fs from 'fs';import * as T from 'three';import {ici,boite,grandir,corps,ajouter,glb,obj,miroir,caler,arrondir,nettoyer,emballer,detailler} from './emballer.mjs';import {hubmap,bp3d} from './pieces.mjs';import {nomFr} from './noms.mjs';import {denver} from './denver.mjs';import {affiner} from './silhouette.mjs';import {thyroide} from './thyroide.mjs';import {tronc} from './tronc.mjs';import {tete,bras} from './haut.mjs';
+import fs from 'fs';import * as T from 'three';import {ici,boite,grandir,corps,ajouter,glb,obj,miroir,caler,arrondir,nettoyer,emballer,detailler} from './emballer.mjs';import {hubmap,bp3d} from './pieces.mjs';import {nomFr} from './noms.mjs';import {denver} from './denver.mjs';import {affiner} from './silhouette.mjs';import {thyroide} from './thyroide.mjs';import {tronc} from './tronc.mjs';import {tete,bras,petites} from './haut.mjs';
 // un lot (homme, muscles, femme) en argument : on ne refait que celui-là ; `npm run corps` lance les trois en parallèle
 const LOT=process.argv[2],faire=(l,G,part)=>{if(LOT&&LOT!=l)return;emballer(G,part,ici('../corps/'+l+'.bin'));detailler(G,ici('../corps/fins/'+l))};
 const B=ici('../corps/bp3d/'),SC=1.06;
@@ -67,7 +67,7 @@ const garde=[];await glb(ici('../corps/glb-femme'),()=>true,(f,n,P,I)=>{const k=
 faire('musclesf',MF,(k,n)=>Math.min(1,Math.max(.12,4500/n)));
 const JAMBES={'os/femur':18e3,'os/tibia':16e3,'os/pied':26e3,'os/rotule':3e3,'os/cartilage':16e3,'os/ligaments':6e3};
 if(!LOT||LOT=='femme')F['peau/peau']=affiner(F['peau/peau'],[...Object.entries(F).filter(e=>e[0]!='peau/peau'),...Object.entries(MF)].map(e=>e[1].p));
-// os du tronc, de la tête et des bras : après la silhouette, pour ne pas la changer
-if(!LOT||LOT=='femme'){const t=tronc(H,F);for(const G of[t.os,tete(H,F),bras(H,F,t.cage)])for(const k in G)for(const m of G[k])ajouter(F,k,m.P,m.I,null,m.nom)}
+// os du tronc, de la tête et des bras, et petites pièces : après la silhouette, pour ne pas la changer
+if(!LOT||LOT=='femme'){const t=tronc(H,F);for(const G of[t.os,tete(H,F),bras(H,F,t.cage),petites(H,F)])for(const k in G)for(const m of G[k])ajouter(F,k,m.P,m.I,null,m.nom)}
 faire('femme',F,(k,n)=>JAMBES[k]||(/^vaisseaux\/(arteres|veines|porte)$/.test(k)?.42:part(k,n)));
 if(inconnus.size)console.log('noms à traduire :',[...inconnus]);
