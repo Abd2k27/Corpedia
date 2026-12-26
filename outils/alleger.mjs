@@ -1,5 +1,5 @@
 // Assemble et allège les deux corps → corps/homme.bin, corps/muscles.bin, corps/femme.bin
-import fs from 'fs';import * as T from 'three';import {ici,boite,grandir,corps,ajouter,glb,obj,miroir,caler,arrondir,nettoyer,emballer,detailler} from './emballer.mjs';import {hubmap,bp3d} from './pieces.mjs';import {nomFr} from './noms.mjs';import {denver} from './denver.mjs';import {affiner} from './silhouette.mjs';import {thyroide} from './thyroide.mjs';import {tronc} from './tronc.mjs';import {tete,bras,petites} from './haut.mjs';
+import fs from 'fs';import * as T from 'three';import {ici,boite,grandir,corps,ajouter,glb,obj,miroir,caler,arrondir,nettoyer,emballer,detailler} from './emballer.mjs';import {hubmap,bp3d} from './pieces.mjs';import {nomFr} from './noms.mjs';import {denver} from './denver.mjs';import {affiner} from './silhouette.mjs';import {thyroide} from './thyroide.mjs';import {tronc} from './tronc.mjs';import {tete,bras,petites} from './haut.mjs';import {musclesHaut} from './muscles-femme.mjs';
 // un lot (homme, muscles, femme) en argument : on ne refait que celui-là ; `npm run corps` lance les trois en parallèle
 const LOT=process.argv[2],faire=(l,G,part)=>{if(LOT&&LOT!=l)return;emballer(G,part,ici('../corps/'+l+'.bin'));detailler(G,ici('../corps/fins/'+l))};
 const B=ici('../corps/bp3d/'),SC=1.06;
@@ -64,10 +64,13 @@ const garde=[];await glb(ici('../corps/glb-femme'),()=>true,(f,n,P,I)=>{const k=
   // les vaisseaux du bras passent à côté des os, vers l'intérieur et l'avant
   for(let i=2;i<br.length;i++){const e=i>br.length-4?.5:1;br[i]=[br[i][0]-s*.0125*e,br[i][1]-.007*e,br[i][2]+.012*e]}
   const d=(l,x,z)=>l.map(q=>[q[0]+s*x,q[1],q[2]+z]);ajouter(F,'vaisseaux/membres_a',...tube(d(ja,0,.004),[.005,.0045,.004,.003,.002],110,10),null,{fr:'Artère de la jambe, côté '+(s>0?'gauche':'droit'),en:''});ajouter(F,'vaisseaux/membres_v',...tube(d(ja,.011,-.005),[.0055,.005,.0045,.0034,.0022],110,10),null,{fr:'Veine de la jambe, côté '+(s>0?'gauche':'droit'),en:''});ajouter(F,'vaisseaux/membres_a',...tube(d(br,0,.004),[.0044,.004,.0032,.002],90,10),null,{fr:'Artère du bras, côté '+(s>0?'gauche':'droit'),en:''});ajouter(F,'vaisseaux/membres_v',...tube(d(br,.004,-.006),[.0048,.0043,.0034,.002],90,10),null,{fr:'Veine du bras, côté '+(s>0?'gauche':'droit'),en:''})}}
-faire('musclesf',MF,(k,n)=>Math.min(1,Math.max(.12,4500/n)));
 const JAMBES={'os/femur':18e3,'os/tibia':16e3,'os/pied':26e3,'os/rotule':3e3,'os/cartilage':16e3,'os/ligaments':6e3};
-if(!LOT||LOT=='femme')F['peau/peau']=affiner(F['peau/peau'],[...Object.entries(F).filter(e=>e[0]!='peau/peau'),...Object.entries(MF)].map(e=>e[1].p));
+if(!LOT||/femme|musclesf/.test(LOT))F['peau/peau']=affiner(F['peau/peau'],[...Object.entries(F).filter(e=>e[0]!='peau/peau'),...Object.entries(MF)].map(e=>e[1].p));
 // os du tronc, de la tête et des bras, et petites pièces : après la silhouette, pour ne pas la changer
-if(!LOT||LOT=='femme'){const t=tronc(H,F);for(const G of[t.os,tete(H,F),bras(H,F,t.cage),petites(H,F)])for(const k in G)for(const m of G[k])ajouter(F,k,m.P,m.I,null,m.nom)}
+if(!LOT||/femme|musclesf/.test(LOT)){const t=tronc(H,F),os=[t.os,tete(H,F),bras(H,F,t.cage),petites(H,F)];
+ // muscles du haut du corps : ils suivent ces os
+ if(LOT!='femme')Object.assign(MF,musclesHaut(MU,H,F,os));
+ for(const G of os)for(const k in G)for(const m of G[k])ajouter(F,k,m.P,m.I,null,m.nom)}
+faire('musclesf',MF,(k,n)=>Math.min(1,Math.max(.12,4500/n)));
 faire('femme',F,(k,n)=>JAMBES[k]||(/^vaisseaux\/(arteres|veines|porte)$/.test(k)?.42:part(k,n)));
 if(inconnus.size)console.log('noms à traduire :',[...inconnus]);
