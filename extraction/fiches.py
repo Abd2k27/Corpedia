@@ -17,10 +17,16 @@ def section(p,a,b):
     return [X.c1(l).strip() for l in html_en_lignes(p[i:j]) if re.search('[a-zA-Z]{3}',l)]
 def usages(c):
     r=[]
-    for l in section(page(c),'RcpIndicTherap','RcpPosoAdmin') if c in L.docs else [x for g,x in ema.blocs(c,'4.1') if g=='l']:
+    for l in section(page(c),'RcpIndicTherap','RcpPosoAdmin') if c in L.docs else [y for g,x,*_ in ema.blocs(c,'4.1') for y in ([x] if g=='l' else re.split(r'\s+(?=[•·▪\uf0b7])|(?<=[a-zé)]\.)\s+(?=[A-ZÉ])',' '.join(l for r in x for q in r for l in q['l'])))]: # un paragraphe du PDF pris pour un tableau
+        l=re.sub(r'\s*(?:&lt;|<)\s*(?=\d)',' moins de ',l)
         if re.search(r'(?:&lt;|<)|^Sans objet',l) or re.match(r'(?:elles? (?:procede|tien)|il convient de tenir compte|une attention particuliere)',X.norm(l)): continue
-        l=re.sub(r'^\s*[·•oº\-–*]\s+','',l)
-        if re.search('[A-Za-zÀ-ÿ]{4}',l): r.append(l[0].upper()+l[1:])
+        l=re.sub(r'^\s*[·•oº\-–−*\uf0b7]\s+','',l)
+        if re.search('[A-Za-zÀ-ÿ]{4}',l) and len(re.findall(r'\d',l))<.3*len(l): r.append(l[0].upper()+l[1:]) # un tableau d'âges et de poids n'est pas une indication
+    return depuis_4_1(r)
+def depuis_4_1(r):
+    """un PDF qui range le début du document sous 4.1 : ce qui précède le titre « 4.1 Indications thérapeutiques » s'en va"""
+    for i in range(len(r)-1,-1,-1):
+        if m:=re.search(r'4\.1\s+Indications?\s+th[ée]rapeutique ?s?\s*',r[i]): r=[r[i][m.end():]]*(m.end()<len(r[i]))+r[i+1:];break
     return r
 def meme(substance,act):
     """la substance annoncée par le code ATC est bien celle, et la seule, de la composition officielle"""
@@ -126,7 +132,9 @@ def fiche(m,D,U,ex,act,notoires,part=.35):
     cote=[x for x in cote if not any(mots.N(x[1]).startswith(mots.N(d)) for d in COR.get(c,{}).get('retire_cote',[]))]
     # une consigne (« Leur survenue impose l'arrêt… ») une note de tableau (« Le terme X inclut… ») ou l'explication d'un effet déjà rangé n'est pas un effet perdu
     perdues=[x for x in cote if not X.CONSIGNE.search(X.norm(x[1])) and not X.NOTE.search(X.norm(x[1])) and not RESTE.search(X.norm(x[1])) and not any(x[0]==e[0] and mots.N(x[1]).startswith(mots.N(e[3])+' (') for e in eff)]
-    if len(perdues)>part*(len(liste)+restes): err.append(f'{len(perdues)} phrases non rangées pour {len(eff)} effets')
+    # une liste longue, puis des paragraphes sur les études : la page montre la liste et cite les phrases. De vrais effets courts laissés de côté, eux, font refuser
+    courtes=[x for x in perdues if len(x[1])<70 and not X.VERBE.search(X.norm(x[1]))]
+    if len(perdues)>part*(len(liste)+restes) and not (part>.35 and len(liste)>=20 and len(courtes)<=.1*len(liste)): err.append(f'{len(perdues)} phrases non rangées pour {len(eff)} effets')
     if not u: err.append('indications introuvables')
     if not act[c]: err.append('substance active introuvable')
     elif not meme(m['substance'],act[c]): err.append('autre substance : '+', '.join(a for a,_ in act[c]))
@@ -134,6 +142,7 @@ def fiche(m,D,U,ex,act,notoires,part=.35):
     d=re.match(r'(.+?)[ ,]+(\d[\d\s,./]*(?:mg|g|microgrammes?|ml|%|UI)?\b.*)$',m['nom']);z,pour,corps=usage_atc(m['atc'],U)
     parts=defaultdict(list)
     for partie,lib,trace in ex[c]:
+        if not lib: continue
         lib=lib[0].upper()+lib[1:]
         if lib not in parts[partie or 'Composition']: parts[partie or 'Composition'].append(lib)
     # composition mal découpée, réécrite document sous les yeux

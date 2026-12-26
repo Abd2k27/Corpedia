@@ -11,32 +11,34 @@ def norm(t):
     t=unicodedata.normalize('NFD',t.lower().replace('œ','oe').replace('’',"'").replace('˂','<').replace('˃','>'));return ' '.join(''.join(c for c in t if not unicodedata.combining(c)).replace('‑','-').split())
 def c1(t): return re.sub('[\x80-\x9f]',lambda m:m.group().encode('latin1').decode('cp1252','ignore'),t)
 P=r"(?:affections?|troubles?|effets?|reactions?|anomalies|manifestations|systeme|atteintes?)\b[^:.]{0,25}?"
-ORG=[('grossesse',r'gravid|puerper|perinatal'),('congenital',r'congenital'),('infections',r'^infections?\b'),('tumeurs',r'^neoplasmes?\b|^tumeurs?.*(?:benign|malign)|^tumeurs?$'),
-('sang',r'systeme sanguin|hematolog|circulation sanguine|^(?:affections?|troubles?) du sang|sanguines? et lymph'),('immunite',r'immunitaire|^reactions? d\'hypersensib|^hypersensibilite$'),('hormones',r'endocrin'),
+ORG=[('grossesse',r'gravid|puerper|perinatal'),('congenital',r'congenita(?:l|ux)'),('infections',r'^infections?\b'),('tumeurs',r'^neoplasmes?\b|^tumeurs?.*(?:benign|malign)|^tumeurs?$'),
+('sang',r'systeme sanguin|hematolog|circulation sanguine|^(?:affections?|troubles?) du sang|sanguines? et lymph|systeme lymphatique'),('immunite',r'immunitaire|^reactions? d\'hypersensib|^hypersensibilite$'),('hormones',r'endocrin'),
 ('metabolisme',r'metabolisme|nutrition'),('psychisme',r'psychiatri|psychique'),('nerfs',r'systeme nerveux|neurolog'),('yeux',r'oculaire|visuel|ophtalm|troubles? de la vue|des yeux'),
 ('oreilles',r"oreille|auditi|auriculaires? et|labyrinth"),('coeur',r'cardiaque|cardio'),('vaisseaux',r'vasculaire'),('poumons',r'respiratoire|thoracique'),
 ('digestif',r'gastro|digesti'),('foie',r'hepat'),('peau',r'peau|cutane|dermatolog'),('muscles',r'muscul|squelett'),('reins',r'\brein|renal|renaux|urinaire'),
 ('reproduction',r'reproduct|\bsein'),('general',r'generaux|generales?\b|site d\'admin'),('examens',r'^investigations?|^explorations?|^examens?|biologiques'),('blessures',r'^lesions?,? |^blessures?,|^actes medicaux|^circonstances sociales')]
-TITRE3={'enquetes':'examens',"trouble de l'etat general et reaction au site d'application":'general','modifications des parametres biologiques':'examens',"troubles de l'appareil genital":'reproduction','au plan biologique':'examens','procedures medicales et chirurgicales':'blessures','neoplasmes benins':'tumeurs','anomalie de la peau et du tissu sous-cutane':'peau'}
+TITRE3={'enquetes':'examens','parametres biologiques':'examens','affections de la vision':'yeux','troubles sanguin et du systeme lymphatique':'sang',"trouble de l'etat general et reaction au site d'application":'general','modifications des parametres biologiques':'examens',"troubles de l'appareil genital":'reproduction','au plan biologique':'examens','procedures medicales et chirurgicales':'blessures','neoplasmes benins':'tumeurs','anomalie de la peau et du tissu sous-cutane':'peau'}
 # colonne « Classe d'organe » écrite en un mot (Alevetabs) : seulement dans un tableau qui l'annonce
 COURT=[(r'systeme immunitaire','immunite'),(r'sang','sang'),(r'psychiatrique','psychisme'),(r'nerveux','nerfs'),(r'yeux','yeux'),(r'oreille et labyrinthe','oreilles'),(r'cardiaque','coeur'),(r'vasculaire','vaisseaux'),(r'respiratoire','poumons'),(r'gastro-intestinale?','digestif'),(r'hepatobiliaires?','foie'),(r'tissue? cutanee?s et sous-cutanee?s','peau'),(r'renal et urinaire','reins'),(r'congenital','congenital'),(r'reproduction','reproduction'),(r'investigation','examens')]
 def court(t): return next((o for r,o in COURT if re.fullmatch(r,norm(t).strip(' .:'))),None)
 # première colonne d'un tableau dont l'en-tête donne les fréquences : « Psychiatrie », « Cœur », « Système Nerveux Central »
-COLONNE1=[(r'psychi|troubles mentaux','psychisme'),(r'uro-genital','reins'),(r'bilan biologique','examens'),(r'manifestations generales','general'),(r'traumatisme','blessures'),(r'voie gastro','digestif'),(r'injections et infestations','infections'),(r'(?:systeme )?nerveux|neurolog','nerfs'),(r'(?:systeme |appareil )?(?:cardio|cardiaque)|coeur$','coeur'),(r'(?:systeme |appareil )?(?:gastro|digesti)','digestif'),(r'(?:systeme |appareil )?(?:renal|urinaire)|reins?$','reins'),
+COLONNE1=[(r'manifestations neuro','nerfs'),(r'manifestations respiratoires','poumons'),(r'manifestations cutanees','peau'),(r'manifestations vasculaires','vaisseaux'),(r'maladies et symptomes du systeme immunitaire','immunite'),(r'anomalies des examens paracliniques','examens'),(r'au niveau oculaire','yeux'),(r'reactions cutanees et des tissus','peau'),(r'psychi|troubles mentaux','psychisme'),(r'uro-genital','reins'),(r'bilan biologique','examens'),(r'manifestations generales','general'),(r'traumatisme','blessures'),(r'voie gastro','digestif'),(r'injections et infestations','infections'),(r'(?:systeme )?nerveux|neurolog','nerfs'),(r'(?:systeme |appareil )?(?:cardio|cardiaque)|coeur$','coeur'),(r'(?:systeme |appareil )?(?:gastro|digesti)','digestif'),(r'(?:systeme |appareil )?(?:renal|urinaire)|reins?$','reins'),
  (r'(?:etat )?general$|generaux$','general'),(r'systeme immunitaire|immunologi','immunite'),(r'(?:systeme |appareil )?auditif|oreilles?\b','oreilles'),(r'(?:systeme |appareil )?respiratoire','poumons'),(r'(?:systeme |appareil )?(?:cutane|dermato)|peau\b','peau'),(r'(?:systeme |appareil )?(?:musculo|osteo)|muscles?$','muscles'),
  (r'(?:systeme )?(?:hemato|sang)','sang'),(r'(?:systeme |appareil )?hepat|foie$','foie'),(r'(?:systeme )?vasculaire|vaisseaux$','vaisseaux'),(r'yeux$|oculaires?\b|vision$','yeux'),(r'metaboli','metabolisme'),(r'(?:systeme )?endocrin','hormones'),(r'(?:systeme |appareil )?(?:genital|reproduc)','reproduction')]
 def colonne1(t):
     n=re.sub(r'\s*-\s*','-',norm(t).strip(' .:*'))
-    return organe(t) or (next((o for r,o in COLONNE1 if re.match(r,n)),None) if len(n)<60 else None)
+    return organe(t) or (next((o for r,o in COLONNE1 if re.match(r,n)),None) if len(n)<75 else None)
 def organe(l):
     n=re.sub('^a ffections','affections',norm(l).strip(' :.*·-–')) # « A ffections » (Trazimera)
     n=re.sub(r'^affectations? (?=du|de|hema|card|psy|resp|gastro|ocul|vasc|hepa|endo|musc)','affections ',n);n=re.sub(r'(?<=hemato)-(?=logique)|(?<=gastro)-(?=intest)','',n).replace('nerveu ','nerveux ');n=re.sub('nerveu$','nerveux',n).replace('occulaire','oculaire') # « Affectations du système immunitaire », « Troubles occulaires »
+    n=re.sub(r'\bs[iy]s?[ty]\w{0,2}eme\b','systeme',n);n=re.sub(r'(?<=systeme )(?:neveux|nervex|nerveaux|nerveuse?)\b','nerveux',n);n=n.replace('psychriatri','psychiatri').replace('pyschiatri','psychiatri') # « Affections du sytème nerveux »
     if TITRE3.get(n): return TITRE3[n]
     if len(n)>125 or ':' in n or l.strip().endswith(';'): return None
     if not re.match(r"(?:affections?|troubles?|problemes?|effets?|infections?( et infestations?)?$|infections? (?:et|and)|tumeurs?|neoplasmes? (?:benin|malin)|investigations?|explorations?|examens?|lesions?|blessures?, |circonstances sociales$|actes medicaux|hypersensibilite$|anomalies? (?:du|des)|grossesse|(?:dermatologiques?|respiratoires?|generales?|hepatiques?|hematologiques?)$)",n): return None
     if re.search(r'effets indesirables|fréquen',n): return None
     for k,r in ORG:
         if re.search(r,n): return k
+    if re.search(r'\w-\w',n): return organe(n.replace('-','')) # « Affections endocri-niennes » : mot coupé en fin de ligne
 FQ=[('tres frequent',r'tres (?:frequent(?:e|s|es)?|frequemment)'),('peu frequent',r'peu ?(?:frequent(?:e|s|es)?|frequemment)'),('frequent',r'(?:frequent(?:e|s|es)?|frequemment)'),('tres rare',r'tres rare(?:s|ment)?'),('rare',r'rare(?:s|ment)?'),
 ('indeterminee',r'(?:de )?(?:frequence )?(?:indeterminee?s?|inconnue?s?|ne pouvant etre determinee|non determinee?s?|non connue?s?)(?: frequence)?')]
 PAR=r"\s*(?:\((?:[^()]|\([^()]*\))*\)|\(\s*[≥≤<>][^()a-z]*(?:a|et)?[^()a-z]*$|[≥<>][^:a-z]*(?:a|et|jusqu'a)?[^:a-z]*)?"
@@ -64,9 +66,12 @@ def plusieurs(t):
 def seule(t):
     """la fréquence, si la case ne contient que ça ; « Très rare, fréquence indéterminée » compte comme indéterminée, pour ne pas rassurer à tort"""
     if DOUBLE.match(norm(t)): return 'indeterminee'
+    t=re.sub(r'(?i)^(?:EI|(?:effets indésirables|(?:fréquence des )?termes? préférentiels?(?: meddra)?|fréquence)\s*[:–-]?)\s+(?=(?:très |peu )?(?:fréquent|rare)s?|(?:fréquence )?indéterminée)','',t.strip()) # « EI peu fréquents », « Terme préférentiel MedDRA Fréquence indéterminée »
+    t=re.sub(r'(?i),?\s*y compris (?:les )?cas isolés','',t);t=re.sub(r'^T rès ','Très ',t).replace('intéderminée','indéterminée') # « Très rares, y compris cas isolés (< 1/10.000) »
+    t=re.sub(r'(?i)^((?:fréquence )?indéterminée?)\s*(?:[a-z*]|:|après (?:la )?(?:mise sur le marché|commercialisation))?\s*(?:\((?:ne |voir )[^()]*\)?)?$',r'\1',t) # « Fréquence indéterminée a (ne peut pas être estimée…) », « Indéterminé (voir rubrique 4.4) »
     t=re.sub(r"^\W*(?:effets|év[ée]nements) ind[ée]sirables (?=(?:tr[èe]s |peu )?(?:fr[ée]quent|rare)|de fr)",'',t.strip(),flags=re.I) # « Effets indésirables peu fréquents (> 1/1000, < 1/100) »
     if len(m:=plusieurs(t))>1: return m[0]
-    t=re.sub(r'(?i)^fréquence\s+(?=(?:très |peu )?(?:fréquent|rare))','',t.strip());t=re.sub(r'(?i)\s*/?\s*cas isolés(?=\s*(?:\(|$))','',t);t=re.sub(r'(?i)\s*,?\s+(?:y compris|incluant)\s.*isolée?s\W*$','',t)
+    t=re.sub(r'(?i)\bde\s+(?=[≥<])','',t);t=re.sub(r'(?i)^fréquence\s+(?=(?:très |peu )?(?:fréquent|rare))','',t.strip());t=re.sub(r'(?i)\s*/?\s*cas isolés(?=\s*(?:\(|$))','',t);t=re.sub(r'(?i)\s*,?\s+(?:y compris|incluant)\s.*isolée?s\W*$','',t)
     n=norm(t)
     if re.search(r'\(?frequence (?:indeterminee|inconnue)\)?$',n) and re.match('experience|depuis|apres|pharmaco',n): return 'indeterminee'
     if re.match(r'(?:de )?frequence indeterminee \((?:ne |frequence )[^()]*$',n): return 'indeterminee'
@@ -344,7 +349,7 @@ class M:
         s.hors=False;avant=len(s.e)
         if s.suite and not ent and seule(tx(g[0][0])) and s.o is None: s.o=s.suite # le tableau continue après un changement de page
         if ent:
-            i,fs=ent;qual=i>=0 and min(fs)==2 and re.match('formulation',norm(tx(g[i][1])));deux={j:(['tres rare','indeterminee'] if DOUBLE.match(norm(tx(c))) else plusieurs(tx(c))) for j,c in enumerate(g[i]) if i>=0 and (DOUBLE.match(norm(tx(c))) or len(plusieurs(tx(c)))>1)}
+            i,fs=ent;qual=i>=0 and min(fs)==2 and re.match('formul',norm(tx(g[i][1])));deux={j:(['tres rare','indeterminee'] if DOUBLE.match(norm(tx(c))) else plusieurs(tx(c))) for j,c in enumerate(g[i]) if i>=0 and (DOUBLE.match(norm(tx(c))) or len(plusieurs(tx(c)))>1)}
             for r in g[i+1:]:
                 if re.match(r'\s*[*§†]',tx(r[0])): s.cote.append((None,tx(r[0]))); continue
                 if sum(c[1] and bool(seule(tx(c))) for c in r)>=2 and all(morceau(c) for c in r): continue
@@ -388,7 +393,7 @@ class M:
                         else: s.cote.append((None,'[rangée non reconnue] '+tx(c))); s.o=None
         else:
             cf=[j for j,c in enumerate(g[0]) if norm(tx(c)).startswith('frequence') and 'classe' not in norm(tx(c)) and not re.match(r'frequences?\s*:\s*effet',norm(tx(c)))]
-            if cf and sum(any(freq(l) and freq(l)[1] for l in r[cf[0]][0]['l']) for r in g[1:] if r[cf[0]][1])>.5*sum(r[cf[0]][1] and bool(tx(r[cf[0]])) for r in g[1:]): cf=[]
+            if cf and sum(any(freq(l) and freq(l)[1] or i and seule(r[cf[0]][0]['l'][i-1]) and not seule(l) and not freq(l) for i,l in enumerate(r[cf[0]][0]['l'])) for r in g[1:] if r[cf[0]][1])>.5*sum(r[cf[0]][1] and bool(tx(r[cf[0]])) for r in g[1:]): cf=[]
             deb=0;entete=0
             if any(re.search(r'classe|systeme organe|effets? indesirable',norm(tx(c))) for c in g[0]):
                 deb=1;s.titres+=[tx(c) for c in g[0]];q=[tx(c) for c in g[0] if re.search(r'\bn ?= ?\d',norm(tx(c)))]
@@ -670,14 +675,24 @@ def mot_du_document(y,t):
     if not m: return None
     i=m.start()
     z=[j for q,j in p for _ in q];return b[z[i]:z[i+len(y)-1]+1]
+COUPE=re.compile(r'(?<![A-Za-zÀ-ÿœ-])[A-Za-zÀ-ÿœ]{2,}(?:-[a-zà-ÿœ]{2,})+(?![A-Za-zÀ-ÿœ-])')
+PREFIXE=re.compile(r'[a-zé]{2,8}o|post|anti|ultra|bi|pré|rachi|hyper|hypo|sous|non|intra|inter|extra|per|péri|poly|multi|semi') # « post-prandiale », « leuco-encéphalopathie » : tiret voulu
+def sans_coupure(t):
+    """« Agranulocy-tose », « psy-chiatri-ques » : tiret de fin de ligne resté dans le document ; recollé si le mot entier existe et qu'un des morceaux n'en est pas un"""
+    from pdf import lexique
+    l=lexique()
+    def f(m):
+        p=m[0].split('-');e=''.join(p);return e if e.lower() in l and any(x.lower() not in l for x in p) and not (len(p)==2 and PREFIXE.fullmatch(p[0].lower())) else m[0]
+    return COUPE.sub(f,re.sub(r'(?<=[a-zà-ÿ])(?:\u00ad|&shy;|&#173;) (?=[a-zà-ÿ]{3})|\u00ad|&shy;|&#173;','',t)) # le tiret invisible n'est jamais voulu
 def lire(cis,docs):
     if cis not in docs: # pas de document ANSM : celui de l'EMA
         import ema
         PDF[0]=True;o=etages(ge(detachees(ema.blocs(cis,'4.8'))));return cas(lire_tout(o)),o
     PDF[0]=False;t=page(cis,docs)
     m=re.search(r'name="?RcpEffetsIndesirables"?[^>]*>(.*?)<a[^>]*name="?RcpSurdosage',t,re.S)
-    a=P1();a.feed(re.sub(r'<sup\b[^>]*>\s*(?:<[^>]+>\s*)*[a-z0-9*§†(),\s]{1,4}\s*(?:<[^>]+>\s*)*</sup>','',m.group(1),flags=re.I));a.flush();a.out=ge(a.out);k=cas(lire_tout(a.out))
+    a=P1();a.feed(re.sub(r'<sup\b[^>]*>\s*(?:<[^>]+>\s*)*[a-z0-9*§†(),\s]{1,4}\s*(?:<[^>]+>\s*)*</sup>','',sans_coupure(m.group(1)),flags=re.I));a.flush();a.out=ge(a.out);k=cas(lire_tout(a.out))
     return k,a.out
+LEGENDE=re.compile(r'\W*(?:tres |peu )?(?:frequent|rare)s?\W*[(≥≤<>][^a-z]*\d.*$|\W*(?:de )?frequences? (?:indeterminee|inconnue)\W*\(') # la légende des fréquences ne contient pas d'effet
 def controle(k,src):
     from collections import Counter
     IGN='connue?s?$|freque|indeterm|determinee?$|inconnu|rare(?:s|ment)?$|tres$|classe|effet|indesir|syste|organe|estim|donnee|dispon|partir|tableau|placebo|base$|meddra|terminolog|prefer|classification|etudes|cliniq|post|commerc'
@@ -686,7 +701,7 @@ def controle(k,src):
     for g,x in src:
         ls=[x] if g=='l' else [l for w in x for c in w for l in c['l']]
         if g=='l' and STOP.search(norm(x)) and len(x)<90: break
-        for l in ls: src_+=m(l)
+        for l in ls: src_+=Counter() if seule(l) or LEGENDE.match(norm(l)) else m(l)
     return sorted((src_-dit).elements())
 if __name__=='__main__':
     sp=list(csv.DictReader(open(E/'specialite/data.csv')))

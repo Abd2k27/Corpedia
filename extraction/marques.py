@@ -96,15 +96,27 @@ def lire_une_fois(c,docs):
     return copy.deepcopy(_vu[1])
 X.lire=lire_une_fois
 # un titre d'organe, « sans objet » ou une fréquence à la place d'un effet : les colonnes du tableau ont été mal suivies, on ne montre rien de cette lecture
-DECALE=re.compile(r"\W*(?:affections? du )?s[iy]s?[ty]\w*eme (?:nerveux|hemato|lymph|immun|cardio|digestif|respir|repro|de classe|peu|$)|\W*affections du systeme\b|(?:sans objet|non applicable|non rapporte)\W*$|\W*(?:tres |peu )?(?:frequent|rare)e?s?\s*(?::|\)|/|$|\(\s*[≥≤<>/])|\W*frequence (?:indet|incon)|\((?:adultes?|enfants?)(?: et enfants?)?\)$|\W*[<>≥≤˃] ?\d")
+DECALE=re.compile(r"(?!affections? du systeme nerveux \W?non classifiee)\W*(?:affections? du )?s[iy]s?[ty]\w*eme (?:nerveux|hemato|lymph|immun|cardio|digestif|respir|repro|de classe|peu|$)|\W*affections du systeme\b|(?:sans objet|non applicable|non rapporte)\W*$|\W*(?:tres |peu )?(?:frequent|rare)e?s?\s*(?::|\)|/|$|\(\s*[≥≤<>/])|\W*frequence (?:indet|incon)|\((?:adultes?|enfants?)(?: et enfants?)?\)$|\W*[<>≥≤˃] ?\d")
+VIDE=re.compile(r"\W*(?:sans objet|non applicable|[<>≥≤˃] ?\d[\dx× .,/a-z³⁹]*)\W*$") # case sans effet, ou seuil écrit seul sur sa ligne (« > 5 × LSN »)
 PHRASE=re.compile(r"\W*(?:descriptions? d|la plupart des|certains (?:patients|cas)|(?:la|le|les|ces|cette|il|elle|l')\b.*\b(?:avaient|regressent|dependent|apparait|semblent?|est|sont|ont|peuvent|peut)\b)")
 NEGATION=re.compile(r"\bn\W?(?:a|ont) pas ete\b|\bimpose(?:nt)? (?:un|une|l|le|la)\b") # « le temps de prothrombine n'a pas été modifié » : ce n'est pas un effet
 TITRE=re.compile(r"\W*autres? (?:troubles|effets(?: (?:indesirables|secondaires))?)\W*$|\W*(?:la )?perfusion\W*(?:incluant\W*)?$") # un titre, ou la fin de « réaction liée à la perfusion »
 SUITE=re.compile(r"[\s,(:]*\b(?:incluant|tel(?:le)?s? que)\W*$",re.I) # l'énumération qui suivait est déjà dans la liste
+FIN=re.compile(r'\s*\((?:[^()]|\([^()]*\))*\)$')
+def sans_nom(f):
+    """« Vision trouble (dorzolamide/timolol) » : le nom du médicament lui-même, répété derrière chaque effet, s'en va ; « (adultes) » ou « (maléate de timolol) », une seule des deux substances, restent"""
+    marque=X.norm(f.get('n') or '?').split()[0];subst=[X.norm(x).split()[0] for x in f.get('s','').split(',') if x.strip()]
+    for t,n in Counter(m[0] for e in f['effets'] if (m:=FIN.search(e[3]))).items():
+        if n<10 or not (marque in X.norm(t) or len(subst)>1 and all(x in X.norm(t) for x in subst)): continue
+        for e in f['effets']:
+            if e[3].endswith(t): e[2],e[3]=(re.sub('^Rarement (.)',lambda m:m[1].upper(),FIN.sub('',x) if X.norm(x).endswith(X.norm(t)) else x) for x in e[2:4])
 def nettoyer(f):
     """les phrases prises pour des effets rejoignent les phrases à part ; rend la raison de ne pas croire cette lecture, ou rien"""
     legende=[e for e in f['effets'] if e[1]==5 and re.fullmatch(r'(?:tres |peu )?(?:frequent|rare)s? ?\( ?[≥≤<>][^a-z]*(?:a|et)?[^a-z]*\)',X.norm(e[3]))]
     if len(legende)>=3: f['effets']=[e for e in f['effets'] if e not in legende] # la légende des fréquences, écrite en dernière ligne du tableau
+    f['effets']=[e for e in f['effets'] if not VIDE.match(X.norm(e[3]))]
+    for e in f['effets']: e[2],e[3]=(re.sub(r'^Des (.)',lambda m:m[1].upper(),re.sub(r'(?: ont)?(?: également)? été décrits\W*$','',t)) for t in e[2:4]) # « Des troubles… », « Colite et perforation intestinale ont également été décrits »
+    sans_nom(f)
     if any(DECALE.match(X.norm(e[3])) for e in f['effets']): return 'tableau mal suivi : '+next(e[3] for e in f['effets'] if DECALE.match(X.norm(e[3])))[:60]
     p=[e for e in f['effets'] if PHRASE.match(X.norm(e[3])) or NEGATION.search(re.sub(r"\([^()]*\)",'',X.norm(e[3])))]
     f['effets']=[e for e in f['effets'] if e not in p];f['cote']+=[[e[0],e[3]] for e in p if not re.match('descriptions? d',X.norm(e[3]))]
@@ -153,9 +165,9 @@ def une(c):
         except Exception: h=None
         main=lecture(h[1]) if h else None
     if main:
-        dit=set()
-        for g,x in X.lire(c,L.docs)[1]: dit|=set(re.findall('[a-z]{4,}',mots.N(x if g=='l' else ' '.join(l for r in x for q in r for l in q['l']))))
-        faux=[e for *_,e in main[0] if set(re.findall('[a-z]{4,}',mots.N(e)))-dit]
+        dit=set();serre=''
+        for g,x in X.lire(c,L.docs)[1]: t=mots.N(x if g=='l' else ' '.join(l for r in x for q in r for l in q['l']));dit|=set(re.findall('[a-z]{4,}',t));serre+=re.sub('[^a-z]','',t)+' '
+        faux=[e for *_,e in main[0] if any(len(m)<8 or m not in serre for m in set(re.findall('[a-z]{4,}',mots.N(e)))-dit)] # un mot long peut être coupé par une espace dans le PDF : « surré nale »
         if faux: raise ValueError(f'{nom} : mots absents du document {faux}')
         F.COR[c]={'effets':main[0]}
     try: u=F.usages(c) if doc else []
