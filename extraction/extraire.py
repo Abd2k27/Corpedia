@@ -641,11 +641,14 @@ def cle(t): return ' '.join(re.findall('[a-z0-9]+',re.sub(r'\([^()]*\)',' ',norm
 def un(t): return re.sub(r'(?<=[a-z]{3})[sx]\b','',cle(t)) # singulier et pluriel : le même effet
 VAGUE={'dece','mort','grave','augmentation','diminution','reaction','decoloration','elevation','complication','atteinte','anomalie','aggravation','exacerbation','symptome','trouble','lesion','infection','inflammation','modification','perforation'}
 _voc={}
+def vocabulaire():
+    if not _voc:
+        for a,b in json.loads((S/'vocabulaire.json').read_text()).items(): _voc[un(a)]=sorted(set(b)|set(_voc.get(un(a),[])))
+    return _voc
 def cas(k):
     """« Des cas d'hépatite ont été rapportés » : l'effet rejoint l'organe du titre, ou celui sous lequel les autres documents le rangent tous (vocabulaire.json). La phrase reste montrée telle quelle ; un nom inconnu ou un lien mis en doute n'est pas repris."""
     if not k.cas: return k
-    if not _voc:
-        for a,b in json.loads((S/'vocabulaire.json').read_text()).items(): _voc[un(a)]=sorted(set(b)|set(_voc.get(un(a),[])))
+    vocabulaire()
     deja={un(e['effet']) for e in k.e}
     for o,f,t in k.cas:
         n=re.sub(r'\s+',' ',re.sub(r'\([^()]*\)','',norm(t))).strip(' .;,*');n=FIN.sub('',n)

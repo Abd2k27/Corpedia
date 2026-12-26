@@ -74,6 +74,10 @@ def raccorder(f,brut,D=None):
     f['effets']=l
 # morceau de phrase resté seul (« Dose-dépendante », « En général réversibles… ») : une précision sur l'effet d'avant, pas un effet
 RESTE=re.compile(r"^\W*(?:dose-dependante?s?$|informations? concernant|quel que soit le protocole|aucun|son risque d'apparition|parmi les\b|ont souvent ete retrouves|conseiller au|par extrapolation|(?:plus rarement )?(?:mixtes?|cholestatiques) ou|en general\b(?!.*:)|a (?:faibles doses|doses (?:plus elevees|superieures a [^:]*))$|habituellement (?:reversibles?|associee)|survenant|du[se]? a l'accumulation|avec risque (?:suicidaire|de compression)|lors des? (?:biopsies|traitements?|tests)|elle permet|tres frequent dans|plus frequents? (?:chez|durant|pendant)|de frequence|tres frequence$|tres frequent n\b|rarement severes?$|notamment chez|confondus/|tableau \d|evenements indesirables issus|potentiellement imputable|pouvoir vesicant)|\binclut\b|^aux doses suprath")
+def sans_renvoi(t):
+    """« Constipationf » : la lettre du renvoi, collée au nom. On l'ôte si le nom n'est connu que sans elle (vocabulaire.json)"""
+    if not re.search(r'[a-zéè)][a-k]$',t) or re.search(r'[ae]nte$',t): return t
+    v=X.vocabulaire();return t[:-1] if X.un(t) not in v and X.un(t[:-1]) in v else t
 def fiche(m,D,U,ex,act,notoires,part=.35):
     act={m['cis']:dose(act[m['cis']],m['nom'])};c=m['cis'];k,src=X.lire(c,L.docs);err=[]
     vus={};nus={};eff=[];restes=0;sans=sum(o is None for o,_ in k.cote);simples=0
@@ -94,6 +98,7 @@ def fiche(m,D,U,ex,act,notoires,part=.35):
         if not t: continue
         if not e.get('sur') and RESTE.search(X.norm(t)): cote.append([e['organe'],t]);restes+=1;continue
         t=re.sub(r"(?<=[a-zéè)]{4}) [a-c]$",'',t) # lettre d'un renvoi : « Thrombocytopénie a »
+        t=sans_renvoi(t)
         t=re.sub(r"^Pour l['’]administration IM\s*:\s*(.+)$",r'\1 (injection dans un muscle)',t)
         if mots.rejeter(t) and not e.get('sur'):
             if t: cote.append([e['organe'],t])

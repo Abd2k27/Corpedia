@@ -2195,5 +2195,7 @@
  "67547553": {"ajoute": [["nerfs", "indeterminee", "Convulsion"], ["nerfs", "indeterminee", "Encéphalopathie"]]},
  "68809147": {"ajoute": [["nerfs", "indeterminee", "Convulsions"], ["nerfs", "indeterminee", "Encéphalopathie"]]},
  "69100387": {"ajoute": [["nerfs", "indeterminee", "Convulsion"], ["nerfs", "indeterminee", "Encéphalopathie"]]},
- "69410877": {"ajoute": [["nerfs", "indeterminee", "Convulsion"]]}
+ "69410877": {"ajoute": [["nerfs", "indeterminee", "Convulsion"]]},
+ "66415335": {"deplace": {"peau": ["Érythème fessier"]}},
+ "60219803": {"remplace": {"Modifications de l’électrocardio": ["Modifications de l’électrocardiogramme"], "gramme": []}}
 }

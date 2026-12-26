@@ -264,6 +264,11 @@ class Marques(unittest.TestCase):
                       "Des cas de convulsions ont été rapportés à l'arrêt du traitement.", "Une augmentation a été observée."):
             self.assertEqual(lu("Affections du système nerveux", doute), [])
 
+    def test_lettre_de_renvoi(self):
+        import fiches
+        for t, attendu in {"Constipationf": "Constipation", "Constipation": "Constipation", "Fatigue": "Fatigue", "Urticaire éventuellement géante": "Urticaire éventuellement géante"}.items():
+            self.assertEqual(fiches.sans_renvoi(t), attendu)
+
     def test_dose_dans_le_nom(self):
         """le document de la bonne dose, pas celui de la dose voisine"""
         import ema

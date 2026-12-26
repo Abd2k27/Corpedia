@@ -21281,5 +21281,2040 @@
     "dysfonctionnement primaire du greffon"
    ]
   ]
+ },
+ "MEDIMAA, texte 73fbbc": {
+  "textes": [
+   "73fbbc552109"
+  ],
+  "phrases": [
+   [
+    null,
+    "L’exposition aux rayonnements ionisants est liée à l’induction de cancers et au développement potentiel d’anomalies héréditaires ; à la dose utilisée, le document juge ces effets peu probables."
+   ]
+  ],
+  "effets": [
+   [
+    "immunite",
+    "indeterminee",
+    "réactions d'hypersensibilité (urticaire, frissons, fièvre, nausées, érythème facial et sueurs)"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "insuffisances cardiaque et circulatoire"
+   ],
+   [
+    "immunite",
+    "tres rare",
+    "réactions anaphylactoïdes graves"
+   ],
+   [
+    "general",
+    "indeterminee",
+    "réactions allergiques locales au niveau du site d'injection"
+   ]
+  ]
+ },
+ "lierre, texte a56589": {
+  "textes": [
+   "a565897a2dea"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhée"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "réactions allergiques (urticaire, éruptions cutanées, dyspnée, réaction anaphylactique)"
+   ]
+  ]
+ },
+ "lierre, texte 577dfd": {
+  "textes": [
+   "577dfdefebb2"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhée"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "réactions allergiques (urticaires, éruptions cutanées, dyspnée, œdème de Quincke)"
+   ]
+  ]
+ },
+ "lierre, texte 350492": {
+  "textes": [
+   "35049294c658"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhée"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "réactions allergiques (urticaires, éruptions cutanées, dyspnée)"
+   ]
+  ]
+ },
+ "lierre, texte 5dfe14": {
+  "textes": [
+   "5dfe146f92d7"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhée"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "réactions allergiques (urticaires, éruptions cutanées, dyspnée, réaction anaphylactique)"
+   ]
+  ]
+ },
+ "lierre, texte cad919": {
+  "textes": [
+   "cad919396736"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhée"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "réactions allergiques (urticaires, éruptions cutanées, dyspnée, réaction anaphylactique)"
+   ]
+  ]
+ },
+ "lierre, texte 2b7fff": {
+  "textes": [
+   "2b7fff86d1d8"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhée"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "réactions allergiques (urticaires, éruptions cutanées, dyspnée)"
+   ]
+  ]
+ },
+ "lierre, texte d9c475": {
+  "textes": [
+   "d9c475cd0cbe"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhée"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "réactions allergiques (urticaire, éruptions cutanées, dyspnée, œdème de Quincke)"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "gêne gastro-intestinale et effet laxatif léger (sorbitol)"
+   ]
+  ]
+ },
+ "carbocistéine, texte 3f372a": {
+  "textes": [
+   "3f372ab1747e"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "gastralgies"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "saignements gastro-intestinaux"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "urticaire"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "angio-œdème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "prurit"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruption érythémateuse"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "érythème pigmenté fixe"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "dermatoses bulleuses (syndrome de Steven-Johnson et érythème polymorphe)"
+   ]
+  ]
+ },
+ "carbocistéine, texte a8306d": {
+  "textes": [
+   "a8306dc333ed"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "gastralgies"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "saignements gastro intestinaux"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "urticaire"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "angio-œdème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "prurit"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruption érythémateuse"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "érythème pigmenté fixe"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "dermatoses bulleuses (syndrome de Steven-Johnson et érythème polymorphe)"
+   ]
+  ]
+ },
+ "carbocistéine, texte f627ff": {
+  "textes": [
+   "f627ff366354"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "gastralgies"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "saignements gastro intestinaux"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "urticaire"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "angio-œdème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "prurit"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruption érythémateuse"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "érythème pigmenté fixe"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "dermatoses bulleuses (syndrome de Steven-Johnson et érythème polymorphe)"
+   ]
+  ]
+ },
+ "carbocistéine, texte fead60": {
+  "textes": [
+   "fead600f1d4f"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "gastralgies"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "saignements gastro-intestinaux"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruption cutanée allergique"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "urticaire"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "angio-œdème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "prurit"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruption érythémateuse"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "érythème pigmenté fixe"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "dermatoses bulleuses (syndrome de Steven-Johnson et érythème polymorphe)"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "réactions anaphylactiques"
+   ]
+  ]
+ },
+ "carbocistéine, texte 5d54e3": {
+  "textes": [
+   "5d54e301e0f0"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "gastralgies"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "saignements gastro intestinaux"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruption cutanée allergique"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "urticaire"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "angio-œdème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "prurit"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruption érythémateuse"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "érythème pigmenté fixe"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "dermatoses bulleuses (syndrome de Steven-Johnson et érythème polymorphe)"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "réactions anaphylactiques"
+   ]
+  ]
+ },
+ "carbocistéine, texte 5b5abc": {
+  "textes": [
+   "5b5abcee0f47"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "gastralgies"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "saignements gastro intestinaux"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruption cutanée allergique"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "urticaire"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "angio-œdème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "prurit"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruption érythémateuse"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "érythème pigmenté fixe"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "dermatoses bulleuses (syndrome de Steven-Johnson et érythème polymorphe)"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "réactions anaphylactiques"
+   ]
+  ]
+ },
+ "carbocistéine, texte 3e2d63": {
+  "textes": [
+   "3e2d6355d803"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "poumons",
+    "indeterminee",
+    "surencombrement bronchique chez le nourrisson"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "gêne épigastrique"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "gastralgies"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "saignements gastro-intestinaux"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruption cutanée allergique"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "prurit"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruption érythémateuse"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "urticaire"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "angiœdème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruption fixe d’origine médicamenteuse"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "érythème pigmenté fixe"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "dermatoses bulleuses (syndrome de Stevens-Johnson et érythème polymorphe)"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "réactions anaphylactiques"
+   ]
+  ]
+ },
+ "carbocistéine, texte 09dcf5": {
+  "textes": [
+   "09dcf525bdaa"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "poumons",
+    "indeterminee",
+    "surencombrement bronchique chez le nourrisson"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "gêne épigastrique"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "gastralgies"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "saignements gastro intestinaux"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruption cutanée allergique"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "prurit"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruption érythémateuse"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "urticaire"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "angiœdème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruption fixe d’origine médicamenteuse"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "érythème pigmenté fixe"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "dermatoses bulleuses (syndrome de Steven-Johnson et érythème polymorphe)"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "réactions anaphylactiques"
+   ]
+  ]
+ },
+ "carbocistéine, texte 663847": {
+  "textes": [
+   "6638478da59b"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "gastralgies"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "saignements gastro-intestinaux"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "urticaire"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "angio-œdème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "prurit"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruption érythémateuse"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "érythème pigmenté fixe"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "dermatoses bulleuses (syndrome de Steven-Johnson et érythème polymorphe)"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "réactions allergiques éventuellement retardées (parahydroxybenzoate de méthyle)"
+   ]
+  ]
+ },
+ "mifépristone, texte b5e581": {
+  "textes": [
+   "b5e581026bfc"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "infections",
+    "frequent",
+    "infection consécutive à l'interruption de grossesse"
+   ],
+   [
+    "infections",
+    "tres rare",
+    "choc toxique ou septique, graves ou fatals"
+   ],
+   [
+    "nerfs",
+    "rare",
+    "céphalées"
+   ],
+   [
+    "vaisseaux",
+    "peu frequent",
+    "hypotension"
+   ],
+   [
+    "digestif",
+    "tres frequent",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "tres frequent",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "tres frequent",
+    "diarrhées"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "crampes abdominales"
+   ],
+   [
+    "peau",
+    "peu frequent",
+    "hypersensibilité (éruptions cutanées)"
+   ],
+   [
+    "peau",
+    "rare",
+    "urticaire"
+   ],
+   [
+    "peau",
+    "rare",
+    "érythrodermie"
+   ],
+   [
+    "peau",
+    "rare",
+    "érythème noueux"
+   ],
+   [
+    "peau",
+    "rare",
+    "nécrolyse épidermique toxique"
+   ],
+   [
+    "peau",
+    "tres rare",
+    "angioedèmes"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "pustulose exanthématique aiguë généralisée"
+   ],
+   [
+    "reproduction",
+    "tres frequent",
+    "contractions utérines ou crampes"
+   ],
+   [
+    "reproduction",
+    "frequent",
+    "métrorragies importantes"
+   ],
+   [
+    "reproduction",
+    "rare",
+    "rupture utérine (après la prise de prostaglandines)"
+   ],
+   [
+    "general",
+    "rare",
+    "malaises"
+   ],
+   [
+    "general",
+    "rare",
+    "manifestations vagales (bouffées de chaleur, vertiges, frissons)"
+   ],
+   [
+    "general",
+    "rare",
+    "fièvre"
+   ]
+  ]
+ },
+ "mifépristone, texte 98fc55": {
+  "textes": [
+   "98fc55985169"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "infections",
+    "frequent",
+    "infection consécutive à l'interruption de grossesse"
+   ],
+   [
+    "infections",
+    "tres rare",
+    "choc toxique et choc septique, graves ou fatals"
+   ],
+   [
+    "nerfs",
+    "rare",
+    "céphalées"
+   ],
+   [
+    "vaisseaux",
+    "peu frequent",
+    "hypotension"
+   ],
+   [
+    "digestif",
+    "tres frequent",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "tres frequent",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "tres frequent",
+    "diarrhées"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "crampes abdominales"
+   ],
+   [
+    "peau",
+    "peu frequent",
+    "hypersensibilité (rashs cutanés)"
+   ],
+   [
+    "peau",
+    "rare",
+    "urticaire"
+   ],
+   [
+    "peau",
+    "rare",
+    "érythrodermie"
+   ],
+   [
+    "peau",
+    "rare",
+    "érythème noueux"
+   ],
+   [
+    "peau",
+    "rare",
+    "nécrolyse épidermique toxique"
+   ],
+   [
+    "peau",
+    "tres rare",
+    "angioedèmes"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "pustulose exanthématique aiguë généralisée"
+   ],
+   [
+    "reproduction",
+    "tres frequent",
+    "contractions utérines ou crampes"
+   ],
+   [
+    "reproduction",
+    "frequent",
+    "métrorragies importantes"
+   ],
+   [
+    "reproduction",
+    "rare",
+    "rupture utérine (après la prise de prostaglandines)"
+   ],
+   [
+    "general",
+    "rare",
+    "malaises"
+   ],
+   [
+    "general",
+    "rare",
+    "manifestations vagales (bouffées de chaleur, vertiges, frissons)"
+   ],
+   [
+    "general",
+    "rare",
+    "fièvre"
+   ]
+  ]
+ },
+ "FONCITRIL, texte 176a8a": {
+  "textes": [
+   "176a8a54d73f"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "troubles digestifs, notamment diarrhées, avec de fortes doses"
+   ]
+  ]
+ },
+ "piribédil, texte 3cb73c": {
+  "textes": [
+   "3cb73cd50937"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "frequent",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "flatulence"
+   ],
+   [
+    "psychisme",
+    "frequent",
+    "confusion"
+   ],
+   [
+    "psychisme",
+    "frequent",
+    "agitation"
+   ],
+   [
+    "psychisme",
+    "frequent",
+    "hallucinations (visuelles, auditives, mixtes)"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "agressivité"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "troubles psychotiques (illusion, délire)"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "jeu pathologique"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "hypersexualité"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "augmentation de la libido"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "dépenses ou achats compulsifs"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "consommation excessive de nourriture et troubles compulsifs alimentaires"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "sensations vertigineuses"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "dyskinésie"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "somnolence"
+   ],
+   [
+    "nerfs",
+    "tres rare",
+    "somnolence diurne excessive"
+   ],
+   [
+    "nerfs",
+    "tres rare",
+    "accès de sommeil d'apparition soudaine"
+   ],
+   [
+    "vaisseaux",
+    "peu frequent",
+    "hypotension"
+   ],
+   [
+    "vaisseaux",
+    "peu frequent",
+    "hypotension orthostatique"
+   ],
+   [
+    "vaisseaux",
+    "peu frequent",
+    "instabilité tensionnelle à l'origine de syncope ou malaise"
+   ],
+   [
+    "general",
+    "indeterminee",
+    "œdème périphérique"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "réactions allergiques (rouge cochenille A)"
+   ]
+  ]
+ },
+ "aspirine, texte court, texte 13e2d0": {
+  "textes": [
+   "13e2d0f2e603"
+  ],
+  "phrases": [
+   [
+    null,
+    "Œdème, hypertension et insuffisance cardiaque, troubles digestifs : rapportés avec les AINS, la famille de l’aspirine."
+   ]
+  ],
+  "effets": [
+   [
+    "sang",
+    "indeterminee",
+    "syndromes hémorragiques (épistaxis, gingivorragies, purpura)"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "augmentation du temps de saignement"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "hémorragie cérébrale et hémorragie intra crânienne"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "urticaire"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "réactions cutanées"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "réactions anaphylactiques"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "asthme"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "œdème de Quincke"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "céphalées"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "vertiges"
+   ],
+   [
+    "oreilles",
+    "indeterminee",
+    "sensation de baisse de l'acuité auditive"
+   ],
+   [
+    "oreilles",
+    "indeterminee",
+    "bourdonnements d'oreille"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "hypertension"
+   ],
+   [
+    "general",
+    "indeterminee",
+    "œdème"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "insuffisance cardiaque"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "ulcères peptiques"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "perforations ou hémorragies gastro-intestinales, parfois fatales"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "flatulences"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "constipation"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "dyspepsie"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "douleur abdominale"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "melæna"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "hématémèse"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "stomatite ulcérative"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "exacerbation d'une rectocolite ou d'une maladie de Crohn"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "gastrites"
+   ],
+   [
+    "peau",
+    "tres rare",
+    "réactions bulleuses incluant le syndrome de Stevens-Johnson et la nécrolyse épidermique toxique"
+   ]
+  ]
+ },
+ "fenugrec, texte 676b7b": {
+  "textes": [
+   "676b7b606346"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "flatulences"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhée"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "étourdissements"
+   ]
+  ]
+ },
+ "TIMIFIT, texte 5ff7f1": {
+  "textes": [
+   "5ff7f140669d"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "troubles gastriques"
+   ]
+  ]
+ },
+ "ISOFUNDINE, texte 2189d1": {
+  "textes": [
+   "2189d186d9b0"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "immunite",
+    "indeterminee",
+    "réactions d'hypersensibilité caractérisées par un urticaire"
+   ],
+   [
+    "digestif",
+    "rare",
+    "iléus paralytiques"
+   ],
+   [
+    "general",
+    "indeterminee",
+    "réactions fébriles"
+   ],
+   [
+    "general",
+    "indeterminee",
+    "infection au site d'injection"
+   ],
+   [
+    "general",
+    "indeterminee",
+    "douleur ou réaction locale"
+   ],
+   [
+    "general",
+    "indeterminee",
+    "extravasation"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "irritation des veines"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "thrombose veineuse"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "phlébite"
+   ]
+  ]
+ },
+ "vincristine, texte 4d677c": {
+  "textes": [
+   "4d677c5a18af"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "tumeurs",
+    "indeterminee",
+    "cancer secondaire lié au traitement"
+   ],
+   [
+    "sang",
+    "frequent",
+    "thrombocytose temporaire"
+   ],
+   [
+    "sang",
+    "peu frequent",
+    "myélosuppression sévère"
+   ],
+   [
+    "sang",
+    "peu frequent",
+    "anémie"
+   ],
+   [
+    "sang",
+    "peu frequent",
+    "leucopénie"
+   ],
+   [
+    "sang",
+    "peu frequent",
+    "thrombocytopénie"
+   ],
+   [
+    "poumons",
+    "frequent",
+    "dyspnée et bronchospasmes aigus, potentiellement graves"
+   ],
+   [
+    "immunite",
+    "rare",
+    "réactions allergiques (anaphylaxie, éruption cutanée et œdème)"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "réactions d'hypersensibilité et réactions tardives (parahydroxybenzoate de méthyle, parahydroxybenzoate de propyle)"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "neuropathie périphérique (sensorielle et motrice)"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "troubles sensoriels"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "paresthésie"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "douleurs nerveuses"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "difficultés motrices"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "aréflexie tendineuse"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "pied équin"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "faiblesse musculaire"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "ataxie"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "paralysie"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "atteintes des nerfs crâniens"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "raucité de la voix et parésie des cordes vocales"
+   ],
+   [
+    "yeux",
+    "frequent",
+    "ptose"
+   ],
+   [
+    "yeux",
+    "frequent",
+    "neuropathie optique ischémique et extra-oculaire"
+   ],
+   [
+    "yeux",
+    "frequent",
+    "cécité corticale transitoire"
+   ],
+   [
+    "yeux",
+    "frequent",
+    "diplopie"
+   ],
+   [
+    "yeux",
+    "frequent",
+    "atrophie optique"
+   ],
+   [
+    "nerfs",
+    "peu frequent",
+    "convulsions"
+   ],
+   [
+    "nerfs",
+    "peu frequent",
+    "convulsions suivies d'un coma chez des enfants"
+   ],
+   [
+    "nerfs",
+    "peu frequent",
+    "altération de la conscience"
+   ],
+   [
+    "psychisme",
+    "peu frequent",
+    "dépression"
+   ],
+   [
+    "psychisme",
+    "peu frequent",
+    "agitation"
+   ],
+   [
+    "psychisme",
+    "peu frequent",
+    "insomnie"
+   ],
+   [
+    "psychisme",
+    "peu frequent",
+    "confusion"
+   ],
+   [
+    "psychisme",
+    "peu frequent",
+    "psychoses"
+   ],
+   [
+    "psychisme",
+    "peu frequent",
+    "hallucinations"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "leuco encéphalopathie"
+   ],
+   [
+    "nerfs",
+    "rare",
+    "céphalées"
+   ],
+   [
+    "oreilles",
+    "peu frequent",
+    "surdité"
+   ],
+   [
+    "coeur",
+    "peu frequent",
+    "coronaropathie"
+   ],
+   [
+    "coeur",
+    "peu frequent",
+    "infarctus du myocarde"
+   ],
+   [
+    "vaisseaux",
+    "rare",
+    "hypertension"
+   ],
+   [
+    "vaisseaux",
+    "rare",
+    "hypotension artérielle"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "constipation"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "douleurs abdominales"
+   ],
+   [
+    "digestif",
+    "peu frequent",
+    "perte d'appétit"
+   ],
+   [
+    "digestif",
+    "peu frequent",
+    "perte de poids"
+   ],
+   [
+    "digestif",
+    "peu frequent",
+    "anorexie"
+   ],
+   [
+    "digestif",
+    "peu frequent",
+    "diarrhée"
+   ],
+   [
+    "digestif",
+    "peu frequent",
+    "iléus paralytique"
+   ],
+   [
+    "digestif",
+    "rare",
+    "inflammation de la muqueuse buccale"
+   ],
+   [
+    "digestif",
+    "rare",
+    "nécrose et/ou perforation intestinale"
+   ],
+   [
+    "digestif",
+    "tres rare",
+    "pancréatite"
+   ],
+   [
+    "foie",
+    "rare",
+    "maladie veino-occlusive hépatique"
+   ],
+   [
+    "peau",
+    "tres frequent",
+    "alopécie (réversible à l'arrêt)"
+   ],
+   [
+    "reins",
+    "peu frequent",
+    "polyurie"
+   ],
+   [
+    "reins",
+    "peu frequent",
+    "dysurie"
+   ],
+   [
+    "reins",
+    "peu frequent",
+    "rétention urinaire"
+   ],
+   [
+    "reins",
+    "peu frequent",
+    "hyperuricémie"
+   ],
+   [
+    "reins",
+    "peu frequent",
+    "néphropathie urique"
+   ],
+   [
+    "reins",
+    "tres rare",
+    "incontinence"
+   ],
+   [
+    "hormones",
+    "rare",
+    "syndrome de sécrétion inappropriée d'hormone antidiurétique (SIADH)"
+   ],
+   [
+    "reproduction",
+    "indeterminee",
+    "stérilité irréversible"
+   ],
+   [
+    "reproduction",
+    "frequent",
+    "azoospermie"
+   ],
+   [
+    "reproduction",
+    "peu frequent",
+    "aménorrhée"
+   ],
+   [
+    "general",
+    "frequent",
+    "irritation au site d'injection"
+   ],
+   [
+    "general",
+    "peu frequent",
+    "fièvre"
+   ],
+   [
+    "general",
+    "peu frequent",
+    "phlébite"
+   ],
+   [
+    "general",
+    "peu frequent",
+    "douleur"
+   ],
+   [
+    "general",
+    "peu frequent",
+    "cellulite et nécrose"
+   ]
+  ]
+ },
+ "calcium, texte 03cc42": {
+  "textes": [
+   "03cc42aeeaa9"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "constipation"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "flatulence"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "hypercalciurie"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "hypercalcémie"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "prurit"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "rash cutané"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "urticaire"
+   ]
+  ]
+ },
+ "calcium, texte 20a8ba": {
+  "textes": [
+   "20a8ba2c1005"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "tres rare",
+    "troubles gastro-intestinaux"
+   ],
+   [
+    "metabolisme",
+    "tres rare",
+    "hypercalcémie (confusion mentale, convulsions, asthénie, nausées et vomissements)"
+   ],
+   [
+    "peau",
+    "tres rare",
+    "prurit"
+   ],
+   [
+    "peau",
+    "tres rare",
+    "rash cutané"
+   ],
+   [
+    "peau",
+    "tres rare",
+    "urticaire"
+   ]
+  ]
+ },
+ "PHYSIOMYCINE, texte 240c73": {
+  "textes": [
+   "240c7374c48c"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "dyschromie dentaire ou hypoplasie de l'émail chez l'enfant au-dessous de huit ans"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhée"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "épigastralgies"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "réactions allergiques (urticaire, rash, prurit)"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "réactions de photosensibilisation"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "anémie hémolytique"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "thrombocytopénie"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "neutropénie"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "éosinophilie"
+   ],
+   [
+    "reins",
+    "indeterminee",
+    "hyperazotémie extra-rénale"
+   ]
+  ]
+ },
+ "B O P, texte 5d5961": {
+  "textes": [
+   "5d5961e9c679"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhée"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "réactions allergiques (démangeaisons, éruption cutanée, urticaire, rhinite allergique)"
+   ]
+  ]
  }
 }
