@@ -32,6 +32,11 @@ def meme(substance,act):
     """la substance annoncée par le code ATC est bien celle, et la seule, de la composition officielle"""
     t=[mots.N(a) for a,_ in act];r=[mots.N(w)[:6] for w in re.findall(r"[\w-]{6,}",substance)]
     return all(any(w in x for x in t) for w in r) and len(set(t))==len(re.split(', | et ',substance))
+def roles(a,f):
+    """les couples (substance, fraction active) d'une même ligne de la composition"""
+    if len(f)>1 and not any(x[1] for x in a) and all(x[1] for x in f): return [(None,x) for x in f] # ENTRESTO : un seul complexe, deux substances dosées
+    if len(a)>1 and len(f)==1: return [(None,f[0])] # l'acide gadotérique, décrit par ses deux constituants
+    return [(a[0] if a else None,f[0] if f else None)] if a or f else [] # la dose du nom (75 mg) est celle de la substance ou celle de sa fraction active : voir dose()
 def dose(l,nom):
     """entre substance et fraction active, celle dont la dose est écrite dans le nom ; sinon la substance, si elle a une dose"""
     val=lambda x:re.sub(r',0+$|(?<=,\d)0+$','',re.sub(r'\s','',re.match(r'[\d\s,]*',x[1])[0])) if x else '';noms={re.sub(r',0+$|(?<=,\d)0+$','',re.sub(r'\s','',q)) for q in re.findall(r'\d[\d\s]*(?:,\d+)?',nom)}
@@ -171,13 +176,15 @@ def preparer(cis):
         if l['cis'] in cis: notoires[l['cis']].append(lib[l['code_excipient']])
     for c,l in duckdb.execute(f"select cis,libelles from '{X.R}/data/publication/presences.parquet' where declare_ansm").fetchall():
         if c in cis and l: notoires[c]+=re.split(r'\s*[;|]\s*',l) if isinstance(l,str) else l
-    comp=defaultdict(dict)
+    comp=defaultdict(lambda:defaultdict(list))
     for l in L.lire('composant'):
-        if l['cis'] in cis: comp[l['cis'],l['numero_element'],l['ordre']].setdefault(l['nature'],[l['substance'][0].upper()+l['substance'][1:],(l['dosage'] or '').replace('\x1a','’') or l['dosage']])
-    # la dose du nom (75 mg) est celle de la substance ou celle de sa fraction active : voir dose()
-    for (c,*_),d in comp.items():
-        a,f=d.get('Substance active'),d.get('Fraction active')
-        if a or f: act[c].append((a,f))
+        if l['cis'] in cis:
+            q=comp[l['cis'],l['numero_element'],l['ordre']][l['nature']];x=[l['substance'][0].upper()+l['substance'][1:],(l['dosage'] or '').replace('\x1a','’') or l['dosage']]
+            if x not in q: q.append(x)
+    for (c,*_),d in comp.items(): act[c]+=roles(d.get('Substance active',[]),d.get('Fraction active',[]))
+    # la base officielle oublie une substance que la rubrique 2 du document cite : liste recopiée du document
+    for c,l in json.load(open(X.S/'compositions.json')).items():
+        if c in cis: act[c]=[(x,None) for x in l]
     return mots.Dico(),U,ex,act,notoires
 if __name__=='__main__':
     SORTIE=Path(sys.argv[2]) if len(sys.argv)>2 else None;lot=json.load(open((SORTIE or X.S)/'lot.json'));cis={c for m in lot for c,_ in m['candidats']}

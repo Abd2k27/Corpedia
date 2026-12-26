@@ -43,6 +43,10 @@ Chaque groupe existe en deux versions : une légère, chargée avec le corps (`c
 
 `outils/maux.mjs` relie chaque marque aux maladies quand le site est construit : un usage de son document officiel (rubrique 4.1) doit citer la maladie (`v` dans `site/src/textes.js`), dans une phrase que `x` n'écarte pas (« à l'exclusion de… », « facteur de risque »…). Les produits d'examen et l'homéopathie ne sont pas reliés. Les listes suivent l'ordre alphabétique des substances : jamais un classement. Après un changement de `v` ou `x` : `npm run verifier:maladies`.
 
+## Substances oubliées par la base officielle
+
+Quelques boîtes n'ont qu'une substance dans la base officielle alors que leur document (rubrique 2) en cite deux. `extraction/compositions.json` donne pour elles la liste recopiée du document.
+
 ## Extraction des effets
 
 Les scripts lisent la rubrique 4.8 des documents téléchargés par [Excipedia](https://github.com/Abd2k27/Excipedia), avec son environnement Python :

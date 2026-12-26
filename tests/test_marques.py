@@ -15,6 +15,12 @@ except (Exception, SystemExit) as e:  # sur GitHub, les données arrivent après
 
 @unittest.skipIf(marques is None, "données d'Excipedia absentes")
 class Marques(unittest.TestCase):
+    def test_toutes_les_substances(self):
+        roles, val, sac = marques.F.roles, ["Valsartan", "25,7 mg"], ["Sacubitril", "24,3 mg"]
+        self.assertEqual(roles([["Complexe", ""]], [val, sac]), [(None, val), (None, sac)])
+        self.assertEqual(roles([["Oxyde de gadolinium", ""], ["DOTA", ""]], [["Acide gadotérique", "279 mg"]]), [(None, ["Acide gadotérique", "279 mg"])])
+        self.assertEqual(roles([["Citrate de caféine", "25 mg"]], [["Caféine", "12,5 mg"], ["Acide citrique", "12,5 mg"]]), [(["Citrate de caféine", "25 mg"], ["Caféine", "12,5 mg"])])
+
     def test_decouper(self):
         for nom, attendu in {
             "DOLIPRANE ADULTES 1000 mg, suppositoire": ("DOLIPRANE", "1000 mg", "suppositoire", "adultes"),
