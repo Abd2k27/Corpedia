@@ -105,6 +105,7 @@ Règles de lecture :
 - `substances.txt` : substances visées, choisies à la main ; `mots.txt` : dictionnaire en mots simples ; `usages.txt` : zone visée selon le code ATC. Les deux derniers sont à relire par un pharmacien.
 - `corrections.json` : corrections à la main, document sous les yeux ; « ex » y réécrit une composition mal découpée, « deplace » range un effet dans la bonne zone, « effets » y remplace toute la lecture automatique, et la fiche le dit.
 - Un terme absent du dictionnaire garde son nom officiel. Un effet grave n'est jamais adouci (« parfois grave »).
+- « Des cas de X ont été rapportés » : l'effet rejoint son organe si `extraction/vocabulaire.json` (noms déjà rangés ainsi par au moins 5 marques, refait par `outils/vocabulaire.py`) le connaît, et si la phrase n'exprime pas de doute. La fréquence n'est reprise que si le document la donne pour cette phrase. Ces effets ne comptent pas pour juger si une fiche est bien lue.
 - Une fiche est refusée si la substance n'est pas celle de la composition, si trop peu d'effets ou trop de phrases mal rangées sont lus, ou si les indications, la substance ou les excipients manquent. Le document suivant de la même substance est alors essayé.
 - Couverture visée une fois les téléchargements finis : 2 478 des 2 564 compositions vendues en France. Seules celles de `substances.txt` ont une fiche aujourd'hui.
 

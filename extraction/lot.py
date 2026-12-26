@@ -10,8 +10,9 @@ docs={d['cis']:d for d in lire('document') if d['type']=='rcp'}
 def note(c):
     """(cis, effets, organes, part avec fréquence, mots perdus, phrases de côté)"""
     try:
-        k,src=X.lire(c,docs);n=len(k.e)
+        k,src=X.lire(c,docs)
         perdus=[w for w in X.controle(k,src) if w not in('etre','peut','terme','prefere')]
+        k.e=[e for e in k.e if not e.get('cas')];n=len(k.e) # la liste elle-même doit être assez bien lue, sans les effets repris dans les phrases
         perdus+=[t for _,t in k.cote if t.startswith(('[rangée','[fréquences amb')) and len(t)>30] # texte d'un tableau que l'on n'a pas su ranger
         return c,n,len({e['organe'] for e in k.e}),sum(e['frequence'] is not None for e in k.e)/n if n else 0,len(perdus),len(k.cote)
     except Exception: return c,0,0,0,99,99

@@ -246,6 +246,24 @@ class Marques(unittest.TestCase):
         for l in ("Affections psychiatriques", "o fréquemment : euphorie, insomnie", "o rarement : convulsions"): k.ligne(l)
         self.assertEqual([(e["effet"], e["frequence"]) for e in k.e], [("euphorie", "frequent"), ("insomnie", "frequent"), ("convulsions", "rare")])
 
+    def test_phrases_des_cas(self):
+        """« Des cas de X ont été rapportés » rejoint son organe ; un lien mis en doute, une autre classe ou un mot vague restent dans le texte"""
+        import extraire
+        def lu(*lignes):
+            k = extraire.M()
+            for l in lignes: k.ligne(l)
+            return [(e["organe"], e["effet"], e["frequence"]) for e in extraire.cas(k).e]
+        self.assertEqual(lu("Affections du système nerveux", "Des cas de convulsions ont été rapportés."), [("nerfs", "convulsions", "indeterminee")])
+        self.assertEqual(lu("Affections gastro-intestinales", "De très rares cas de pancréatite ont été rapportés."), [("digestif", "pancréatite", "tres rare")])
+        self.assertEqual(lu("Affections du système nerveux", "Dans de très rares cas, des convulsions ont été observées.")[0][2], "tres rare")
+        # la fréquence de la liste ne vaut pas pour la phrase qui la suit ; un effet déjà lu n'est pas répété
+        self.assertEqual(lu("Affections du système nerveux", "Rare : céphalées", "Des cas de convulsions et de céphalées ont été rapportés."),
+                         [("nerfs", "céphalées", "rare"), ("nerfs", "convulsions", "indeterminee")])
+        for doute in ("Des cas de convulsions ont été rapportés, mais aucune relation de causalité n'a été établie.",
+                      "Des cas de convulsions ont été rapportés avec des antibiotiques de la même classe thérapeutique.",
+                      "Des cas de convulsions ont été rapportés à l'arrêt du traitement.", "Une augmentation a été observée."):
+            self.assertEqual(lu("Affections du système nerveux", doute), [])
+
     def test_dose_dans_le_nom(self):
         """le document de la bonne dose, pas celui de la dose voisine"""
         import ema

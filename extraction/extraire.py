@@ -220,7 +220,7 @@ def sous_titre(l):
             if re.fullmatch(r,q): return o,True
     return (None,True) if FERME.fullmatch(n) else None
 class M:
-    def __init__(s): s.o=None;s.f=None;s.hors=False;s.desc=False;s.fin=False;s.titres=[];s.e=[];s.cote=[];s.fg=None;s.ent=None;s.large=False;s.suite=None;s.plusieurs=True;s.extra=0;s.muet=False;s.tab=0;s.pdf=False
+    def __init__(s): s.o=None;s.f=None;s.hors=False;s.desc=False;s.fin=False;s.titres=[];s.e=[];s.cas=[];s.cote=[];s.fg=None;s.ent=None;s.large=False;s.suite=None;s.apres=False;s.enl=0;s.plusieurs=True;s.extra=0;s.muet=False;s.tab=0;s.pdf=False
     def effets(s,t,f=None):
         f=f or s.f
         if RENVOI.match(norm(t)): s.cote.append((None,t));return # note sous le tableau
@@ -230,7 +230,7 @@ class M:
         if m and organe(m[1]):
             o,s.o=s.o,organe(m[1]);s.titres.append(m[1]);s.effets(t[m.end():],f);s.o=o;return
         # phrases : on garde la première si elle énumère, les phrases rédigées vont de côté
-        for ph in re.split(r'(?<=[a-zé)*§])\.\s+(?=[A-ZÉŒ])|(?<=[*§])\.\s+',t):
+        for rang,ph in enumerate(re.split(r'(?<=[a-zé)*§])\.\s+(?=[A-ZÉŒ])|(?<=[*§])\.\s+',t)):
             m=re.match(r"\W*(?:de |quelques )?(très )?rares cas (?:de |d['’])(?=\w)",ph,re.I);ff=f
             entier=ph
             if m: ff='tres rare' if m[1] else 'rare';ph=ph[m.end():] # la fréquence est dans la phrase
@@ -240,14 +240,14 @@ class M:
             if NOTE.search(norm(sans)): s.cote.append((s.o,entier));continue # « Le terme inclut… » : note sous le tableau
             if CONSIGNE.search(norm(ph)):
                 m=re.match(r"(.{4,}?[a-zé)])\s+(?=(?:Leur|La|Cette) survenue impos)",ph) # point oublié entre l'effet et la consigne
-                s.cote.append((s.o,ph[m.end():] if m else entier))
+                s.cote.append((s.o,ph[m.end():] if m else entier));s.cas.append((s.o,None if rang or s.apres else f,entier))
                 if not m: continue
                 ph=sans=m[1]
             # « bronchospasme (des cas ont été identifiés…) » : l'effet est gardé, la longue parenthèse va de côté
             tenu=ff and not REDIGE.search(norm(sans))
             if tenu and len(max(couper(ph) or [''],key=len))>170 and 70>=len(max(couper(sans) or [''],key=len)) and not VERBE.search(norm(sans)): s.cote.append((s.o,entier));ph=sans
             # « acidose chez les patients présentant… » derrière une fréquence écrite : c'est un effet, avec sa condition
-            if (PROSE if tenu and (re.match(r'\W*[a-zéèàœ]',ph) or len(ph)<120) else VERBE).search(norm(sans)) or len(max(couper(ph) or [''],key=len))>170: s.cote.append((s.o,entier)); continue
+            if (PROSE if tenu and (re.match(r'\W*[a-zéèàœ]',ph) or len(ph)<120) else VERBE).search(norm(sans)) or len(max(couper(ph) or [''],key=len))>170: s.cote.append((s.o,entier));s.cas.append((s.o,None if rang or s.apres else f,entier)); continue
             for x in couper(ph):
                 if re.match(r'(?:effets indesirables|categories? de frequence)\b|(?:tres |peu )?frequente?s? (?:dans|chez)\b',norm(x)): s.cote.append((s.o,x))
                 elif not ff and (m:=re.match(r'(.{4,}?)\s*\(([^()]*)\)$',x)) and seule(m[2]): s.e.append({'organe':s.o,'frequence':seule(m[2]),'effet':m[1]})
@@ -283,7 +283,7 @@ class M:
                 if f[1]: s.cote.append((None,l))
                 else: s.f=f[0]
                 return
-            s.f=f[0]
+            s.f=f[0];s.enl=s.o if f[1] else 0
             if f[1]:
                 # plusieurs fréquences sur la même ligne
                 s.effets(f[1])
@@ -292,11 +292,11 @@ class M:
         if m and (titre2(m[1]) if s.fg else organe(m.group(1))):
             s.titres.append(m.group(1)); s.o=titre2(m[1]); s.f=s.fg; s.hors=False
             g=freq(m.group(2))
-            if g: s.f=g[0]; s.effets(g[1])
+            if g: s.f=g[0];s.enl=s.o; s.effets(g[1])
             else: s.effets(m.group(2))
             return
         if s.o is None: s.cote.append((None,l)); return
-        s.effets(l)
+        s.apres=s.enl==s.o;s.effets(l);s.apres=False
     def table(s,rows):
         if s.fin: return
         g=grille(rows)
@@ -629,13 +629,51 @@ def lire_tout0(o):
         a=lire_blocs(o,True,True)
         if sure(a,o): return a
     return k
+DIT=r"(?:(?:ont|a) ((?:(?:egalement|aussi|tres|rarement|frequemment|peu|exceptionnellement|occasionnellement|parfois) )*)(?:ete (?:(?:egalement|aussi|tres|rarement|frequemment|peu|exceptionnellement|occasionnellement|parfois) )*(?:rapporte|observe|decrit|signale|notifie|constate)e?s?)|(?:est|sont) (?:egalement )?(?:survenue?s?|apparue?s?)|(?:peut|peuvent) (?:egalement |parfois |rarement )*(?:survenir|apparaitre|etre observee?s?))"
+AVANT=r"^\W*(?:(tres rarement|rarement),? )?(?:(?:dans (?:quelques|de rares|de tres rares|certains) cas(?: isoles)?|comme avec [^,]*|(?:depuis|apres) (?:la |sa )?(?:commercialisation|mise sur le marche)),? )?"
+CAS=re.compile(AVANT+r"(?:(?:des|de|d'|quelques|l'existence de) ?)?((?:tres )?rares |exceptionnels )?cas (?:isoles |sporadiques )?(?:de |d'|des )(.+?),? "+DIT+r"\b(.*)$")
+UNE=re.compile(AVANT+r"(?:(?:une?|des|de la|du|les?|la) |l')()((?!cas\b|autres?\b|effets? (?:indesirable|suivant)|evenements?\b|plupart|majorite|risque|taux|patients?|frequence|syndromes? de sevrage|symptomes?|reactions? suivante).+?),? "+DIT+r"\b(.*)$")
+DOUTE=re.compile(r"\bmais\b|toutefois|cependant|bien qu|causalite|relation (?:avec|de cause|causale)|incertain|pas (?:ete|etabli)|\baucune?\b|surdos|intoxication|sevrage|arret|placebo|sans que|\bni\b|\bsi\b|depass|autres? (?:medicament|produit|substance|antibio)|temoin|animal|\brats?\b|souris|\bmeres?\b|\d ?%|compar|contre-indi|meme classe|\bclasse therapeutique")
+FIN=re.compile(r",? (?:ces cas etaient |le plus souvent |generalement )?(?:reversibles?|regressi\w+|regressant|disparaissant) (?:a|apres) l'arret.*$|,? ou peu a?pres son arret.*$") # l'effet cesse à l'arrêt : il est bien lié au traitement
+SUITE=re.compile(r",? (?:pouvant|necessitant|parfois|dont|avec|surtout|generalement|habituellement|notamment|en particulier|principalement|y compris|incluant|entrainant|conduisant|d'evolution|d'issue|chez|lors|sous|pendant|apres|associee?s? a|consecuti\w+ a|caracterisee?s? par|dose-dependante?s?|severes?|graves?|transitoires?|reversibles?|isolee?s?|mortel\w*|fatal\w*)\b.*$")
+TETE=re.compile(r"^(?:y compris |ainsi que |notamment |principalement )?(?:(tres rarement|rarement) )?(?:(?:de |des |d')?((?:tres )?rares )?cas (?:isoles )?)?(?:de la |de |d'|des |du |une? |la |l')?(?:effets? [a-z-]+(?: sur [^,]*)? tels? (?:que )?(?:des |de |d'|une? )?|effets? [a-z-]+(?: sur [^,]*)? tel(?:le)?s (?:que )?(?:des |de |d'|une? )?)?")
+def cle(t): return ' '.join(re.findall('[a-z0-9]+',re.sub(r'\([^()]*\)',' ',norm(t).replace('œ','oe'))))
+def un(t): return re.sub(r'(?<=[a-z]{3})[sx]\b','',cle(t)) # singulier et pluriel : le même effet
+VAGUE={'dece','mort','grave','augmentation','diminution','reaction','decoloration','elevation','complication','atteinte','anomalie','aggravation','exacerbation','symptome','trouble','lesion','infection','inflammation','modification','perforation'}
+_voc={}
+def cas(k):
+    """« Des cas d'hépatite ont été rapportés » : l'effet rejoint l'organe du titre, ou celui sous lequel les autres documents le rangent tous (vocabulaire.json). La phrase reste montrée telle quelle ; un nom inconnu ou un lien mis en doute n'est pas repris."""
+    if not k.cas: return k
+    if not _voc:
+        for a,b in json.loads((S/'vocabulaire.json').read_text()).items(): _voc[un(a)]=sorted(set(b)|set(_voc.get(un(a),[])))
+    deja={un(e['effet']) for e in k.e}
+    for o,f,t in k.cas:
+        n=re.sub(r'\s+',' ',re.sub(r'\([^()]*\)','',norm(t))).strip(' .;,*');n=FIN.sub('',n)
+        m=o and (CAS.match(n) or UNE.match(n))
+        if not m or DOUTE.search(n) or VERBE.search(m[3]) or len(m[3])>200: continue
+        dit=n[:m.start(3)]+' '+(m[1] or '')+' '+(m[2] or '')+' '+n[m.end(3):m.end(3)+70]
+        g='tres rare' if re.search(r'tres rare',dit) else 'rare' if re.search(r'\brare',dit) else 'frequent' if re.search(r'(?<!peu )(?<!plus )(?<!moins )\bfrequemment',dit) else None
+        q=re.sub(r"((?:hypersensibilite|allergiques?|anaphyla\w+|\bsyndrome)\b[^,]*?),? (?:incluant|pouvant inclure|dont|avec|de type|a type de|y compris|comprenant)\b.*$",r'\1',m[3]) # les signes d'une allergie ne sont pas des effets à part
+        for x in re.split(r",? et(?:/ou)? |, |/| ou ",q):
+            h=TETE.match(x.strip());y=x.strip()[h.end():];y=next((y for y in (y,SUITE.sub('',y)) if un(y) in _voc),None)
+            if y is None or un(y) in VAGUE or any(re.search(rf'\b{re.escape(un(y))}\b',d) for d in deja): continue
+            v=_voc[un(y)];z=o if o in v or v==['examens'] else v[0] if len(v)==1 else None
+            mot=z and mot_du_document(y,t)
+            if mot: deja.add(un(y));s=(h[1] or '')+(h[2] or '');k.e.append({'organe':z,'frequence':('tres rare' if 'tres' in s else 'rare') if s else g or z==o and f or 'indeterminee','effet':mot,'cas':t})
+    return k
+def mot_du_document(y,t):
+    """le même mot, avec ses accents et ses majuscules, tel que la phrase l'écrit"""
+    b=re.sub(r'\s+',' ',re.sub(r'\([^()]*\)','',t.replace('’',"'")));p=[(norm(c) or (' ' if c==' ' else ''),i) for i,c in enumerate(b)];n=''.join(q for q,_ in p);m=re.search(rf'\b{re.escape(y)}\b',n)
+    if not m: return None
+    i=m.start()
+    z=[j for q,j in p for _ in q];return b[z[i]:z[i+len(y)-1]+1]
 def lire(cis,docs):
     if cis not in docs: # pas de document ANSM : celui de l'EMA
         import ema
-        PDF[0]=True;o=etages(ge(detachees(ema.blocs(cis,'4.8'))));return lire_tout(o),o
+        PDF[0]=True;o=etages(ge(detachees(ema.blocs(cis,'4.8'))));return cas(lire_tout(o)),o
     PDF[0]=False;t=page(cis,docs)
     m=re.search(r'name="?RcpEffetsIndesirables"?[^>]*>(.*?)<a[^>]*name="?RcpSurdosage',t,re.S)
-    a=P1();a.feed(re.sub(r'<sup\b[^>]*>\s*(?:<[^>]+>\s*)*[a-z0-9*§†(),\s]{1,4}\s*(?:<[^>]+>\s*)*</sup>','',m.group(1),flags=re.I));a.flush();a.out=ge(a.out);k=lire_tout(a.out)
+    a=P1();a.feed(re.sub(r'<sup\b[^>]*>\s*(?:<[^>]+>\s*)*[a-z0-9*§†(),\s]{1,4}\s*(?:<[^>]+>\s*)*</sup>','',m.group(1),flags=re.I));a.flush();a.out=ge(a.out);k=cas(lire_tout(a.out))
     return k,a.out
 def controle(k,src):
     from collections import Counter

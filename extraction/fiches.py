@@ -80,7 +80,7 @@ def fiche(m,D,U,ex,act,notoires,part=.35):
     if c in L.docs: p=X.c1(page(c));a=p.find('name="RcpEffetsIndesirables"');brut=unescape(re.sub(r'<[^>]+>','',p[a:p.find('name="RcpSurdosage"',a)]))
     else: brut=' '.join(x if g=='l' else ' '.join(l for r in x for q in r for l in q['l']) for g,x in src)
     brut=re.sub(r'[^a-z0-9]','',mots.N(brut));k.e=corriger(c,k)
-    cote=[[o,mots.propre(x)] for o,x in k.cote if o];lus=[]
+    cote=[[o,mots.propre(x)] for o,x in k.cote if o];lus=[];repris=[]
     for e in k.e:
         if e.get('sur'): lus.append(e);continue
         l=mots.decoller(e['effet'],brut,lambda x:D.simple(mots.propre(x)))
@@ -112,14 +112,16 @@ def fiche(m,D,U,ex,act,notoires,part=.35):
             x=vus[cle];q=F.index(e['frequence'])
             if q!=x[1]: l=sorted({q,x[1],*(x[4] if len(x)>4 else [])});x[1]=l[0];x[4:]=[l]
             continue
+        if e.get('cas') and any(x[0]==e['organe'] and X.un(x[3])==X.un(t) for x in eff): continue # déjà là, au singulier ou au pluriel
         s=D.simple(t);simples+=bool(s);T=t[0].upper()+t[1:]
-        eff.append([e['organe'],F.index(e['frequence']),s or T,T]+([[F.index(q) for q in e['selon']]] if e.get('selon') else []));vus[cle]=nus[e['organe'],mots.N(nu)]=eff[-1]
+        (repris if e.get('cas') else []).append((e['organe'],T));eff.append([e['organe'],F.index(e['frequence']),s or T,T]+([[F.index(q) for q in e['selon']]] if e.get('selon') else []));vus[cle]=nus[e['organe'],mots.N(nu)]=eff[-1]
     eff.sort(key=lambda x:x[1]);u=usages(c)
-    if len(eff)<5 or len({e[0] for e in eff})<3: err.append('trop peu d’effets lus')
+    liste=[e for e in eff if (e[0],e[3]) not in repris] # les effets repris dans les phrases ne rendent pas la liste plus sûre
+    if len(liste)<5 or len({e[0] for e in liste})<3: err.append('trop peu d’effets lus')
     cote=[x for x in cote if not any(mots.N(x[1]).startswith(mots.N(d)) for d in COR.get(c,{}).get('retire_cote',[]))]
     # une consigne (« Leur survenue impose l'arrêt… ») une note de tableau (« Le terme X inclut… ») ou l'explication d'un effet déjà rangé n'est pas un effet perdu
     perdues=[x for x in cote if not X.CONSIGNE.search(X.norm(x[1])) and not X.NOTE.search(X.norm(x[1])) and not RESTE.search(X.norm(x[1])) and not any(x[0]==e[0] and mots.N(x[1]).startswith(mots.N(e[3])+' (') for e in eff)]
-    if len(perdues)>part*(len(eff)+restes): err.append(f'{len(perdues)} phrases non rangées pour {len(eff)} effets')
+    if len(perdues)>part*(len(liste)+restes): err.append(f'{len(perdues)} phrases non rangées pour {len(eff)} effets')
     if not u: err.append('indications introuvables')
     if not act[c]: err.append('substance active introuvable')
     elif not meme(m['substance'],act[c]): err.append('autre substance : '+', '.join(a for a,_ in act[c]))
