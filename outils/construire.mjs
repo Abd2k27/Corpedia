@@ -11,9 +11,9 @@ for(const l of Object.keys(MORCEAUX))for(const f of fs.readdirSync(path.join(R,'
 // résumé de chaque médicament : zones soignées et, par zone, la fréquence du plus courant de ses effets
 const lire=f=>JSON.parse(fs.readFileSync(path.join(R,f),'utf8')),EFF=lire('site/src/effets.json'),{D:MAIN}=await import(path.join(R,'site/src/medicaments.js')),haut=l=>{const r={};for(const[z,q]of l)r[z]=Math.min(r[z]??9,q);return r};
 // un médicament est relié à une maladie si un de ses usages officiels la cite
-const {MAL}=await import(path.join(R,'site/src/textes.js')),maux=l=>Object.keys(MAL).filter(k=>l.some(x=>MAL[k].v.test(x)&&!/pas indiqu/i.test(x)&&!MAL[k].x?.test(x)));
+const {maux,listes}=await import('./maux.mjs'),MAUX=listes(lire('site/marques/index.json'),c=>lire(`site/marques/${c}.json`).usages||[]);
 const RESUME=[...Object.entries(MAIN).map(([k,m])=>({k,n:m.n,s:m.s,pour:m.pour,z:Object.keys(m.soin.z),e:haut(EFF[k].effets),m:maux([...Object.values(m.soin.z).flatMap(x=>x[2]),...(m.soin.autres||[])])})),...lire('site/med/index.json').map(x=>{const f=lire(`site/med/${x.cis}.json`);return{k:x.cis,n:x.n,s:x.s,pour:x.pour,z:f.zones,e:haut(f.effets),m:maux(f.usages)}})].sort((a,b)=>a.n.localeCompare(b.n,'fr'));
-const resume={name:'resume',setup(b){b.onResolve({filter:/^#resume$/},()=>({path:'resume',namespace:'resume'}));b.onLoad({filter:/./,namespace:'resume'},()=>({contents:JSON.stringify(RESUME),loader:'json'}))}};
+const resume={name:'resume',setup(b){b.onResolve({filter:/^#resume$/},()=>({path:'resume',namespace:'resume'}));b.onLoad({filter:/./,namespace:'resume'},()=>({contents:JSON.stringify(RESUME),loader:'json'}));b.onResolve({filter:/^#maux$/},()=>({path:'maux',namespace:'maux'}));b.onLoad({filter:/./,namespace:'maux'},()=>({contents:JSON.stringify(MAUX),loader:'json'}))}};
 await build({entryPoints:[path.join(R,'site/src/app.js')],bundle:true,format:'iife',minify:true,plugins:[resume],define:{__MORCEAUX__:JSON.stringify(MORCEAUX),__FINS__:JSON.stringify(JSON.stringify(FINS))},outfile:path.join(D,'app.js'),logLevel:'warning'});
 fs.copyFileSync(path.join(R,'site/index.html'),path.join(D,'index.html'));
 // une fiche par médicament, chargée quand on la choisit
