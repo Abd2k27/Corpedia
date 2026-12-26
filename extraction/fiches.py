@@ -17,7 +17,7 @@ def section(p,a,b):
     return [X.c1(l).strip() for l in html_en_lignes(p[i:j]) if re.search('[a-zA-Z]{3}',l)]
 def usages(c):
     r=[]
-    for l in section(page(c),'RcpIndicTherap','RcpPosoAdmin') if c in L.docs else [y for g,x,*_ in ema.blocs(c,'4.1') for y in ([x] if g=='l' else re.split(r'\s+(?=[•·▪\uf0b7])|(?<=[a-zé)]\.)\s+(?=[A-ZÉ])',' '.join(l for r in x for q in r for l in q['l'])))]: # un paragraphe du PDF pris pour un tableau
+    for l in section(page(c),'RcpIndicTherap','RcpPosoAdmin') if c in L.docs else [y for g,x,*_ in ema.blocs(c,'4.1') for y in (re.split(r'\s*\(cid:\d+\)\s*',x) if g=='l' else re.split(r'\s+(?=[•·▪\uf0b7])|(?<=[a-zé)]\.)\s+(?=[A-ZÉ])',re.sub(r'\(cid:\d+\)','•',' '.join(l for r in x for q in r for l in q['l']))))]: # un paragraphe du PDF pris pour un tableau
         l=re.sub(r'\s*(?:&lt;|<)\s*(?=\d)',' moins de ',l)
         if re.search(r'(?:&lt;|<)|^Sans objet',l) or re.match(r'(?:elles? (?:procede|tien)|il convient de tenir compte|une attention particuliere)',X.norm(l)): continue
         l=re.sub(r'^\s*[·•oº\-–−*\uf0b7]\s+','',l)
