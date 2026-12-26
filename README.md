@@ -130,6 +130,7 @@ Résultats au 23 décembre 2026 : 19 médicaments sur 20 lisibles ; sur 8 685 do
 ## Reste à faire
 
 - Envoyer la fiche de relecture à un pharmacien : `npm run relecture` fabrique `relecture/Corpedia - fiche de relecture.docx` depuis les textes du site.
+- Règle des fiches maladies : ne rien écrire qui ne soit pas clairement écrit dans la page d'ameli citée, surtout les conseils d'urgence. Seule la note sur le corps en 3D (`note`) peut parler du modèle.
 - Faire relire `site/src/textes.js` par un professionnel de santé : les maladies sont résumées à partir des pages de l'Assurance maladie (ameli.fr) citées sur le site ; les textes sur les organes sont écrits à la main, sans document officiel.
 - Faire relire les mots simples et les résumés « Ce qu'il soigne » par un pharmacien. Ces résumés, écrits à la main d'après les rubriques 4.1 et 5.1, sont dans `site/src/medicaments.js`.
 - Vérifier les conditions d'usage des termes MedDRA.
