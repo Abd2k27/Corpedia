@@ -9,9 +9,9 @@ sys.path.insert(0, str(RACINE / "extraction"))
 import notoires
 
 
-def signaler(lignes, noms, nom="", r44=(), actifs=()):
+def signaler(lignes, noms, nom="", r44=(), actifs=(), r61=()):
     phrases, _ = notoires.declaration(lignes, r44, nom)
-    return notoires.signaler(phrases, noms, actifs)[0]
+    return notoires.signaler(phrases, noms, actifs, notoires.contenus(r61, noms))[0]
 
 
 class Notoires(unittest.TestCase):
@@ -34,8 +34,8 @@ class Notoires(unittest.TestCase):
 
     def test_substances_voisines(self):
         for ecrit, ingredient in {"saccharose": "Stéarate de saccharose", "propylène glycol": "Monocaprylate de propylène glycol",
-                                  "éthanol": "Alcool polyvinylique", "huile de ricin": "Huile de ricin hydrogénée",
-                                  "glycérol": "Monostéarate de glycérol", "sodium": "Chlorure de sodium", "sulfites": "Métabisulfite de sodium"}.items():
+                                  "éthanol": "Alcool polyvinylique",
+                                  "glycérol": "Monostéarate de glycérol", "sodium": "Chlorure de sodium", "sulfites": "Laurilsulfate de sodium", "lécithine de tournesol": "Huile de soja"}.items():
             self.assertEqual(signaler([f"Excipient à effet notoire : {ecrit}."], [ingredient]), [], ecrit)
 
     def test_rien_sans_declaration(self):
@@ -44,7 +44,7 @@ class Notoires(unittest.TestCase):
 
     def test_deux_lactoses(self):
         noms = ["Lactose monohydraté", "Lactose anhydre"]
-        self.assertEqual(signaler(["Excipient à effet notoire : 56 mg de lactose anhydre."], noms), ["Lactose anhydre"])
+        self.assertEqual(signaler(["Excipient à effet notoire : 56 mg de lactose anhydre."], noms), sorted(noms)) # avec ou sans eau, c'est du lactose
         self.assertEqual(signaler(["Excipient à effet notoire : lactose."], noms), sorted(noms))
 
     def test_chaque_dosage_a_sa_liste(self):
@@ -57,6 +57,39 @@ class Notoires(unittest.TestCase):
     def test_declaration_en_rubrique_4_4(self):
         r44 = ["Excipients à effet notoire", "Ce médicament contient 0,4 mg de polysorbate 80 par dose.", "Les polysorbates peuvent provoquer des allergies."]
         self.assertEqual(signaler([], ["Polysorbate 80", "Saccharose"], r44=r44), ["Polysorbate 80"])
+
+    def test_mise_en_garde_en_rubrique_4_4(self):
+        noms = ["Alcool benzylique", "Lactose monohydraté", "Talc"]
+        for phrase, attendu in {"Ce médicament contient de l’alcool benzylique qui peut provoquer des réactions allergiques.": ["Alcool benzylique"],
+                                "En raison de la présence de lactose, ce médicament est contre-indiqué en cas de galactosémie.": ["Lactose monohydraté"],
+                                "Ce médicament ne contient pas de lactose.": [], "Eviter les autres médicaments contenant du lactose.": [],
+                                "De nombreuses spécialités contenant divers excipients tels que du lactose ont été associées à ce risque.": [],
+                                "Les patients intolérants au lactose ne doivent pas prendre ce médicament.": []}.items():
+            self.assertEqual(signaler([], noms, "PRODUIT 5 mg, comprimé", r44=[phrase]), attendu, phrase)
+
+    def test_parentheses_de_la_rubrique_6_1(self):
+        r61 = ["Microgranules neutres (saccharose et amidon de maïs), arôme cerise (alcoolat obtenu par distillation), Opadry blanc (hypromellose, lactose monohydraté), talc."]
+        noms = ["Microgranules neutres", "Arôme cerise", "Opadry blanc", "Talc"]
+        for ecrit, attendu in {"saccharose": "Microgranules neutres", "éthanol": "Arôme cerise", "lactose": "Opadry blanc"}.items():
+            self.assertEqual(signaler([f"Excipient à effet notoire : {ecrit}."], noms, r61=r61), [attendu], ecrit)
+
+    def test_familles(self):
+        for ecrit, noms, attendu in [("sulfites", ["Métabisulfite de sodium", "Laurilsulfate de sodium"], ["Métabisulfite de sodium"]),
+                                     ("parahydroxybenzoates (de propyle E216 et de butyle)", ["Parahydroxybenzoate de butyle", "Parahydroxybenzoate de propyle"], ["Parahydroxybenzoate de butyle", "Parahydroxybenzoate de propyle"]),
+                                     ("colorant azoïque (0,20 mg)", ["Laque aluminique jaune orangé S", "Oxyde de fer jaune"], ["Laque aluminique jaune orangé S"]),
+                                     ("sodium", ["Chlorure de sodium"], [])]:
+            self.assertEqual(signaler([f"Excipient à effet notoire : {ecrit}."], noms), attendu, ecrit)
+
+    def test_soja_et_ricin(self):
+        self.assertEqual(signaler(["Excipient à effet notoire : lécithine de soja."], ["Huile de soja", "Lécithine", "Talc"]), ["Huile de soja", "Lécithine"])
+        self.assertEqual(signaler(["Excipient à effet notoire : huile de soja."], ["Huile de soja partiellement hydrogénée", "Huile de tournesol"]), ["Huile de soja partiellement hydrogénée"])
+        self.assertEqual(signaler(["Excipient à effet notoire : huile de ricin hydrogénée."], ["Huile de ricin"]), ["Huile de ricin"])
+        self.assertEqual(signaler(["Excipient à effet notoire : huile de ricin."], ["Huile de ricin", "Huile de ricin hydrogénée"]), ["Huile de ricin"])
+
+    def test_fautes_de_frappe(self):
+        for ecrit, ingredient in {"1,15 g d’alccol cetostéarylique": "Alcool cetostéarylique", "80 mg de lactose monohydraté": "Lacotse monohydraté",
+                                  "964 mg d’hydoxypropylbetadex": "Hydroxypropylbetadex", "96 mg sorbitol parcomprimé": "Sorbitol"}.items():
+            self.assertEqual(signaler([f"Excipient à effet notoire : {ecrit}."], [ingredient]), [ingredient], ecrit)
 
     def test_mots_de_mise_en_page(self):
         r2 = ["Excipient à effet notoire : chaque dose pour injection contient 2 mg de sorbitol."]
