@@ -17,6 +17,14 @@ def index_ema(): return max([f for d in(R/'data/brut/ema/documents',D/'index-ema
 def vendus():
     v={l['cis'] for l in lire('presentation') if l['statut_commercialisation']=='COMMERCIALISEE' and l['statut']=='ACTIVE'}
     return {l['cis']:l for l in lire('specialite') if l['statut_amm']=='ACTIVE' and l['cis'] in v}
+# La base officielle et l'EMA ne donnent pas toujours le même code au même médicament (ou la base n'en donne aucun : Amgevita, repéré par son CIS). Chaque ligne a été établie sur le nom exact du médicament dans l'adresse du PDF.
+CODES={'EMEA/H/C/'+a:'EMEA/H/C/'+b for a,b in {'005467':'000681','004204':'000705','006400':'005888','005910':'004468','001143':'000874','005857':'005551','005922':'006023','003803':'003926','005661':'005282',
+ '005827':'005233','001037':'000740','005264':'003936','004915':'004262','004071':'002418','004446':'003914','006407':'005810','005936':'005056','005114':'004419','001043':'000676'}.items()}
+CODES.update(dict.fromkeys(('67755508','69065452','67088865'),'EMEA/H/C/004212'))
+def rcp_fr(): return {k.strip():x for k,x in rcp_fr_par_code(json.load(open(index_ema()))).items()} # « EMEA/H/C/006172 » suivi d'une espace (Vueway)
+def code_ema(s,fr):
+    """le code sous lequel l'EMA range ce médicament ; celui de la base d'abord, s'il existe chez elle"""
+    k=s['code_ema'].strip();return k if k in fr else CODES.get(s['cis']) or CODES.get(k,k)
 def liste(source):
     """[(nom, url, chemin, sha256 attendu ou None)], les plus attendus d'abord"""
     sp=vendus();rcp={d['cis']:d for d in lire('document') if d['type']=='rcp'}
@@ -27,8 +35,8 @@ def liste(source):
         for c,d in rcp.items():
             if c in sp and (v:=a(c)) and d['sha256'][:16] not in v: l.append((sp[c]['denomination'],d['url'],D/'rcp'/c/(d['sha256'][:16]+'.html'),d['sha256']))
     else:
-        fr=rcp_fr_par_code(json.load(open(index_ema())));l=[]
-        for c in {s['code_ema']:s for x,s in sp.items() if x not in rcp and s['code_ema'] in fr}.items():
+        fr=rcp_fr();l=[]
+        for c in {code_ema(s,fr):s for x,s in sp.items() if x not in rcp and code_ema(s,fr) in fr}.items():
             k,s=c;p=chemin_pdf(D/'ema',k,fr[k]['date_maj'])
             if not (R/'data/brut/ema/rcp'/p.parent.name).is_dir(): l.append((s['denomination'],fr[k]['url'],p,None))
     return sorted(l,key=lambda x:(not x[0].startswith(PREMIERS),x[0]))

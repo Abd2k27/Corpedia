@@ -83912,5 +83912,3111 @@
     "Syndrome de type SIADH (sécrétion inappropriée d’hormone antidiurétique)"
    ]
   ]
+ },
+ "MYLOTARG, texte f94c3b": {
+  "textes": [
+   "f94c3b544096"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "infections",
+    "tres frequent",
+    "Infection"
+   ],
+   [
+    "sang",
+    "tres frequent",
+    "Neutropénie fébrile"
+   ],
+   [
+    "sang",
+    "tres frequent",
+    "Thrombopénie"
+   ],
+   [
+    "sang",
+    "tres frequent",
+    "Neutropénie"
+   ],
+   [
+    "sang",
+    "tres frequent",
+    "Anémie"
+   ],
+   [
+    "sang",
+    "tres frequent",
+    "Leucopénie"
+   ],
+   [
+    "sang",
+    "frequent",
+    "Pancytopénie"
+   ],
+   [
+    "sang",
+    "frequent",
+    "Lymphopénie"
+   ],
+   [
+    "immunite",
+    "frequent",
+    "Réaction liée à la perfusion"
+   ],
+   [
+    "metabolisme",
+    "tres frequent",
+    "Hyperglycémie"
+   ],
+   [
+    "metabolisme",
+    "tres frequent",
+    "Appétit diminué"
+   ],
+   [
+    "metabolisme",
+    "frequent",
+    "Syndrome de lyse tumorale"
+   ],
+   [
+    "nerfs",
+    "tres frequent",
+    "Maux de tête"
+   ],
+   [
+    "coeur",
+    "tres frequent",
+    "Tachycardie"
+   ],
+   [
+    "vaisseaux",
+    "tres frequent",
+    "Hémorragie"
+   ],
+   [
+    "vaisseaux",
+    "tres frequent",
+    "Hypotension"
+   ],
+   [
+    "vaisseaux",
+    "tres frequent",
+    "Hypertension"
+   ],
+   [
+    "poumons",
+    "tres frequent",
+    "Dyspnée"
+   ],
+   [
+    "poumons",
+    "indeterminee",
+    "Pneumonie interstitielle"
+   ],
+   [
+    "digestif",
+    "tres frequent",
+    "Vomissements"
+   ],
+   [
+    "digestif",
+    "tres frequent",
+    "Diarrhée"
+   ],
+   [
+    "digestif",
+    "tres frequent",
+    "Douleurs abdominales"
+   ],
+   [
+    "digestif",
+    "tres frequent",
+    "Nausées"
+   ],
+   [
+    "digestif",
+    "tres frequent",
+    "Stomatite"
+   ],
+   [
+    "digestif",
+    "tres frequent",
+    "Constipation"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "Ascite"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "Dyspepsie"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "Œsophagite"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "Colite neutropénique"
+   ],
+   [
+    "foie",
+    "tres frequent",
+    "Transaminases augmentées"
+   ],
+   [
+    "foie",
+    "tres frequent",
+    "Hyperbilirubinémie"
+   ],
+   [
+    "foie",
+    "frequent",
+    "Maladie veino-occlusive hépatique"
+   ],
+   [
+    "foie",
+    "frequent",
+    "Hépatomégalie"
+   ],
+   [
+    "foie",
+    "frequent",
+    "Ictère"
+   ],
+   [
+    "foie",
+    "frequent",
+    "Fonction hépatique anormale"
+   ],
+   [
+    "foie",
+    "frequent",
+    "Gamma-glutamyltransférase augmentée"
+   ],
+   [
+    "foie",
+    "peu frequent",
+    "Insuffisance hépatique"
+   ],
+   [
+    "foie",
+    "peu frequent",
+    "Syndrome de Budd-Chiari"
+   ],
+   [
+    "peau",
+    "tres frequent",
+    "Rash"
+   ],
+   [
+    "peau",
+    "frequent",
+    "Érythème"
+   ],
+   [
+    "peau",
+    "frequent",
+    "Prurit"
+   ],
+   [
+    "reins",
+    "indeterminee",
+    "Cystite hémorragique"
+   ],
+   [
+    "general",
+    "tres frequent",
+    "Fièvre"
+   ],
+   [
+    "general",
+    "tres frequent",
+    "Œdème"
+   ],
+   [
+    "general",
+    "tres frequent",
+    "Fatigue"
+   ],
+   [
+    "general",
+    "tres frequent",
+    "Frissons"
+   ],
+   [
+    "general",
+    "frequent",
+    "Défaillance multiviscérale"
+   ],
+   [
+    "examens",
+    "tres frequent",
+    "Hémoglobine diminuée"
+   ],
+   [
+    "examens",
+    "tres frequent",
+    "Plaquettes diminuées"
+   ],
+   [
+    "examens",
+    "tres frequent",
+    "Globules blancs diminués"
+   ],
+   [
+    "examens",
+    "tres frequent",
+    "Numération (absolue) des lymphocytes diminuée"
+   ],
+   [
+    "examens",
+    "tres frequent",
+    "Neutrophiles diminués"
+   ],
+   [
+    "examens",
+    "tres frequent",
+    "Aspartate aminotransférase (ASAT) augmentée"
+   ],
+   [
+    "examens",
+    "tres frequent",
+    "Temps de prothrombine augmenté"
+   ],
+   [
+    "examens",
+    "tres frequent",
+    "Temps de céphaline activée allongé"
+   ],
+   [
+    "examens",
+    "tres frequent",
+    "Phosphatase alcaline augmentée"
+   ],
+   [
+    "examens",
+    "tres frequent",
+    "Alanine aminotransférase (ALAT) augmentée"
+   ],
+   [
+    "examens",
+    "tres frequent",
+    "Bilirubine sanguine augmentée"
+   ],
+   [
+    "examens",
+    "tres frequent",
+    "Hyperuricémie"
+   ],
+   [
+    "examens",
+    "tres frequent",
+    "Lactate déshydrogénase sanguine augmentée"
+   ]
+  ]
+ },
+ "DABIGATRAN ETEXILATE TEVA, texte 0f8995": {
+  "textes": [
+   "0f8995e10de2"
+  ],
+  "phrases": [
+   [
+    "general",
+    "Fréquences chez les adultes."
+   ]
+  ],
+  "effets": [
+   [
+    "sang",
+    "frequent",
+    "Anémie"
+   ],
+   [
+    "sang",
+    "frequent",
+    "Diminution de l'hémoglobine"
+   ],
+   [
+    "sang",
+    "peu frequent",
+    "Thrombocytopénie"
+   ],
+   [
+    "sang",
+    "peu frequent",
+    "Diminution de l'hématocrite"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "Neutropénie"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "Agranulocytose"
+   ],
+   [
+    "immunite",
+    "peu frequent",
+    "Hypersensibilité aux médicaments"
+   ],
+   [
+    "immunite",
+    "peu frequent",
+    "Éruption"
+   ],
+   [
+    "immunite",
+    "peu frequent",
+    "Prurit"
+   ],
+   [
+    "immunite",
+    "rare",
+    "Réaction anaphylactique"
+   ],
+   [
+    "immunite",
+    "rare",
+    "Œdème de Quincke"
+   ],
+   [
+    "immunite",
+    "rare",
+    "Urticaire"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "Bronchospasme"
+   ],
+   [
+    "nerfs",
+    "peu frequent",
+    "Hémorragie intracrânienne"
+   ],
+   [
+    "vaisseaux",
+    "peu frequent",
+    "Hématome"
+   ],
+   [
+    "vaisseaux",
+    "peu frequent",
+    "Hémorragie"
+   ],
+   [
+    "vaisseaux",
+    "peu frequent",
+    "Hémorragie de la plaie"
+   ],
+   [
+    "poumons",
+    "frequent",
+    "Epistaxis"
+   ],
+   [
+    "poumons",
+    "peu frequent",
+    "Hémoptysie"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "Hémorragie gastro-intestinale"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "Douleur abdominale"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "Diarrhée"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "Dyspepsie"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "Nausées"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "Hémorragie rectale"
+   ],
+   [
+    "digestif",
+    "peu frequent",
+    "Hémorragie hémorroïdaire"
+   ],
+   [
+    "digestif",
+    "peu frequent",
+    "Ulcère gastro-intestinal, y compris l'ulcère de l'œsophage"
+   ],
+   [
+    "digestif",
+    "peu frequent",
+    "Gastro-œsophagite"
+   ],
+   [
+    "digestif",
+    "peu frequent",
+    "Reflux gastro-œsophagien"
+   ],
+   [
+    "digestif",
+    "peu frequent",
+    "Vomissements"
+   ],
+   [
+    "digestif",
+    "peu frequent",
+    "Dysphagie"
+   ],
+   [
+    "foie",
+    "frequent",
+    "Fonction hépatique anormale"
+   ],
+   [
+    "foie",
+    "peu frequent",
+    "Alanine aminotransférase accrue"
+   ],
+   [
+    "foie",
+    "peu frequent",
+    "Aspartate aminotransférase accrue"
+   ],
+   [
+    "foie",
+    "peu frequent",
+    "Augmentation des enzymes hépatiques"
+   ],
+   [
+    "foie",
+    "peu frequent",
+    "Hyperbilirubinémie"
+   ],
+   [
+    "peau",
+    "frequent",
+    "Hémorragie cutanée"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "Alopécie"
+   ],
+   [
+    "muscles",
+    "peu frequent",
+    "Hémarthrose"
+   ],
+   [
+    "reins",
+    "frequent",
+    "Hémorragie génito-urologique, y compris l'hématurie"
+   ],
+   [
+    "general",
+    "rare",
+    "Hémorragie au point d'injection"
+   ],
+   [
+    "general",
+    "rare",
+    "Hémorragie au niveau du cathéter"
+   ],
+   [
+    "general",
+    "rare",
+    "Écoulement sanguin"
+   ],
+   [
+    "blessures",
+    "peu frequent",
+    "Hémorragie traumatique"
+   ],
+   [
+    "blessures",
+    "peu frequent",
+    "Hématome post-procédural"
+   ],
+   [
+    "blessures",
+    "peu frequent",
+    "Décharge post-procédurale"
+   ],
+   [
+    "blessures",
+    "peu frequent",
+    "Sécrétion de la plaie"
+   ],
+   [
+    "blessures",
+    "rare",
+    "Hémorragie au niveau de l'incision"
+   ],
+   [
+    "blessures",
+    "rare",
+    "Anémie postopératoire"
+   ],
+   [
+    "blessures",
+    "rare",
+    "Drainage de la plaie"
+   ],
+   [
+    "blessures",
+    "rare",
+    "Drainage post-procédural"
+   ]
+  ]
+ },
+ "ARIKAYCE, texte 15fa03": {
+  "textes": [
+   "15fa03c21941"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "infections",
+    "frequent",
+    "Exacerbation infectieuse de bronchectasie"
+   ],
+   [
+    "infections",
+    "frequent",
+    "Laryngite"
+   ],
+   [
+    "infections",
+    "frequent",
+    "Candidose orale"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "Réactions anaphylactiques"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "Réactions d’hypersensibilité"
+   ],
+   [
+    "psychisme",
+    "peu frequent",
+    "Anxiété"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "Céphalée"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "Sensation vertigineuse"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "Dysgueusie"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "Aphonie"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "Trouble de l’équilibre"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "Irritation oculaire"
+   ],
+   [
+    "oreilles",
+    "frequent",
+    "Acouphène"
+   ],
+   [
+    "oreilles",
+    "frequent",
+    "Surdité"
+   ],
+   [
+    "poumons",
+    "tres frequent",
+    "Dysphonie"
+   ],
+   [
+    "poumons",
+    "tres frequent",
+    "Dyspnée"
+   ],
+   [
+    "poumons",
+    "tres frequent",
+    "Toux"
+   ],
+   [
+    "poumons",
+    "tres frequent",
+    "Hémoptysie"
+   ],
+   [
+    "poumons",
+    "frequent",
+    "Douleur oropharyngée"
+   ],
+   [
+    "poumons",
+    "frequent",
+    "Alvéolite allergique"
+   ],
+   [
+    "poumons",
+    "frequent",
+    "Bronchopneumopathie chronique obstructive"
+   ],
+   [
+    "poumons",
+    "frequent",
+    "Sibilances"
+   ],
+   [
+    "poumons",
+    "frequent",
+    "Toux productive"
+   ],
+   [
+    "poumons",
+    "frequent",
+    "Expectoration augmentée"
+   ],
+   [
+    "poumons",
+    "frequent",
+    "Bronchospasme"
+   ],
+   [
+    "poumons",
+    "frequent",
+    "Pneumopathie inflammatoire"
+   ],
+   [
+    "poumons",
+    "frequent",
+    "Inflammation de la corde vocale"
+   ],
+   [
+    "poumons",
+    "frequent",
+    "Irritation de la gorge"
+   ],
+   [
+    "poumons",
+    "indeterminee",
+    "Gonflement pharyngé"
+   ],
+   [
+    "poumons",
+    "indeterminee",
+    "Sécheresse nasale"
+   ],
+   [
+    "poumons",
+    "indeterminee",
+    "Épistaxis"
+   ],
+   [
+    "poumons",
+    "indeterminee",
+    "Rhinorrhée"
+   ],
+   [
+    "poumons",
+    "indeterminee",
+    "Éternuement"
+   ],
+   [
+    "poumons",
+    "indeterminee",
+    "Congestion nasale"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "Diarrhée"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "Nausée"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "Vomissement"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "Bouche sèche"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "Appétit diminué"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "Dysphagie"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "Glossite"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "Glossodynie"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "Ptyalisme"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "Stomatite"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "Douleur abdominale"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "Douleur abdominale haute"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "Gêne abdominale"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "Distension abdominale"
+   ],
+   [
+    "peau",
+    "frequent",
+    "Rash"
+   ],
+   [
+    "peau",
+    "frequent",
+    "Prurit"
+   ],
+   [
+    "muscles",
+    "frequent",
+    "Myalgie"
+   ],
+   [
+    "muscles",
+    "frequent",
+    "Arthralgie"
+   ],
+   [
+    "reins",
+    "frequent",
+    "Atteinte de la fonction rénale"
+   ],
+   [
+    "reins",
+    "indeterminee",
+    "Insuffisance rénale aiguë"
+   ],
+   [
+    "reins",
+    "indeterminee",
+    "Insuffisance rénale"
+   ],
+   [
+    "general",
+    "frequent",
+    "Fatigue"
+   ],
+   [
+    "general",
+    "frequent",
+    "Pyrexie"
+   ],
+   [
+    "general",
+    "frequent",
+    "Gêne thoracique"
+   ],
+   [
+    "examens",
+    "frequent",
+    "Poids diminué"
+   ],
+   [
+    "examens",
+    "indeterminee",
+    "Créatinine sanguine augmentée"
+   ]
+  ]
+ },
+ "TIBSOVO, texte 046204": {
+  "textes": [
+   "0462048f1c8d"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "sang",
+    "frequent",
+    "Leucopénie"
+   ],
+   [
+    "psychisme",
+    "tres frequent",
+    "Insomnie"
+   ],
+   [
+    "nerfs",
+    "tres frequent",
+    "Céphalée"
+   ],
+   [
+    "nerfs",
+    "tres frequent",
+    "Sensation vertigineuse"
+   ],
+   [
+    "nerfs",
+    "tres frequent",
+    "Neuropathie périphérique"
+   ],
+   [
+    "digestif",
+    "tres frequent",
+    "Vomissement"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "Douleur oropharyngée"
+   ],
+   [
+    "muscles",
+    "tres frequent",
+    "Extrémités douloureuses"
+   ],
+   [
+    "muscles",
+    "tres frequent",
+    "Arthralgie"
+   ],
+   [
+    "muscles",
+    "tres frequent",
+    "Dorsalgie"
+   ],
+   [
+    "sang",
+    "tres frequent",
+    "Anémie"
+   ],
+   [
+    "metabolisme",
+    "tres frequent",
+    "Appétit diminué"
+   ],
+   [
+    "digestif",
+    "tres frequent",
+    "Ascite"
+   ],
+   [
+    "digestif",
+    "tres frequent",
+    "Diarrhée"
+   ],
+   [
+    "digestif",
+    "tres frequent",
+    "Nausée"
+   ],
+   [
+    "digestif",
+    "tres frequent",
+    "Douleur abdominale"
+   ],
+   [
+    "foie",
+    "frequent",
+    "Ictère cholestatique"
+   ],
+   [
+    "foie",
+    "frequent",
+    "Hyperbilirubinémie"
+   ],
+   [
+    "peau",
+    "tres frequent",
+    "Rash"
+   ],
+   [
+    "general",
+    "tres frequent",
+    "Fatigue"
+   ],
+   [
+    "general",
+    "frequent",
+    "Chute"
+   ],
+   [
+    "examens",
+    "tres frequent",
+    "Aspartate aminotransférase augmentée"
+   ],
+   [
+    "examens",
+    "tres frequent",
+    "Bilirubine sanguine augmentée"
+   ],
+   [
+    "examens",
+    "frequent",
+    "Alanine aminotransférase augmentée"
+   ],
+   [
+    "examens",
+    "frequent",
+    "Globules blancs diminués"
+   ],
+   [
+    "examens",
+    "frequent",
+    "Numération plaquettaire diminuée"
+   ],
+   [
+    "sang",
+    "tres frequent",
+    "Syndrome de différenciation"
+   ],
+   [
+    "sang",
+    "tres frequent",
+    "Leucocytose"
+   ],
+   [
+    "sang",
+    "tres frequent",
+    "Thrombopénie"
+   ],
+   [
+    "sang",
+    "tres frequent",
+    "Neutropénie"
+   ],
+   [
+    "examens",
+    "tres frequent",
+    "Allongement de l’intervalle QT à l’électrocardiogramme (ECG)"
+   ]
+  ]
+ },
+ "DUOPLAVIN, texte b782eb": {
+  "textes": [
+   "b782eb648a20"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "sang",
+    "peu frequent",
+    "Thrombocytopénie"
+   ],
+   [
+    "sang",
+    "peu frequent",
+    "leucopénie"
+   ],
+   [
+    "sang",
+    "peu frequent",
+    "éosinophilie"
+   ],
+   [
+    "sang",
+    "rare",
+    "Neutropénie, y compris neutropénie sévère"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "Hypoglycémie"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "Hallucinations"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "confusion"
+   ],
+   [
+    "nerfs",
+    "peu frequent",
+    "Hémorragie intracrânienne (quelques cas dont l’issue a été fatale ont été rapportés en particulier chez le sujet âgé)"
+   ],
+   [
+    "nerfs",
+    "peu frequent",
+    "céphalée"
+   ],
+   [
+    "nerfs",
+    "peu frequent",
+    "paresthésie"
+   ],
+   [
+    "nerfs",
+    "peu frequent",
+    "étourdissement"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "Troubles du goût"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "agueusie"
+   ],
+   [
+    "yeux",
+    "peu frequent",
+    "Saignement oculaire (conjonctival, intra-oculaire, rétinien)"
+   ],
+   [
+    "oreilles",
+    "rare",
+    "Vertige"
+   ],
+   [
+    "vaisseaux",
+    "frequent",
+    "Hématome"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "Hémorragie grave"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "hémorragie d’une plaie opératoire"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "vascularite (incluant le purpura rhumatoïde de Henoch-Schönlein*)"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "hypotension"
+   ],
+   [
+    "poumons",
+    "frequent",
+    "Epistaxis"
+   ],
+   [
+    "poumons",
+    "indeterminee",
+    "Saignement des voies respiratoires (hémoptysie, hémorragie pulmonaire)"
+   ],
+   [
+    "poumons",
+    "indeterminee",
+    "bronchospasme"
+   ],
+   [
+    "poumons",
+    "indeterminee",
+    "pneumopathie interstitielle"
+   ],
+   [
+    "poumons",
+    "indeterminee",
+    "pneumopathie à éosinophiles"
+   ],
+   [
+    "poumons",
+    "indeterminee",
+    "œdème pulmonaire non cardiogénique en cas d’utilisation au long cours et dans le contexte d’une réaction d’hypersensibilité liée à l’acide acétylsalicylique"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "Hémorragie gastrointestinale"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "diarrhée"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "douleur abdominale"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "dyspepsie"
+   ],
+   [
+    "digestif",
+    "peu frequent",
+    "Ulcère gastrique et ulcère duodénal"
+   ],
+   [
+    "digestif",
+    "peu frequent",
+    "gastrite"
+   ],
+   [
+    "digestif",
+    "peu frequent",
+    "vomissement"
+   ],
+   [
+    "digestif",
+    "peu frequent",
+    "nausée"
+   ],
+   [
+    "digestif",
+    "peu frequent",
+    "constipation"
+   ],
+   [
+    "digestif",
+    "peu frequent",
+    "flatulence"
+   ],
+   [
+    "digestif",
+    "rare",
+    "Hémorragie rétro-péritonéale"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "Hémorragie gastrointestinale et rétro-péritonéale à issue fatale"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "pancréatite"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "Colite (dont colite ulcéreuse et colite lymphocytaire)"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "stomatite"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "pancréatite aiguë dans le contexte d’une réaction d’hypersensibilité à l’acide acétylsalicylique"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "Insuffisance hépatique aiguë"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "atteinte hépatique, principalement hépatocellulaire"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "hépatite"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "élévation des enzymes hépatiques"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "anomalie des tests de la fonction hépatique"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "hépatite chronique"
+   ],
+   [
+    "peau",
+    "frequent",
+    "Contusion"
+   ],
+   [
+    "peau",
+    "peu frequent",
+    "Rash"
+   ],
+   [
+    "peau",
+    "peu frequent",
+    "prurit"
+   ],
+   [
+    "peau",
+    "peu frequent",
+    "saignement cutané (purpura)"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "Eruption bulleuse (syndrome de Lyell, Syndrome de Stevens-Johnson, érythème polymorphe)"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "pustulose exanthématique aiguë généralisée (PEAG)"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "angioedème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "syndrome d’hypersensibilité médicamenteuse"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruptions cutanées avec éosinophilie et symptômes systémiques (syndrome DRESS) (voir rubrique 4.4.*)"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "rash érythémateux"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "exfoliation cutanée"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "urticaire"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "eczéma"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "lichen plan"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "érythème pigmenté fixe"
+   ],
+   [
+    "reproduction",
+    "rare",
+    "Gynécomastie"
+   ],
+   [
+    "muscles",
+    "indeterminee",
+    "Saignement musculo-articulaire (hémarthrose)"
+   ],
+   [
+    "muscles",
+    "indeterminee",
+    "arthrite"
+   ],
+   [
+    "muscles",
+    "indeterminee",
+    "arthralgie"
+   ],
+   [
+    "muscles",
+    "indeterminee",
+    "myalgie"
+   ],
+   [
+    "reins",
+    "peu frequent",
+    "Hématurie"
+   ],
+   [
+    "reins",
+    "indeterminee",
+    "Insuffisance rénale"
+   ],
+   [
+    "reins",
+    "indeterminee",
+    "insuffisance rénale aiguë"
+   ],
+   [
+    "reins",
+    "indeterminee",
+    "glomérulonéphrite"
+   ],
+   [
+    "reins",
+    "indeterminee",
+    "augmentation de la créatinine sanguine"
+   ],
+   [
+    "general",
+    "frequent",
+    "Saignement au point d’injection"
+   ],
+   [
+    "general",
+    "indeterminee",
+    "Fièvre"
+   ],
+   [
+    "general",
+    "indeterminee",
+    "œdème"
+   ],
+   [
+    "examens",
+    "peu frequent",
+    "Allongement du temps de saignement"
+   ],
+   [
+    "examens",
+    "peu frequent",
+    "diminution du nombre de neutrophiles"
+   ],
+   [
+    "examens",
+    "peu frequent",
+    "diminution du nombre des plaquettes"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "Purpura thrombopénique thrombotique (PTT)"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "insuffisance médullaire"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "aplasie médullaire"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "pancytopénie"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "bicytopénie"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "agranulocytose"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "thrombocytopénie sévère"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "hémophilie A acquise"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "granulocytopénie"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "anémie"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "anémie hémolytique chez les patients ayant un déficit en G6PD"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "Syndrome de Kounis (angine vasospastique d’origine allergique/ infarctus du myocarde d’origine allergique) dans le contexte d’une réaction d’hypersensibilité à l’acide acétylsalicylique ou au clopidogrel"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "Choc anaphylactique"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "maladie sérique"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "réactions anaphylactoïdes"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "réactions allergiques croisées entre thiénopyridines (telles que ticlopidine, prasugrel)"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "syndrome hypoglycémique auto-immun, pouvant conduire à des hypoglycémies sévères"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "aggravation des symptômes d’allergie alimentaire"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "Goutte"
+   ],
+   [
+    "oreilles",
+    "indeterminee",
+    "Perte de l’audition"
+   ],
+   [
+    "oreilles",
+    "indeterminee",
+    "acouphènes"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "Troubles du tube digestif haut (œsophagite, ulcération œsophagienne, perforation, gastrite érosive, duodénite érosive, ulcères/perforations gastroduodénaux)"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "Troubles du tube digestif bas (ulcères de l’intestin grêle [jéjunum, iléon] et du gros intestin [colon, rectum], colite et perforation intestinale)"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "Formation de sténoses intestinales en diaphragme"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "Symptômes digestifs hauts tels que gastralgie"
+   ]
+  ]
+ },
+ "MULTAQ, texte edfe8b": {
+  "textes": [
+   "edfe8ba48e24"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "immunite",
+    "rare",
+    "Réactions anaphylactiques incluant angioedème"
+   ],
+   [
+    "nerfs",
+    "peu frequent",
+    "Dysgueusie"
+   ],
+   [
+    "nerfs",
+    "rare",
+    "Agueusie"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "Diarrhées"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "Vomissements"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "Nausées"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "Douleurs abdominales"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "Dyspepsie"
+   ],
+   [
+    "foie",
+    "frequent",
+    "Anomalies des tests de la fonction hépatique"
+   ],
+   [
+    "peau",
+    "frequent",
+    "Rash (incluant rash généralisé, maculaire, maculo-papulaire)"
+   ],
+   [
+    "peau",
+    "frequent",
+    "Prurit"
+   ],
+   [
+    "peau",
+    "peu frequent",
+    "Erythèmes (incluant érythème et rash érythémateux)"
+   ],
+   [
+    "peau",
+    "peu frequent",
+    "Eczéma"
+   ],
+   [
+    "peau",
+    "peu frequent",
+    "Réaction de photosensibilité"
+   ],
+   [
+    "peau",
+    "peu frequent",
+    "Dermatite allergique"
+   ],
+   [
+    "peau",
+    "peu frequent",
+    "Dermatite"
+   ],
+   [
+    "general",
+    "frequent",
+    "Fatigue"
+   ],
+   [
+    "general",
+    "frequent",
+    "Asthénie"
+   ],
+   [
+    "examens",
+    "tres frequent",
+    "Augmentation de la créatinémie"
+   ],
+   [
+    "examens",
+    "tres frequent",
+    "Allongement du QTc"
+   ],
+   [
+    "coeur",
+    "tres frequent",
+    "Insuffisance cardiaque congestive"
+   ],
+   [
+    "coeur",
+    "frequent",
+    "Bradycardie"
+   ],
+   [
+    "vaisseaux",
+    "rare",
+    "Vascularites incluant les vascularites leucocytoclasiques"
+   ],
+   [
+    "poumons",
+    "peu frequent",
+    "Affections pulmonaires interstitielles incluant des pneumopathies et des fibroses pulmonaires"
+   ],
+   [
+    "foie",
+    "rare",
+    "Atteinte hépatocellulaire, incluant insuffisance hépatique aiguë mettant en jeu le pronostic vital"
+   ]
+  ]
+ },
+ "TIGECYCLINE ACCORD, texte 162202": {
+  "textes": [
+   "162202802e65"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "infections",
+    "frequent",
+    "sepsis/ choc septique"
+   ],
+   [
+    "infections",
+    "frequent",
+    "pneumonie"
+   ],
+   [
+    "infections",
+    "frequent",
+    "abcès"
+   ],
+   [
+    "infections",
+    "frequent",
+    "infections"
+   ],
+   [
+    "sang",
+    "frequent",
+    "allongement du temps de céphaline activé (TCA)"
+   ],
+   [
+    "sang",
+    "frequent",
+    "allongement du temps de prothrombine (TP)"
+   ],
+   [
+    "sang",
+    "peu frequent",
+    "thrombocytopénie"
+   ],
+   [
+    "sang",
+    "peu frequent",
+    "augmentation de l'INR (International Normalized Ratio)"
+   ],
+   [
+    "metabolisme",
+    "frequent",
+    "hypoglycémie"
+   ],
+   [
+    "metabolisme",
+    "frequent",
+    "hypoprotéinémie"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "sensations vertigineuses"
+   ],
+   [
+    "vaisseaux",
+    "frequent",
+    "phlébite"
+   ],
+   [
+    "vaisseaux",
+    "peu frequent",
+    "thrombophlébite"
+   ],
+   [
+    "digestif",
+    "tres frequent",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "tres frequent",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "tres frequent",
+    "diarrhée"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "douleur abdominale"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "dyspepsie"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "anorexie"
+   ],
+   [
+    "foie",
+    "frequent",
+    "augmentation du taux sérique d'aspartate aminotransférase (ASAT) et d'alanine aminotransférase (ALAT)"
+   ],
+   [
+    "foie",
+    "frequent",
+    "hyperbilirubinémie"
+   ],
+   [
+    "foie",
+    "peu frequent",
+    "ictère"
+   ],
+   [
+    "foie",
+    "peu frequent",
+    "atteinte hépatique principalement cholestatique"
+   ],
+   [
+    "peau",
+    "frequent",
+    "prurit"
+   ],
+   [
+    "peau",
+    "frequent",
+    "rash"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "réactions cutanées sévères notamment syndrome de Stevens-Johnson"
+   ],
+   [
+    "general",
+    "frequent",
+    "retard de cicatrisation"
+   ],
+   [
+    "general",
+    "frequent",
+    "réaction au site d'injection"
+   ],
+   [
+    "general",
+    "frequent",
+    "céphalée"
+   ],
+   [
+    "general",
+    "peu frequent",
+    "inflammation"
+   ],
+   [
+    "general",
+    "peu frequent",
+    "douleur"
+   ],
+   [
+    "general",
+    "peu frequent",
+    "œdème et phlébite au site d'injection"
+   ],
+   [
+    "examens",
+    "frequent",
+    "augmentation du taux sérique d'amylase"
+   ],
+   [
+    "examens",
+    "frequent",
+    "augmentation de l'azote uréique sanguin (BUN)"
+   ],
+   [
+    "sang",
+    "rare",
+    "hypofibrinogénémie"
+   ],
+   [
+    "digestif",
+    "peu frequent",
+    "pancréatite aiguë"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "insuffisance hépatique"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "réactions anaphylactiques/ anaphylactoïdes"
+   ]
+  ]
+ },
+ "FULPHILA, texte 918e27": {
+  "textes": [
+   "918e2766ce81"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "tumeurs",
+    "peu frequent",
+    "Syndrome myélodysplasique"
+   ],
+   [
+    "tumeurs",
+    "peu frequent",
+    "Leucémie aiguë myéloïde"
+   ],
+   [
+    "sang",
+    "frequent",
+    "Thrombopénie"
+   ],
+   [
+    "sang",
+    "frequent",
+    "Leucocytose"
+   ],
+   [
+    "sang",
+    "peu frequent",
+    "Anémie falciforme avec crises"
+   ],
+   [
+    "sang",
+    "peu frequent",
+    "Splénomégalie"
+   ],
+   [
+    "sang",
+    "peu frequent",
+    "Rupture splénique"
+   ],
+   [
+    "immunite",
+    "peu frequent",
+    "Réactions d’hypersensibilité"
+   ],
+   [
+    "immunite",
+    "peu frequent",
+    "Anaphylaxie"
+   ],
+   [
+    "metabolisme",
+    "peu frequent",
+    "Augmentation des concentrations d’acide urique"
+   ],
+   [
+    "nerfs",
+    "tres frequent",
+    "Céphalées"
+   ],
+   [
+    "vaisseaux",
+    "peu frequent",
+    "Syndrome de fuite capillaire"
+   ],
+   [
+    "vaisseaux",
+    "rare",
+    "Aortite"
+   ],
+   [
+    "poumons",
+    "peu frequent",
+    "Syndrome de détresse respiratoire aiguë"
+   ],
+   [
+    "poumons",
+    "peu frequent",
+    "Hémoptysie"
+   ],
+   [
+    "poumons",
+    "rare",
+    "Hémorragie pulmonaire"
+   ],
+   [
+    "digestif",
+    "tres frequent",
+    "Nausées"
+   ],
+   [
+    "peau",
+    "peu frequent",
+    "Syndrome de Sweet (dermatose aiguë fébrile neutrophilique)"
+   ],
+   [
+    "peau",
+    "peu frequent",
+    "Vascularite cutanée"
+   ],
+   [
+    "peau",
+    "rare",
+    "Syndrome de Stevens-Johnson"
+   ],
+   [
+    "muscles",
+    "tres frequent",
+    "Douleur osseuse"
+   ],
+   [
+    "muscles",
+    "frequent",
+    "Douleur musculosquelettique (myalgie, arthralgie, douleur aux extrémités, dorsalgie, douleur musculosquelettique, cervicalgie)"
+   ],
+   [
+    "reins",
+    "peu frequent",
+    "Glomérulonéphrite"
+   ],
+   [
+    "general",
+    "frequent",
+    "Douleur au site d’injection"
+   ],
+   [
+    "general",
+    "frequent",
+    "Douleur thoracique non cardiaque"
+   ],
+   [
+    "general",
+    "peu frequent",
+    "Réaction au site d’injection"
+   ],
+   [
+    "examens",
+    "peu frequent",
+    "Augmentation des concentrations de lactate-déshydrogénase et de phosphatases alcalines"
+   ],
+   [
+    "examens",
+    "peu frequent",
+    "Anomalie des tests de la fonction hépatique avec augmentation transitoire des ALAT ou des ASAT"
+   ],
+   [
+    "poumons",
+    "peu frequent",
+    "Effets indésirables pulmonaires (pneumonie interstitielle, œdème pulmonaire, infiltration et fibrose pulmonaires)"
+   ]
+  ]
+ },
+ "DYRUPEG, texte 14616b": {
+  "textes": [
+   "14616b7b99fb"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "tumeurs",
+    "peu frequent",
+    "Syndrome myélodysplasique"
+   ],
+   [
+    "tumeurs",
+    "peu frequent",
+    "Leucémie aiguë myéloïde"
+   ],
+   [
+    "sang",
+    "frequent",
+    "Thrombopénie"
+   ],
+   [
+    "sang",
+    "frequent",
+    "Hyperleucocytose"
+   ],
+   [
+    "sang",
+    "peu frequent",
+    "Anémie falciforme avec crises"
+   ],
+   [
+    "sang",
+    "peu frequent",
+    "Splénomégalie"
+   ],
+   [
+    "sang",
+    "peu frequent",
+    "Rupture splénique"
+   ],
+   [
+    "immunite",
+    "peu frequent",
+    "Réactions d’hypersensibilité"
+   ],
+   [
+    "immunite",
+    "peu frequent",
+    "Anaphylaxie"
+   ],
+   [
+    "metabolisme",
+    "peu frequent",
+    "Augmentation du taux d’acide urique"
+   ],
+   [
+    "nerfs",
+    "tres frequent",
+    "Céphalées"
+   ],
+   [
+    "vaisseaux",
+    "rare",
+    "Aortite"
+   ],
+   [
+    "poumons",
+    "peu frequent",
+    "Syndrome de détresse respiratoire aiguë"
+   ],
+   [
+    "poumons",
+    "peu frequent",
+    "Hémoptysie"
+   ],
+   [
+    "poumons",
+    "rare",
+    "Hémorragie pulmonaire"
+   ],
+   [
+    "digestif",
+    "tres frequent",
+    "Nausées"
+   ],
+   [
+    "peau",
+    "peu frequent",
+    "Syndrome de Sweet (dermatose aiguë fébrile neutrophilique)"
+   ],
+   [
+    "peau",
+    "peu frequent",
+    "Vascularite cutanée"
+   ],
+   [
+    "muscles",
+    "tres frequent",
+    "Douleurs osseuses"
+   ],
+   [
+    "muscles",
+    "frequent",
+    "Douleurs musculosquelettiques (myalgies, arthralgies, douleurs aux extrémités, douleurs dorsales, douleurs musculosquelettiques, cervicalgies)"
+   ],
+   [
+    "reins",
+    "peu frequent",
+    "Glomérulonéphrite"
+   ],
+   [
+    "general",
+    "frequent",
+    "Douleur au site d’injection"
+   ],
+   [
+    "general",
+    "peu frequent",
+    "Réaction au site d’injection"
+   ],
+   [
+    "examens",
+    "peu frequent",
+    "Augmentation des taux de lactate-déshydrogénase et de phosphatase alcaline"
+   ],
+   [
+    "examens",
+    "peu frequent",
+    "Anomalie des tests de la fonction hépatique avec augmentation transitoire des ALAT ou des ASAT"
+   ],
+   [
+    "vaisseaux",
+    "peu frequent",
+    "Syndrome de fuite capillaire"
+   ],
+   [
+    "general",
+    "frequent",
+    "Douleur thoracique non cardiaque"
+   ],
+   [
+    "peau",
+    "rare",
+    "Syndrome de Stevens-Johnson"
+   ],
+   [
+    "poumons",
+    "peu frequent",
+    "Effets indésirables pulmonaires (pneumonie interstitielle, œdème pulmonaire, infiltrats et fibrose pulmonaires)"
+   ]
+  ]
+ },
+ "ZEFYLTI, texte 67263f": {
+  "textes": [
+   "67263fbed500"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "infections",
+    "frequent",
+    "Sepsis"
+   ],
+   [
+    "infections",
+    "frequent",
+    "Bronchite"
+   ],
+   [
+    "infections",
+    "frequent",
+    "Infection des voies aériennes supérieures"
+   ],
+   [
+    "infections",
+    "frequent",
+    "Infection des voies urinaires"
+   ],
+   [
+    "sang",
+    "tres frequent",
+    "Anémie"
+   ],
+   [
+    "sang",
+    "frequent",
+    "Splénomégalie"
+   ],
+   [
+    "sang",
+    "frequent",
+    "Hémoglobine diminuée"
+   ],
+   [
+    "sang",
+    "peu frequent",
+    "Leucocytose"
+   ],
+   [
+    "sang",
+    "rare",
+    "Rupture splénique"
+   ],
+   [
+    "sang",
+    "rare",
+    "Hématopoïèse extramédullaire"
+   ],
+   [
+    "immunite",
+    "peu frequent",
+    "Hypersensibilité"
+   ],
+   [
+    "immunite",
+    "peu frequent",
+    "Hypersensibilité au médicament"
+   ],
+   [
+    "immunite",
+    "peu frequent",
+    "Réaction du greffon contre l’hôte"
+   ],
+   [
+    "immunite",
+    "rare",
+    "Réaction anaphylactique"
+   ],
+   [
+    "metabolisme",
+    "frequent",
+    "Appétit diminué"
+   ],
+   [
+    "metabolisme",
+    "frequent",
+    "Élévation du taux sanguin de lactate déshydrogénase"
+   ],
+   [
+    "metabolisme",
+    "peu frequent",
+    "Hyperuricémie"
+   ],
+   [
+    "metabolisme",
+    "peu frequent",
+    "Élévation de l’acide urique dans le sang"
+   ],
+   [
+    "metabolisme",
+    "rare",
+    "Diminution de la glycémie"
+   ],
+   [
+    "metabolisme",
+    "rare",
+    "Modifications des volumes hydriques"
+   ],
+   [
+    "psychisme",
+    "frequent",
+    "Insomnie"
+   ],
+   [
+    "nerfs",
+    "tres frequent",
+    "Céphalées"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "Sensations vertigineuses"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "Hypoesthésie"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "Paresthésie"
+   ],
+   [
+    "vaisseaux",
+    "frequent",
+    "Hypertension"
+   ],
+   [
+    "vaisseaux",
+    "frequent",
+    "Hypotension"
+   ],
+   [
+    "vaisseaux",
+    "peu frequent",
+    "Syndrome veino-occlusif"
+   ],
+   [
+    "vaisseaux",
+    "rare",
+    "Syndrome de fuite capillaire"
+   ],
+   [
+    "vaisseaux",
+    "rare",
+    "Aortite"
+   ],
+   [
+    "poumons",
+    "frequent",
+    "Hémoptysie"
+   ],
+   [
+    "poumons",
+    "frequent",
+    "Dyspnée"
+   ],
+   [
+    "poumons",
+    "frequent",
+    "Toux"
+   ],
+   [
+    "poumons",
+    "frequent",
+    "Douleur oropharyngée"
+   ],
+   [
+    "poumons",
+    "frequent",
+    "Épistaxis"
+   ],
+   [
+    "poumons",
+    "peu frequent",
+    "Syndrome de détresse respiratoire aiguë"
+   ],
+   [
+    "poumons",
+    "peu frequent",
+    "Insuffisance respiratoire"
+   ],
+   [
+    "poumons",
+    "peu frequent",
+    "Œdème pulmonaire"
+   ],
+   [
+    "poumons",
+    "peu frequent",
+    "Hémorragie pulmonaire"
+   ],
+   [
+    "poumons",
+    "peu frequent",
+    "Pneumopathie interstitielle"
+   ],
+   [
+    "poumons",
+    "peu frequent",
+    "Infiltration pulmonaire"
+   ],
+   [
+    "poumons",
+    "peu frequent",
+    "Hypoxie"
+   ],
+   [
+    "digestif",
+    "tres frequent",
+    "Diarrhées"
+   ],
+   [
+    "digestif",
+    "tres frequent",
+    "Vomissements"
+   ],
+   [
+    "digestif",
+    "tres frequent",
+    "Nausées"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "Douleur buccale"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "Constipation"
+   ],
+   [
+    "foie",
+    "frequent",
+    "Hépatomégalie"
+   ],
+   [
+    "foie",
+    "frequent",
+    "Élévation du taux sanguin de phosphatases alcalines"
+   ],
+   [
+    "foie",
+    "peu frequent",
+    "Élévation de l’aspartate aminotransférase"
+   ],
+   [
+    "foie",
+    "peu frequent",
+    "Élévation de la gamma-glutamyl transférase"
+   ],
+   [
+    "peau",
+    "tres frequent",
+    "Alopécie"
+   ],
+   [
+    "peau",
+    "frequent",
+    "Rash"
+   ],
+   [
+    "peau",
+    "frequent",
+    "Érythème"
+   ],
+   [
+    "peau",
+    "peu frequent",
+    "Rash maculopapuleux"
+   ],
+   [
+    "peau",
+    "rare",
+    "Vascularite cutanée"
+   ],
+   [
+    "peau",
+    "rare",
+    "Syndrome de Sweet (dermatose aiguë fébrile neutrophilique)"
+   ],
+   [
+    "muscles",
+    "tres frequent",
+    "Douleurs musculosquelettiques"
+   ],
+   [
+    "muscles",
+    "frequent",
+    "Spasmes musculaires"
+   ],
+   [
+    "muscles",
+    "peu frequent",
+    "Ostéoporose"
+   ],
+   [
+    "muscles",
+    "rare",
+    "Densité osseuse diminuée"
+   ],
+   [
+    "muscles",
+    "rare",
+    "Aggravation de la polyarthrite rhumatoïde"
+   ],
+   [
+    "reins",
+    "frequent",
+    "Dysurie"
+   ],
+   [
+    "reins",
+    "frequent",
+    "Hématurie"
+   ],
+   [
+    "reins",
+    "peu frequent",
+    "Protéinurie"
+   ],
+   [
+    "reins",
+    "rare",
+    "Urine anormale"
+   ],
+   [
+    "general",
+    "tres frequent",
+    "Fatigue"
+   ],
+   [
+    "general",
+    "tres frequent",
+    "Inflammation des muqueuses"
+   ],
+   [
+    "general",
+    "tres frequent",
+    "Fièvre"
+   ],
+   [
+    "general",
+    "frequent",
+    "Douleurs thoraciques"
+   ],
+   [
+    "general",
+    "frequent",
+    "Douleur"
+   ],
+   [
+    "general",
+    "frequent",
+    "Asthénie"
+   ],
+   [
+    "general",
+    "frequent",
+    "Malaise"
+   ],
+   [
+    "general",
+    "frequent",
+    "Œdème périphérique"
+   ],
+   [
+    "general",
+    "peu frequent",
+    "Réaction au site d’injection"
+   ],
+   [
+    "blessures",
+    "frequent",
+    "Réaction à la transfusion"
+   ],
+   [
+    "sang",
+    "tres frequent",
+    "Thrombocytopénie"
+   ],
+   [
+    "sang",
+    "rare",
+    "Crise drépanocytaire"
+   ],
+   [
+    "metabolisme",
+    "rare",
+    "Pseudogoutte (chondrocalcinose pyrophosphate)"
+   ],
+   [
+    "reins",
+    "rare",
+    "Glomérulonéphrite"
+   ]
+  ]
+ },
+ "FINGOLIMOD MYLAN, texte c40e32": {
+  "textes": [
+   "c40e32b50816"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "infections",
+    "tres frequent",
+    "Grippe"
+   ],
+   [
+    "infections",
+    "tres frequent",
+    "Sinusite"
+   ],
+   [
+    "infections",
+    "frequent",
+    "Infections à Herpes virus"
+   ],
+   [
+    "infections",
+    "frequent",
+    "Bronchite"
+   ],
+   [
+    "infections",
+    "frequent",
+    "Pityriasis versicolor"
+   ],
+   [
+    "infections",
+    "peu frequent",
+    "Pneumonie"
+   ],
+   [
+    "infections",
+    "indeterminee",
+    "Leucoencéphalopathie multifocale progressive (LEMP)"
+   ],
+   [
+    "infections",
+    "indeterminee",
+    "Infections à cryptocoques"
+   ],
+   [
+    "tumeurs",
+    "frequent",
+    "Carcinome basocellulaire"
+   ],
+   [
+    "tumeurs",
+    "peu frequent",
+    "Mélanome malin"
+   ],
+   [
+    "tumeurs",
+    "peu frequent",
+    "Carcinome spino-cellulaire"
+   ],
+   [
+    "tumeurs",
+    "rare",
+    "Lymphome"
+   ],
+   [
+    "tumeurs",
+    "tres rare",
+    "Sarcome de Kaposi"
+   ],
+   [
+    "tumeurs",
+    "indeterminee",
+    "Carcinome à cellules de Merkel"
+   ],
+   [
+    "sang",
+    "frequent",
+    "Lymphopénie"
+   ],
+   [
+    "sang",
+    "frequent",
+    "Leucopénie"
+   ],
+   [
+    "sang",
+    "peu frequent",
+    "Thrombopénie"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "Anémie hémolytique auto-immune"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "Œdème périphérique"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "Syndrome inflammatoire de reconstitution immune (IRIS)"
+   ],
+   [
+    "psychisme",
+    "frequent",
+    "Dépression"
+   ],
+   [
+    "psychisme",
+    "peu frequent",
+    "Humeur dépressive"
+   ],
+   [
+    "nerfs",
+    "tres frequent",
+    "Céphalées"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "Sensation vertigineuse"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "Migraine"
+   ],
+   [
+    "nerfs",
+    "peu frequent",
+    "Crise épileptique"
+   ],
+   [
+    "nerfs",
+    "rare",
+    "Syndrome d’encéphalopathie postérieure réversible (SEPR)"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "Exacerbation sévère de la maladie après l’arrêt du fingolimod"
+   ],
+   [
+    "yeux",
+    "frequent",
+    "Vision trouble"
+   ],
+   [
+    "yeux",
+    "peu frequent",
+    "Œdème maculaire"
+   ],
+   [
+    "coeur",
+    "frequent",
+    "Bradycardie"
+   ],
+   [
+    "coeur",
+    "frequent",
+    "Bloc auriculo-ventriculaire"
+   ],
+   [
+    "coeur",
+    "tres rare",
+    "Inversion de l’onde T"
+   ],
+   [
+    "vaisseaux",
+    "frequent",
+    "Hypertension"
+   ],
+   [
+    "poumons",
+    "tres frequent",
+    "Toux"
+   ],
+   [
+    "poumons",
+    "frequent",
+    "Dyspnée"
+   ],
+   [
+    "digestif",
+    "tres frequent",
+    "Diarrhée"
+   ],
+   [
+    "digestif",
+    "peu frequent",
+    "Nausées"
+   ],
+   [
+    "foie",
+    "indeterminee",
+    "Insuffisance hépatique aiguë"
+   ],
+   [
+    "peau",
+    "frequent",
+    "Eczéma"
+   ],
+   [
+    "peau",
+    "frequent",
+    "Alopécie"
+   ],
+   [
+    "peau",
+    "frequent",
+    "Prurit"
+   ],
+   [
+    "muscles",
+    "tres frequent",
+    "Dorsalgies"
+   ],
+   [
+    "muscles",
+    "frequent",
+    "Myalgies"
+   ],
+   [
+    "muscles",
+    "frequent",
+    "Arthralgies"
+   ],
+   [
+    "general",
+    "frequent",
+    "Asthénie"
+   ],
+   [
+    "examens",
+    "tres frequent",
+    "Élévation des enzymes hépatiques (élévation de l’alanine transaminase, gamma glutamyltransférase, aspartate aminotransaminase)"
+   ],
+   [
+    "examens",
+    "frequent",
+    "Perte de poids"
+   ],
+   [
+    "examens",
+    "frequent",
+    "Hypertriglycéridémie"
+   ],
+   [
+    "examens",
+    "peu frequent",
+    "Diminution du taux de neutrophiles"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "Réaction d’hypersensibilité y compris éruption cutanée, urticaire et angio-œdème à l’initiation du traitement"
+   ]
+  ]
+ },
+ "SONDELBAY, texte 2a6751": {
+  "textes": [
+   "2a6751731d82"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "sang",
+    "frequent",
+    "Anémie"
+   ],
+   [
+    "immunite",
+    "rare",
+    "Anaphylaxie"
+   ],
+   [
+    "metabolisme",
+    "frequent",
+    "Hypercholestérolémie"
+   ],
+   [
+    "metabolisme",
+    "peu frequent",
+    "hyperuricémie"
+   ],
+   [
+    "psychisme",
+    "frequent",
+    "Dépression"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "Sensations vertigineuses"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "céphalées"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "sciatique"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "syncope"
+   ],
+   [
+    "oreilles",
+    "frequent",
+    "Vertige"
+   ],
+   [
+    "coeur",
+    "frequent",
+    "Palpitations"
+   ],
+   [
+    "coeur",
+    "peu frequent",
+    "Tachycardie"
+   ],
+   [
+    "vaisseaux",
+    "frequent",
+    "Hypotension"
+   ],
+   [
+    "poumons",
+    "frequent",
+    "Dyspnée"
+   ],
+   [
+    "poumons",
+    "peu frequent",
+    "Emphysème"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "Nausées"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "vomissements"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "hernie hiatale"
+   ],
+   [
+    "digestif",
+    "frequent",
+    "reflux gastro-œsophagien"
+   ],
+   [
+    "digestif",
+    "peu frequent",
+    "Hémorroïdes"
+   ],
+   [
+    "peau",
+    "frequent",
+    "Hypersudation"
+   ],
+   [
+    "muscles",
+    "tres frequent",
+    "Douleurs dans les membres"
+   ],
+   [
+    "muscles",
+    "frequent",
+    "Crampes musculaires"
+   ],
+   [
+    "muscles",
+    "peu frequent",
+    "Myalgie"
+   ],
+   [
+    "muscles",
+    "peu frequent",
+    "arthralgie"
+   ],
+   [
+    "muscles",
+    "peu frequent",
+    "crampes/douleurs dorsales"
+   ],
+   [
+    "reins",
+    "peu frequent",
+    "Incontinence urinaire"
+   ],
+   [
+    "reins",
+    "peu frequent",
+    "polyurie"
+   ],
+   [
+    "reins",
+    "peu frequent",
+    "miction impérieuse"
+   ],
+   [
+    "reins",
+    "peu frequent",
+    "néphrolithiase"
+   ],
+   [
+    "reins",
+    "rare",
+    "Insuffisance rénale/dysfonction rénale"
+   ],
+   [
+    "general",
+    "frequent",
+    "Fatigue"
+   ],
+   [
+    "general",
+    "frequent",
+    "douleur thoracique"
+   ],
+   [
+    "general",
+    "frequent",
+    "asthénie"
+   ],
+   [
+    "general",
+    "peu frequent",
+    "Érythème au site d’injection"
+   ],
+   [
+    "general",
+    "peu frequent",
+    "réaction au site d’injection"
+   ],
+   [
+    "examens",
+    "peu frequent",
+    "Prise de poids"
+   ],
+   [
+    "examens",
+    "peu frequent",
+    "souffle cardiaque"
+   ],
+   [
+    "examens",
+    "peu frequent",
+    "augmentation des phosphatases alcalines"
+   ],
+   [
+    "metabolisme",
+    "peu frequent",
+    "Hypercalcémie supérieure à 2,76 mmol/L"
+   ],
+   [
+    "metabolisme",
+    "rare",
+    "Hypercalcémie supérieure à 3,25 mmol/L"
+   ],
+   [
+    "general",
+    "frequent",
+    "Manifestations légères et transitoires au site d’injection, incluant douleurs, gonflement, érythème, hématomes localisés, prurit et saignement mineur"
+   ],
+   [
+    "general",
+    "rare",
+    "Réactions allergiques possibles peu après l’injection : dyspnée aiguë, œdème bucco-facial, urticaire généralisé, douleur thoracique, œdème (principalement périphérique)"
+   ]
+  ]
  }
 }

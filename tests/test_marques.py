@@ -306,6 +306,13 @@ class Marques(unittest.TestCase):
         l = ema.recoller_titres(o)[0][1]
         self.assertEqual([len(l), l[0][0]["l"], l[0][2]["l"]], [2, ["Affections du système", "immunitaire"], ["Hypersensibilité, allergies", "saisonnières"]])
 
+    def test_code_de_l_ema(self):
+        """Duoplavin et Amgevita : la base officielle donne un autre code que l'EMA, ou aucun"""
+        import telecharger as T
+        fr = {"EMEA/H/C/000874": {}, "EMEA/H/C/004212": {}, "EMEA/H/C/000001": {}}
+        for cis, code, attendu in (("61952274", "EMEA/H/C/001143", "EMEA/H/C/000874"), ("67755508", "", "EMEA/H/C/004212"), ("1", "EMEA/H/C/000001", "EMEA/H/C/000001"), ("2", "EMEA/H/C/999999", "EMEA/H/C/999999")):
+            self.assertEqual(T.code_ema({"cis": cis, "code_ema": code}, fr), attendu)
+
     def test_lettre_seule_dans_sa_balise(self):
         """« 4.2. P<span>osologie » (Primacaine) : sans ce titre, les usages étaient perdus"""
         import extraire as X
