@@ -2,7 +2,7 @@
 
 Un corps humain en 3D qui montre ce qu'un médicament soigne, les organes qu'il peut toucher et à quelle fréquence, puis ce qu'il contient.
 
-**État : maquette.** 7 032 marques, 12 280 boîtes : tous les médicaments vendus en France, chacun avec son propre document. 10 989 boîtes ont leurs effets rangés par organe ; pour les autres, la page cite le document ou y renvoie. Dont 126 médicaments suivis de plus près : 113 fiches lues automatiquement, 5 dont les effets ont été relevés à la main dans un document rédigé en phrases (NAPROSYNE, CORDARONE, VALIUM, COLCHICINE OPOCALCIUM, CYNOMEL) et 8 entièrement écrites à la main (AMLOR, AMOXICILLINE VIATRIS, BISOPROLOL CRISTERS, LASILIX, METFORMINE EG, MOPRAL, TAHOR et VENTOLINE, solution pour nébuliseur). Ce n'est pas un avis médical, et aucun pharmacien n'a encore relu les textes.
+**État : maquette.** 7 032 marques, 12 276 boîtes : tous les médicaments vendus en France, chacun avec son propre document. 11 424 boîtes ont leurs effets rangés par organe ; pour les autres, la page cite le document ou y renvoie. Dont 126 médicaments suivis de plus près : 113 fiches lues automatiquement, 5 dont les effets ont été relevés à la main dans un document rédigé en phrases (NAPROSYNE, CORDARONE, VALIUM, COLCHICINE OPOCALCIUM, CYNOMEL) et 8 entièrement écrites à la main (AMLOR, AMOXICILLINE VIATRIS, BISOPROLOL CRISTERS, LASILIX, METFORMINE EG, MOPRAL, TAHOR et VENTOLINE, solution pour nébuliseur). Ce n'est pas un avis médical, et aucun pharmacien n'a encore relu les textes.
 
 ## Lancer le site
 
@@ -21,7 +21,7 @@ Puis ouvrir http://localhost:4192
 
 | Dossier | Rôle |
 |---|---|
-| `site/` | la page et son style (`index.html`), la navigation et les cinq pages (`src/app.js`), la scène 3D (`src/scene.js`), les zones et les noms des pièces (`src/donnees.js`), les textes sur les organes, les maladies et l'aide (`src/textes.js`), les effets affichés (`src/effets.json`) |
+| `site/` | la page et son style (`index.html`), la navigation et les pages (`src/app.js`), la scène 3D (`src/scene.js`), les zones et les noms des pièces (`src/donnees.js`), les textes sur les organes, les maladies et l'aide (`src/textes.js`), les effets affichés (`src/effets.json`) |
 | `corps/` | les corps allégés (`homme.bin`, `muscles.bin`, `femme.bin`, `musclesf.bin`) et la liste des modèles d'origine (`modeles-*.txt`) |
 | `outils/` | allègement des modèles, traduction des effets en mots simples, construction du site |
 | `extraction/` | lecture des effets indésirables dans les documents officiels |
@@ -42,6 +42,8 @@ Chaque groupe existe en deux versions : une légère, chargée avec le corps (`c
 - Absents de BodyParts3D : le grand droit de l'abdomen, le grand dorsal, l'oblique interne, le transverse et les muscles du visage et de la mâchoire.
 
 ## Maladies et marques
+
+`outils/chiffres.mjs` compte ce que montre la page « Corpedia en chiffres » (`#chiffres`) à chaque construction ; `tests/test_chiffres.py` recompte autrement. Seule la date de la base officielle (`BASE`) est à changer à la main quand les marques sont refaites sur une base plus récente.
 
 `outils/maux.mjs` relie chaque marque aux maladies quand le site est construit : un usage de son document officiel (rubrique 4.1) doit citer la maladie (`v` dans `site/src/textes.js`), dans une phrase que `x` n'écarte pas (« à l'exclusion de… », « facteur de risque »…). Les produits d'examen et l'homéopathie ne sont pas reliés. Les listes suivent l'ordre alphabétique des substances : jamais un classement. Après un changement de `v` ou `x` : `npm run verifier:maladies`.
 
