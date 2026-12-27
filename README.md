@@ -38,6 +38,7 @@ Chaque groupe existe en deux versions : une légère, chargée avec le corps (`c
 - **Nez** : cartilages et cornets de BodyParts3D, légèrement étirés pour rester sous la peau de chaque corps (la femme reçoit donc le nez du modèle masculin).
 - **Thyroïde** : aucun des modèles utilisés ne la contient. `outils/thyroide.mjs` la modèle autour de la trachée de chaque corps, aux dimensions habituelles (lobes d'environ 5 cm), sans traverser la trachée, l'œsophage ni les vaisseaux. Forme à montrer à un professionnel.
 - **Gencives** : aucun des modèles utilisés ne les contient. `outils/gencives.mjs` les modèle autour des dents et de l'os de chaque corps : une bande d'environ un millimètre d'épaisseur, avec un bord en vague au collet. Le palais n'est pas couvert. Forme à montrer à un dentiste.
+- **Tendons de l'épaule** : BodyParts3D ne sépare pas les quatre muscles de la coiffe des rotateurs de leur tendon. `outils/coiffe.mjs` coupe le bout qui s'attache à l'humérus, sur 2 à 3 cm. Limite choisie d'après la longueur habituelle, à montrer à un professionnel. La femme reçoit ceux de l'homme, ajustés.
 - Absents de BodyParts3D : le grand droit de l'abdomen, le grand dorsal, l'oblique interne, le transverse et les muscles du visage et de la mâchoire.
 
 ## Maladies et marques

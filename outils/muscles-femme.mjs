@@ -32,7 +32,7 @@ export function rentrer(P,I,sonde,sens=1){const n=P.length/3;let touche=0;for(le
   // le recul est étalé sur les voisins, sans jamais être réduit là où il est nécessaire
   let E=D;for(let t=0;t<12;t++){const A=new Float64Array(P.length),W=new Uint16Array(n);for(let i=0;i<I.length;i+=3)for(let e=0;e<3;e++){const a=I[i+e],b=I[i+(e+1)%3];for(let j=0;j<3;j++){A[3*a+j]+=E[3*b+j];A[3*b+j]+=E[3*a+j]}W[a]++;W[b]++}const Z=new Float64Array(P.length);for(let i=0;i<n;i++){const w=W[i]||1,l=Math.hypot(D[3*i],D[3*i+1],D[3*i+2]),m=[0,1,2].map(j=>.4*E[3*i+j]+.6*A[3*i+j]/w),h=Math.hypot(...m);for(let j=0;j<3;j++)Z[3*i+j]=h>=l?m[j]:D[3*i+j]}E=Z}
   for(let i=0;i<P.length;i++)P[i]+=E[i]}return touche/n}
-export const GROUPES=/^muscles\/(trapeze|deltoide|omoplate|dos|dentele|nuque|cou_avant|sterno|peaucier|pectoraux|intercostaux|diaphragme|oblique|linea|biceps_bras|brachial|triceps|avantbras_flechisseurs|avantbras_extenseurs|main)$/;
+export const GROUPES=/^muscles\/(trapeze|deltoide|omoplate|coiffe|tendons_coiffe|dos|dentele|nuque|cou_avant|sterno|peaucier|pectoraux|intercostaux|diaphragme|oblique|linea|biceps_bras|brachial|triceps|avantbras_flechisseurs|avantbras_extenseurs|main)$/;
 // paroi du ventre : elle avance, en un bombé doux, partout où un organe de la femme passerait devant
 const MAILLE=.008,RAYON=.075,DEVANT=.003;
 export function bomber(parois,organes){const cle=(x,y)=>(Math.round(x/MAILLE)+512)*1024+Math.round(y/MAILLE)+512,haut=new Map(),bas=new Map(),besoin=[];
