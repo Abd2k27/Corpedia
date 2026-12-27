@@ -45,7 +45,7 @@ function scene(){pts=[];$('points').replaceChildren();if(!S)return;
  if(page=='medicaments'){if(question=='effets')effets(parZone());else if(question=='soin')for(const k in soin()){const z=zn(k);for(const o of z.o||[])e.organes[o]={c:BLEU,f:.65,flux:vx(o)?1:0};if(z.rep)e.reperes[z.rep]=BLEU;if(z.a)pts.push([k,BLEU])}else e.fond=0;
   if(zone&&Z[zone].a){const z=zn(zone),l=parZone(5)[zone],c=question=='soin'?BLEU:F[haut(parZone()[zone]||l||[[0,5]])].c;pts=[];montre(z,organesDe(zone),c,.2);e.foyerId=z.rep||(zone=='muscles'?'chevilles':null);e.peau=null;if(z.peau){e.peauSeule=1;e.peau={c,f:.5}}}}
  if(page=='corps'){if(organe)montre(null,ORG[organe].o||zn(ORG[organe].z).o);else{e.fond=0;e.couche=couche}}
- if(page=='maladies')for(const o of MAL[mal].o){if(o=='oreilles')e.fond=.93;if(o=='peau'){e.fond=.93;e.peauE=.24;e.peau={c:BLEU,f:.8}}else e.organes[o]={c:BLEU,f:.7,flux:vx(o)?1:0,p:MAL[mal].p}}
+ if(page=='maladies')for(const o of MAL[mal].o){if(o=='oreilles')e.fond=.93;if(o=='peau'){e.fond=.93;e.peauE=.24;e.peau={c:BLEU,f:.8}}else e.organes[o]={c:BLEU,f:.7,flux:vx(o)?1:0,p:MAL[mal].p,decor:MAL[mal].d}}
  S.etat(e);S.ouvrir(page=='accueil'&&etape==2?.55:0);points()}
 function camera(ms){$('pied').hidden=!entier()||page=='maladies'&&!!MAL[mal].vue||page=='corps'&&/muscles|os/.test(couche);$('loupe').querySelector('[data-z="0"]').className=$('pied').hidden?'':'large';$('pied').textContent=plein?'Voir de près':'Corps entier';if(!S)return;
  const vm=page=='maladies'&&MAL[mal].vue,z=page=='medicaments'?zone&&Z[zone].a&&zn(zone):page=='corps'&&organe?zn(ORG[organe].z):null;

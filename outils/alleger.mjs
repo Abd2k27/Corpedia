@@ -1,5 +1,5 @@
 // Assemble et allège les deux corps → corps/homme.bin, corps/muscles.bin, corps/femme.bin
-import fs from 'fs';import * as T from 'three';import {ici,boite,grandir,corps,ajouter,glb,obj,miroir,caler,arrondir,nettoyer,emballer,detailler} from './emballer.mjs';import {hubmap,bp3d} from './pieces.mjs';import {nomFr} from './noms.mjs';import {denver} from './denver.mjs';import {affiner} from './silhouette.mjs';import {thyroide} from './thyroide.mjs';import {oreille,pavillon} from './oreille.mjs';import {tronc} from './tronc.mjs';import {tete,bras,petites} from './haut.mjs';import {musclesHaut} from './muscles-femme.mjs';
+import fs from 'fs';import * as T from 'three';import {ici,boite,grandir,corps,ajouter,glb,obj,miroir,caler,arrondir,nettoyer,emballer,detailler} from './emballer.mjs';import {hubmap,bp3d} from './pieces.mjs';import {nomFr} from './noms.mjs';import {denver} from './denver.mjs';import {affiner} from './silhouette.mjs';import {thyroide} from './thyroide.mjs';import {gencive} from './gencives.mjs';import {oreille,pavillon} from './oreille.mjs';import {tronc} from './tronc.mjs';import {tete,bras,petites} from './haut.mjs';import {musclesHaut} from './muscles-femme.mjs';
 // un lot (homme, muscles, femme) en argument : on ne refait que celui-là ; `npm run corps` lance les trois en parallèle
 const LOT=process.argv[2],faire=(l,G,part)=>{if(LOT&&LOT!=l)return;emballer(G,part,ici('../corps/'+l+'.bin'));detailler(G,ici('../corps/fins/'+l))};
 const B=ici('../corps/bp3d/'),SC=1.06;
@@ -36,13 +36,15 @@ const oe=bs(/sclere/);for(const[f,k,P,I,n]of src){const o=k.split('/')[0];let c=
 {// moelle : dans le canal, juste derrière les disques entre vertèbres
  const t=H['cerveau/tronc'].p,bb=grandir(boite(),t);let c=[0,0,0],m=0;for(let i=0;i<t.length;i+=3)if(t[i+1]<bb.mn[1]+.006){c=c.map((v,j)=>v+t[i+j]);m++}const bas=c.map(v=>v/m);
  const d=pts.disques.sort((x,y)=>y[1]-x[1]).filter(q=>q[1]<bas[1]-.03).map((q,i)=>[0,q[1],q[2]-(i<6?.019:i<17?.024:.029)]).slice(0,19);ajouter(H,'moelle/moelle',...tube([[bas[0],bas[1]+.006,bas[2]],...d],[.0075,.0065,.006,.006,.0055,.0052,.0055,.006,.0045,.002],200,22),null,{fr:'Moelle épinière',en:''})}
-const part=(k,n)=>{const o=k.split('/')[0];return({'peau/peau':95e3,'digestif/colon':45e3,'digestif/ileon':34e3,'digestif/jejunum':34e3,'os/disques':12e3,'os/cotes':48e3,'moelle/moelle':24e3,'reins/ureteres':9e3,'cerveau/blanche':.75,'poumons/bronches':.2,'poumons/trachee':.35,'poumons/anneaux':.3,'digestif/pancreas':.4,'vaisseaux/arteres':95e3,'vaisseaux/veines':95e3,'vaisseaux/porte':14e3})[k]??({cerveau:.4,coeur:.42,vaisseaux:.4,coronaires:.45,reins:.42,poumons:.9,foie:.8,digestif:.7,yeux:.1,reproduction:.6,os:.45,moelle:.6,rate:.8,muscles:.17,seins:.12,oreilles:.3})[o]??.6};
+const part=(k,n)=>{const o=k.split('/')[0];return({'peau/peau':95e3,'digestif/colon':45e3,'digestif/ileon':34e3,'digestif/jejunum':34e3,'os/disques':12e3,'os/cotes':48e3,'moelle/moelle':24e3,'reins/ureteres':9e3,'cerveau/blanche':.75,'poumons/bronches':.2,'poumons/trachee':.35,'poumons/anneaux':.3,'digestif/pancreas':.4,'digestif/gencives':.16,'vaisseaux/arteres':95e3,'vaisseaux/veines':95e3,'vaisseaux/porte':14e3})[k]??({cerveau:.4,coeur:.42,vaisseaux:.4,coronaires:.45,reins:.42,poumons:.9,foie:.8,digestif:.7,yeux:.1,reproduction:.6,os:.45,moelle:.6,rate:.8,muscles:.17,seins:.12,oreilles:.3})[o]??.6};
 // — nez et thyroïde —
 const THY={fr:'Thyroïde',en:''},voie=G=>['poumons/larynx','poumons/trachee','poumons/anneaux'].map(k=>G[k].p),obst=G=>['vaisseaux/arteres','vaisseaux/veines','digestif/oesophage'].map(k=>G[k].p),NEZ=['nez/cartilages','nez/cornets'];
 // place le nez : milieu, hauteur du bout et avancée en mètres, puis étirement
 const nez=(P,de,vers,e)=>P.map((x,i)=>vers[i%3]+(x-de[i%3])*e[i%3]),BOUT=[-.0005,.7495,.115],NEZH=Object.fromEntries(NEZ.map(k=>[k,{...H[k],p:[...H[k].p]}]));
 H['nez/cartilages'].p=nez(NEZH['nez/cartilages'].p,BOUT,[-.0005,.7505,.1088],[.92,.95,.95]);
 if(!LOT||LOT=='homme')ajouter(H,'thyroide/glande',...thyroide({voie:voie(H),obstacles:obst(H),yLobes:.631,yIsthme:.621}),null,THY);
+const gencives=G=>{for(const haut of[true,false])ajouter(G,'digestif/gencives',...gencive(G['os/dents'],G[haut?'os/crane':'os/machoire'],haut),null,{fr:'Gencive du '+(haut?'haut':'bas'),en:''})};
+if(!LOT||LOT=='homme')gencives(H);
 // oreilles : le pavillon de l'homme est une pièce à part de BodyParts3D, percée à l'entrée du conduit
 if(!LOT||LOT=='homme'){const{P,I}=obj(B+'obj/FJ2811.obj'),Q=vers(P);for(const s of[-1,1]){const J=[];for(let i=0;i<I.length;i+=3)if(Q[3*I[i]]*s>0)J.push(I[i],I[i+1],I[i+2]);ajouter(H,'oreilles/pavillon',Q,J,null,{fr:'Pavillon, côté '+(s<0?'droit':'gauche'),en:'external ear'})}
  // la peau de l'homme n'a pas d'oreilles : elle les reçoit aussi
@@ -77,6 +79,6 @@ if(!LOT||/femme|musclesf/.test(LOT)){const t=tronc(H,F),os=[t.os,tete(H,F),bras(
  if(LOT!='femme')Object.assign(MF,musclesHaut(MU,H,F,os));
  for(const G of os)for(const k in G)for(const m of G[k])ajouter(F,k,m.P,m.I,null,m.nom)}
 faire('musclesf',MF,(k,n)=>Math.min(1,Math.max(.12,4500/n)));
-if(!LOT||LOT=='femme'){pavillon(ajouter,F,{x0:-.0065,c:[.631,-.006],r:[.031,.0205],incl:.12});oreille(ajouter,F,{entree:[.0665,.621,.003],x0:-.0065})}
+if(!LOT||LOT=='femme'){gencives(F);pavillon(ajouter,F,{x0:-.0065,c:[.631,-.006],r:[.031,.0205],incl:.12});oreille(ajouter,F,{entree:[.0665,.621,.003],x0:-.0065})}
 faire('femme',F,(k,n)=>JAMBES[k]||(/^vaisseaux\/(arteres|veines|porte)$/.test(k)?.42:part(k,n)));
 if(inconnus.size)console.log('noms à traduire :',[...inconnus]);

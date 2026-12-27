@@ -45,7 +45,7 @@ function ranger(k,g,P,I,src,N,C,put,fin){const L=fin?16:12;// fin : normales sur
 const rangement=()=>{const out=[];let off=0;return{out,put:b=>{const pad=(4-b.length%4)%4,o=off;out.push(Buffer.from(b),Buffer.alloc(pad));off+=b.length+pad;return[o,b.length]}}};
 const ecrire=(fichier,meta,out)=>{const h=Buffer.from(JSON.stringify(meta)),p2=Buffer.alloc((4-h.length%4)%4,32),hl=Buffer.alloc(4);hl.writeUInt32LE(h.length+p2.length);fs.writeFileSync(fichier,Buffer.concat([hl,h,p2,...out]));return fs.statSync(fichier).size/1e6};
 export function emballer(G,part,fichier){const{out,put}=rangement(),meta=[];let tt=0;
- for(const k of Object.keys(G).sort()){const g=G[k];let{P,I,src}=souder(g.p,g.i,g.q);const t0=I.length/3,t=part(k,t0),tgt=Math.floor(t>1?t:t0*t)*3;if(tgt<I.length)[I]=S.simplify(I,P,3,tgt,Math.min(.02,(k.startsWith('oreilles/')?.00012:/^(os|muscles)/.test(k)?.0009:.0014)/S.getScale(P,3)),[]);
+ for(const k of Object.keys(G).sort()){const g=G[k];let{P,I,src}=souder(g.p,g.i,g.q);const t0=I.length/3,t=part(k,t0),tgt=Math.floor(t>1?t:t0*t)*3;if(tgt<I.length)[I]=S.simplify(I,P,3,tgt,Math.min(.02,(k.startsWith('oreilles/')?.00012:k=='digestif/gencives'?.0002:/^(os|muscles)/.test(k)?.0009:.0014)/S.getScale(P,3)),[]);
   const{N,C}=ombrer(P,I);meta.push(ranger(k,g,P,I,src,N,C,put));tt+=I.length/3;g.leger={P,I,C,src}}
  console.log(fichier.split('/').pop(),meta.length,'pièces',Math.round(tt/1000)+'k triangles',ecrire(fichier,meta,out).toFixed(2),'Mo')}
 // version détaillée : un fichier par groupe, chargé seulement quand on le regarde de près
