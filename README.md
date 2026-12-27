@@ -138,7 +138,7 @@ Résultats au 23 décembre 2026 : 19 médicaments sur 20 lisibles ; sur 8 685 do
 - Ajouter une zone pour les hormones, les tumeurs et les blessures (SOLUPRED, XANAX, DEROXAT, MINIDRIL et la sertraline en ont besoin).
 - Élargir au-delà des groupes de génériques (DOLIPRANE et KARDEGIC manquent).
 - Corps de la femme : trouver un vrai squelette féminin et les muscles du haut du corps sous licence libre.
-- Faire relire le nom et la place des pièces 3D par un anatomiste.
+- Faire relire le nom et la place des pièces 3D par un anatomiste, surtout l'intérieur des oreilles : sa position dans la tête et la limite entre la cochlée et les canaux de l'équilibre ont été choisies à l'œil.
 - Tester sur un vrai téléphone, Safari et Firefox.
 
 ## Sources
@@ -146,6 +146,7 @@ Résultats au 23 décembre 2026 : 19 médicaments sur 20 lisibles ; sur 8 685 do
 - Médicaments : résumés des caractéristiques du produit, ANSM.
 - Corps de l'homme : BodyParts3D, © The Database Center for Life Science licensed under [CC Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/deed.fr).
 - Jambes de la femme : Andreassen, Hume, Hamilton, Walker, Higinbotham et Shelburne, [Three-dimensional lower extremity musculoskeletal geometry of the Visible Human Female and Male](https://doi.org/10.1038/s41597-022-01905-2), Scientific Data, 2022 ([prépublication](https://arxiv.org/abs/2209.06948), [données](https://doi.org/10.56902/COB.vh.2022.1)), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr). Pose modifiée, modèles allégés et recolorés.
+- Intérieur des oreilles : Sieber et al., [The OpenEar library of 3D models of the human temporal bone](https://doi.org/10.1038/sdata.2018.297), Scientific Data, 2019 ([données](https://zenodo.org/records/1473724), oreille ZETA), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr). Allégé, recoloré, reflété pour l'oreille gauche, placé à l'œil. Les fichiers `.ply` vont dans `corps/openear/ZETA/`, hors de GitHub.
 - Organes détaillés et corps de la femme : [Human Reference Atlas](https://humanatlas.io), HuBMAP, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr). Peau de la femme amincie.
 
 Les modèles ont été allégés, recolorés et ajustés entre eux : ils illustrent, sans exactitude anatomique.
