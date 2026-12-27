@@ -87018,5 +87018,4108 @@
     "Réactions allergiques possibles peu après l’injection : dyspnée aiguë, œdème bucco-facial, urticaire généralisé, douleur thoracique, œdème (principalement périphérique)"
    ]
   ]
+ },
+ "XYLOCONTACT, no 5, texte db7c60": {
+  "textes": [
+   "db7c60f37490"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "immunite",
+    "indeterminee",
+    "Allergie"
+   ]
+  ]
+ },
+ "MEBEVERINE ZYDUS, no 6, texte 29726c": {
+  "textes": [
+   "29726cfb080c"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "rare",
+    "nausées"
+   ],
+   [
+    "nerfs",
+    "rare",
+    "céphalées"
+   ]
+  ]
+ },
+ "DIFRAREL, no 7, texte c2cede": {
+  "textes": [
+   "c2cede61a3a3"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "rare",
+    "troubles digestifs"
+   ]
+  ]
+ },
+ "CITRATE DIACIDE DE SODIUM GMD, no 9, texte 7b6008": {
+  "textes": [
+   "7b600843aafd",
+   "cee761ec8d8f"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Diarrhée à forte dose"
+   ]
+  ]
+ },
+ "MAGNESIUM ARROW CONSEIL, no 10, texte 085650": {
+  "textes": [
+   "0856501e5b89"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Diarrhée"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "Douleurs abdominales"
+   ]
+  ]
+ },
+ "SPASMAG, no 11, texte 5bcea2": {
+  "textes": [
+   "5bcea2c3a92c",
+   "d94735d523cb"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Diarrhées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "Douleurs abdominales"
+   ]
+  ]
+ },
+ "CEMAUKOR, no 13, texte 1990ee": {
+  "textes": [
+   "1990eef80f03",
+   "7c88fbb8df5c",
+   "7f13bd3b2bbc",
+   "94dd9297ea45"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "immunite",
+    "indeterminee",
+    "Allergie"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "Irritation"
+   ]
+  ]
+ },
+ "VITAMINE B12 THEA, no 14, texte 39cdf0": {
+  "textes": [
+   "39cdf06012a9"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "immunite",
+    "indeterminee",
+    "Réactions allergiques"
+   ]
+  ]
+ },
+ "BEPANTHEN, no 15, texte 31ca28": {
+  "textes": [
+   "31ca289e5503",
+   "52ac4e2b5bc4",
+   "d6bb858a4ac8"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "peau",
+    "rare",
+    "Manifestation cutanée allergique"
+   ]
+  ]
+ },
+ "DIFRAREL E, no 17, texte 1c33be": {
+  "textes": [
+   "1c33be3e66fc"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "rare",
+    "troubles digestifs mineurs"
+   ]
+  ]
+ },
+ "VASELINE STERILISEE COOPER, no 18, texte cf86d0": {
+  "textes": [
+   "cf86d0b8ad6e"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "immunite",
+    "indeterminee",
+    "Réactions d’hypersensibilité"
+   ]
+  ]
+ },
+ "LARMES ARTIFICIELLES MARTINET, no 20, texte 9682b6": {
+  "textes": [
+   "9682b63ce5a7"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "yeux",
+    "indeterminee",
+    "Légères irritations oculaires"
+   ]
+  ]
+ },
+ "PRORHINEL RHUME, no 21, texte 02ce9a": {
+  "textes": [
+   "02ce9a0d5634"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "immunite",
+    "indeterminee",
+    "Manifestations allergiques locales ou cutanées"
+   ]
+  ]
+ },
+ "STIMOL, no 23, texte 586880": {
+  "textes": [
+   "586880eedcab"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "rare",
+    "légères gastralgies en début de traitement"
+   ]
+  ]
+ },
+ "FLAVAN, no 24, texte 2a9154": {
+  "textes": [
+   "2a915421d51a"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "peau",
+    "rare",
+    "manifestations cutanées"
+   ]
+  ]
+ },
+ "STIMOL, no 26, texte 65e45d": {
+  "textes": [
+   "65e45dae681d"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "rare",
+    "légères gastralgies en début de traitement"
+   ]
+  ]
+ },
+ "BIOXYOL, no 27, texte 1302cc": {
+  "textes": [
+   "1302ccac6885"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "peau",
+    "indeterminee",
+    "Eczéma de contact causé par la lanoline"
+   ]
+  ]
+ },
+ "FLUORESCEINE FAURE, no 28, texte 871078": {
+  "textes": [
+   "871078dfca98"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "immunite",
+    "indeterminee",
+    "Réaction de sensibilisation à la fluorescéine"
+   ]
+  ]
+ },
+ "BRONCHODERMINE, no 29, texte e95cb1": {
+  "textes": [
+   "e95cb1cb5a5d"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Troubles digestifs (nausées, vomissements)"
+   ]
+  ]
+ },
+ "PAPAVERINE RENAUDIN, no 30, texte 838ca1": {
+  "textes": [
+   "838ca1c1528a"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "peau",
+    "indeterminee",
+    "Rougeurs de la face"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "transpiration"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "tachycardie"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "somnolence"
+   ]
+  ]
+ },
+ "ALGESAL SURACTIVE, no 31, texte 84ef4a": {
+  "textes": [
+   "84ef4a249fc6"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "immunite",
+    "indeterminee",
+    "Réaction allergique locale nécessitant l'arrêt du traitement"
+   ]
+  ]
+ },
+ "SEDORRHOIDE CRISE HEMORROIDAIRE, no 32, texte af8b5f": {
+  "textes": [
+   "af8b5fc820d1"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "immunite",
+    "indeterminee",
+    "Réactions d'hypersensibilité à l'un des composants"
+   ]
+  ]
+ },
+ "ARTENSIUM, no 33, texte 6e9456": {
+  "textes": [
+   "6e94562f7a46"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "immunite",
+    "indeterminee",
+    "Réaction allergique nécessitant l'arrêt du traitement"
+   ]
+  ]
+ },
+ "CERULYSE, no 34, texte ab873a": {
+  "textes": [
+   "ab873ab745ba"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "immunite",
+    "indeterminee",
+    "Réactions locales de type allergie, irritation"
+   ]
+  ]
+ },
+ "ALYOSTAL PRICK CONTROLE NEGATIF, no 35, texte 43f5fb": {
+  "textes": [
+   "43f5fb66033d",
+   "4fcb4716d424"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "general",
+    "indeterminee",
+    "Légère douleur locale au point d'administration"
+   ]
+  ]
+ },
+ "CHLORHEXIDINE/CHLOROBUTANOL EG, no 36, texte b87dbc": {
+  "textes": [
+   "b87dbc7dc5d0",
+   "ccaba64f321b"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "immunite",
+    "indeterminee",
+    "Sensibilisation à l'un des composants de la solution"
+   ]
+  ]
+ },
+ "A, no 37, texte 67258b": {
+  "textes": [
+   "67258bef19bf"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "immunite",
+    "indeterminee",
+    "Réaction allergique locale à l'un des composants"
+   ]
+  ]
+ },
+ "MAG, no 39, texte 0b67cd": {
+  "textes": [
+   "0b67cd12311d",
+   "82fa3c689a3e"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Diarrhée"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "Douleurs abdominales"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "Réactions de type allergiques"
+   ]
+  ]
+ },
+ "OXYPLASTINE, no 40, texte 4fcf62": {
+  "textes": [
+   "4fcf6253e03d"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "peau",
+    "indeterminee",
+    "Eczéma de contact (graisse de laine ou lanoline…)"
+   ]
+  ]
+ },
+ "DERMOCUIVRE, no 41, texte a9b394": {
+  "textes": [
+   "a9b39455ef3c"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "immunite",
+    "indeterminee",
+    "Allergie à l’un des constituants (graisse de laine ou lanoline, …)"
+   ]
+  ]
+ },
+ "EOSINE COOPER, no 42, texte 64aeea": {
+  "textes": [
+   "64aeeac67487"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "peau",
+    "indeterminee",
+    "Photosensibilisation"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruptions cutanées localisées"
+   ]
+  ]
+ },
+ "CALENDORON, no 43, texte 682bfa": {
+  "textes": [
+   "682bfab3b3ae"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "peau",
+    "tres rare",
+    "manifestations cutanées allergiques"
+   ]
+  ]
+ },
+ "EOSINE AQUEUSE, no 44, texte ae12f1": {
+  "textes": [
+   "ae12f129071c"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "peau",
+    "indeterminee",
+    "Photosensibilisation"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "éruptions cutanées localisées"
+   ]
+  ]
+ },
+ "MAG, no 45, texte e129b7": {
+  "textes": [
+   "e129b7d4ec16"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Diarrhées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "Douleurs abdominales"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "Réactions de type allergiques"
+   ]
+  ]
+ },
+ "MEDIVEINE, no 46, texte a65337": {
+  "textes": [
+   "a65337b96990"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Troubles digestifs entraînant l’arrêt du traitement"
+   ]
+  ]
+ },
+ "ARNICA MONTANA TEINTURE MERE WELEDA, no 47, texte 65aa3b": {
+  "textes": [
+   "65aa3b64c8d8",
+   "ba03a24a9102"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "immunite",
+    "indeterminee",
+    "Réaction allergique nécessitant l'arrêt du traitement"
+   ]
+  ]
+ },
+ "DACUDOSES, no 48, texte a4c375": {
+  "textes": [
+   "a4c37567cfdc"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "yeux",
+    "indeterminee",
+    "Gêne visuelle passagère après instillation"
+   ]
+  ]
+ },
+ "ACTISOUFRE, no 49, texte f5ccc0": {
+  "textes": [
+   "f5ccc01d86d7"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Par voie orale : troubles digestifs à type de gastralgie"
+   ]
+  ]
+ },
+ "DESOMEDINE, no 50, texte d5ff3a": {
+  "textes": [
+   "d5ff3a14645d"
+  ],
+  "phrases": [
+   [
+    "immunite",
+    "Possibilité de survenue d'irritation locale"
+   ]
+  ],
+  "effets": [
+   [
+    "immunite",
+    "indeterminee",
+    "Sensibilisation"
+   ]
+  ]
+ },
+ "ACTISOUFRE, no 51, texte 36493c": {
+  "textes": [
+   "36493ce1c1ef"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Par voie orale : troubles digestifs à type de gastralgies"
+   ]
+  ]
+ },
+ "CIELLA, no 52, texte 270313": {
+  "textes": [
+   "270313096fb4"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "immunite",
+    "indeterminee",
+    "Réactions allergiques"
+   ]
+  ]
+ },
+ "VELITEN, no 53, texte 53ed8c": {
+  "textes": [
+   "53ed8ce9c979"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "peau",
+    "indeterminee",
+    "Exceptionnelles réactions cutanées (prurit, urticaire)"
+   ]
+  ]
+ },
+ "DIOSMINE EG LABO CONSEIL, no 54, texte 8945e0": {
+  "textes": [
+   "8945e08cbab9"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Troubles digestifs entraînant rarement l'arrêt du traitement"
+   ]
+  ]
+ },
+ "VITABACT, no 55, texte 66ee53": {
+  "textes": [
+   "66ee53732f12"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "yeux",
+    "indeterminee",
+    "Réactions d’intolérances locale (irritation ou sensibilisation)"
+   ]
+  ]
+ },
+ "VITABACT, no 56, texte c64d03": {
+  "textes": [
+   "c64d03fde21a"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "yeux",
+    "indeterminee",
+    "Réactions d’intolérance locale (irritation ou sensibilisation)"
+   ]
+  ]
+ },
+ "BAUME AGATHOL, no 58, texte 8cfd77": {
+  "textes": [
+   "8cfd77d8af44"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "peau",
+    "indeterminee",
+    "Eczéma de contact (baume du Pérou, graisse de laine ou lanoline)"
+   ]
+  ]
+ },
+ "BUCCOBET, no 59, texte ea5b73": {
+  "textes": [
+   "ea5b7333cb5f"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "infections",
+    "indeterminee",
+    "Candidose bucco-pharyngée, cédant à un traitement antifongique local"
+   ]
+  ]
+ },
+ "DOLODENT, no 62, texte ca2138": {
+  "textes": [
+   "ca2138d2be42"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "immunite",
+    "indeterminee",
+    "Sensibilisation aux anesthésiques locaux avec risque de réaction anaphylactique"
+   ]
+  ]
+ },
+ "PHENYLEPHRINE RENAUDIN, no 63, texte fcfa0d": {
+  "textes": [
+   "fcfa0dc82825"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "nerfs",
+    "indeterminee",
+    "Maux de tête"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "bradycardie réflexe"
+   ],
+   [
+    "coeur",
+    "rare",
+    "arythmie"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "excitabilité"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "agitation"
+   ]
+  ]
+ },
+ "TERPINE GONNON, no 64, texte 00eef4": {
+  "textes": [
+   "00eef40fe4ca"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Troubles digestifs (nausées, vomissements, douleurs abdominales)"
+   ]
+  ]
+ },
+ "RIFAMYCINE CHIBRET, no 65, texte 34014d": {
+  "textes": [
+   "34014d272180"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "immunite",
+    "indeterminee",
+    "Réaction d’hypersensibilité"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "Irritation transitoire"
+   ]
+  ]
+ },
+ "ETIOVEN, no 66, texte 5af5a7": {
+  "textes": [
+   "5af5a7106a52"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Troubles digestifs banals"
+   ]
+  ]
+ },
+ "CITRATE DE BETAINE CITRON UPSA, no 68, texte 8a6892": {
+  "textes": [
+   "8a68923f2860",
+   "c162d9954e8f"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "immunite",
+    "indeterminee",
+    "Réactions allergiques (urticaire, angiœdème et éruption cutanée)"
+   ]
+  ]
+ },
+ "OXYBOLDINE, no 69, texte 44e78e": {
+  "textes": [
+   "44e78e08f503",
+   "df6b658ed848"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Diarrhée à forte dose"
+   ],
+   [
+    "peau",
+    "rare",
+    "réactions cutanées"
+   ]
+  ]
+ },
+ "VEINAMITOL, no 70, texte 109978": {
+  "textes": [
+   "109978bf903e"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "rare",
+    "nausées cédant spontanément lors de la prise du produit au cours des repas"
+   ]
+  ]
+ },
+ "CITRATE DE BETAINE CRISTERS, no 71, texte d1393b": {
+  "textes": [
+   "d1393bac9543"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "immunite",
+    "indeterminee",
+    "Réactions allergiques (urticaire, angioedème et éruption cutanée)"
+   ]
+  ]
+ },
+ "OTIPAX, no 72, texte ada45e": {
+  "textes": [
+   "ada45eaaabd1"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "oreilles",
+    "indeterminee",
+    "Réactions locales de type allergie, irritation ou hyperhémie du conduit auditif"
+   ]
+  ]
+ },
+ "PASSEDYL, no 73, texte cd132e": {
+  "textes": [
+   "cd132e92854e"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Troubles digestifs (nausées, vomissements)"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "Réactions d'hypersensibilité"
+   ]
+  ]
+ },
+ "GELOX, no 74, texte 8df3dc": {
+  "textes": [
+   "8df3dc8dbfbc"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "metabolisme",
+    "indeterminee",
+    "Déplétion phosphorée en cas d'utilisation prolongée ou à fortes doses"
+   ]
+  ]
+ },
+ "FEMELIS, no 75, texte 46867d": {
+  "textes": [
+   "46867d032e7f"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "immunite",
+    "indeterminee",
+    "Réactions allergiques (cas isolés)"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "Troubles gastro-intestinaux (cas isolés)"
+   ]
+  ]
+ },
+ "BEPANTHENE, no 76, texte 029ec7": {
+  "textes": [
+   "029ec7556714"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "peau",
+    "tres rare",
+    "manifestations cutanées à type d’urticaire, d’érythèmes"
+   ]
+  ]
+ },
+ "CETORNAN, no 78, texte 582e46": {
+  "textes": [
+   "582e4650fa51"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Épisodes diarrhéiques au cours de toute hyperalimentation entérale"
+   ]
+  ]
+ },
+ "RHINOTROPHYL, no 79, texte 81fe75": {
+  "textes": [
+   "81fe751983af"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "poumons",
+    "indeterminee",
+    "Irritation nasale"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "Réactions d’hypersensibilité telles qu’œdème, érythème ou urticaire"
+   ]
+  ]
+ },
+ "HEPTAMINOL H2 PHARMA, no 80, texte ce806c": {
+  "textes": [
+   "ce806cadae48"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "immunite",
+    "indeterminee",
+    "Angioedème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "Eruption cutanée"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "urticaire"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "Tachycardie"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "Mydriase"
+   ]
+  ]
+ },
+ "TROSYD, no 81, texte 1307eb": {
+  "textes": [
+   "1307ebac54b8"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "peau",
+    "indeterminee",
+    "Signes d’irritation locale (prurits, brûlures, érythèmes, dyshidroses)"
+   ]
+  ]
+ },
+ "SEDORRHOIDE CRISE HEMORROIDAIRE, no 82, texte df57f6": {
+  "textes": [
+   "df57f60e1a25"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "immunite",
+    "indeterminee",
+    "Réactions d’hypersensibilité à l’un des composants, notamment réactions cutanées locales"
+   ]
+  ]
+ },
+ "PAXELADINE, no 83, texte a885a5": {
+  "textes": [
+   "a885a572f9e4"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "immunite",
+    "indeterminee",
+    "Réactions d’hypersensibilité (urticaire, éruption cutanée, angiœdème)"
+   ]
+  ]
+ },
+ "NAABAK, no 85, texte 229cdf": {
+  "textes": [
+   "229cdf0a1d4e",
+   "6d4d39c9d086"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "yeux",
+    "indeterminee",
+    "Sensations brèves de brûlures ou de picotements lors de l'instillation"
+   ]
+  ]
+ },
+ "ACTICARBINE, no 86, texte 542e13": {
+  "textes": [
+   "542e13fab1c8",
+   "8875546d7884"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Coloration plus foncée des selles à des doses élevées"
+   ]
+  ]
+ },
+ "VIROPHTA, no 88, texte 0b3348": {
+  "textes": [
+   "0b3348cffba2"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "yeux",
+    "indeterminee",
+    "Sensation de brûlure"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "Kératites ponctuées au cours de traitement prolongé"
+   ]
+  ]
+ },
+ "ONAFLU, no 89, texte 33f86c": {
+  "textes": [
+   "33f86c2eceee"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "immunite",
+    "tres rare",
+    "réactions d’hypersensibilité (par exemple prurit, eczéma, urticaire)"
+   ]
+  ]
+ },
+ "SILIGAZ, no 90, texte a8fb65": {
+  "textes": [
+   "a8fb652d355a"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "immunite",
+    "indeterminee",
+    "Réactions allergiques, en raison de la présence de jaune orangé S (E110) et d'azorubine (E122)"
+   ]
+  ]
+ },
+ "VERRUFILM, no 91, texte 3556f1": {
+  "textes": [
+   "3556f18a4de4"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "peau",
+    "indeterminee",
+    "Phénomènes d’irritation avec sensation de brûlure nécessitant un arrêt temporaire du traitement"
+   ]
+  ]
+ },
+ "BIOCIDAN, no 92, texte 1267b7": {
+  "textes": [
+   "1267b79c04a7",
+   "2b98d89236cd"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "yeux",
+    "indeterminee",
+    "Réaction d'intolérance locale"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "Réaction d'hypersensibilité"
+   ]
+  ]
+ },
+ "MEDIVEINE, no 93, texte 9ddc0d": {
+  "textes": [
+   "9ddc0dd72dfa"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Troubles digestifs banals (1 %)"
+   ]
+  ]
+ },
+ "PEPSANE, no 94, texte 7ea028": {
+  "textes": [
+   "7ea028116b0f"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "immunite",
+    "indeterminee",
+    "Réactions d’hypersensibilité telles qu’éruption cutanée ou prurit (exceptionnellement)"
+   ]
+  ]
+ },
+ "ARNICAGEL, no 96, texte 33007b": {
+  "textes": [
+   "33007bb11267"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "peau",
+    "indeterminee",
+    "Réactions allergiques cutanées de type prurit, érythème, eczéma"
+   ]
+  ]
+ },
+ "SULFARLEM S, no 98, texte 04ae79": {
+  "textes": [
+   "04ae790cf39b"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Troubles digestifs mineurs (diarrhée, flatulence, météorisme)"
+   ]
+  ]
+ },
+ "JOUVENCE DE L\u001aABBE SOURY, no 99, texte d0ec29": {
+  "textes": [
+   "d0ec294ce19b"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Irritation de l’estomac chez des personnes sensibles"
+   ]
+  ]
+ },
+ "EAU OXYGENEE, no 100, texte 736561": {
+  "textes": [
+   "736561f75435"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "peau",
+    "indeterminee",
+    "Sensations de picotements sur les plaies"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "Embolie gazeuse d'évolution parfois fatale"
+   ]
+  ]
+ },
+ "LEVULOSE BIOSEDRA, no 101, texte 38cbfe": {
+  "textes": [
+   "38cbfecfeeb6"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "metabolisme",
+    "indeterminee",
+    "Acidose lactique"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "Hyperuricémie"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "Hyperglycémie"
+   ],
+   [
+    "reins",
+    "indeterminee",
+    "Polyurie"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "Flush facial"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "douleurs épigastriques"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "sudation"
+   ]
+  ]
+ },
+ "SUPPOSITOIRE A LA GLYCERINE, no 103, texte 927ed2": {
+  "textes": [
+   "927ed29a5f11"
+  ],
+  "phrases": [
+   [
+    "digestif",
+    "Un usage prolongé peut donner lieu à des sensations de brûlures anales et exceptionnellement des redites congestives."
+   ]
+  ],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Sensations de brûlures anales en cas d'usage prolongé"
+   ]
+  ]
+ },
+ "CRISTAL, no 104, texte 008887": {
+  "textes": [
+   "0088874a9afa",
+   "7e2e052d1390",
+   "7fce7b0d1db0"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Sensations de brûlures anales (effet prolongé)"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "Rectites congestives (exceptionnellement)"
+   ]
+  ]
+ },
+ "CRISTAL, no 105, texte 2bb777": {
+  "textes": [
+   "2bb77769d99e",
+   "568047abf546",
+   "6d1570e671ec",
+   "779ae5a05a72"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Sensations de brûlures anales (usage prolongé)"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "Rectites congestives (exceptionnellement)"
+   ]
+  ]
+ },
+ "PHOSPHALUGEL, no 106, texte e2b5de": {
+  "textes": [
+   "e2b5def1efc9"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Constipation occasionnelle surtout chez les malades alités et/ou âgés"
+   ]
+  ]
+ },
+ "FOLINORAL, no 108, texte f4753c": {
+  "textes": [
+   "f4753cb8d818"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "peau",
+    "tres rare",
+    "Urticaire"
+   ],
+   [
+    "immunite",
+    "tres rare",
+    "Œdème de Quincke"
+   ],
+   [
+    "immunite",
+    "tres rare",
+    "Choc anaphylactique"
+   ]
+  ]
+ },
+ "DULCILARMES, no 109, texte 6675f7": {
+  "textes": [
+   "6675f7d42fc4",
+   "806471b17a1b"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "yeux",
+    "indeterminee",
+    "sensation transitoire de brûlure, d’œil collé"
+   ],
+   [
+    "yeux",
+    "rare",
+    "réactions d‘irritation"
+   ],
+   [
+    "immunite",
+    "rare",
+    "hypersensibilité"
+   ]
+  ]
+ },
+ "CARBOCISTEINE CLARIX, no 110, texte 05d9b9": {
+  "textes": [
+   "05d9b968c188"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Phénomènes d'intolérance digestive (gastralgies, nausées, diarrhées)"
+   ]
+  ]
+ },
+ "B.A.L., no 112, texte 0675d3": {
+  "textes": [
+   "0675d3ea698e"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "general",
+    "indeterminee",
+    "Douleurs au point d’injection"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "hypertension"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "tachycardie"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "vomissements"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "céphalées"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "sensations de brûlures du visage"
+   ]
+  ]
+ },
+ "FOLINORAL, no 113, texte cb8973": {
+  "textes": [
+   "cb8973b2ae3a"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "peau",
+    "tres rare",
+    "Urticaire"
+   ],
+   [
+    "immunite",
+    "tres rare",
+    "Œdème de Quincke"
+   ],
+   [
+    "immunite",
+    "tres rare",
+    "Choc anaphylactique"
+   ]
+  ]
+ },
+ "POMMADE M.O. COCHON, no 115, texte 7e9d02": {
+  "textes": [
+   "7e9d02e35735"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "peau",
+    "indeterminee",
+    "Irritation de la peau en cas d'application sur la peau saine"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "Phénomène d'irritation local"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "Sensation de brûlure"
+   ]
+  ]
+ },
+ "CORICIDE LE DIABLE, no 116, texte 1b1856": {
+  "textes": [
+   "1b1856de4037"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "peau",
+    "indeterminee",
+    "Irritation de la peau en cas d'application sur la peau saine"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "Phénomène d'irritation cutanée"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "Sensation de brûlure"
+   ]
+  ]
+ },
+ "LEDERFOLINE, no 117, texte 6b0426": {
+  "textes": [
+   "6b04268a4485"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "immunite",
+    "tres rare",
+    "réactions d’hypersensibilité (urticaire, œdème de Quincke et choc anaphylactoïde ou anaphylactique)"
+   ]
+  ]
+ },
+ "SULFARLEM, no 118, texte f24371": {
+  "textes": [
+   "f243715ca715"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Ramollissement des selles avec tendance diarrhéique"
+   ],
+   [
+    "reins",
+    "indeterminee",
+    "Coloration des urines plus foncée"
+   ]
+  ]
+ },
+ "HEPARGITOL, no 119, texte d04fd6": {
+  "textes": [
+   "d04fd6f07f59"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Diarrhées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "Douleurs abdominales, en particulier chez les sujets souffrant de côlon irritable, de météorisme intestinal"
+   ]
+  ]
+ },
+ "BOLDOFLORINE, no 121, texte 2d62a9": {
+  "textes": [
+   "2d62a9f00b9b"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Diarrhée"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "Douleurs abdominales, en particulier chez les sujets souffrant de côlon irritable"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "Hypokaliémie"
+   ]
+  ]
+ },
+ "CARBOSYMAG, no 122, texte 2b547e": {
+  "textes": [
+   "2b547ef1d8f0"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Troubles du transit (diarrhée)"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "Coloration plus foncée des selles à des doses élevées"
+   ]
+  ]
+ },
+ "FRUCTINES AU PICOSULFATE DE SODIUM, no 123, texte 6b8bda": {
+  "textes": [
+   "6b8bdabcd2c6"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Diarrhée"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "Douleurs abdominales, en particulier chez les sujets souffrant de colon irritable"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "Hypokaliémie"
+   ]
+  ]
+ },
+ "CALENDULA OFFICINALIS TEINTURE MERE BOIRON, no 124, texte b7b1ec": {
+  "textes": [
+   "b7b1ec9791ff",
+   "db746b00130b"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "peau",
+    "indeterminee",
+    "Irritations et sécheresse de la peau (applications fréquentes)"
+   ]
+  ]
+ },
+ "MODANE, no 125, texte dcfb96": {
+  "textes": [
+   "dcfb963a8e91"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Diarrhées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "Douleurs abdominales, en particulier chez les sujets souffrant de côlon irritable"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "Hypokaliémie"
+   ]
+  ]
+ },
+ "GEL LARMES, no 126, texte 6dfbe3": {
+  "textes": [
+   "6dfbe35c143f"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "yeux",
+    "indeterminee",
+    "Trouble visuel bref après instillation"
+   ]
+  ]
+ },
+ "MOXYDAR, no 127, texte ab56b5": {
+  "textes": [
+   "ab56b547c39a"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Troubles du transit (diarrhée et constipation)"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "Déplétion phosphorée en cas d'utilisation prolongée ou de fortes doses"
+   ]
+  ]
+ },
+ "ASCOFER, no 128, texte d204b7": {
+  "textes": [
+   "d204b7520384"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Troubles gastro-intestinaux à type de nausées, constipation ou diarrhées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "Coloration habituelle des selles en noir ou gris noir"
+   ]
+  ]
+ },
+ "BIOTINE BAYER, no 130, texte 0afc9f": {
+  "textes": [
+   "0afc9f48287c"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "immunite",
+    "indeterminee",
+    "Manifestations d’hypersensibilité d’allure allergique, principalement cutanées (urticaire, angioedème, éruption, prurit)"
+   ]
+  ]
+ },
+ "BOLINAN, no 131, texte 8f280e": {
+  "textes": [
+   "8f280ee32a09"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "immunite",
+    "indeterminee",
+    "Exceptionnellement des réactions d’hypersensibilité : urticaire, œdème de Quincke, choc anaphylactique, réaction anaphylactoïde"
+   ]
+  ]
+ },
+ "GYNO TROSYD, no 132, texte acbbd4": {
+  "textes": [
+   "acbbd4f7baa2"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "reproduction",
+    "indeterminee",
+    "Signes d’irritation locale (prurit, sensations de brûlure, œdème de la vulve)"
+   ]
+  ]
+ },
+ "HUMEX CONJONCTIVITE ALLERGIQUE, no 133, texte 99b9a0": {
+  "textes": [
+   "99b9a0927cd8"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "immunite",
+    "indeterminee",
+    "Réactions d'hypersensibilité au cromoglicate de sodium"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "Gêne visuelle passagère après instillation du collyre"
+   ]
+  ]
+ },
+ "BIOTINE BAYER, no 134, texte 1e260a": {
+  "textes": [
+   "1e260a8e00ef"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "immunite",
+    "indeterminee",
+    "Manifestations d’hypersensibilité d’allure allergique, principalement cutanées (urticaires, angioedèmes, éruption, prurit)"
+   ]
+  ]
+ },
+ "AUREOMYCINE EVANS, no 135, texte 7a9c25": {
+  "textes": [
+   "7a9c258e7066"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "peau",
+    "indeterminee",
+    "Eczéma allergique de contact"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "Photosensibilisation"
+   ]
+  ]
+ },
+ "HISTOFLUINE P, no 136, texte 251d0e": {
+  "textes": [
+   "251d0ed670f9"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Troubles digestifs mineurs"
+   ],
+   [
+    "reins",
+    "tres rare",
+    "insuffisance rénale aiguë à très fortes doses après injection IV"
+   ]
+  ]
+ },
+ "FERROSTRANE, no 137, texte abf574": {
+  "textes": [
+   "abf574e045eb",
+   "c00a48d84ad0"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Troubles gastro-intestinaux à type de nausées ou diarrhées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "Coloration habituelle des selles en noir"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "Réactions allergiques"
+   ]
+  ]
+ },
+ "SOLUTION INJECTABLE DE GLUCOSE A, no 138, texte 31f10c": {
+  "textes": [
+   "31f10cc378d3"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "metabolisme",
+    "indeterminee",
+    "hyperglycémie"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "hyperosmolarité"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "déshydratation"
+   ],
+   [
+    "reins",
+    "indeterminee",
+    "polyurie"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "Thrombose veineuse profonde"
+   ]
+  ]
+ },
+ "TIADILON, no 139, texte bce9e3": {
+  "textes": [
+   "bce9e3ce1546"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Diarrhée à fortes doses"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "Hypotension après administration intraveineuse d’arginine"
+   ]
+  ]
+ },
+ "FLUISEDAL SANS PROMETHAZINE, no 140, texte e82b00": {
+  "textes": [
+   "e82b00faa5da"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "poumons",
+    "indeterminee",
+    "Surencombrement bronchique notamment chez le nourrisson et chez certains patients incapables d'expectoration efficace"
+   ]
+  ]
+ },
+ "DYNEXAN, no 141, texte 37ad9d": {
+  "textes": [
+   "37ad9d7d465e"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "immunite",
+    "tres rare",
+    "réactions allergiques"
+   ]
+  ]
+ },
+ "SENSIVISION AU PLANTAIN, no 143, texte e808d9": {
+  "textes": [
+   "e808d936e92a"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "yeux",
+    "indeterminee",
+    "Sensation de brûlure, de picotement ou de larmoiement"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "Réactions d’hypersensibilité"
+   ]
+  ]
+ },
+ "BICARBONATE DE SODIUM A, no 144, texte 11f224": {
+  "textes": [
+   "11f2240c9b8c",
+   "620a2a6639c8",
+   "8c192c795187"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "metabolisme",
+    "indeterminee",
+    "Alcalose métabolique en cas d'apports excessifs"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "Hypokaliémie en cas d'apports excessifs"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "Surcharge sodique en cas d'élimination sodique rénale ou extra-rénale insuffisante"
+   ]
+  ]
+ },
+ "HYALGAN, no 145, texte 77727d": {
+  "textes": [
+   "77727d6c3137"
+  ],
+  "phrases": [
+   [
+    "general",
+    "Effets locaux liés au mode d’administration : douleurs, inflammation, hydarthrose."
+   ]
+  ],
+  "effets": [
+   [
+    "muscles",
+    "indeterminee",
+    "hydarthrose"
+   ],
+   [
+    "general",
+    "indeterminee",
+    "hyperthermie"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "réactions pseudo-anaphylactiques"
+   ]
+  ]
+ },
+ "SORBITOL H2 PHARMA, no 147, texte 890add": {
+  "textes": [
+   "890addb555a0"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Diarrhées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "Douleurs abdominales, en particulier chez les sujets souffrant de manifestations fonctionnelles intestinales et de météorisme abdominal"
+   ]
+  ]
+ },
+ "GEL RECTOPANBILINE, no 148, texte 22cb41": {
+  "textes": [
+   "22cb4102c66d"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Sensations de brûlures anales (usage prolongé)"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "Rectites congestives (exceptionnellement)"
+   ]
+  ]
+ },
+ "ACIDRINE, no 149, texte 51f74c": {
+  "textes": [
+   "51f74ccb1a2c"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "metabolisme",
+    "indeterminee",
+    "Déplétion phosphorée (traitement de longue durée ou surdosage)"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "Constipation (traitement de longue durée ou surdosage)"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "Allergie"
+   ]
+  ]
+ },
+ "CALCIPRAT VITAMINE D3, no 150, texte 1755fd": {
+  "textes": [
+   "1755fdbb9f7a",
+   "a16d1cfc58ee"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Constipation"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "flatulence"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "douleurs épigastriques"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhées"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "Hypercalcémie en cas de traitement prolongé à forte dose (exceptionnellement)"
+   ],
+   [
+    "reins",
+    "indeterminee",
+    "Hypercalciurie en cas de traitement prolongé à forte dose"
+   ]
+  ]
+ },
+ "CALCIUM VITAMINE D3 BENTA, no 151, texte 5e070c": {
+  "textes": [
+   "5e070cd15c9f"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Constipation"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "flatulence"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "douleurs épigastriques"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhée"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "Hypercalcémie en cas de traitement prolongé à forte dose (exceptionnellement)"
+   ],
+   [
+    "reins",
+    "indeterminee",
+    "Hyper calciurie en cas de traitement prolongé à forte dose"
+   ]
+  ]
+ },
+ "VASELINE OFFICINALE COOPER, no 152, texte aa1155": {
+  "textes": [
+   "aa1155fdc2eb"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "immunite",
+    "indeterminee",
+    "Réactions d’hypersensibilité"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "Œdème des lèvres suite à l’utilisation de vaseline sur les lèvres après chirurgie stomatologique"
+   ]
+  ]
+ },
+ "AMUKINE, no 153, texte adddd1": {
+  "textes": [
+   "adddd1e676b6"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "peau",
+    "indeterminee",
+    "Sensation de brûlure ou d’irritation principalement sur peau lésée"
+   ]
+  ]
+ },
+ "ARTISIAL, no 154, texte 924d68": {
+  "textes": [
+   "924d68205a64"
+  ],
+  "phrases": [
+   [
+    "digestif",
+    "Quelques cas de picotements, nausées et brûlures ont été signalés."
+   ]
+  ],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ]
+  ]
+ },
+ "CHLORHYDRATE D'OXYBUPROCAINE THEA, no 155, texte b0632e": {
+  "textes": [
+   "b0632ee01947"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "coeur",
+    "indeterminee",
+    "Collapsus avec bradycardie (exceptionnellement)"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "Sensation transitoire de picotement ou irritation à l’instillation"
+   ]
+  ]
+ },
+ "BECILAN, no 156, texte e3f9ca": {
+  "textes": [
+   "e3f9cae2082b"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "nerfs",
+    "indeterminee",
+    "Manifestations neurologiques exceptionnelles et réversibles à l'arrêt du traitement, après de fortes doses et/ou en cures prolongées de vitamine B6"
+   ]
+  ]
+ },
+ "CHOLECALCIFEROL ARROW, no 157, texte 0457e4": {
+  "textes": [
+   "0457e4823689",
+   "2d1766a68262",
+   "af62c9c9477f",
+   "b76745b33df8",
+   "bcd5b14167d6",
+   "c480efd2e37e"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "immunite",
+    "tres rare",
+    "réaction d'hypersensibilité au cholécalciférol"
+   ],
+   [
+    "metabolisme",
+    "tres rare",
+    "hypercalcémie"
+   ],
+   [
+    "reins",
+    "tres rare",
+    "hypercalciurie"
+   ],
+   [
+    "reins",
+    "tres rare",
+    "lithiase calcique"
+   ]
+  ]
+ },
+ "AUREOMYCINE EVANS, no 158, texte 57b6d0": {
+  "textes": [
+   "57b6d0245b31"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "yeux",
+    "indeterminee",
+    "Irritation transitoire à type de sensation de brûlure conjonctivale"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "Réaction d'hypersensibilité"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "Eczéma de contact en cas d'emploi prolongé"
+   ]
+  ]
+ },
+ "LARMES ARTIFICIELLES MARTINET, no 159, texte 0bd628": {
+  "textes": [
+   "0bd628aa8836"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "yeux",
+    "indeterminee",
+    "Légères irritations oculaires"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "Urticaire (exceptionnellement)"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "Dermatite de contact (exceptionnellement)"
+   ]
+  ]
+ },
+ "AVENA SATIVA TEINTURE MERE WELEDA, no 160, texte 83067b": {
+  "textes": [
+   "83067b36b893"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "immunite",
+    "indeterminee",
+    "Allergie nécessitant l'arrêt du traitement"
+   ]
+  ]
+ },
+ "CHLORURE DE CALCIUM, no 161, texte 00c04a": {
+  "textes": [
+   "00c04a6da055"
+  ],
+  "phrases": [
+   [
+    "vaisseaux",
+    "En cas de perfusion prolongée, les risques de calcifications vasculaires sous cutanées ou viscérales sont à redouter."
+   ]
+  ],
+  "effets": [
+   [
+    "vaisseaux",
+    "indeterminee",
+    "Calcifications vasculaires en cas de perfusion prolongée"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "Nécrose tissulaire en cas d'extravasation"
+   ]
+  ]
+ },
+ "VEINAMITOL, no 162, texte 83cb13": {
+  "textes": [
+   "83cb13dbdb2d"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "rare",
+    "nausées cédant spontanément lors de la prise du produit au cours des repas"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "Troubles digestifs et diarrhée, en raison de la présence de mannitol"
+   ]
+  ]
+ },
+ "CALCIDOSE, no 163, texte fb6c07": {
+  "textes": [
+   "fb6c0789f27e"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Sensation de bouche sèche"
+   ],
+   [
+    "reins",
+    "indeterminee",
+    "Hypercalciurie en cas de traitement prolongé à fortes doses"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "Hypercalcémie (exceptionnellement)"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "Hypophosphatémie"
+   ]
+  ]
+ },
+ "CHLORURE DE MAGNESIUM, no 165, texte 49fac3": {
+  "textes": [
+   "49fac3182706",
+   "9f4da33069e4",
+   "bb75a87ad9ce",
+   "f4c6c54f2ffe"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "general",
+    "indeterminee",
+    "Douleur au point d'injection"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "vasodilatation avec sensation de chaleur"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "Hypermagnésémie potentiellement létale en cas d'insuffisance rénale sévère ou d'injection trop rapide"
+   ]
+  ]
+ },
+ "SOMATOSTATINE EUMEDICA, no 167, texte 5c9b47": {
+  "textes": [
+   "5c9b4705b306"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Inconfort abdominal (administration trop rapide)"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "Nausées (administration trop rapide)"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "Flush (administration trop rapide)"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "Bradycardie (administration trop rapide)"
+   ]
+  ]
+ },
+ "ALCOOL MODIFIE GIFRER, no 168, texte f22f72": {
+  "textes": [
+   "f22f724388d4"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "immunite",
+    "indeterminee",
+    "Sensibilisation (tartrazine)"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "Réactions allergiques, notamment cutanée"
+   ]
+  ]
+ },
+ "VITAMINE B12 CHAUVIN, no 169, texte 10dc9f": {
+  "textes": [
+   "10dc9f159de9",
+   "68338da4ce31"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "immunite",
+    "indeterminee",
+    "Réactions allergiques"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "Gêne passagère (picotements, brûlures oculaires) après instillation du collyre"
+   ]
+  ]
+ },
+ "FUMAFER, no 170, texte 02f1aa": {
+  "textes": [
+   "02f1aaec5049",
+   "6f6f06e6fe23"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Troubles gastro-intestinaux à type de nausées, constipation ou diarrhées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "Coloration habituelle des selles en noir ou gris noir"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "Réactions allergiques"
+   ]
+  ]
+ },
+ "ACICLOVIR CRISTERS CONSEIL, no 171, texte 7749f9": {
+  "textes": [
+   "7749f93c02de"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "peau",
+    "indeterminee",
+    "Sensations de picotements ou de brûlures transitoires"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "érythème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "sécheresse cutanée"
+   ]
+  ]
+ },
+ "CROMOPTIC, no 172, texte 18d2fc": {
+  "textes": [
+   "18d2fc181a20"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "immunite",
+    "indeterminee",
+    "Réactions d'hypersensibilité au cromoglicate de sodium ou à l’un des excipients du collyre"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "Gêne visuelle passagère après instillation du collyre"
+   ]
+  ]
+ },
+ "GRANIONS D'OR, no 173, texte cd8dd4": {
+  "textes": [
+   "cd8dd4f6fd60"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "immunite",
+    "indeterminee",
+    "Réactions d'hypersensibilité"
+   ]
+  ]
+ },
+ "CANDAZOL, no 174, texte 22ae5c": {
+  "textes": [
+   "22ae5c3db0f3"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "reproduction",
+    "rare",
+    "Manifestation d'intolérance locale : sensations de brûlures ou d'exacerbation du prurit"
+   ],
+   [
+    "immunite",
+    "rare",
+    "allergie"
+   ]
+  ]
+ },
+ "CROMADOSES, no 175, texte 7412d9": {
+  "textes": [
+   "7412d96288b8",
+   "e383e8412b71",
+   "f7e4ba9f5e98"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "immunite",
+    "indeterminee",
+    "Réactions d'hypersensibilité au cromoglicate de sodium ou à l'un des constituants du collyre"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "Gêne visuelle passagère après instillation du collyre"
+   ]
+  ]
+ },
+ "TIMOFEROL, no 176, texte 4e0629": {
+  "textes": [
+   "4e06296b227f"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Troubles gastro-intestinaux : états nauséeux, constipation, diarrhées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "Coloration habituelle des selles en noir ou gris noir"
+   ],
+   [
+    "poumons",
+    "indeterminee",
+    "Sténose bronchique"
+   ]
+  ]
+ },
+ "BEBEGEL, no 177, texte 8b7ccf": {
+  "textes": [
+   "8b7ccf68fdc8"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Sensations de brûlures anales (usage prolongé)"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "Rectites congestives (exceptionnellement)"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "Irritations"
+   ]
+  ]
+ },
+ "TIMOFEROL, no 178, texte 048e81": {
+  "textes": [
+   "048e811e2e59"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Troubles gastro-intestinaux à type de nausées, constipation ou diarrhées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "Coloration habituelle des selles en noir ou gris noir"
+   ],
+   [
+    "poumons",
+    "indeterminee",
+    "Sténose bronchique"
+   ]
+  ]
+ },
+ "SULFATE DE MAGNESIUM PROAMP, no 179, texte db211d": {
+  "textes": [
+   "db211d74b81f"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "general",
+    "indeterminee",
+    "douleur au point d’injection"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "vasodilation avec sensation de chaleur"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "hypermagnésémie potentiellement létale en cas d’insuffisance rénale sévère ou d’injection trop rapide"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "hypocalcémie"
+   ]
+  ]
+ },
+ "AMYCOR, no 180, texte bd3125": {
+  "textes": [
+   "bd31259a85ba",
+   "fa087b458aa7"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "peau",
+    "indeterminee",
+    "Signes d’irritation locale (prurit, brûlure, érythème)"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "dyshidrose"
+   ]
+  ]
+ },
+ "CALTRATE, no 181, texte 319a9b": {
+  "textes": [
+   "319a9b243a7e"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Constipation"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "flatulence"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "éructations"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ],
+   [
+    "reins",
+    "indeterminee",
+    "Hypercalciurie en cas de traitement prolongé à fortes doses"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "Hypercalcémie en cas de traitement prolongé à fortes doses"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "Hypophosphatémie"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "Prurit"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "rash cutané"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "urticaire"
+   ]
+  ]
+ },
+ "COLLUDOL, no 182, texte 6aa7e6": {
+  "textes": [
+   "6aa7e6caece8"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "immunite",
+    "indeterminee",
+    "Sensibilisation à l'hexamidine et aux anesthésiques locaux avec risques de réaction anaphylactique"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "Engourdissement passager de la langue"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "Fausses routes"
+   ]
+  ]
+ },
+ "PRINCI B, no 183, texte aa9bf8": {
+  "textes": [
+   "aa9bf8092cf0"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "nerfs",
+    "indeterminee",
+    "Manifestations neurologiques exceptionnelles et réversibles à l’arrêt du traitement, après de fortes doses et/ou en cures prolongées de vitamine B6"
+   ]
+  ]
+ },
+ "ROZACREME, no 184, texte 20eaf9": {
+  "textes": [
+   "20eaf9a275f8"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "peau",
+    "indeterminee",
+    "Symptômes d'irritation locale tels que picotements, prurit et sensations de brûlures"
+   ]
+  ]
+ },
+ "MOXYDAR, no 185, texte 6b4840": {
+  "textes": [
+   "6b4840cf4a4a"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Troubles du transit (diarrhée et constipation)"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "Déplétion phosphorée en cas d'utilisation prolongée ou de fortes doses"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "Urticaire (présence de parahydroxybenzoates)"
+   ]
+  ]
+ },
+ "OTOFA, no 186, texte f280af": {
+  "textes": [
+   "f280af4a4419"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "oreilles",
+    "indeterminee",
+    "Coloration rose visible à l’otoscopie"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "Réactions allergiques, y compris réactions anaphylactiques, en raison de la présence de sulfites"
+   ],
+   [
+    "poumons",
+    "indeterminee",
+    "Bronchospasmes"
+   ]
+  ]
+ },
+ "VITAMINE K1 CHEPLAPHARM, no 187, texte 0721de": {
+  "textes": [
+   "0721de9bb199"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "vaisseaux",
+    "indeterminee",
+    "Hématome (voie intra-musculaire)"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "Trouble hémorragique (voie intra-musculaire)"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "Épaississement de la peau au point d'injection (exceptionnellement)"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "Réaction allergique (voie intraveineuse)"
+   ]
+  ]
+ },
+ "BEDELIX, no 188, texte 2ea21a": {
+  "textes": [
+   "2ea21ab6b445"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "peau",
+    "indeterminee",
+    "Rash"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "angio-œdème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "prurit"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "urticaire"
+   ]
+  ]
+ },
+ "OROCAL, no 189, texte 9a1396": {
+  "textes": [
+   "9a1396d1738a"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Sensation de bouche sèche au moment de la prise des comprimés"
+   ],
+   [
+    "reins",
+    "indeterminee",
+    "Hypercalciurie en cas de traitement prolongé à fortes doses"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "Hypercalcémie (exceptionnellement)"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "Hypophosphatémie"
+   ]
+  ]
+ },
+ "POTASSIUM LIBERTY PHARMA, no 190, texte fd008a": {
+  "textes": [
+   "fd008a93ca6f"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "metabolisme",
+    "indeterminee",
+    "Hyperkaliémie (avec risque de mort subite)"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "Ulcérations gastro-intestinales à forte dose"
+   ]
+  ]
+ },
+ "CALYPTOL INHALANT, no 191, texte 7158c4": {
+  "textes": [
+   "7158c44b2260"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "nerfs",
+    "indeterminee",
+    "Convulsions chez l’enfant (non-respect des doses préconisées)"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "Somnolence chez les sujets âgés (non-respect des doses préconisées)"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "Agitation, confusion chez les sujets âgés (non-respect des doses préconisées)"
+   ]
+  ]
+ },
+ "ARNICA MONTANA TEINTURE MERE BOIRON, no 192, texte c25a99": {
+  "textes": [
+   "c25a997a47ca"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "immunite",
+    "indeterminee",
+    "Réaction allergique nécessitant l’arrêt du traitement"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "Irritations et sécheresse de la peau (applications fréquentes)"
+   ]
+  ]
+ },
+ "BRONCHODERMINE, no 193, texte 152629": {
+  "textes": [
+   "1526297473ed"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "nerfs",
+    "indeterminee",
+    "Convulsions chez l'enfant et le nourrisson (non-respect des doses préconisées)"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "Troubles digestifs (nausées, vomissements)"
+   ]
+  ]
+ },
+ "MAGNESIUM CHLORURE RENAUDIN, no 194, texte 620045": {
+  "textes": [
+   "620045d6b014"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "general",
+    "indeterminee",
+    "Douleur au point d'injection"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "vasodilatation avec sensation de chaleur"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "Hypermagnésémie potentiellement létale en cas d'insuffisance rénale sévère ou d'injection trop rapide"
+   ]
+  ]
+ },
+ "ACIDE FOLIQUE CCD, no 195, texte 7d0316": {
+  "textes": [
+   "7d03161cd9d9"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "peau",
+    "tres rare",
+    "réactions allergiques cutanées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "Troubles gastro-intestinaux"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "Réactions anaphylactiques telles que : urticaires, angioedèmes"
+   ]
+  ]
+ },
+ "ACIDE FOLIQUE CCD, no 196, texte b7e409": {
+  "textes": [
+   "b7e409a6f259"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "peau",
+    "tres rare",
+    "réactions allergiques cutanées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "Troubles gastro-intestinaux"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "Réactions anaphylactiques telles que : urticaires, angioedème"
+   ]
+  ]
+ },
+ "EUPHRASIA, no 197, texte cadb57": {
+  "textes": [
+   "cadb57252497"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "yeux",
+    "indeterminee",
+    "Irritations oculaires telles que sensation de brûlure, hyperémie, démangeaisons, gonflements ou augmentation de la sécrétion lacrymale"
+   ]
+  ]
+ },
+ "BIOCARDE, no 198, texte c1ae1a": {
+  "textes": [
+   "c1ae1afb50a3"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Symptômes gastro-intestinaux (nausées, crampes abdominales)"
+   ]
+  ]
+ },
+ "MEMOREEL, no 199, texte 8d08df": {
+  "textes": [
+   "8d08dfc577f2"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "peau",
+    "indeterminee",
+    "Allergies cutanées transitoires (cas isolés)"
+   ]
+  ]
+ },
+ "MAGINJECTABLE, no 200, texte 289127": {
+  "textes": [
+   "2891276e35b7"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "general",
+    "indeterminee",
+    "Douleur au point d'injection"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "vasodilatation avec sensation de chaleur"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "goût métallique"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "Hypermagnésémie potentiellement létale en cas d'insuffisance rénale sévère ou d'injection trop rapide"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "Réactions de type allergiques"
+   ]
+  ]
+ },
+ "RINGER B. BRAUN MELSUNGEN, no 201, texte 1e6f28": {
+  "textes": [
+   "1e6f2849df7a"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "general",
+    "indeterminee",
+    "Frissons (mauvaises conditions d'utilisation ou débit d'administration trop rapide)"
+   ],
+   [
+    "general",
+    "indeterminee",
+    "Œdème dû à une surcharge hydro-sodée"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "Nausées, vomissements (mauvaises conditions d'utilisation ou débit d'administration trop rapide)"
+   ]
+  ]
+ },
+ "EAU POUR PREPARATIONS INJECTABLES PROAMP, no 202, texte b3452c": {
+  "textes": [
+   "b3452c39d35b"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "sang",
+    "indeterminee",
+    "Hémolyse si celle-ci est administrée seule"
+   ]
+  ]
+ },
+ "EAU POUR PREPARATIONS INJECTABLES B. BRAUN, no 203, texte 124c6b": {
+  "textes": [
+   "124c6bd2a3d8",
+   "56324ff79d59",
+   "afda1f681171"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "sang",
+    "indeterminee",
+    "Hémolyse si celle-ci est administrée seule"
+   ]
+  ]
+ },
+ "EAU POUR PREPARATIONS INJECTABLES B BRAUN, no 204, texte 091752": {
+  "textes": [
+   "091752cbb8c1"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "sang",
+    "indeterminee",
+    "Hémolyse si elle est injectée seule"
+   ]
+  ]
+ },
+ "AURICULARUM, no 205, texte d21b05": {
+  "textes": [
+   "d21b05483c84"
+  ],
+  "phrases": [
+   [
+    "infections",
+    "Sélection de germes résistants."
+   ]
+  ],
+  "effets": [
+   [
+    "oreilles",
+    "indeterminee",
+    "Exceptionnellement : sensation de cuisson ou de prurit en début de traitement"
+   ],
+   [
+    "oreilles",
+    "indeterminee",
+    "Résidus brunâtres dans le conduit auditif"
+   ],
+   [
+    "oreilles",
+    "indeterminee",
+    "Sensation vertigineuse (exceptionnellement)"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "Allergie locale (exceptionnellement)"
+   ]
+  ]
+ },
+ "BICARBONATE DE SODIUM, no 206, texte 510f78": {
+  "textes": [
+   "510f78e8d624",
+   "dc378fc6bdb3"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "metabolisme",
+    "indeterminee",
+    "Alcalose métabolique en cas d'apports excessifs"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "Hypokaliémie en cas d'apports excessifs"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "Surcharge sodique en cas d'élimination sodique rénale ou extra-rénale insuffisante"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "Nécrose cutanée en cas d’extravasation ou d’administration sous-cutanée"
+   ]
+  ]
+ },
+ "ESSENCE ALGERIENNE, no 207, texte a64d79": {
+  "textes": [
+   "a64d792bf9d2"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "nerfs",
+    "indeterminee",
+    "Convulsions chez le nourrisson et chez l'enfant (non-respect des doses préconisées)"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "Somnolence chez les sujets âgés (non-respect des doses préconisées)"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "Agitation, confusion chez les sujets âgés (non-respect des doses préconisées)"
+   ]
+  ]
+ },
+ "PHOLCONES BISMUTH, no 208, texte 8c6227": {
+  "textes": [
+   "8c622726958f"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "douleurs épigastriques"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "vomissements"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "Agitation et confusion chez les sujets âgés (non respect des doses préconisées)"
+   ]
+  ]
+ },
+ "CHLORURE DE SODIUM FRESENIUS, no 209, texte c696b4": {
+  "textes": [
+   "c696b45230a1"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "metabolisme",
+    "indeterminee",
+    "hypernatrémie"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "hyperchlorémie"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "Thrombophlébite en cas de perfusion par voie périphérique sur une longue durée"
+   ]
+  ]
+ },
+ "HELMINTOX, no 210, texte adb493": {
+  "textes": [
+   "adb493064aab"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "rare",
+    "troubles digestifs (anorexie, nausées, vomissements, douleurs abdominales, diarrhée)"
+   ],
+   [
+    "examens",
+    "rare",
+    "augmentation faible et transitoire des transaminases"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "Céphalées (exceptionnellement)"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "Vertiges (exceptionnellement)"
+   ],
+   [
+    "general",
+    "indeterminee",
+    "Asthénie (exceptionnellement)"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "Rash cutané (exceptionnellement)"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "Troubles du sommeil (exceptionnellement)"
+   ]
+  ]
+ },
+ "MELADININE, no 211, texte 8e5926": {
+  "textes": [
+   "8e5926856f38"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "peau",
+    "indeterminee",
+    "Brûlures graves"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "Prurit (surdosage en U.V.A.)"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "Érythème post-P.U.V.A. (surdosage en U.V.A.)"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "Réactions photo-allergiques (surdosage en U.V.A.)"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "Phénomène de Koebner (surdosage en U.V.A.)"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "Phemphigoïdes bulleuses (surdosage en U.V.A.)"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "Lupus érythémateux (surdosage en U.V.A.)"
+   ]
+  ]
+ },
+ "SPASMINE, no 212, texte f7ce8c": {
+  "textes": [
+   "f7ce8c7c8772"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Troubles gastro-intestinaux (i.e. nausées, crampes abdominales)"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "Réactions cutanées et/ou allergiques"
+   ]
+  ]
+ },
+ "PERUBORE INHALATION, no 213, texte 7d9cc1": {
+  "textes": [
+   "7d9cc1c346fe"
+  ],
+  "phrases": [
+   [
+    "immunite",
+    "Possibilité d'irritation locale, d'allergie."
+   ]
+  ],
+  "effets": [
+   [
+    "immunite",
+    "indeterminee",
+    "Allergie"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "Convulsions chez l'enfant (non-respect des doses préconisées)"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "Agitation et confusion chez les sujets âgés (non-respect des doses préconisées)"
+   ]
+  ]
+ },
+ "CLIMAXOL, no 214, texte 9ba951": {
+  "textes": [
+   "9ba9513b3d98"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Nausées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "troubles gastro-intestinaux"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "colite lymphocytaire"
+   ]
+  ]
+ },
+ "CARBOCISTEINE CLARIX, no 215, texte 8aa7db": {
+  "textes": [
+   "8aa7db0bad7d",
+   "a24785fffa17",
+   "a317f0d7d790"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Phénomènes d’intolérance digestive (gastralgies, nausées, diarrhées)"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "Réactions cutanées allergiques telles que prurit, urticaire, éruption érythémateuse, œdème du visage"
+   ]
+  ]
+ },
+ "COMBANTRIN, no 216, texte 012318": {
+  "textes": [
+   "0123186055eb"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "rare",
+    "troubles gastro-intestinaux (nausées, vomissements, anorexie, diarrhées, douleurs abdominales)"
+   ],
+   [
+    "examens",
+    "rare",
+    "augmentation faible et transitoire des transaminases"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "Céphalées (exceptionnellement)"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "Vertiges (exceptionnellement)"
+   ],
+   [
+    "general",
+    "indeterminee",
+    "Asthénie (exceptionnellement)"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "Troubles du sommeil (exceptionnellement)"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "Rash cutané (exceptionnellement)"
+   ]
+  ]
+ },
+ "COQUELUSEDAL, no 217, texte 14551b": {
+  "textes": [
+   "14551b69226d"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Irritation de l’anus ou du rectum"
+   ]
+  ]
+ },
+ "EPHEDRINE RENAUDIN, no 218, texte 74feef": {
+  "textes": [
+   "74feef7ff0f8"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "coeur",
+    "indeterminee",
+    "palpitations"
+   ],
+   [
+    "vaisseaux",
+    "indeterminee",
+    "hypertension"
+   ],
+   [
+    "sang",
+    "indeterminee",
+    "modifications de l'hémostase primaire"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "nervosité"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "anxiété"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "insomnie"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "confusion"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "irritabilité"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "dépression"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "tremblements"
+   ],
+   [
+    "reins",
+    "indeterminee",
+    "rétention urinaire aiguë"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "hypersensibilité"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "Crises de glaucome à angle fermé"
+   ]
+  ]
+ },
+ "HUMEX FOURNIER, no 219, texte 4420a6": {
+  "textes": [
+   "4420a6f0c253"
+  ],
+  "phrases": [
+   [
+    "immunite",
+    "Irritation locale."
+   ]
+  ],
+  "effets": [
+   [
+    "immunite",
+    "indeterminee",
+    "Allergie"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "Convulsions chez l'enfant (non respect des doses préconisées)"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "Agitation, confusion chez les sujets âgés (non respect des doses préconisées)"
+   ]
+  ]
+ },
+ "MAGNESIE SAN PELLEGRINO ANISEE, no 220, texte b21b82": {
+  "textes": [
+   "b21b823da59d"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Diarrhée"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "Douleurs abdominales, en particulier chez les sujets souffrant de colopathie fonctionnelle"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "Hypermagnésémie après l’administration prolongée d’hydroxyde de magnésium à des patients atteints d’une insuffisance rénale"
+   ]
+  ]
+ },
+ "ACICLOVIR ZENTIVA, no 221, texte b89ffa": {
+  "textes": [
+   "b89ffacf7de4"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "peau",
+    "indeterminee",
+    "Sensations de picotements ou de brûlures transitoires"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "érythème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "sécheresse cutanée"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "Eczéma de contact, en raison de la présence de propylèneglycol"
+   ]
+  ]
+ },
+ "CALCIPRAT VITAMINE D3, no 222, texte b6408b": {
+  "textes": [
+   "b6408bb9088d"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Constipation"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "flatulence"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "douleurs épigastriques"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhées"
+   ],
+   [
+    "metabolisme",
+    "indeterminee",
+    "Hypercalcémie en cas de traitement prolongé à forte dose (exceptionnellement)"
+   ],
+   [
+    "reins",
+    "indeterminee",
+    "Hypercalciurie en cas de traitement prolongé à forte dose"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "Réactions cutanées allergiques du type prurit, rash, urticaire"
+   ]
+  ]
+ },
+ "ACICLOVIR SANDOZ CONSEIL, no 223, texte 6f2507": {
+  "textes": [
+   "6f25073e3f43"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "peau",
+    "indeterminee",
+    "Sensations de picotements ou de brûlures transitoires"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "érythème"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "sècheresse cutanée"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "Eczéma de contact, en raison de la présence de propylèneglycol"
+   ]
+  ]
+ },
+ "DENTEX, no 224, texte c01571": {
+  "textes": [
+   "c01571cb2024"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Irritation et inflammation de la muqueuse buccale, surtout à des doses élevées ou en cas d’utilisation prolongée"
+   ]
+  ]
+ },
+ "GRANIONS DE CUIVRE, no 225, texte 87409d": {
+  "textes": [
+   "87409d707250"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "immunite",
+    "rare",
+    "réactions d’hypersensibilité sévères"
+   ],
+   [
+    "poumons",
+    "rare",
+    "bronchospasmes"
+   ]
+  ]
+ },
+ "SICCAFLUID, no 226, texte 64c918": {
+  "textes": [
+   "64c9189fa172"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "yeux",
+    "indeterminee",
+    "Picotements ou sensation de brûlures, légers et passagers, à l'instillation"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "Trouble visuel passager après l'instillation"
+   ]
+  ]
+ },
+ "ALAIRGIX RHINITE ALLERGIQUE CROMOGLICATE DE SODIUM, no 227, texte 23c3f7": {
+  "textes": [
+   "23c3f7c3ad5d"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "immunite",
+    "indeterminee",
+    "Réactions d'hypersensibilité au cromoglicate de sodium"
+   ],
+   [
+    "poumons",
+    "indeterminee",
+    "Brève irritation nasale en début de traitement"
+   ],
+   [
+    "poumons",
+    "rare",
+    "épistaxis"
+   ]
+  ]
+ },
+ "ATEPADENE, no 228, texte ebdcfd": {
+  "textes": [
+   "ebdcfdb35030"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "nausées"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "arythmie"
+   ],
+   [
+    "peau",
+    "tres rare",
+    "réactions allergiques cutanées, telles que les éruptions érythémateuses et les urticaires"
+   ]
+  ]
+ },
+ "BRULEX, no 230, texte 4965ab": {
+  "textes": [
+   "4965abdea77c"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "peau",
+    "indeterminee",
+    "Eczéma de contact"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "Convulsions chez le nourrisson et chez l'enfant (non respect des doses préconisées)"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "Agitation et confusion chez les sujets âgés (non respect des doses préconisées)"
+   ]
+  ]
+ },
+ "CAMPHRICE DU CANADA, no 231, texte 9ef31e": {
+  "textes": [
+   "9ef31e49601a"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "immunite",
+    "indeterminee",
+    "Réactions allergiques locales"
+   ],
+   [
+    "nerfs",
+    "indeterminee",
+    "Convulsions chez le nourrisson et chez l'enfant (non respect des doses préconisées)"
+   ],
+   [
+    "psychisme",
+    "indeterminee",
+    "Agitation et confusion chez les sujets âgés (non respect des doses préconisées)"
+   ]
+  ]
+ },
+ "ANDRACTIM, no 232, texte 348662": {
+  "textes": [
+   "3486620ce85b"
+  ],
+  "phrases": [
+   [
+    "hormones",
+    "Ceux d'une hyperactivité androgénique au niveau des tissus androgénodépendants, contrôlables par une diminution de la posologie."
+   ]
+  ],
+  "effets": [
+   [
+    "examens",
+    "frequent",
+    "augmentation de l’hématocrite"
+   ],
+   [
+    "examens",
+    "frequent",
+    "augmentation de la numération des globules rouges"
+   ],
+   [
+    "examens",
+    "frequent",
+    "augmentation du taux d’hémoglobine"
+   ]
+  ]
+ },
+ "LACRIFLUID, no 233, texte 0586d2": {
+  "textes": [
+   "0586d2f2041f"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "yeux",
+    "indeterminee",
+    "Trouble visuel, sensation de brûlure ou de picotements passagers après l’instillation"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "Sensation de paupières collées"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "Réactions d’irritation"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "Hypersensibilité"
+   ]
+  ]
+ },
+ "NORADRENALINE (TARTRATE) RENAUDIN, no 234, texte 14c58c": {
+  "textes": [
+   "14c58ca6ec16",
+   "a7e2eca0f652"
+  ],
+  "phrases": [],
+  "effets": [
+   [
+    "peau",
+    "indeterminee",
+    "Nécrose cutanée en cas d'extravasation"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "pâleur"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "sudation"
+   ],
+   [
+    "psychisme",
+    "frequent",
+    "anxiété"
+   ],
+   [
+    "poumons",
+    "frequent",
+    "gêne respiratoire"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "céphalées"
+   ],
+   [
+    "nerfs",
+    "frequent",
+    "tremblements"
+   ],
+   [
+    "general",
+    "indeterminee",
+    "Douleur rétro sternale ou pharyngée"
+   ],
+   [
+    "yeux",
+    "indeterminee",
+    "photophobie"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "vomissements"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "tachycardie"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "bradycardie"
+   ],
+   [
+    "coeur",
+    "indeterminee",
+    "cardiomyopathie de stress"
+   ]
+  ]
+ },
+ "POLYSILANE UPSA, no 235, texte 511dce": {
+  "textes": [
+   "511dce1862bc"
+  ],
+  "phrases": [
+   [
+    "immunite",
+    "exceptionnellement : réactions immédiates avec urticaire et bronchospasmes."
+   ]
+  ],
+  "effets": [
+   [
+    "digestif",
+    "indeterminee",
+    "Troubles digestifs"
+   ],
+   [
+    "digestif",
+    "indeterminee",
+    "diarrhées"
+   ],
+   [
+    "immunite",
+    "indeterminee",
+    "Réactions allergiques, notamment en raison de la présence d'azorubine et de rouge cochenille A"
+   ],
+   [
+    "peau",
+    "indeterminee",
+    "Eczéma de contact"
+   ]
+  ]
  }
 }

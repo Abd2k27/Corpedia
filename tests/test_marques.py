@@ -306,6 +306,14 @@ class Marques(unittest.TestCase):
         l = ema.recoller_titres(o)[0][1]
         self.assertEqual([len(l), l[0][0]["l"], l[0][2]["l"]], [2, ["Affections du système", "immunitaire"], ["Hypersensibilité, allergies", "saisonnières"]])
 
+    def test_rien_a_signaler(self):
+        """« aucun effet connu » seulement si le document ne dit rien d'autre"""
+        import marques as M
+        for d in (["Sans objet"], ["Aucun connu."], ["Aux doses préconisées, aucun effet indésirable n’a été rapporté. Voir rubrique 4.9."], ["Aucun effet indésirable connu.", "En cas de survenue d'effets indésirables, consulter un professionnel de santé."]):
+            self.assertTrue(M.rien(d), d)
+        for d in (["Aucun effet indésirable n'a été rapporté. Le traitement avec de l'or peut provoquer des réactions d'hypersensibilité."], ["Aucun effet indésirable grave n'a été observé à ce jour."], ["Voir rubrique 4.9."], ["Sans objet", "Rarement : nausées"]):
+            self.assertFalse(M.rien(d), d)
+
     def test_code_de_l_ema(self):
         """Duoplavin et Amgevita : la base officielle donne un autre code que l'EMA, ou aucun"""
         import telecharger as T

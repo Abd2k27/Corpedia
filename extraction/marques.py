@@ -188,9 +188,17 @@ def une(c):
     k='main' if main and not err else 'lu' if bon and not err else 'lien'
     if k=='lien': f={'cis':c,'zones':[],'pour':pour,'vide':1,'usages':u,'actif':[],'ex':[],'note':[],'effets':[],'cote':[],'sans':0,**({} if doc else {'nu':1}),**({'src':ema.index()[c][1]} if c in ema.index() and c not in L.docs else {})}
     if k=='lien' and doc:
-        if d:=mot_a_mot(c): f['dit']=d
+        if d:=mot_a_mot(c):
+            f['dit']=d
+            if rien(d): f['aucun']=1
         elif c in L.docs and (g:=[X.norm(x) if y=='l' else 'tableau' for y,x in _vu[1][1]] if _vu[0]==c else []) and re.search(r'4\.8',g[0]) and all(X.STOP.search(x) or re.search(r'4\.8|effets indesirables\W*$',x) for x in g[:2]) and len(g)<=5: f['aucun']=1 # la rubrique existe et ne cite rien
     f.pop('simples',None);return c,f,k,err or 'lecture automatique pas assez sûre',substance
+RIEN=re.compile(r"sans objet|aucun(?: effet)? connu|aucun effet indesirable (?:n.est )?connu|(?:[^.:;]{3,90}, )?aucun effet indesirable(?: notable| associe[^.:;]+| lie[^.:;]+)? n.a ete (?:decrit|rapporte)(?: a ce jour| lors de l.utilisation de [^.:;]+)?|aux doses preconisees, il n.a pas ete rapporte d.effets indesirables a ce jour|aux doses recommandees[^.:;]+, on n.observe aucun effet secondaire indesirable|l.usage diagnostique du gaz medicinal n.engendre aucun effet indesirable connu|l.utilisation diagnostique du gaz medicinal n.est pas connue pour avoir des effets indesirables")
+RENVOI=re.compile(r"voir rubrique \d\.\d|en cas (?:de survenue )?d.effets indesirables, [^.;:]*consulter un [^.;:]+")
+def rien(d):
+    """le document dit lui-même « aucun effet connu », et rien d'autre : ses mots restent affichés"""
+    p=[x.strip() for l in d for x in re.split(r'(?<!\d)\.(?:\s+|$)|(?<=\d)\.(?:\s+(?=[^\d])|$)',mots.N(l).replace('’',"'")) if x.strip()]
+    return bool(p) and bool(RIEN.fullmatch(p[0])) and all(RIEN.fullmatch(x) or RENVOI.fullmatch(x) for x in p)
 def nombre(t):
     """« 1.000.000 » → un million, « 2,5 » → 2.5"""
     t=t.strip('.,');return float(re.sub(r'[.,](?=\d{3}\b)','',t) if len(re.findall('[.,]',t))>1 else t.replace(',','.') or 0)
