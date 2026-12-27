@@ -5,7 +5,7 @@ import json,re,shutil,sys,duckdb
 from pathlib import Path
 from html import unescape
 from collections import Counter,defaultdict
-import ema,lot as L,extraire as X,mots,pdf
+import ema,lot as L,extraire as X,mots,pdf,notoires
 from excipedia.parsing import html_en_lignes,extraire_61,decouper_61
 F=['tres frequent','frequent','peu frequent','rare','tres rare','indeterminee']
 FORMULE=re.compile(r"^(?:ce medicament est indique|.{0,60}indique[es]* (?:dans|chez|pour|en)\b.{0,40}|indications?)\s*:?$")
@@ -89,7 +89,7 @@ def sans_renvoi(t):
     """« Constipationf » : la lettre du renvoi, collée au nom. On l'ôte si le nom n'est connu que sans elle (vocabulaire.json)"""
     if not re.search(r'[a-zéè)][a-k]$',t) or re.search(r'[ae]nte$',t): return t
     v=X.vocabulaire();return t[:-1] if X.un(t) not in v and X.un(t[:-1]) in v else t
-def fiche(m,D,U,ex,act,notoires,part=.35):
+def fiche(m,D,U,ex,act,part=.35):
     act={m['cis']:dose(act[m['cis']],m['nom'])};c=m['cis'];k,src=X.lire(c,L.docs);err=[]
     vus={};nus={};eff=[];restes=0;sans=sum(o is None for o,_ in k.cote);simples=0
     if c in L.docs: p=X.c1(page(c));a=p.find('name="RcpEffetsIndesirables"');brut=unescape(re.sub(r'<[^>]+>','',p[a:p.find('name="RcpSurdosage"',a)]))
@@ -152,14 +152,14 @@ def fiche(m,D,U,ex,act,notoires,part=.35):
         if lib not in parts[partie or 'Composition']: parts[partie or 'Composition'].append(lib)
     # composition mal découpée, réécrite document sous les yeux
     if 'ex' in COR.get(c,{}): parts=dict(COR[c]['ex'])
-    # excipients à effet notoire déclarés par l'ANSM
-    note=sorted({l for v in parts.values() for l in v if mots.N(l) in map(mots.N,notoires[c])})
+    # excipients que le document de cette boîte déclare à effet notoire
+    note=notoires.note(c,L.docs,m['nom'],{l for v in parts.values() for l in v},[a for a,_ in act[c]])[0]
     f={'cis':c,'atc':m['atc'],'n':(d[1] if d else m['nom']).strip(' ,'),'d':d[2] if d else '','s':m['substance'],'pour':pour,'zones':[x for x in z.split(',') if x],**({'corps':corps} if corps else {}),
       'usages':u,**({'main':1} if 'effets' in COR.get(c,{}) else {}),**({} if c in DANS_EXCIPEDIA else {'horsex':1}),**({} if c in L.docs else {'src':ema.index()[c][1]}),'actif':act[c],'ex':[[k,v] for k,v in parts.items()],'note':note,'effets':eff,'cote':cote,'sans':sans,'simples':simples}
     raccorder(f,' '.join(x if g=='l' else ' § '.join(' ¦ '.join(' '.join(q['l']) for q in w) for w in x)+' §' for g,x in src),D)
     return err,f
 def preparer(cis):
-    """ce qui ne vient pas des documents : mots simples, usages en bref, excipients, substances actives, excipients à signaler"""
+    """ce qui ne vient pas des documents : mots simples, usages en bref, excipients, substances actives"""
     U={a:(z,p,h) for a,z,p,h in(((l.rstrip('\n')+'|').split('|')[:4] for l in open(X.S/'usages.txt') if l[0]!='#'))}
     ex=defaultdict(list);act=defaultdict(list)
     for c,p,l,t in duckdb.execute(f"select cis,partie,libelle,trace from '{X.R}/data/publication/excipients.parquet' order by cis,ordre").fetchall():
@@ -171,11 +171,6 @@ def preparer(cis):
         except Exception: continue # rubrique introuvable ou PDF illisible
         for l in decouper_61(t):
             if not l['aucun_excipient'] and not re.match(r'(?:flacon|cartouche|stylo|seringue|ampoule|poche)s?\b',l['libelle'],re.I): ex[c].append((l['partie'],l['libelle'],l['trace']))
-    notoires=defaultdict(list);lib={l['code']:l['libelle'] for l in L.lire('excipient_effet_notoire')}
-    for l in L.lire('specialite_excipient_effet_notoire'):
-        if l['cis'] in cis: notoires[l['cis']].append(lib[l['code_excipient']])
-    for c,l in duckdb.execute(f"select cis,libelles from '{X.R}/data/publication/presences.parquet' where declare_ansm").fetchall():
-        if c in cis and l: notoires[c]+=re.split(r'\s*[;|]\s*',l) if isinstance(l,str) else l
     comp=defaultdict(lambda:defaultdict(list))
     for l in L.lire('composant'):
         if l['cis'] in cis:
@@ -185,14 +180,14 @@ def preparer(cis):
     # la base officielle oublie une substance que la rubrique 2 du document cite : liste recopiée du document
     for c,l in json.load(open(X.S/'compositions.json')).items():
         if c in cis: act[c]=[(x,None) for x in l]
-    return mots.Dico(),U,ex,act,notoires
+    return mots.Dico(),U,ex,act
 if __name__=='__main__':
     SORTIE=Path(sys.argv[2]) if len(sys.argv)>2 else None;lot=json.load(open((SORTIE or X.S)/'lot.json'));cis={c for m in lot for c,_ in m['candidats']}
-    D,U,ex,act,notoires=preparer(cis)
+    D,U,ex,act=preparer(cis)
     S=SORTIE/'med' if SORTIE else X.S.parent/'site/med';shutil.rmtree(S,ignore_errors=True);S.mkdir();index=[];ecart=[];refus=[];n=simp=0
     for m in lot:
         for c,nom in m['candidats']:
-            err,f=fiche({**m,'cis':c,'nom':nom},D,U,ex,act,notoires)
+            err,f=fiche({**m,'cis':c,'nom':nom},D,U,ex,act)
             if not err: break
             refus.append((nom,err))
         if err: ecart.append((m['substance'],len(m['candidats']),refus[-1]));continue
