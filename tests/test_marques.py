@@ -1,4 +1,5 @@
 """Le nom d'une boîte, coupé en marque, dose et forme ; et les lectures que l'on refuse. Sans Excipedia, ces tests sont sautés."""
+import re
 import sys
 import unittest
 from pathlib import Path
@@ -280,6 +281,37 @@ class Marques(unittest.TestCase):
         import ema
         self.assertEqual(ema.nombres("STELARA 45 mg, solution"), ema.nombres("stelara 45 mg"))
         self.assertNotEqual(ema.nombres("STELARA 45 mg, solution"), ema.nombres("stelara 90 mg"))
+
+    def test_titres_du_pdf_mal_ecrits(self):
+        """les titres vus dans Zebinix, Ifirmasta, Tavlesse, Fylrevy, Hemangiol, Orphacol et Increlex"""
+        import ema
+        import pdf
+        for rubrique, debut, fin in (("4.1", "4.1\n", "4.2 Posologie"), ("4.1", "4.1 Indication thérapeutique", "4.2. Posologie"), ("4.8", "4.8 Effets indisérables", "4,9 Surdosage"), ("4.8", "4.8 Effets indésirables", "4.9 Surdose")):
+            a, b = ema.RUBRIQUES[rubrique]
+            self.assertTrue(re.search(a, debut, re.M), debut)
+            self.assertTrue(re.search(b, fin, re.M), fin)
+        avant = pdf.pdf_en_texte
+        try:
+            for t in ("\n1 DÉNOMINATION DU MÉDICAMENT\nX 5 mg\n2 COMPOSITION QUALITATIVE", "\n1. DÉNOMIMATION DU MÉDICAMENT\nX\n2. COMPOSITION QUALITATIVE", "\n1. Dénomination du médicament\nX\n2. Composition qualitative et quantitative\n"):
+                pdf.pdf_en_texte = lambda f, t=t: t
+                self.assertTrue(pdf.DEBUT_RCP.search(pdf.texte.__wrapped__("x")), t)
+        finally:
+            pdf.pdf_en_texte = avant
+
+    def test_titre_d_organe_sur_deux_rangees(self):
+        """Imraldi : « Affections du système » puis « immunitaire » sur la rangée suivante"""
+        import ema
+        q = lambda t: {"l": [t], "r": 1, "c": 1}
+        o = [("t", [[q("Affections du système"), q("Fréquent"), q("Hypersensibilité, allergies")], [q("immunitaire"), q(""), q("saisonnières")], [q("Affections du système"), q("Fréquent"), q("Céphalée")]])]
+        l = ema.recoller_titres(o)[0][1]
+        self.assertEqual([len(l), l[0][0]["l"], l[0][2]["l"]], [2, ["Affections du système", "immunitaire"], ["Hypersensibilité, allergies", "saisonnières"]])
+
+    def test_lettre_seule_dans_sa_balise(self):
+        """« 4.2. P<span>osologie » (Primacaine) : sans ce titre, les usages étaient perdus"""
+        import extraire as X
+        t = dict(X.TITRES)["RcpPosoAdmin"]
+        self.assertTrue(re.search(t, "4.2. P osologie"))
+        self.assertTrue(re.search(t, "4.2. Posologie"))
 
     def test_nombre(self):
         self.assertEqual([marques.nombre(x) for x in ("1.000.000", "2,5", "80", "")], [1000000, 2.5, 80, 0])

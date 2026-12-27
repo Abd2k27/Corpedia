@@ -8,7 +8,11 @@ from pdfminer import pdffont,cmapdb
 from pdfminer.pdftypes import PDFStream,resolve1
 def _texte(f):
     """certains PDF détachent la lettre accentuée : « RÉ SUMÉ », « DÉ NOMINATION » ; aucun titre n'y était reconnu"""
-    t=pdf_en_texte(f);return re.sub(r'(?<=[ÉÈÊ]) (?=[A-ZÉÈÊ])','',t) if 'DÉ NOMINATION' in t else t
+    t=pdf_en_texte(f);t=re.sub(r'(?<=[ÉÈÊ]) (?=[A-ZÉÈÊ])','',t) if 'DÉ NOMINATION' in t else t
+    # « 1 DÉNOMINATION » sans point (Hemangiol), « DÉNOMIMATION » (Orphacol) : le médicament restait introuvable
+    if not DEBUT_RCP.search(t.split('\nANNEXE II',1)[0]): # titres en minuscules (Increlex)
+        t=re.sub(r'(?m)^(1\. Dénomination du médicament|2\. Composition qualitative et quantitative)\s*$',lambda m:m[0].upper(),t)
+    return re.sub(r'(?m)^(\s*[12])\.?(\s+)(D[ÉE]NOMI)[NM](ATION DU M|)|^(\s*2)(\s+COMPOSITION)',lambda m:f'{m[1]}.{m[2]}{m[3]}N{m[4]}' if m[1] else f'{m[5]}.{m[6]}',t)
 texte=lru_cache(maxsize=8)(_texte)
 def table_interne(b):
     """certains PDF (Humira) portent leur propre table « code → caractère », que pdfminer ignore : tout le texte était perdu"""

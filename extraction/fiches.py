@@ -54,7 +54,7 @@ def corriger(c,k):
     q=COR.get(c)
     if not q: return k.e
     if 'effets' in q: # document en phrases, lu à la main : le reste du texte ne contient que des explications
-        k.cote=[(None,x) for _,x in k.cote];return [{'organe':o,'frequence':f,'effet':x} for o,f,x in q['effets']]
+        k.cote=[(None,x) for _,x in k.cote];return [{'organe':o,'frequence':f,'effet':x,'sur':1} for o,f,x in q['effets']] # déjà vérifiés mot à mot : les filtres de la lecture automatique (« côte » pris pour un mot coupé) ne s'appliquent pas
     r={mots.N(a):b for a,b in q.get('remplace',{}).items()};l=[]
     for e in k.e: l+=[{**e,'effet':x} for x in r.get(mots.N(e['effet']),[e['effet']])] # le même terme peut revenir, d'un tableau à l'autre
     if r:=[x for x in r if x not in {mots.N(e['effet']) for e in k.e}]: print('correction sans objet :',c,r)

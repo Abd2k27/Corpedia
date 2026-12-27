@@ -23,6 +23,11 @@ def rubriques(c):
     except (ValueError,TypeError): return ''
     if min(map(len,r))<20: return ''
     return ''.join(f' ; {n} '+hashlib.sha256(t.encode()).hexdigest()[:12] for n,t in zip(('usages','effets','composition'),r))
+def effets(c):
+    """l'empreinte de la seule rubrique 4.8, qui désigne une lecture à la main : elle vaut même si la composition tient en deux mots (« Sans objet », CEFAZOLINE PANPHARMA)"""
+    try: t=morceau(X.page(c,L.docs),'RcpEffetsIndesirables','RcpSurdosage') if c in L.docs else cases(ema.blocs(c,'4.8'))
+    except (ValueError,TypeError): return ''
+    return hashlib.sha256(t.encode()).hexdigest()[:12] if len(t)>=20 else ''
 def empreinte(c):
     if c in L.docs:
         if not X.dispo(c): return None

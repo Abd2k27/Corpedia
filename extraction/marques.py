@@ -161,13 +161,13 @@ def une(c):
     """(cis, fiche, état, raison d'une page sans effets)"""
     nom,atc,substance=PRODUITS[c];doc=c in L.docs or c in ema.index();note=L.note(c) if doc else None;bon=doc and assez(note) and c not in ERREUR_DOCUMENT;main=None;err=[]
     if doc: # l'empreinte de sa rubrique 4.8 dit s'il a été lu à la main ; cette lecture passe avant l'automatique
-        try: h=re.search(r'effets (\w+)',E.rubriques(c))
-        except Exception: h=None
-        main=lecture(h[1]) if h else None
+        try: h=E.effets(c)
+        except Exception: h=''
+        main=lecture(h) if h else None
     if main:
         dit=set();serre=''
         for g,x in X.lire(c,L.docs)[1]: t=mots.N(x if g=='l' else ' '.join(l for r in x for q in r for l in q['l']));dit|=set(re.findall('[a-z]{4,}',t));serre+=re.sub('[^a-z]','',t)+' '
-        faux=[e for *_,e in main[0] if any(len(m)<8 or m not in serre for m in set(re.findall('[a-z]{4,}',mots.N(e)))-dit)] # un mot long peut être coupé par une espace dans le PDF : « surré nale »
+        faux=[e for *_,e in main[0] if any(len(m)<8 or m not in serre for m in set(re.findall('[a-z]{4,}',mots.N(e)))-dit) and not (len(k:=re.sub('[^a-z]','',mots.N(e)))>9 and k in serre)] # un mot long peut être coupé par une espace dans le PDF : « surré nale » ; ou être collé au voisin : « somnolencemaux de tête »
         if faux: raise ValueError(f'{nom} : mots absents du document {faux}')
         F.COR[c]={'effets':main[0]}
     try: u=F.usages(c) if doc else []

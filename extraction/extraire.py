@@ -515,7 +515,7 @@ class M:
                 if e['frequence'] is None: e['frequence']='indeterminee';e['tu']=1
         s.suite=s.o;s.o=s.f=None
         if s.desc is None: s.desc=s.hors=True # après ce tableau, les explications reprennent
-TITRES=[('RcpIndicTherap',r'4\.1\.?\s*Indications'),('RcpPosoAdmin',r'4\.2\.?\s*Posologie'),('RcpEffetsIndesirables',r'4\.8\.?\s*Effets\s+ind'),('RcpSurdosage',r'4\.9\.?\s*Surdosage')]
+TITRES=[('RcpIndicTherap',r'4\.1\.?\s*I\s*ndications'),('RcpPosoAdmin',r'4\.2\.?\s*P\s*osologie'),('RcpEffetsIndesirables',r'4\.8\.?\s*E\s*ffets\s+ind'),('RcpSurdosage',r'4\.9\.?\s*S\s*urdosage')] # la première lettre peut être seule dans sa balise : « P<span>osologie »
 def page(cis,docs):
     t=c1(decoder_rcp(fichier(cis,docs).read_bytes())[0])
     for a,r in TITRES:
@@ -690,7 +690,11 @@ def lire(cis,docs):
         PDF[0]=True;o=etages(ge(detachees(ema.blocs(cis,'4.8'))));return cas(lire_tout(o)),o
     PDF[0]=False;t=page(cis,docs)
     m=re.search(r'name="?RcpEffetsIndesirables"?[^>]*>(.*?)<a[^>]*name="?RcpSurdosage',t,re.S)
-    a=P1();a.feed(re.sub(r'<sup\b[^>]*>\s*(?:<[^>]+>\s*)*[a-z0-9*§†(),\s]{1,4}\s*(?:<[^>]+>\s*)*</sup>','',sans_coupure(m.group(1)),flags=re.I));a.flush();a.out=ge(a.out);k=cas(lire_tout(a.out))
+    a=P1();a.feed(re.sub(r'<sup\b[^>]*>\s*(?:<[^>]+>\s*)*[a-z0-9*§†(),\s]{1,4}\s*(?:<[^>]+>\s*)*</sup>','',sans_coupure(m.group(1)),flags=re.I));a.flush();a.out=ge(a.out)
+    # « Déclaration des effets indésirables suspectés » termine la rubrique ; mis en tête par erreur (Brevibloc, Cortisedermyl), il cachait tout ce qui suit
+    for i,(g,x) in enumerate(a.out[:2]):
+        if g=='l' and STOP.search(norm(x)) and len(x)<90 and len(m.group(1))>4000 and len(a.out)>i+4: del a.out[i];break
+    k=cas(lire_tout(a.out))
     return k,a.out
 LEGENDE=re.compile(r'\W*(?:tres |peu )?(?:frequent|rare)s?\W*[(≥≤<>][^a-z]*\d.*$|\W*(?:de )?frequences? (?:indeterminee|inconnue)\W*\(') # la légende des fréquences ne contient pas d'effet
 def controle(k,src):

@@ -2197,5 +2197,8 @@
  "69100387": {"ajoute": [["nerfs", "indeterminee", "Convulsion"], ["nerfs", "indeterminee", "Encéphalopathie"]]},
  "69410877": {"ajoute": [["nerfs", "indeterminee", "Convulsion"]]},
  "66415335": {"deplace": {"peau": ["Érythème fessier"]}},
- "60219803": {"remplace": {"Modifications de l’électrocardio": ["Modifications de l’électrocardiogramme"], "gramme": []}}
+ "60219803": {"remplace": {"Modifications de l’électrocardio": ["Modifications de l’électrocardiogramme"], "gramme": []}},
+ "66263258": {"remplace": {"Convulsion": ["Convulsion hypoglycémique"], "Hypoglycémique": []}},
+ "63621440": {"remplace": {"Test": ["Test Aspergillus positif"], "Aspergillus positif": []}},
+ "64317942": {"retire_cote": ["Aucun"]}
 }
