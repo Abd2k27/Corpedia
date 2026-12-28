@@ -847,3 +847,8 @@ export function nomFr(brut,force){let n=sansCote(brut),c=force||(/\bleft\b/i.tes
  if(!fr)return{fr:n,c:null,ok:0};if(c&&!/gauche$|droite?$/.test(fr)){const compose=/ d[eu]s? | de l’| de la | d’|,/.test(fr),plur=/^\S+s\b/.test(fr)&&/s /.test(fr+' ')&&/^(Muscles|Artères|Veines|Branches|Colonnes|Noyaux|Gyrus longs|Gyrus courts|Radiations|Cartilages|Lobes|Conduits l)/.test(fr);
   fr+=compose||plur?', côté '+(c=='g'?'gauche':'droit'):c=='g'?' gauche':FEM.test(fr)?' droite':' droit'}
  return{fr,c,ok:1}}
+// Les sources étiquettent à l'envers les côtés du cerveau, des veines lombaires ascendantes et du court fléchisseur du pouce : on échange.
+// outils/verifier-cotes.mjs compare ensuite tous les côtés à leur vraie place.
+export const redresser=(k,n)=>!n?n:/^cerveau\//.test(k)||/^(left|right) (ascending lumbar vein|flexor pollicis brevis)$/i.test(n.replace(/_/g,' '))?n.replace(/([ _])([LR])$/,(_,s,c)=>s+(c=='L'?'R':'L')).replace(/^(left|right)\b/i,c=>({left:'right',right:'left',Left:'Right',Right:'Left'})[c]):n;
+// nom d'origine des pièces redressées, sans son côté puisqu'il est faux dans la source
+export const origine=n=>n.replace(/[ _][LR]$/,'').replace(/^(left|right) /i,'');

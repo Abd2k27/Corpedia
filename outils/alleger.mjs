@@ -1,5 +1,5 @@
 // Assemble et allège les deux corps → corps/homme.bin, corps/muscles.bin, corps/femme.bin
-import fs from 'fs';import * as T from 'three';import {ici,boite,grandir,corps,ajouter,glb,obj,miroir,caler,arrondir,nettoyer,emballer,detailler} from './emballer.mjs';import {hubmap,bp3d} from './pieces.mjs';import {nomFr} from './noms.mjs';import {denver} from './denver.mjs';import {affiner} from './silhouette.mjs';import {thyroide} from './thyroide.mjs';import {gencive} from './gencives.mjs';import {coiffe} from './coiffe.mjs';import {oreille,pavillon} from './oreille.mjs';import {tronc} from './tronc.mjs';import {tete,bras,petites} from './haut.mjs';import {musclesHaut} from './muscles-femme.mjs';
+import fs from 'fs';import * as T from 'three';import {ici,boite,grandir,corps,ajouter,glb,obj,miroir,caler,arrondir,nettoyer,emballer,detailler} from './emballer.mjs';import {hubmap,bp3d} from './pieces.mjs';import {nomFr,redresser,origine} from './noms.mjs';import {denver} from './denver.mjs';import {affiner} from './silhouette.mjs';import {thyroide} from './thyroide.mjs';import {gencive} from './gencives.mjs';import {coiffe} from './coiffe.mjs';import {oreille,pavillon} from './oreille.mjs';import {tronc} from './tronc.mjs';import {tete,bras,petites} from './haut.mjs';import {musclesHaut} from './muscles-femme.mjs';
 // un lot (homme, muscles, femme) en argument : on ne refait que celui-là ; `npm run corps` lance les trois en parallèle
 const LOT=process.argv[2],faire=(l,G,part)=>{if(LOT&&LOT!=l)return;emballer(G,part,ici('../corps/'+l+'.bin'));detailler(G,ici('../corps/fins/'+l))};
 const B=ici('../corps/bp3d/'),SC=1.06;
@@ -13,7 +13,7 @@ function tendons(P,reel){
    for(let q=0;q<=L;q++)lg[q]=Math.max(0,(hi[q]-lo[q])*(hi2[q]-lo2[q]));const mx=[...lg].sort((x,y)=>x-y)[Math.floor(L*.85)];for(let i=0;i<P.length;i+=3){const u=(P[i+a]-b.mn[a])/d[a],q=Math.round(u*L),g=(lg[Math.max(0,q-1)]+lg[q]+lg[Math.min(L,q+1)])/3/mx,x=Math.max(0,Math.min(1,(.34-g)/.22));t.push(Math.abs(u-.5)>.22?x*x*(3-2*x):0)}}
   if(/calcaneal tendon|iliotibial/.test(reel.toLowerCase()))t=new Array(P.length/3).fill(1);
   return t}
-const inconnus=new Set(),nomme=(n,cote)=>{const r=nomFr(n,cote);if(!r.ok)inconnus.add(n);return{fr:r.fr,en:n.replace(/_/g,' ')}},MODELE={fr:'',en:''};const H=corps(),MU=corps(),bt={},vers=P=>{const Q=new Float32Array(P.length);for(let i=0;i<P.length;i+=3){Q[i]=P[i]/1000*SC;Q[i+1]=(P[i+2]-781)/1000*SC;Q[i+2]=-(P[i+1]+100)/1000*SC}return Q};
+const inconnus=new Set(),nomme=(n,cote)=>{const r=nomFr(n,cote);if(!r.ok)inconnus.add(n);return{fr:r.fr,en:n.replace(/_/g,' ')}},juste=(k,n)=>{const m=redresser(k,n),r=nomme(m);return m==n?r:{...r,en:origine(r.en)}},MODELE={fr:'',en:''};const H=corps(),MU=corps(),bt={},vers=P=>{const Q=new Float32Array(P.length);for(let i=0;i<P.length;i+=3){Q[i]=P[i]/1000*SC;Q[i+1]=(P[i+2]-781)/1000*SC;Q[i+2]=-(P[i+1]+100)/1000*SC}return Q};
 const REP=[['cerveau',/gyrus$|occipital lobe$|superior parietal lobule$|gyrus of/],['coeur',/^wall of/],['foie',/^hepatovenous segment/],['rein_g',/^left kidney$/],['rein_d',/^right kidney$/],['oeil_g',/^left sclera$/],['oeil_d',/^right sclera$/],['rate',/^spleen$/],['vessie',/^urinary bladder$/],['prostate',/^prostate$/],['trachee',/^trachea$/],['larynx',/^(thyroid|cricoid) cartilage$|^epiglottis$/],['cotes',/(second|third|fourth|fifth|sixth|seventh|eighth|ninth) rib$/],['cote1',/first rib$/],['diaphragme',/^diaphragm$/],['canal',/^central canal of spinal cord$/],['bronches',/bronchial tree$/]];
 const bilan={},pts={};
 for(const f of fs.readdirSync(B+'obj')){const id=f.slice(0,-4),ch=B+'obj/'+f,nom=(fs.readFileSync(ch,'utf8').slice(0,900).match(/English name : *(.*)/)?.[1]||'').trim(),c=cat[id]||new Set();
@@ -21,8 +21,8 @@ for(const f of fs.readdirSync(B+'obj')){const id=f.slice(0,-4),ch=B+'obj/'+f,nom
  let{P,I}=obj(ch);if(k?.startsWith('muscles/'))({P,I}=nettoyer(P.map(x=>x/1000),I)),P=P.map(x=>x*1000);if(k?.startsWith('digestif/'))({P,I}=arrondir(P,I,P.length<2400?2:1));P=vers(P);for(const r of rp){grandir(bt[r[0]]??=boite(),P);}if(/^intervertebral disk/i.test(reel)){const b=grandir(boite(),P);(pts.disques??=[]).push([0,1,2].map(j=>(b.mn[j]+b.mx[j])/2))}if(!k)continue;(bilan[k]??=[]).push(reel);
  if(k.startsWith('muscles/')){// tendons : les bouts des muscles longs
   const c=k=='muscles/omoplate'&&coiffe(P,I,reel);if(c){ajouter(MU,'muscles/coiffe',c.muscle.P,c.muscle.I,null,nomme(reel));ajouter(MU,'muscles/tendons_coiffe',c.tendon.P,c.tendon.I,new Array(c.tendon.P.length/3).fill(1),c.nom);continue}
-  const t=tendons(P,reel);ajouter(MU,k,P,I,t,nomme(reel))}
- else ajouter(H,k,P,I,null,nomme(reel))}
+  const t=tendons(P,reel);ajouter(MU,k,P,I,t,juste(k,reel))}
+ else ajouter(H,k,P,I,null,juste(k,reel))}
 for(const k of Object.keys(bilan).sort())console.log(k,bilan[k].length,[...new Set(bilan[k])].slice(0,3).join(', '));
 // poumons : place disponible dans la cage thoracique
 const ct=bt.cotes;bt.poumons={mn:[ct.mn[0]+.012,bt.diaphragme.mn[1]+.052,ct.mn[2]+.014],mx:[ct.mx[0]-.012,bt.cote1.mx[1]+.004,ct.mx[2]-.02]};
@@ -33,7 +33,7 @@ const CAL={cerveau:caler(bs(/cerveau\/(frontal|parietal|temporal|occipital)/),bt
 {const g=bt.oeil_g;bt.oeil_d={mn:[-g.mx[0],g.mn[1],g.mn[2]],mx:[-g.mn[0],g.mx[1],g.mx[2]]}}
 const oe=bs(/sclere/);for(const[f,k,P,I,n]of src){const o=k.split('/')[0];let c=null;
  if(/cerveau|coeur|foie|rate/.test(o))c=CAL[o];else if(o=='poumons')c=/trach/.test(k)||/anneaux/.test(k)?CAL.trachee:/larynx/.test(k)?CAL.larynx:CAL.poumons;else if(/kidney-l/.test(f))c=CAL.rein_g;else if(/kidney-r/.test(f))c=CAL.rein_d;else if(k=='reins/vessie')c=CAL.vessie;else if(k=='reproduction/prostate')c=CAL.prostate;else if(/coronaires\/(coron|art_p|veine_p)/.test(k))c=CAL.coeur;
- else if(o=='yeux'){ajouter(H,k,caler(oe,bt.oeil_d)(P),I,null,nomme(n));const[Q,J]=miroir(P,I),m={mn:[-oe.mx[0],oe.mn[1],oe.mn[2]],mx:[-oe.mn[0],oe.mx[1],oe.mx[2]]};ajouter(H,k,caler(m,bt.oeil_g)(Q),J,null,nomme(n.replace(/_R$/,'_L')));continue}if(c)ajouter(H,k,c(P),I,null,nomme(n))}
+ else if(o=='yeux'){ajouter(H,k,caler(oe,bt.oeil_d)(P),I,null,nomme(n));const[Q,J]=miroir(P,I),m={mn:[-oe.mx[0],oe.mn[1],oe.mn[2]],mx:[-oe.mn[0],oe.mx[1],oe.mx[2]]};ajouter(H,k,caler(m,bt.oeil_g)(Q),J,null,nomme(n.replace(/_R$/,'_L')));continue}if(c)ajouter(H,k,c(P),I,null,juste(k,n))}
 {// moelle : dans le canal, juste derrière les disques entre vertèbres
  const t=H['cerveau/tronc'].p,bb=grandir(boite(),t);let c=[0,0,0],m=0;for(let i=0;i<t.length;i+=3)if(t[i+1]<bb.mn[1]+.006){c=c.map((v,j)=>v+t[i+j]);m++}const bas=c.map(v=>v/m);
  const d=pts.disques.sort((x,y)=>y[1]-x[1]).filter(q=>q[1]<bas[1]-.03).map((q,i)=>[0,q[1],q[2]-(i<6?.019:i<17?.024:.029)]).slice(0,19);ajouter(H,'moelle/moelle',...tube([[bas[0],bas[1]+.006,bas[2]],...d],[.0075,.0065,.006,.006,.0055,.0052,.0055,.006,.0045,.002],200,22),null,{fr:'Moelle épinière',en:''})}
@@ -55,7 +55,7 @@ faire('homme',H,part);faire('muscles',MU,(k,n)=>Math.min(1,Math.max(.12,4500/n))
 
 // — FEMME : HuBMAP ; estomac de BodyParts3D ajusté, œsophage et vaisseaux des membres modelés —
 const F=corps(),MF=corps(),DY=-.115,DZ=.055,depl=P=>P.map((x,i)=>i%3==1?x+DY:i%3==2?x+DZ:x);
-const garde=[];await glb(ici('../corps/glb-femme'),()=>true,(f,n,P,I)=>{const k=hubmap(f,n);if(!k)return;P=depl(P);if(k=='os/jambes'||/^articular_cart/.test(n))return garde.push([n,P]);if(/^meniscus/.test(n))return garde.push([n,P,I]);ajouter(F,k,P,I,null,nomme(n));if(k.startsWith('yeux/')){/* le visage est centré sur x = -6,5 mm, pas sur 0 */const[Q,J]=miroir(P,I);ajouter(F,k,Q.map((x,i)=>i%3?x:x-.013),J,null,nomme(n.replace(/_R$/,'_L')))}});
+const garde=[];await glb(ici('../corps/glb-femme'),()=>true,(f,n,P,I)=>{const k=hubmap(f,n);if(!k)return;P=depl(P);if(k=='os/jambes'||/^articular_cart/.test(n))return garde.push([n,P]);if(/^meniscus/.test(n))return garde.push([n,P,I]);ajouter(F,k,P,I,null,juste(k,n));if(k.startsWith('yeux/')){/* le visage est centré sur x = -6,5 mm, pas sur 0 */const[Q,J]=miroir(P,I);ajouter(F,k,Q.map((x,i)=>i%3?x:x-.013),J,null,nomme(n.replace(/_R$/,'_L')))}});
 {// jambes de Denver ; les ménisques de HuBMAP sont ajustés au plateau du nouveau tibia
  const haut=P=>{const y=grandir(boite(),P).mx[1]-.03,b=boite();for(let i=0;i<P.length;i+=3)if(P[i+1]>y)grandir(b,[P[i],P[i+1],P[i+2]]);return b},T={};
  for(const{k,P,I,en}of denver()){const Q=depl(P);if(k.startsWith('muscles/'))ajouter(MF,k,Q,I,tendons(Q,en),nomme(en));else ajouter(F,k,Q,I,null,nomme(en));if(/ tibia$/.test(en)&&!/cartilage/.test(en))T[en[0]]=Q}
