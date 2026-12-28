@@ -37,7 +37,7 @@ Base officielle du 14 décembre 2026. Les chiffres à jour sont sur la page [Cor
 ## Du document officiel à la page
 
 ```mermaid
-flowchart LR
+flowchart TD
   A["Documents officiels<br>ANSM et EMA"] --> B["Lecture<br>effets, usages, composition"]
   B --> C{"Contrôles"}
   C -->|"un contrôle bloquant échoue"| D["Tout s'arrête"]
