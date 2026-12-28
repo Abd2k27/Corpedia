@@ -104,7 +104,7 @@ def corrections_appliquees() -> dg.AssetCheckResult:
     return dg.AssetCheckResult(passed=not l, metadata={"sans objet": "\n".join(l) or "aucune"})
 
 
-@dg.asset_check(asset=fiches_protegees, blocking=True)
+@dg.asset_check(asset=fiches_marques, blocking=True)  # après les marques : plusieurs de ces boîtes n'ont de fiche que là
 def listes_a_la_main(context: dg.AssetCheckExecutionContext) -> dg.AssetCheckResult:
     """Les effets relevés à la main sont tous dans la fiche, et chacun de leurs mots est dans le document officiel."""
     script(context, "verifier_main.py", C.TRAVAIL)
