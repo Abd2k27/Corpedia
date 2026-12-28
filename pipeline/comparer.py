@@ -1,7 +1,7 @@
 """Compare des fiches entre elles, et protège celles qui ont été corrigées à la main. Aucune dépendance à Dagster."""
 FREQUENCES = ["très fréquent", "fréquent", "peu fréquent", "rare", "très rare", "fréquence inconnue"]
 CHAMPS = {"n": "nom", "d": "dose", "s": "substance", "pour": "usage en bref", "zones": "zones visées", "corps": "corps concerné",
-          "usages": "indications", "actif": "substance active", "ex": "composition", "note": "excipients à signaler",
+          "usages": "indications", "actif": "substance active", "ex": "composition", "note": "excipients à signaler", "aussi": "autres substances signalées par le document",
           "cote": "phrases mises de côté", "src": "adresse du document"}
 
 

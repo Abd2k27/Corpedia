@@ -14,7 +14,7 @@ export function chiffres(marques=lire('site/marques/index.json'),fiche=c=>lire(`
  maux??=listes(marques,c=>fiche(c).usages||[]);const reliees=k=>new Set((maux[k]||[]).flatMap(x=>x[1].map(y=>y[0]))),cles=Object.keys(MAL),H=pieces(['homme','muscles']),W=pieces(['femme','musclesf']),som=m=>[...m.values()].reduce((a,b)=>a+b,0);
  return{base:BASE,marques:marques.length,noms:new Set(marques.map(m=>m.n)).size,boites:boites.length,substances:new Set(marques.map(m=>m.s)).size,
   etats:['effets','dit','aucun','nu','illisible'].map(k=>[k,e.get(k)||0]),
-  sources:{ema:fs_.filter(f=>f.src&&!f.nu).length,ansm:fs_.filter(f=>!f.src&&!f.nu).length},signaler:fs_.filter(f=>f.note.length).length,
+  sources:{ema:fs_.filter(f=>f.src&&!f.nu).length,ansm:fs_.filter(f=>!f.src&&!f.nu).length},signaler:fs_.filter(f=>f.note.length||f.aussi).length,
   effets:effets.length,frequences:F.map((f,i)=>[f.n,fr.get(i)||0]),zones:[...zo].map(([z,n])=>[Z[z].n,n]).sort((a,b)=>b[1]-a[1]),
   maladies:cles.length,familles:FAMILLES.map(([f,n])=>[n,cles.filter(k=>MAL[k].fam==f).length]),avecMarque:cles.filter(k=>reliees(k).size).length,marquesReliees:new Set(cles.flatMap(k=>[...reliees(k)])).size,
   ameli:new Set([...Object.values(MAL),...Object.values(ORG)].flatMap(x=>x.src.map(s=>s[1]))).size,organes:Object.keys(ORG).length,

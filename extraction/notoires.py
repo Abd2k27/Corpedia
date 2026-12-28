@@ -176,6 +176,35 @@ def signaler(phrases,noms,actifs=(),contenu={}):
     ricin=[n for n,c in C.items() if any(re.fullmatch('huile de ricin(?: hydrogenee)?',a) for a,_ in c)]
     if len(ricin)==1 and any(b.startswith('huile de ricin') and re.fullmatch('huile de ricin(?: hydrogenee)?',b) for _,b in reste): note|=set(ricin) # hydrogénée d'un côté et pas de l'autre : la seule huile de ricin de la composition, c'est elle
     return sorted(note),reste
+# ce que la fiche écrit quand le document signale une substance qu'on ne retrouve pas dans la composition affichée : liste fermée, le reste n'est pas montré.
+# Laissés de côté exprès : sodium, potassium, calcium, magnésium, phosphates (un élément, pas un ingrédient, et presque toutes les boîtes en ont) ; maltodextrine (citée pour expliquer le glucose).
+AUSSI={re.compile(k):v for k,v in {r'glucose(?: liquide)?|glucose hydrogene':'glucose','glucose derive du mais':'glucose dérivé du maïs','lactose':'lactose','saccharose':'saccharose','fructose':'fructose','galactose':'galactose','sorbitol':'sorbitol','isomalt':'isomalt','maltitol':'maltitol','mannitol':'mannitol','xylitol':'xylitol',r'sucre inverti':'sucre inverti',
+ 'aspartam':'aspartam',r'(?:l-)?phenylalanine':'phénylalanine',r'(?:gluten|.*\bteneur en gluten)':'gluten','amidon de ble':'amidon de blé',r'(?:huile |proteines? |lecithine )(?:de )?soja|soja':'soja',r"huile d.arachide":"huile d’arachide",r'huile de ricin(?: hydrogenee)?':'huile de ricin','lecithine':'lécithine',r'proteines? (?:de|du) lait(?: de vache)?':'protéines de lait',
+ r'(?:\w+ )?sulfites?':'sulfites','anhydride sulfureux':'anhydride sulfureux (un sulfite)',r'(?:meta)?bisulfite de (?:sodium|potassium)|sulfite (?:de sodium|d.ammonium)':'sulfites','ethanol':'alcool (éthanol)','alcool benzylique':'alcool benzylique','propyleneglycol':'propylène glycol',
+ 'chlorure de benzalkonium':'chlorure de benzalkonium','acide benzoique':'acide benzoïque','benzoate de sodium':'benzoate de sodium',r'benzoates?|sel de benzoate':'benzoates',r'parahydroxybenzoates?|parahydroxybenzoate d.*':'parahydroxybenzoates (parabènes)','butylhydroxytoluene':'butylhydroxytoluène','butylhydroxyanisole':'butylhydroxyanisole',
+ 'tartrazine':'tartrazine','jaune orange s':'jaune orangé S','rouge allura ac':'rouge allura AC','rouge cochenille a':'rouge cochenille A','azorubine':'azorubine',r'(?:agents? |colorants? )*azoiques?':'un colorant azoïque','derives terpeniques':'dérivés terpéniques',r'(?:hydroxypropylbeta|.*cyclo)dextrine|hydroxypropylbetadex':'cyclodextrine','alcool cetostearylique':'alcool cétostéarylique','laurilsulfate de sodium':'laurilsulfate de sodium',
+ r'(?:d-)?limonene':'limonène',r'linalo+l':'linalol','eugenol':'eugénol','isoeugenol':'isoeugénol','geraniol':'géraniol','citral':'citral','coumarine':'coumarine','citronellol':'citronellol','farnesol':'farnésol','cinnamal':'cinnamal','hydroxycitronellal':'hydroxycitronellal','benzoate de benzyle':'benzoate de benzyle',r'alcool cinnami?(?:que|ylique)':'alcool cinnamique'}.items()}
+# la suite d'une mise en garde parle des patients, pas du contenu : « du lactose : les patients présentant une intolérance au galactose… »
+PATIENTS=re.compile(r"\b(?:(?:les |des |chez les )?(?:patient|malade|personne|sujet|nourrisson|enfant)\w*|intoleran\w+|malabsorption|syndrome|deficit|maladies? (?:hereditaire|coeliaque)\w*|allergi\w+|autres medicaments|en cas d)")
+# ce mot dans un ingrédient déjà surligné dit la même chose que nous
+DEJA={'glucose dérivé du maïs':'glucose derive du mais','huile de ricin':'ricin','huile d’arachide':'arachide','cyclodextrine':'cyclodextrine|betadex','alcool (éthanol)':'ethanol|alcoola','un colorant azoïque':'jaune orange|tartrazine|allura|cochenille|azorubine','lécithine':'lecithine'}
+def aussi(phrases,reste,note=(),actifs=()):
+    """ce que le document signale sans qu'on puisse le montrer du doigt dans la composition affichée, dans l'ordre du document"""
+    oublies={b.split(' sod')[0] if r=='autre forme' else b for r,b in reste};act=[N(a) for a in actifs];l=[]
+    for p in phrases:
+        p=PATIENTS.split(N(p))[0]
+        if re.search(r"\b(?:ne contient (?:pas|ni|aucun)|exempte?|depourvue?|sans (?:gluten|sucre|lactose))\b",p): continue
+        for x in morceaux(p):
+            b=noyau(x)[0]
+            if b not in oublies or any(a==b or a.startswith(b+' ') for a in act): continue
+            for k,v in AUSSI.items():
+                if k.fullmatch(b):
+                    if v=='gluten' and re.search(r'(?:tres faible|faible|traces?|au plus|moins de|jusqu.a)\b[^,;]*\bgluten|gluten\b.{0,30}\btraces?\b',p): v='gluten en très faible quantité'
+                    if v not in l: l.append(v)
+                    break
+    if 'gluten en très faible quantité' in l and 'gluten' in l: l.remove('gluten')
+    vus=' ; '.join(x for x in map(N,note) if not x.startswith('stearate'));azo=[v for v in l if re.search(DEJA['un colorant azoïque'],N(v))]
+    return [v for v in l if not re.search(r'\b(?:'+DEJA.get(v,re.escape(N(v.split(' (')[0])))+')',vus) and not (v=='un colorant azoïque' and azo) and not (v=='lécithine' and ('soja' in l or 'soja' in vus))]
 def couper(l):
     """(rubrique 2, au besoin jusqu'à la 4 si le titre de la 3 manque ; rubriques 4.4 et 6.1) parmi les lignes d'un document ; None si on ne trouve pas ses titres"""
     n=[N(x) for x in l];ou=lambda r,a=-1:next((i for i,x in enumerate(n) if i>a and re.match(r,x)),None)

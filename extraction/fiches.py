@@ -153,9 +153,10 @@ def fiche(m,D,U,ex,act,part=.35):
     # composition mal découpée, réécrite document sous les yeux
     if 'ex' in COR.get(c,{}): parts=dict(COR[c]['ex'])
     # excipients que le document de cette boîte déclare à effet notoire
-    note=notoires.note(c,L.docs,m['nom'],{l for v in parts.values() for l in v},[a for a,_ in act[c]])[0]
+    noms=[a for a,_ in act[c]];note,reste,lues=notoires.note(c,L.docs,m['nom'],{l for v in parts.values() for l in v},noms)
+    aussi=notoires.aussi(lues,reste,note,noms) # et ce qu'il signale sans qu'on le retrouve dans la composition
     f={'cis':c,'atc':m['atc'],'n':(d[1] if d else m['nom']).strip(' ,'),'d':d[2] if d else '','s':m['substance'],'pour':pour,'zones':[x for x in z.split(',') if x],**({'corps':corps} if corps else {}),
-      'usages':u,**({'main':1} if 'effets' in COR.get(c,{}) else {}),**({} if c in DANS_EXCIPEDIA else {'horsex':1}),**({} if c in L.docs else {'src':ema.index()[c][1]}),'actif':act[c],'ex':[[k,v] for k,v in parts.items()],'note':note,'effets':eff,'cote':cote,'sans':sans,'simples':simples}
+      'usages':u,**({'main':1} if 'effets' in COR.get(c,{}) else {}),**({} if c in DANS_EXCIPEDIA else {'horsex':1}),**({} if c in L.docs else {'src':ema.index()[c][1]}),'actif':act[c],'ex':[[k,v] for k,v in parts.items()],'note':note,**({'aussi':aussi} if aussi else {}),'effets':eff,'cote':cote,'sans':sans,'simples':simples}
     raccorder(f,' '.join(x if g=='l' else ' § '.join(' ¦ '.join(' '.join(q['l']) for q in w) for w in x)+' §' for g,x in src),D)
     return err,f
 def preparer(cis):

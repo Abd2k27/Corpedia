@@ -30,7 +30,7 @@ class Chiffres(unittest.TestCase):
         self.assertEqual(e["effets"], sum(bool(x["effets"]) for x in f))
         self.assertEqual(e["nu"], sum("nu" in x for x in f))
         self.assertEqual(n["sources"]["ansm"] + n["sources"]["ema"] + e["nu"], n["boites"])
-        self.assertEqual(n["signaler"], sum(x["note"] != [] for x in f))
+        self.assertEqual(n["signaler"], sum(x["note"] != [] or "aussi" in x for x in f))
 
     def test_effets(self):
         n = self.n

@@ -95,6 +95,43 @@ class Notoires(unittest.TestCase):
         r2 = ["Excipient à effet notoire : chaque dose pour injection contient 2 mg de sorbitol."]
         self.assertEqual(signaler(r2, ["Eau pour injection", "Sorbitol", "20 mg gélules"]), ["Sorbitol"])
 
+    def aussi(self, lignes, noms, r44=(), actifs=()):
+        phrases, _ = notoires.declaration(lignes, r44, "")
+        note, reste = notoires.signaler(phrases, noms, actifs)
+        return notoires.aussi(phrases, reste, note, actifs)
+
+    def test_aussi_ce_que_la_composition_ne_montre_pas(self):
+        r2 = ["Excipients à effet notoire : aspartam (E951), source de phénylalanine, maltodextrine (source de glucose), sodium."]
+        self.assertEqual(self.aussi(r2, ["Aspartam", "Maltodextrine"]), ["phénylalanine", "glucose"])
+
+    def test_aussi_ne_repete_pas_un_surlignage(self):
+        r2 = ["Excipients à effet notoire : lactose, huile de ricin."]
+        self.assertEqual(self.aussi(r2, ["Lactose monohydraté", "Huile de ricin hydrogénée"]), [])
+
+    def test_aussi_ne_lit_pas_ce_qui_parle_des_patients(self):
+        r44 = ["Ce médicament contient du lactose : les patients présentant une intolérance au galactose ou une malabsorption du glucose ne doivent pas le prendre."]
+        self.assertEqual(self.aussi([], ["Lactose monohydraté"], r44), [])
+
+    def test_aussi_gluten(self):
+        blé = "Excipients à effet notoire : amidon de blé (contenant du gluten)."
+        self.assertEqual(self.aussi([blé], ["Amidon de blé"]), ["gluten"])
+        peu = "Ce médicament contient une très faible teneur en gluten (provenant de l’amidon de blé)."
+        self.assertEqual(self.aussi([blé], ["Amidon de blé"], [peu]), ["gluten en très faible quantité"])
+
+    def test_aussi_jamais_la_substance_active(self):
+        r2 = ["Excipients à effet notoire : glucose, lactose."]
+        self.assertEqual(self.aussi(r2, ["Talc"], actifs=["Glucose monohydraté"]), ["lactose"])
+
+    def test_aussi_glucose_du_mais(self):
+        r44 = ["Ce médicament contient du glucose dérivé du maïs, qui peut provoquer des réactions allergiques."]
+        self.assertEqual(self.aussi([], ["Eau pour préparations injectables"], r44, ["Glucose anhydre"]), ["glucose dérivé du maïs"])
+
+    def test_aussi_dans_les_fiches(self):
+        for f in (RACINE / "site/marques").glob("[0-9]*.json"):
+            a = json.loads(f.read_text()).get("aussi")
+            if a is not None:
+                self.assertTrue(a and set(a) <= set(notoires.AUSSI.values()) | {"gluten en très faible quantité"}, f.name)
+
 
 if __name__ == "__main__":
     unittest.main()
