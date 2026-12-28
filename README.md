@@ -29,7 +29,7 @@
 |---:|---|
 | **12 276** | boîtes de médicaments vendues en France, sous 7 032 marques |
 | **11 424** | boîtes dont les effets sont rangés par organe ; pour les autres, la page cite le document ou y renvoie |
-| **121** | maladies expliquées |
+| **122** | maladies expliquées |
 | **1 580** | pièces 3D à explorer chez l'homme, 1 196 chez la femme |
 
 Base officielle du 14 décembre 2026. Les chiffres à jour sont sur la page [Corpedia en chiffres](https://abd2k27.github.io/Corpedia/#chiffres), recomptés à chaque construction du site.
