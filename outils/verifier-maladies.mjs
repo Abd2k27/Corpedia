@@ -10,4 +10,9 @@ for(const k in L)if(L[k].flatMap(x=>x[1]).length>900)f.push(k+' : liste anormale
 const vues=new Set([['os'],['peau'],...Object.values(ORG).map(g=>g.o||Z[g.z].o)].flatMap(liees));for(const k in MAL)if(!vues.has(k))f.push(k+' : aucun organe n’y mène');
 // une maladie animée a une scène par étape, sur des organes connus
 for(const k in MAL)if(MAL[k].pas&&(MAL[k].pas.length!=MAL[k].e.length||MAL[k].pas.some(x=>!x.o?.length)))f.push(k+' : étapes et scènes ne correspondent pas');
+// les taches se posent sur des endroits et avec des formes connus
+const {zonesPeau}=await import('../site/src/zones.js'),nul={min:{x:0,y:0,z:0},max:{x:0,y:0,z:0}},LIEUX=zonesPeau(()=>nul,nul);
+for(const k in MAL){const x=MAL[k].eff;if(x?.m=='taches'&&!(x.z?.length&&x.z.every(z=>LIEUX[z])&&x.z.flatMap(z=>LIEUX[z]).length<=12&&/^(plaques|boutons|anneaux|bouton)$/.test(x.f)))f.push(k+' : taches mal placées')}
+// un mouvement propre à une maladie : connu du moteur, avec sa couleur et sa légende
+for(const k in MAL){const x=MAL[k].eff;if(x&&!(/^(bouche|chauffe|serre|desordre|plaques|taches)$/.test(x.m)&&/^#[0-9a-f]{6}$/.test(x.c)&&x.t&&x.p instanceof RegExp))f.push(k+' : mouvement mal décrit')}
 if(f.length){console.error(f.join('\n'));process.exit(1)}console.log(Object.keys(L).length+' maladies reliées, cas connus justes');
