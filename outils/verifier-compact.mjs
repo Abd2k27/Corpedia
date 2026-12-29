@@ -1,0 +1,15 @@
+// Relit les corps compressés avec le lecteur du site et compare chaque pièce à l'original : nom, triangles, place et position des points
+import path from 'path';import {createRequire} from 'module';import {fileURLToPath} from 'url';import {lireCorps} from './lire-corps.mjs';import {compacter,lecteur} from './compacter.mjs';
+const R=path.join(path.dirname(fileURLToPath(import.meta.url)),'..');Object.assign(globalThis,{self:globalThis,require:createRequire(import.meta.url),__dirname:R,__filename:''});(0,eval)(lecteur());
+// surface d'un triangle : les triangles plus petits que l'arrondi peuvent disparaître, la surface de la pièce ne doit pas changer
+const aire=(P,a,b,c)=>{const v=(x,y,j)=>P[3*y+j]-P[3*x+j],u=[0,1,2].map(j=>v(a,b,j)),w=[0,1,2].map(j=>v(a,c,j));return Math.hypot(u[1]*w[2]-u[2]*w[1],u[2]*w[0]-u[0]*w[2],u[0]*w[1]-u[1]*w[0])/2};
+let pieces=0,perdus=0,pire=0,normales=0,fautes=[];
+for(const l of process.argv.length>2?process.argv.slice(2):['homme','femme','muscles','musclesf']){const O=lireCorps(path.join(R,'corps',l+'.bin')),C=await compacter(l);if(C.length!=Object.keys(O).length)fautes.push(l+' : nombre de groupes');
+ for(const[m,b]of C){const a=O[m.k],g=await self.lirePiece(m.k,b),boites=(P,I,q)=>{const r=new Map();for(let t=0;t<I.length;t++){const i=I[t],k=q(i);let c=r.get(k);if(!c)r.set(k,c=[0,9,9,9,-9,-9,-9]);if(t%3==0)c[0]+=aire(P,I[t],I[t+1],I[t+2]);for(let j=0;j<3;j++){const x=P[3*i+j];if(x<c[1+j])c[1+j]=x;if(x>c[4+j])c[4+j]=x}}return r};
+  if(JSON.stringify(m.q)!=JSON.stringify(a.noms))fautes.push(l+' '+m.k+' : noms');const mu=m.k.startsWith('muscles/'),A=boites(a.P,a.I,i=>a.Q[i]),B=boites(g.P,g.I,i=>g.U[i]);if(A.size!=B.size)fautes.push(l+' '+m.k+' : pièces '+A.size+' → '+B.size);
+  for(const[k,x]of A){const y=B.get(k);pieces++;if(!y){fautes.push(l+' '+m.k+' : pièce '+k+' absente');continue}const da=Math.abs(x[0]-y[0])/(x[0]||1);if(da>perdus)perdus=da;const e=Math.max(...[1,2,3,4,5,6].map(j=>Math.abs(x[j]-y[j])));pire=Math.max(pire,e);if(e>1e-4||da>.02)fautes.push(l+' '+m.k+' '+(m.q[k]?.[0]||k)+' : écart '+(e*1000).toFixed(2)+' mm, surface '+(da*100).toFixed(2)+' %')}
+  // un point sur vingt : le point d'origine le plus proche doit être à moins de 0,1 mm
+  const G=new Map(),c=2e-4,cle=(x,y,z)=>x+','+y+','+z;for(let i=0;i<a.P.length;i+=3){const k=cle(Math.floor(a.P[i]/c),Math.floor(a.P[i+1]/c),Math.floor(a.P[i+2]/c));let s=G.get(k);if(!s)G.set(k,s=[]);s.push(i)}
+  for(let i=0;i<g.P.length;i+=60){const p=[g.P[i],g.P[i+1],g.P[i+2]],h=p.map(v=>Math.floor(v/c));let d=1;for(let x=-1;x<2;x++)for(let y=-1;y<2;y++)for(let z=-1;z<2;z++)for(const j of G.get(cle(h[0]+x,h[1]+y,h[2]+z))||[])d=Math.min(d,Math.hypot(a.P[j]-p[0],a.P[j+1]-p[1],a.P[j+2]-p[2]));if(d>1e-4)fautes.push(l+' '+m.k+' : point déplacé');normales++}
+ }}
+console.log(`${pieces} pièces compressées relues, écart maximal ${(pire*1000).toFixed(3)} mm, surface changée de ${(perdus*100).toFixed(2)} % au plus, ${normales} points contrôlés, ${fautes.length} fautes`);if(fautes.length){console.log(fautes.slice(0,12).join('\n'));process.exit(1)}
