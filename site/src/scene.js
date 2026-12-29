@@ -3,6 +3,7 @@ import{ZONES,TRAJETS,CERVEAU,VENTRE,COLON,surTrajet}from'./reperes-coeur.js';
 import * as T from 'three';
 import {OrbitControls} from 'three/examples/jsm/controls/OrbitControls.js';
 import {RoomEnvironment} from 'three/examples/jsm/environments/RoomEnvironment.js';
+import {nettete} from './nettete.js';
 import {EffectComposer} from 'three/examples/jsm/postprocessing/EffectComposer.js';
 import {RenderPass} from 'three/examples/jsm/postprocessing/RenderPass.js';
 import {ShaderPass} from 'three/examples/jsm/postprocessing/ShaderPass.js';
@@ -42,7 +43,7 @@ export async function creer(toile,{progres,calme,petit}){
  const lire=async(l,avance)=>{const N=__MORCEAUX__[l],O=[ouvrier(),ouvrier()];let fait=0;try{const r=await Promise.all(Array.from({length:N},async(_,i)=>{await charger(l,i);const P=window.CORPS[l][i];window.CORPS[l][i]=null;const g=await Promise.all(P.map(([m,b])=>O[i%2].lit(m.k,b).then(a=>[m,a])));avance?.(++fait,N);return g}));return r.flat()}finally{for(const o of O)o.fin()}};
  await MeshoptDecoder.ready;
  const R=new T.WebGLRenderer({canvas:toile,alpha:true,antialias:true,powerPreference:'high-performance'});
- let dpr=Math.min(devicePixelRatio||1,petit?1.5:1.6);R.setPixelRatio(dpr);R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=1.0;R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;R.localClippingEnabled=true;
+ const net=nettete(Math.min(devicePixelRatio||1,petit?1.5:1.6));let dpr=net.valeur,suivante=null;R.setPixelRatio(dpr);R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=1.0;R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;R.localClippingEnabled=true;
  const S=new T.Scene(),cam=new T.PerspectiveCamera(26,1,.02,20);
  // le corps est dessiné sur du transparent, puis posé sur une couleur unie
  R.setClearColor(0,0);
@@ -214,7 +215,7 @@ export async function creer(toile,{progres,calme,petit}){
  const tour=(t,i,n)=>{const x=((t-debut)/2.4)%n-i;return .1+1.5*(x>0&&x<1?Math.sin(x*Math.PI):0)};
  // respiration : calme, ou des quintes de toux suivies d'une longue inspiration
  const souffle=t=>{if(effet?.m=='panique'){const e=eff.uEveil.value;return 1+.012*(1-e)*Math.sin(t*1.5)+.014*e*Math.sin(t*6.5)}if(effet?.m!='quintes')return 1+.012*Math.sin(t*1.5);const q=(t-debut)%8;if(q<3.6)return 1-.045*Math.pow(Math.abs(Math.sin(q*Math.PI*1.9)),3)-.012*q/3.6;if(q<5.8){const x=(q-3.6)/2.2;return .988+.062*x*x*(3-2*x)}const x=(q-5.8)/2.2;return 1.05-.05*x*x*(3-2*x)};
- const h=new T.Clock(),lisse=(a,b,d,v=6)=>Math.abs(b-a)<.002?b:a+(b-a)*(1-Math.exp(-d*v));let apres=()=>{},vis=true,lent=0,nb=0;
+ const h=new T.Clock(),lisse=(a,b,d,v=6)=>Math.abs(b-a)<.002?b:a+(b-a)*(1-Math.exp(-d*v));let apres=()=>{},vis=true,lent=0;
  new IntersectionObserver(e=>{vis=e[0].isIntersecting}).observe(toile);ctl.addEventListener('start',()=>{touche=true;vol=null});
  function pas(){requestAnimationFrame(pas);const vrai=Math.min(h.getDelta(),.6),d=Math.min(vrai,.1);if(!vis||document.hidden)return;temps.value+=calme?0:d;const t=temps.value;
   if(vol){vol.t+=vrai*1000;const k=Math.min(1,vol.t/vol.ms),e=k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2;ctl.target.lerpVectors(vol.c0,vol.c1,e);const s=new T.Spherical(vol.s0.radius*Math.pow(vol.s1.radius/vol.s0.radius,e),vol.s0.phi+(vol.s1.phi-vol.s0.phi)*e,vol.s0.theta+(vol.s1.theta-vol.s0.theta)*e);cam.position.setFromSpherical(s).add(ctl.target);if(k==1){vol=null;h.t0=t}}
@@ -238,8 +239,9 @@ export async function creer(toile,{progres,calme,petit}){
    const a=(q%6)/6,s=x=>x*x*(3-2*x);eff.uSerre.value=m!='serre'?0:SERRE*(calme?.6:a<.3?s(a/.3):a<.6?1:a<.9?s((.9-a)/.3):0);const z=q%9;pu.uBande.value=!/^(plaques|taches)$/.test(m)?0:calme?1:effet.phases?(z<.7?s(z/.7):z<8.2?1:Math.max(.001,1-(z-8.2)/.8)):z<3.5?s(z/3.5):z<8.2?1:Math.max(.001,1-(z-8.2)/.8);
    for(const x of organes.coeur.m)if(/atrium/.test(x.userData.k)){const k=m=='desordre'&&!calme?1+.014*Math.sin(t*41)+.012*Math.sin(t*57+x.id):1;if(x.scale.x!=k){const g=x.geometry.boundingBox.getCenter(proj);x.scale.setScalar(k);x.position.copy(g).multiplyScalar(1-k)}}}
   if(!calme){const M=effet?.m,Q=(t-debut)%15;battement+=d*(M=='fatigue'?1.7:M=='lent'?.55:M=='vite'?2.1:M=='variable'?(Q<4?2.1:.55):effet?.effort?1.05+.95*eff.uEveil.value:1.05);let c=battement%1;if(M=='desordre'||M=='variable'&&Q>=9){c=(t-debut)%SOMME;for(const i of IRREGULIER){if(c<i)break;c-=i}}const bt=Math.exp(-Math.pow((c-.12)/.06,2))*.028+Math.exp(-Math.pow((c-.34)/.07,2))*.018,ampl=M=='fatigue'?.45:1,gros=M=='fatigue'?1+.13*eff.uEveil.value:1;if(M=='grossit')eff.uSerre.value=-(effet.a||.002)*eff.uEveil.value;if(M=='pression')eff.uSerre.value=-.0026*Math.exp(-Math.pow((c-.27)/.13,2));for(const[o,s,py]of[['coeur',(1-bt*ampl)*gros,0],['coronaires',(1-bt*.55*ampl)*gros,0],['poumons',souffle(t),.05]]){const O=organes[o];if(!O)continue;const p=O.p??=organes[o=='poumons'?o:'coeur'].b.getCenter(V(0,0,0));O.g.scale.setScalar(s);O.g.position.set(p.x*(1-s),(p.y+py)*(1-s),p.z*(1-s))}}
-  comp.render();apres();
-  nb++;if(nb>20){lent=lent*.95+d*.05;if(nb>40&&lent>.034&&dpr>1){dpr=Math.max(1,dpr-.35);nb=0;lent=0;taille(W,H,decB,decY)}}}
+  // changer la taille efface l'image : on le fait juste avant de dessiner, pour ne jamais montrer un écran vide
+  if(suivante){dpr=suivante;suivante=null;taille(W,H,decB,decY)}
+  comp.render();apres();lent=lent*.95+vrai*.05;suivante=net.image(vrai)}
  await installer('homme',progres);choisir('homme');
  const ancre=a=>{const b=cadres(a[0]);return b.isEmpty()?null:[1,2,3].map((q,i)=>{const x='xyz'[i];return b.min[x]+(b.max[x]-b.min[x])*a[q]})};
  const enCours={};const plus=async(l,avance)=>{if(/^muscles/.test(l)){const c=corps[l=='muscles'?'homme':'femme'];if(!c||c.organes.muscles)return;const p=enCours[l]??=lire(l,avance);let buf;try{buf=await p}finally{delete enCours[l]}if(c.organes.muscles)return;const av=[organes,racine];organes=c.organes;racine=c.racine;monter(buf,l);const M=organes.muscles;M.fade=M.but.fade=1;M.cache=true;[organes,racine]=av;if(dernier)etat(dernier)}else if(!corps[l])await installer(l,avance);sale=true};
