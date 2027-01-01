@@ -87,6 +87,7 @@ Le mardi et le vendredi, `.github/workflows/fiches.yml` lance `python -m pipelin
 2. Rien de nouveau : il s'arrête. Sinon, il lance la pipeline et ses contrôles.
 3. Des fiches changent : elles vont dans la branche `proposition-fiches`, et un ticket « fiches » donne le compte rendu et le lien pour accepter. `main` n'est jamais touché : rien n'est mis en ligne sans accord.
 
+- Le jeu de l'ANSM n'est plus sur data.gouv.fr (404 ou 410, constaté le 1er janvier 2027) : le passage continue avec le dernier jeu connu, vérifie l'EMA, et un ticket « source » le signale une seule fois. Il se ferme seul si le jeu revient à la même adresse.
 - Un contrôle bloquant échoue, ou plus de 1 % des documents manquent : la tâche s'arrête, GitHub prévient par e-mail et rien n'est proposé.
 - Les documents (≈ 450 Mo) restent dans le cache de GitHub Actions. S'il est perdu, ils sont redemandés lentement (≈ 50 min).
 - Le code d'Excipedia utilisé est figé dans `fiches.yml` (`ref`) : le changer après une modification de ses lecteurs.

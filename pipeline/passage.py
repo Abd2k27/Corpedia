@@ -15,6 +15,7 @@ from pipeline import chemins as C
 
 DONNEES = C.RACINE / "donnees"
 VU, EN_COURS, TICKET = DONNEES / "passage.json", DONNEES / "passage-en-cours.json", DONNEES / "ticket.md"
+JEU, TICKET_JEU = DONNEES / "jeu.json", DONNEES / "ticket-jeu.md"
 ECHECS_MAX = 0.01  # au-delà, on s'arrête : le prochain passage reprendra où celui-ci s'est arrêté
 MOIS = "janvier février mars avril mai juin juillet août septembre octobre novembre décembre".split()
 BRANCHE = "proposition-fiches"
@@ -30,6 +31,21 @@ def date_du_jeu(jeu: str) -> str:
     return f"{'1er' if j == '01' else int(j)} {MOIS[int(m) - 1]} {a}"
 
 
+def jeu_introuvable(date: str) -> str:
+    """Le texte du ticket ouvert une seule fois quand l'ANSM ne publie plus son jeu."""
+    return f"""Le jeu « ANSM Open Data » est introuvable sur data.gouv.fr.
+
+- **Le site** n'est pas touché.
+- **Les passages continuent** avec le dernier jeu connu, celui du {date}. Les documents de l'EMA sont toujours vérifiés.
+- **Ce qui manque** : les nouveautés de l'ANSM depuis le {date} (nouveaux médicaments, arrêts, documents modifiés).
+
+Si le jeu revient à la même adresse, le passage suivant le reprend et ferme ce ticket. Sinon, il faudra une autre source,
+par exemple les [fichiers de la base publique des médicaments](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+Si tu fermes ce ticket, il ne se rouvrira pas pour le même jeu.
+"""
+
+
 def a_signaler(controles: list) -> list[str]:
     """Les avertissements des contrôles, à lire avec la proposition."""
     l = []
@@ -39,7 +55,7 @@ def a_signaler(controles: list) -> list[str]:
     return l
 
 
-def ticket(rapport: str, controles: list, echecs: list, depot: str, fichiers: bool) -> str:
+def ticket(rapport: str, controles: list, echecs: list, depot: str, fichiers: bool, jeu_absent: str = "") -> str:
     """Le texte du ticket. NUMERO est remplacé par le numéro du ticket une fois celui-ci ouvert."""
     l = []
     if fichiers:
@@ -50,6 +66,8 @@ def ticket(rapport: str, controles: list, echecs: list, depot: str, fichiers: bo
               "**Pour refuser**, fermer ce ticket. La même proposition ne reviendra pas, sauf si autre chose change.", ""]
     else:
         l += ["Aucune fiche n'est remplacée. Les fiches ci-dessous sont à revoir à la main.", ""]
+    if jeu_absent:
+        l += [f"**Attention** : le jeu de l'ANSM est introuvable sur data.gouv.fr. Cette proposition se sert de celui du {jeu_absent}.", ""]
     alertes = a_signaler(controles)
     if alertes:
         l += ["## Avertissements des contrôles", "", *alertes, ""]
@@ -82,6 +100,13 @@ def passage() -> None:
     sur_github = os.environ.get("GITHUB_ACTIONS") == "true"
     EN_COURS.unlink(missing_ok=True)
     lancer(C.EXTRACTION / "jeu.py", C.EXCIPEDIA)
+    etat = C.lire(JEU)
+    date, jeu_absent = date_du_jeu(etat["version"]), etat["absent"]
+    dire(jeu_absent=str(jeu_absent).lower(), jeu_date=date)
+    if jeu_absent:
+        TICKET_JEU.write_text(jeu_introuvable(date), encoding="utf-8")
+        if sur_github:
+            print(f"::warning::Jeu de l'ANSM introuvable sur data.gouv.fr : on continue avec celui du {date}.", flush=True)
     lancer(C.EXTRACTION / "utiles.py", C.EXCIPEDIA, *(["menage"] if sur_github else []))
     u, vu = C.lire(DONNEES / "utiles.json"), C.lire(VU, {"signature": None, "rapport": None})
     if len(u["echecs"]) > ECHECS_MAX * u["documents"]:
@@ -101,7 +126,8 @@ def passage() -> None:
         modifies = subprocess.run(["git", "status", "--porcelain", "--", "site/med", "site/marques", "extraction"], cwd=C.RACINE,
                                   capture_output=True, text=True, check=True).stdout
         fichiers = "site/" in modifies
-    TICKET.write_text(ticket(rapport, controles, u["echecs"], os.environ.get("GITHUB_REPOSITORY", "Abd2k27/Corpedia"), fichiers), encoding="utf-8")
+    TICKET.write_text(ticket(rapport, controles, u["echecs"], os.environ.get("GITHUB_REPOSITORY", "Abd2k27/Corpedia"), fichiers,
+                             date if jeu_absent else ""), encoding="utf-8")
     dire(nouveau="true", proposer=str(proposer).lower(), fichiers=str(fichiers).lower(),
          titre=f"Fiches à mettre à jour (jeu ANSM du {date_du_jeu(jeu)})")
 

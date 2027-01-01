@@ -74,6 +74,25 @@ jobs:
         timeout-minutes: 325 # laisse le temps de garder ce qui est déjà téléchargé
         run: python -m pipeline.passage
 
+      # Un ticket par jeu, une seule fois, même s'il a été fermé à la main. Il se ferme seul quand le jeu revient.
+      - name: Signaler que le jeu de l'ANSM manque, ou qu'il est revenu
+        if: steps.passage.outputs.jeu_absent != ''
+        run: |
+          gh label create source --description "Une source officielle manque" --color f2c26b --force
+          if [ "$ABSENT" = true ]; then
+            deja=$(gh issue list --state all --label source --limit 100 --json title --jq '.[].title')
+            if ! grep -qxF "$TITRE" <<< "$deja"; then
+              gh issue create --title "$TITRE" --label source --body-file donnees/ticket-jeu.md
+            fi
+          else
+            for n in $(gh issue list --state open --label source --json number --jq '.[].number'); do
+              gh issue close "$n" --comment "Le jeu de l'ANSM est de nouveau sur data.gouv.fr."
+            done
+          fi
+        env:
+          ABSENT: ${{ steps.passage.outputs.jeu_absent }}
+          TITRE: Jeu de l'ANSM introuvable (dernier connu, ${{ steps.passage.outputs.jeu_date }})
+
       - name: Ranger les fiches proposées dans une branche à part
         if: steps.passage.outputs.fichiers == 'true'
         run: |
